@@ -60,6 +60,9 @@ function M.bind(model)
 		end
 		pieces[name] = {
 			group = group,
+			parentName = group:GetAttribute("MotionParent"),
+			children = {},
+			value = group:GetAttribute("MotionValue") or 0,
 			low = low,
 			high = high,
 			kind = kind,
@@ -68,16 +71,29 @@ function M.bind(model)
 		}
 		count += 1
 	end
-	local rig = {}
-	local function apply(p, value, root, scale)
-		if not p or not G.number(value, p.low, p.high) or p.group.Parent ~= model then
-			return false
+	for _, p in pieces do
+		assert(G.number(p.value, p.low, p.high), "Invalid initial pose")
+		if p.parentName then
+			local parent = pieces[p.parentName]
+			assert(parent and not parent.parentName, "A mounted piece needs a single root motion")
+			p.mount = parent
+			table.insert(parent.children, p)
 		end
-		local shift = if p.kind == "swing" then CFrame.fromAxisAngle(p.axis, math.rad(value))
-			else CFrame.new(p.axis * (value * scale))
-		p.group:PivotTo(root * CFrame.new(p.rest * scale) * shift)
-		p.group:SetAttribute("MotionValue", value)
-		return true
+	end
+	local rig = {}
+	local function transform(p, scale)
+		return if p.kind == "swing"
+			then CFrame.fromAxisAngle(p.axis, math.rad(p.value))
+			else CFrame.new(p.axis * (p.value * scale))
+	end
+	local function apply(p, root, scale)
+		local frame = root
+		if p.mount then
+			local pivot = p.mount.rest * scale
+			frame = root * CFrame.new(pivot) * transform(p.mount, scale) * CFrame.new(-pivot)
+		end
+		p.group:PivotTo(frame * CFrame.new(p.rest * scale) * transform(p, scale))
+		p.group:SetAttribute("MotionValue", p.value)
 	end
 	function rig:range(name)
 		local p = pieces[name]
@@ -87,7 +103,27 @@ function M.bind(model)
 		return nil
 	end
 	function rig:set(name, value)
-		return apply(pieces[name], value, model:GetPivot(), model:GetScale())
+		local p = pieces[name]
+		if
+			not p
+			or not G.number(value, p.low, p.high)
+			or p.group.Parent ~= model
+			or (p.mount and p.mount.group.Parent ~= model)
+		then
+			return false
+		end
+		for _, child in p.children do
+			if child.group.Parent ~= model then
+				return false
+			end
+		end
+		p.value = value
+		local root, scale = model:GetPivot(), model:GetScale()
+		apply(p, root, scale)
+		for _, child in p.children do
+			apply(child, root, scale)
+		end
+		return true
 	end
 	function rig:to(name, progress)
 		local p = pieces[name]
@@ -101,12 +137,20 @@ function M.bind(model)
 			return false
 		end
 		local root, scale = model:GetPivot(), model:GetScale()
+		-- Validate and sample the entire pose before writing a single CFrame.
+		-- A mounted child always sees the current sample of its parent.
 		for name, p in pieces do
 			local period = if periodFor then periodFor(name) else 4
-			local value = M.sample(p.kind, p.low, p.high, seconds, period)
-			if not apply(p, value, root, scale) then
+			p.next = M.sample(p.kind, p.low, p.high, seconds, period)
+			if not p.next or p.group.Parent ~= model then
 				return false
 			end
+		end
+		for _, p in pieces do
+			p.value = p.next
+		end
+		for _, p in pieces do
+			apply(p, root, scale)
 		end
 		return true
 	end
