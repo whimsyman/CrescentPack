@@ -36,7 +36,16 @@ def build(name, paths):
             data=f.read_bytes()
             if f.suffix in {".md", ".luau", ".json"}:
                 data=data.replace(b"\r\n", b"\n")
-            if private.search(data):
+            inspected = data
+            if f.suffix==".blend" and not data.startswith(b"BLENDER"):
+                # Check inside compressed libraries too. File selectors and
+                # texture paths may survive even in a fully packed scene.
+                try:
+                    from compression import zstd
+                except ImportError as e:
+                    raise RuntimeError("Use Python 3.14+ when packaging Blender sources") from e
+                inspected = zstd.decompress(data)
+            if private.search(inspected):
                 raise ValueError(f"Review file for private content {member}")
             if f.suffix==".json":
                 json.loads(data)

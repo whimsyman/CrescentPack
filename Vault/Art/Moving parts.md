@@ -13,4 +13,4 @@ For a point in parent coordinates subtract the pivot, rotate the offset and add 
 ## Verify
 Mark rest, halfway and end. Sweep in smaller increments around the narrowest opening. Trigger a cancel and a reset from mid-motion. On a repeated cycle compare the returned pose to the rest pose. Check in Studio after scaling or changing an import orientation.
 
-See [[PropMotion]], [[Collision design]] and [[Cabin roof fit]].
+See [[Chest hinge fit]], [[PropMotion]], [[Collision design]] and [[Cabin roof fit]].

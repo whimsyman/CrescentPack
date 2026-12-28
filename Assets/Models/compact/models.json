@@ -140,18 +140,18 @@
     {
       "name": "treasure_chest",
       "dims": [
-        4.959,
-        2.992,
-        2.885
+        4.828,
+        3.092,
+        2.878
       ],
-      "tris": 5412,
+      "tris": 6172,
       "collide": "hull",
       "extra": {},
       "pivots": {
         "treasure_chest_Lid": [
           -0.0,
-          1.8,
-          1.284
+          1.733,
+          1.4419
         ]
       }
     }

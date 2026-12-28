@@ -15,7 +15,7 @@ Dimensions are width × height × depth. Collision is a starting choice for the 
 | Pet Dragon | 2,822 | 2.564 × 2.747 × 2.479 studs | none |
 | Plasma Blaster | 3,692 | 5.055 × 2.23 × 0.975 studs | none |
 | Street Lantern | 1,952 | 2.38 × 6.724 × 1.582 studs | hull |
-| Treasure Chest | 5,412 | 4.959 × 2.885 × 2.992 studs | hull |
+| Treasure Chest | 6,172 | 4.828 × 2.878 × 3.092 studs | hull |
 
 ## Moving parts
 
@@ -33,7 +33,7 @@ Use the fitted parent frame and preserve each named mesh. Coordinates below are 
 | Street Lantern | street_lantern_Lamp | -0.75 / 5.964 / -0.01 |
 | Street Lantern | street_lantern_Lamp_Glass | -0.75 / 5.964 / -0.01 |
 | Street Lantern | street_lantern_Lamp_Glow | -0.75 / 5.964 / -0.01 |
-| Treasure Chest | treasure_chest_Lid | -0 / 1.8 / 1.284 |
+| Treasure Chest | treasure_chest_Lid | -0 / 1.733 / 1.442 |
 
 ## Import
 

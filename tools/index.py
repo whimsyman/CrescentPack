@@ -214,7 +214,7 @@ def main():
     put(root/"Assets/masters.json",stamps)
     surfaces(tiles,stamps)
     notes=[n for n in vault.rglob("*.md") if n.name not in ["SYMPTOMS.md","INDEX.md","INDEX_SLIM.md","LICENSE.md","CHANGELOG.md"] and all(not part.startswith(("_",".")) for part in n.relative_to(vault).parts)]
-    manifest=dict(id="crescent-pack",schema=1,version="1.0.0",notes=len(notes),systems=systems,assets=len(rows)+len(tiles),models=assets["model"],materials=len(tiles),maps=map_count,bytes=byte_count,kinds=assets)
+    manifest=dict(id="crescent-pack",schema=1,version="1.0.1",notes=len(notes),systems=systems,assets=len(rows)+len(tiles),models=assets["model"],materials=len(tiles),maps=map_count,bytes=byte_count,kinds=assets)
     put(root/"pack.json",manifest)
     print(json.dumps(manifest))
 if __name__=="__main__":main()
