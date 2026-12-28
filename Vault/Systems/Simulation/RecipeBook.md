@@ -28,4 +28,4 @@ assert(not lookup({ milk = -1 }))
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[FarmMarket]] · [[Fishing]] · [[Incubator]] · [[PetFusion]] · [[PetRoster]]
+[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[FarmMarket]] · [[Fishing]] · [[Incubator]] · [[KitchenStation]] · [[PetFusion]]

@@ -50,4 +50,4 @@ assert(sale.money.coins == 8 and not sale.bag.pear and not M.sell(sale, c, "pear
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[Fishing]] · [[Incubator]] · [[PetFusion]] · [[PetRoster]] · [[Ranch]]
+[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[Fishing]] · [[Incubator]] · [[KitchenStation]] · [[PetFusion]] · [[PetRoster]]

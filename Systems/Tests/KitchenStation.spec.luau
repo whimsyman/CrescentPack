@@ -1,0 +1,18 @@
+-- Pure Luau. Exercise fresh state and failure cases.
+return function(M)
+	local pan = M.new(20)
+	local k = pan:start(42, "pancake", 0, 4, 7)
+	assert(k and not pan:start(43, "pancake", 0, 4, 7))
+	assert(not pan:heat(43, k, 10, 2) and not pan:plate(42, k, 1))
+	assert(pan:heat(42, k, 2, 2) and pan:read(3) == "ready")
+	assert(pan:heat(42, k, 3, 0) and pan:read(8) == "ready")
+	local status, id = pan:plate(42, k, 8)
+	assert(status == "ready" and id == "pancake" and not pan:plate(42, k, 8))
+	local k2 = pan:start(42, "toast", 8, 2, 4)
+	assert(k2 ~= k and not pan:abort(42, k, 9) and pan:read(12) == "burned")
+	assert(pan:plate(42, k2, 12) == "burned" and pan:read(12) == "empty")
+	assert(not pan:start(1, "invalid", 11, 2, 3))
+	local k3 = pan:start(2, "pie", 13, 3, 5)
+	assert(pan:heat(2, k3, 13, 0) and not pan:heat(2, k3, 14, 0 / 0))
+	assert(pan:read(33) == "empty" and not pan:plate(2, k3, 33))
+end

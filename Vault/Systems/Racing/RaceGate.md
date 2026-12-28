@@ -30,4 +30,4 @@ assert(not M.hit({ 3, 1, 1 }, { 3, 1, 0 }, 5, 7, 9))
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[KartSession]] · [[DriftScore]] · [[PitCrew]] · [[RaceTimer]] · [[Relay]] · [[TimeTrial]]
+[[Server modules]] · [[Testing game logic]] · [[KartSession]] · [[DriftScore]] · [[GhostRun]] · [[PitCrew]] · [[RaceTimer]] · [[Relay]]

@@ -38,4 +38,4 @@ assert(not n.a and a.a and n.d.species == "lynx" and n.d.level == 6)
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[FarmMarket]] · [[Fishing]] · [[Incubator]] · [[PetRoster]] · [[Ranch]]
+[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[FarmMarket]] · [[Fishing]] · [[Incubator]] · [[KitchenStation]] · [[PetRoster]]

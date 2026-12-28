@@ -28,4 +28,4 @@ assert(s.b and m == 2 and not M.select(o, { "a", "a" }, 2, 1) and not M.select(o
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[FarmMarket]] · [[Fishing]] · [[Incubator]] · [[PetFusion]] · [[Ranch]]
+[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[FarmMarket]] · [[Fishing]] · [[Incubator]] · [[KitchenStation]] · [[PetFusion]]

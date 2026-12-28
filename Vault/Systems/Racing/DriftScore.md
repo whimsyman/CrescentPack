@@ -37,4 +37,4 @@ assert(M.step(s, 40, 20, 0.2, true, true) == 0 and s.pending == 0)
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[KartSession]] · [[PitCrew]] · [[RaceGate]] · [[RaceTimer]] · [[Relay]] · [[TimeTrial]]
+[[Server modules]] · [[Testing game logic]] · [[GhostRun]] · [[KartSession]] · [[PitCrew]] · [[RaceGate]] · [[RaceTimer]] · [[Relay]]

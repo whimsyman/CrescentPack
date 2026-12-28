@@ -30,4 +30,4 @@ assert(M.advance(s, 201, 10, 4).stock == 0 and not M.advance(s, 199, 10, 4))
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[FarmMarket]] · [[Fishing]] · [[Incubator]] · [[PetFusion]] · [[PetRoster]]
+[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[FarmMarket]] · [[Fishing]] · [[Incubator]] · [[KitchenStation]] · [[PetFusion]]

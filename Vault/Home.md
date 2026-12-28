@@ -17,8 +17,13 @@ summary: "Plan a Roblox project, build a playable loop, then review its code and
 Start with [[Game plans]] for genre-specific walkthroughs. Open [[Asset recipes]] for source settings and measurements, or [[Surface library]] to compare original PBR surfaces.
 
 - [[Low-poly art direction]] · [[Model collections]] · [[Detailed materials]]
-- [[Terrain design]] · [[Studio import]] · [[Scene review]]
+- [[Terrain design]] · [[Trails from the terrain report]] · [[Studio import]] · [[Scene review]]
 - [[Sound design]] · [[Visual effects]] · [[Rig animation]] · [[Fitting a held prop]]
+
+## Inspect an asset
+
+- [[Reading a model in motion]] · [[Moving parts]]
+- [[Contact sounds on a route]] · [[Crowded encounters]] · [[Linking effect media]]
 
 ## Build and debug
 

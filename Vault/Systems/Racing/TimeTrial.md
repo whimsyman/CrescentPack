@@ -31,4 +31,4 @@ assert(M.best(nil, t)[2][1] == 2)
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[DriftScore]] · [[KartSession]] · [[PitCrew]] · [[RaceGate]] · [[RaceTimer]] · [[Relay]]
+[[Server modules]] · [[Testing game logic]] · [[DriftScore]] · [[GhostRun]] · [[KartSession]] · [[PitCrew]] · [[RaceGate]] · [[RaceTimer]]

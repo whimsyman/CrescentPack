@@ -30,4 +30,4 @@ assert(r.finish == 14 and r.splits[2] == 8 and not M.cross(r, 1, 20))
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[KartSession]] · [[DriftScore]] · [[PitCrew]] · [[RaceGate]] · [[Relay]] · [[TimeTrial]]
+[[Server modules]] · [[Testing game logic]] · [[KartSession]] · [[DriftScore]] · [[GhostRun]] · [[PitCrew]] · [[RaceGate]] · [[Relay]]

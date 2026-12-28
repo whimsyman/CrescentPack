@@ -26,7 +26,7 @@ assert(rig:to("Door", 1))
 assert(rig:to("Door", 0))
 ```
 
-Use positive progress from closed to open on either hinge orientation. For a two-sided jaw use minus one to reach its negative stop. For an exact pose, call `rig:set("Door", high)` in degrees, or pass a distance in unscaled studs for a slide. Read the returned boolean. An out-of-range target leaves the pose alone. Repeat from an absolute value after moving or scaling the house. Run these tests against the fitted clone. Drive a gameplay door from one validated server state and keep purely decorative movement local.
+Use positive progress from closed to open on either hinge orientation. For a two-sided jaw use minus one to reach its negative stop. For an exact pose, call `rig:set("Door", if high == 0 then low else high)` in degrees, or pass a distance in unscaled studs for a slide. Read the returned boolean. An out-of-range target leaves the pose alone. Repeat from an absolute value after moving or scaling the house. Run these tests against the fitted clone. Drive a gameplay door from one validated server state and keep purely decorative movement local.
 ## Verify
 Mark rest, halfway and end. Sweep in smaller increments around the narrowest opening. Trigger a cancel and a reset from mid-motion. On a repeated cycle compare the returned pose to the rest pose. Check in Studio after scaling or changing an import orientation.
 

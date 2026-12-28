@@ -30,4 +30,4 @@ assert(f:cast(1, 3, 0) == 5 and f:reel(1, 6, 0.7) == "cod" and not f:reel(1, 6, 
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[FarmMarket]] · [[Incubator]] · [[PetFusion]] · [[PetRoster]] · [[Ranch]]
+[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[FarmMarket]] · [[Incubator]] · [[KitchenStation]] · [[PetFusion]] · [[PetRoster]]

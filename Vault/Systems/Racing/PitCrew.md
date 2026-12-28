@@ -32,4 +32,4 @@ assert(not M.update(c, 9, true, 0))
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[DriftScore]] · [[KartSession]] · [[RaceGate]] · [[RaceTimer]] · [[Relay]] · [[TimeTrial]]
+[[Server modules]] · [[Testing game logic]] · [[DriftScore]] · [[GhostRun]] · [[KartSession]] · [[RaceGate]] · [[RaceTimer]] · [[Relay]]

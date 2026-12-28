@@ -36,4 +36,4 @@ assert(q:join("Big", 4, 3, 10) and q:seat(4)[1].tableId == "Patio")
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[FarmMarket]] · [[Fishing]] · [[Incubator]] · [[PetFusion]] · [[PetRoster]]
+[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[FarmMarket]] · [[Fishing]] · [[Incubator]] · [[KitchenStation]] · [[PetFusion]]

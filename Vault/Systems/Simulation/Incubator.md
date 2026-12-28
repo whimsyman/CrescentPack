@@ -31,4 +31,4 @@ assert(id == "pup" and not M.collect(n, 2, 150) and s[2].ready == 160)
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[FarmMarket]] · [[Fishing]] · [[PetFusion]] · [[PetRoster]] · [[Ranch]]
+[[Server modules]] · [[Testing game logic]] · [[Farming]] · [[FarmMarket]] · [[Fishing]] · [[KitchenStation]] · [[PetFusion]] · [[PetRoster]]

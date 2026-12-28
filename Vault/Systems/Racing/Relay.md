@@ -30,4 +30,4 @@ assert(not M.pass(s, 6, nil, true, 35, 1))
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[DriftScore]] · [[KartSession]] · [[PitCrew]] · [[RaceGate]] · [[RaceTimer]] · [[TimeTrial]]
+[[Server modules]] · [[Testing game logic]] · [[DriftScore]] · [[GhostRun]] · [[KartSession]] · [[PitCrew]] · [[RaceGate]] · [[RaceTimer]]

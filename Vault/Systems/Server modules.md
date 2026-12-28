@@ -20,6 +20,11 @@ Start with [[Installing systems]] and [[Remote validation]]. Run the included sp
 - [[DraftPacks]] — Pass a synchronized table of card packs after every seat makes one selection.
 - [[Hand]] — Manage private hands with draw limits, card costs and single-use turn revisions.
 
+## Co-op
+
+- [[Extraction]] — Validate a timed evacuation, reset on interruption and reject stale completion attempts.
+- [[PlateCrew]] — Hold several distinct pressure plates with a different character on each for an uninterrupted interval.
+
 ## Combat
 
 - [[AssistCredit]] — Attribute assists and proportional integer shares from recent confirmed damage.
@@ -35,6 +40,7 @@ Start with [[Installing systems]] and [[Remote validation]]. Run the included sp
 - [[InputBuffer]] — Consume a timed sequence of validated actions once for a combo or animation cancel.
 - [[Magazine]] — Manage a server-owned clip, spare rounds, shot sequence and interruptible reload.
 - [[Parry]] — Resolve a single directional parry with startup, an active window and recovery.
+- [[PoiseMeter]] — Accumulate stagger, decay it after a quiet interval and allow one break per recovery window.
 - [[Revive]] — Track a downed player, an exclusive teammate rescue and the bleed-out deadline.
 - [[ShieldRegen]] — Absorb incoming damage and restore a shield only after an uninterrupted delay.
 - [[Stamina]] — Spend energy immediately, delay recovery and clamp regeneration to a maximum.
@@ -64,6 +70,18 @@ Start with [[Installing systems]] and [[Remote validation]]. Run the included sp
 - [[VendorStock]] — Sell limited inventory with restock intervals, purchase caps and quotes tied to the current rotation.
 - [[Wallet]] — Capped integer balances and all-or-nothing debit and credit operations.
 - [[WeightedLoot]] — Build a probability table and sample it once with a server roll.
+
+## Exploration
+
+- [[CameraHunt]] — Frame a visible target and score a wildlife photograph using field of view, distance, size and composition.
+- [[FieldJournal]] — Keep the best score per discovery and latch album milestones once, even after loading a prior session.
+
+## Feedback
+
+- [[CueBudget]] — Fit overlapping sounds and visual cues into a weighted budget with priority and safe preemption.
+- [[CueClock]] — Dispatch named cue markers once in order, including equal timestamps, missed frames and late joins.
+- [[MixEnvelope]] — Smooth the volume of a sound bus around overlapping alerts using a time-based attack and release.
+- [[SurfaceSteps]] — Choose alternating foot contacts from grounded travel and rotate takes for eleven surface sounds.
 
 ## Foundation
 
@@ -136,11 +154,13 @@ Start with [[Installing systems]] and [[Remote validation]]. Run the included sp
 ## Racing
 
 - [[DriftScore]] — Chain controlled slides, bank after recovery and cancel points on a crash.
+- [[GhostRun]] — Record a bounded server replay with position interpolation, short-arc steering and discontinuity checks.
 - [[KartSession]] — Interpolate exact gate times between car samples and enforce ordered laps, step bounds and split durations.
 - [[PitCrew]] — Schedule repairs, refuelling and tyre changes while a vehicle remains stationary in a pit box.
 - [[RaceGate]] — Detect forward crossings of a finite gate even when a kart moves past it between updates.
 - [[RaceTimer]] — Track ordered gates, lap splits, final times and minimum section duration.
 - [[Relay]] — Enforce baton order, checkpoint splits and handoffs between verified teammates.
+- [[Slipstream]] — Build a capped drafting bonus behind a moving vehicle, with lateral, height, speed and sight checks.
 - [[TimeTrial]] — Keep personal best runs with bounded ghost samples and interpolate playback.
 
 ## Rhythm
@@ -160,6 +180,7 @@ Start with [[Installing systems]] and [[Remote validation]]. Run the included sp
 - [[FarmMarket]] — Plant, water, harvest and sell through one profile without losing a crop when storage is full.
 - [[Fishing]] — Manage one cast per player, a randomized bite window and a weighted catch.
 - [[Incubator]] — Reserve incubation slots, cap time skips and collect a finished companion once.
+- [[KitchenStation]] — Time a shared hotplate with exclusive tickets, heat changes, a cooked window and spoilage.
 - [[PetFusion]] — Combine three matching companions into a higher tier while protecting locked and equipped pets.
 - [[PetRoster]] — Equip a limited set of unique companions and aggregate their capped item bonuses.
 - [[Ranch]] — Produce animal goods over elapsed time with limited feed and a storage cap.
@@ -207,5 +228,7 @@ Start with [[Installing systems]] and [[Remote validation]]. Run the included sp
 - [[Mechanism]] — Move a fitted hinge or slider through the exact range recorded on a Crescent model.
 - [[PropMotion]] — Animate fitted doors, gears, wheels, NPC limbs, hinges and turret pivots without accumulating drift.
 - [[RoomBag]] — Choose compatible modular rooms by socket, weight, budget and repeat distance.
+- [[Ropeway]] — Run a timed tram along a 3D guide cable with endpoint boarding windows and direction-aware cabin speed.
 - [[SpawnDirector]] — Pick a free spawn far from opponents, danger sightlines and recent use.
+- [[TrailGuide]] — Measure a 3D route, sample its tangent and find the nearest permitted point without jumping across switchbacks.
 - [[Weather]] — Resolve deterministic weather cycles and smooth transitions from a shared epoch.

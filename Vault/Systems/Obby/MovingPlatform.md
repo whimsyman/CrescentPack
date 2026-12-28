@@ -30,4 +30,4 @@ assert(u == 0.5 and rev < 0 and M.phase(6, 2, 1) == 0 and not M.phase(4, 0, 1))
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[AirJump]] · [[Checkpoints]] · [[CollapseTiles]]
+[[Server modules]] · [[Testing game logic]] · [[Ropeway]] · [[AirJump]] · [[Checkpoints]] · [[CollapseTiles]]

@@ -42,4 +42,4 @@ assert(not r:expected() and not r:cross(1, a, b, 5, 5.5))
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[DriftScore]] · [[PitCrew]] · [[RaceGate]] · [[RaceTimer]] · [[Relay]] · [[TimeTrial]]
+[[Server modules]] · [[Testing game logic]] · [[DriftScore]] · [[GhostRun]] · [[PitCrew]] · [[RaceGate]] · [[RaceTimer]] · [[Relay]]

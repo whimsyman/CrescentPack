@@ -31,4 +31,4 @@ assert(stage == 4 and ready and M.stage(p, 3, c) < 4)
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[FarmMarket]] · [[Fishing]] · [[Incubator]] · [[PetFusion]] · [[PetRoster]] · [[Ranch]]
+[[Server modules]] · [[Testing game logic]] · [[FarmMarket]] · [[Fishing]] · [[Incubator]] · [[KitchenStation]] · [[PetFusion]] · [[PetRoster]]

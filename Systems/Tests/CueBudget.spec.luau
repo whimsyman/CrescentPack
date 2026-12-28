@@ -1,0 +1,16 @@
+-- Pure Luau. Exercise fresh state and failure cases.
+return function(M)
+	local b = M.new(8)
+	local quiet = b:admit(2, 0, 1, 5)
+	local core = b:admit(6, 10, 1, 20)
+	assert(b:used() == 8)
+	local fail, unchanged = b:admit(5, 6, 2, 1)
+	assert(not fail and #unchanged == 0 and b:used() == 8)
+	local ping, stops = b:admit(1, 1, 3, 1)
+	assert(ping and #stops == 1 and stops[1] == quiet and b:used() == 7)
+	assert(not b:release(quiet) and not b:admit(2, 0, 2, 1))
+	local done = b:expire(4)
+	assert(#done == 1 and done[1] == ping and not b:release(ping))
+	assert(b:release(core) and b:used() == 0)
+	assert(not b:admit(1, 0, 4, 0 / 0) and not b:expire(math.huge))
+end
