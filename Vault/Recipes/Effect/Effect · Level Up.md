@@ -6,7 +6,7 @@ summary: "A two-step promotion. A burst of amber light on the last note lifts tw
 
 A two-step promotion. A burst of amber light on the last note lifts two folded gold stripes. Confetti falls past the shoulders with a slower second beat.
 
-**Lifetime** 1.82 s · **Peak particles** 90 · **Layers** 21 · **Textures** 6
+**Lifetime** 1.82 s · **Peak particles** 90 · **Layers** 21 · **Textures** 6 · **Sound events** 1
 
 ## Layer timeline
 
@@ -32,7 +32,7 @@ A two-step promotion. A burst of amber light on the last note lifts two folded g
 | Rank 1 shade | card | 0.341 | 1.517 |
 | Rank 1 face | card | 0.341 | 1.517 |
 | Fill | light | 0.124 | 1.473 |
-| sound | sound | 0 | 0 |
+| sound | sound | 0 | 1.306 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.57% in the preview. The renderer counted 90 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

@@ -3,6 +3,23 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 1,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "DoubleJump",
+        "time": 0,
+        "key": "DoubleJump",
+        "volume": 0.56,
+        "pitch": 1,
+        "seconds": 0.3717
+      }
+    ],
+    "peak": 0.3533,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 42,
@@ -122,6 +139,13 @@
       "name": "Push",
       "start": 0,
       "end": 0.384,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 0.4332,
       "minQuality": 0
     }
   ]

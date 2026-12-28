@@ -6,7 +6,7 @@ summary: "A fixed storm call with a clearly marked footprint. A thin leader desc
 
 A fixed storm call with a clearly marked footprint. A thin leader descends before the main strike at 0.48 seconds. Glowing veins cool to dark scars while light chips fall back.
 
-**Lifetime** 1.61 s · **Peak particles** 110 · **Layers** 26 · **Textures** 10
+**Lifetime** 1.61 s · **Peak particles** 110 · **Layers** 26 · **Textures** 10 · **Sound events** 2
 
 ## Layer timeline
 
@@ -33,13 +33,13 @@ A fixed storm call with a clearly marked footprint. A thin leader descends befor
 | Last static | particles | 0.512 | 1.493 |
 | Strike spill | light | 0.462 | 0.898 |
 | Thunderclap | shake | 0.478 | 0.707 |
-| sound | sound | 0.31 | 0.31 |
-| sound | sound | 0.483 | 0.483 |
 | Stone chips | chunks | 0.499 | 1.138 |
 | Ground current | lightning | 0.504 | 0.703 |
 | Ground fork | lightning | 0.554 | 0.77 |
+| sound | sound | 0.307 | 0.841 |
+| sound | sound | 0.483 | 1.76 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 1.29% in the preview. The renderer counted 127 emitted particles and 7 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 1.28% in the preview. The renderer counted 127 emitted particles and 7 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

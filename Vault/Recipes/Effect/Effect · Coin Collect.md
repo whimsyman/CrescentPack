@@ -6,7 +6,7 @@ summary: "A struck gold coin flips once, exposing the thin edge, and rises out o
 
 A struck gold coin flips once, exposing the thin edge, and rises out of a small bronze shadow. Anchor to the pickup. Keep decorative glints off the gameplay reticle.
 
-**Lifetime** 0.67 s · **Peak particles** 21 · **Layers** 8 · **Textures** 3
+**Lifetime** 0.67 s · **Peak particles** 21 · **Layers** 9 · **Textures** 3 · **Sound events** 1
 
 ## Layer timeline
 
@@ -20,6 +20,7 @@ A struck gold coin flips once, exposing the thin edge, and rises out of a small 
 | Loose gleams | particles | 0.057 | 0.638 |
 | Specks | particles | 0.087 | 0.674 |
 | Lift | light | 0 | 0.471 |
+| sound | sound | 0.006 | 0.569 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.28% in the preview. The renderer counted 21 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

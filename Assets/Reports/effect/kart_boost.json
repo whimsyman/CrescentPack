@@ -3,6 +3,23 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 1,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "NitroBurst",
+        "time": 0,
+        "key": "NitroBurst",
+        "volume": 0.672,
+        "pitch": 1,
+        "seconds": 0.8287
+      }
+    ],
+    "peak": 0.424,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 0,
@@ -144,6 +161,13 @@
       "start": 0,
       "end": 0.809,
       "minQuality": 0.63
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 0.9043,
+      "minQuality": 0
     }
   ]
 }

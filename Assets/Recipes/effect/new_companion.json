@@ -123,6 +123,14 @@
         }
       ]
     },
+    "audio": {
+      "EggCrack": {
+        "example": "egg_crack"
+      },
+      "PetChirp": {
+        "example": "pet_chirp"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Contact","start":0,"time":1.499,"at":[0,0.013,0],"flat":true,"texture":"glow","size":4.501,"color":"#170d2c","light":0,"fade":[0.02,0.019,0.11,0.46,1],"grow":[[0,0.25],[0.13,1],[0.8,0.96],[1,0.61]]},
       {"kind":"card","name":"Nest","start":0,"time":1.567,"at":[0,0.049,0],"flat":true,"texture":{"shape":"dial","points":6,"seed":207,"width":0.322},"size":4.203,"color":["#984315","#ffbd34","#ffd971","#a95527"],"spin":-76,"rotation":7,"grow":[0.106,0.837,0.956,1,1.04],"light":0.357,"fade":[0.376,0.119,0.234,0.576,1]},
@@ -142,7 +150,9 @@
       {"kind":"particles","name":"Honey dust","start":0.619,"at":[0,1.162,0],"texture":"gleam","count":24,"life":[0.363,1.049],"speed":[3.282,9.551],"size":[0.136,0.421,0.281,0.053],"color":["#fffde4","#ffdf82","#f6a340","#d5631f"],"spread":74,"rotation":[-38,34],"spin":[-41,53],"drag":4.212,"gravity":[0.51,-6.77,0],"brightness":1.437,"fade":[0.338,0.017,0.23,1]},
       {"kind":"particles","name":"Landing","start":1.024,"at":[0,0.197,0],"texture":{"shape":"billow","frames":16,"points":7,"seed":492,"width":0.52,"rough":0.68},"count":8,"life":[0.212,0.414],"speed":[2.574,5.813],"size":[0.216,0.443,0.637,0.931],"color":["#f7d474","#e49d51","#bf754a"],"spread":[13,7],"drag":4.531,"gravity":[0,3.65,0],"rotation":[-25,31],"spin":[-47,41],"light":0.139,"fade":[0.359,0.251,0.416,0.671,1],"flip":"once","shape":"cylinder","surface":true,"area":[1.119,0.146,1.119]},
       {"kind":"card","name":"Welcome","start":1.098,"time":0.497,"at":[0.751,1.734,-0.374],"face":"camera","texture":"gleam","size":0.83,"color":"#fff296","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":13,"spin":11,"fade":[0,0.011,0.32,1]},
-      {"kind":"light","name":"Dawn","start":0.161,"time":1.415,"at":[0,1.448,-0.745],"color":"#ffbb53","brightness":2.314,"range":5.461,"fade":[0.921,0.739,0.094,0.221,0.579,1]}
+      {"kind":"light","name":"Dawn","start":0.161,"time":1.415,"at":[0,1.448,-0.745],"color":"#ffbb53","brightness":2.314,"range":5.461,"fade":[0.921,0.739,0.094,0.221,0.579,1]},
+      {"kind":"sound","sound":"EggCrack","start":0.603,"volume":0.55,"pitch":1},
+      {"kind":"sound","sound":"PetChirp","start":0.864,"volume":0.4,"pitch":1.08}
     ]
   }
 }

@@ -6,7 +6,7 @@ summary: "Break a stone shelf. A short pale impact drives a crack across the gro
 
 Break a stone shelf. A short pale impact drives a crack across the ground. The edge of the crater lifts in tilted slabs and drifts back under the dust. Place at the hit, with the character just behind it.
 
-**Lifetime** 1.58 s · **Peak particles** 99 · **Layers** 18 · **Textures** 9
+**Lifetime** 1.58 s · **Peak particles** 99 · **Layers** 19 · **Textures** 9 · **Sound events** 2
 
 ## Layer timeline
 
@@ -29,7 +29,8 @@ Break a stone shelf. A short pale impact drives a crack across the ground. The e
 | Pushed air 1 | sweep | 0.07 | 0.531 |
 | Emissive flecks | light | 0 | 0.569 |
 | Hit | shake | 0.017 | 0.304 |
-| sound | sound | 0 | 0 |
+| sound | sound | 0 | 1.727 |
+| sound | sound | 0.016 | 0.662 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.25% in the preview. The renderer counted 111 emitted particles and 36 debris pieces. Check overlapping copies on the intended device.
 

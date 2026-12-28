@@ -25,6 +25,14 @@
       "backRise": 34,
       "backDistance": 10.218
     },
+    "audio": {
+      "ButtonConfirm": {
+        "example": "button_confirm"
+      },
+      "Notification": {
+        "example": "notification"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Seal","start":0,"time":1.231,"at":[0,0.064,0],"flat":true,"texture":{"shape":"dial","points":4,"width":0.46},"size":7.065,"color":["#2262b6","#48d9ff","#b5f9ff","#27b7ea"],"rotation":45,"grow":[[0,0.217],[0.136,1.074],[0.253,0.974],[0.731,0.976],[1,0.814]],"fade":[0.537,0.069,0.054,0.152,0.162,1],"light":0.127},
       {"kind":"sweep","name":"Release","start":0.017,"time":0.574,"at":[0,0.146,0],"pattern":"ring","radius":3.917,"width":0.219,"color":["#a8f8ff","#1ee7ed","#159eda"],"grow":[[0,0.08],[0.23,0.76],[0.5,0.941],[1,1]],"size":[0.31,1,0.377,0.036],"fade":[0.06,0.13,0.42,1],"edge":"#d8ffff","light":0.349},
@@ -39,7 +47,9 @@
       {"kind":"card","name":"Saved face","start":0.252,"time":0.988,"at":[0,5.163,0],"face":"camera","texture":"chevron","size":1.58431,"color":"#3fceff","rotation":0,"spin":0,"move":[0,1.573,0],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"ease":"out","z":0.013,"brightness":1.36},
       {"kind":"card","name":"Tip","start":0.341,"time":0.687,"at":[0,6.867,0],"face":"camera","texture":"gleam","size":1.673,"color":"#ffffed","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":0,"spin":0,"fade":[0,0.011,0.32,1],"move":[0,0.673,0],"ease":"out"},
       {"kind":"card","name":"Aura","start":0.297,"time":0.841,"at":[0,6.249,0.016],"face":"camera","texture":"glow","size":3.73,"color":"#1aa7ff","brightness":1.62,"fade":[0.613,0.442,0.728,1],"grow":[0.174,1,1.18,1.28],"move":[0,0.32,0]},
-      {"kind":"light","name":"Halo","start":0.077,"time":0.917,"at":[0,2.577,0],"color":"#2cc9fa","brightness":4.917,"range":6.427,"fade":[0.47,0.137,0.491,1]}
+      {"kind":"light","name":"Halo","start":0.077,"time":0.917,"at":[0,2.577,0],"color":"#2cc9fa","brightness":4.917,"range":6.427,"fade":[0.47,0.137,0.491,1]},
+      {"kind":"sound","sound":"ButtonConfirm","start":0.062,"volume":0.32,"pitch":0.79},
+      {"kind":"sound","sound":"Notification","start":0.132,"volume":0.51,"pitch":1.09}
     ]
   }
 }

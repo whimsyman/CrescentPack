@@ -10689,6 +10689,34 @@
   },
   {
     "kind": "sound",
+    "id": "crescent:sound:bud_open",
+    "name": "Bud Open",
+    "group": "One-shots",
+    "path": "Assets/Recipes/sound/bud_open.json",
+    "image": "Assets/Previews/sound/bud_open.webp",
+    "tags": "Tender leaf folds with a dry seed coat at the center, a small spread of soft foliage and falling droplets. The larger leaf opens first.",
+    "facts": [
+      [
+        "Duration",
+        "1.37 s"
+      ],
+      [
+        "Takes",
+        "3"
+      ],
+      [
+        "Peak",
+        "-6.4 dBFS"
+      ],
+      [
+        "Format",
+        "Mono WAV"
+      ]
+    ],
+    "video": "Assets/Previews/sound/bud_open.wav"
+  },
+  {
+    "kind": "sound",
     "id": "crescent:sound:button_cancel",
     "name": "Button Cancel",
     "group": "One-shots",
@@ -10882,6 +10910,34 @@
       ]
     ],
     "video": "Assets/Previews/sound/collect_crop.wav"
+  },
+  {
+    "kind": "sound",
+    "id": "crescent:sound:confetti_cannon",
+    "name": "Confetti Cannon",
+    "group": "One-shots",
+    "path": "Assets/Recipes/sound/confetti_cannon.json",
+    "image": "Assets/Previews/sound/confetti_cannon.webp",
+    "tags": "Compressed air and a thin paper cap fire together. The hollow tube rings once underneath the tearing paper. Use one take per cannon with a small offset.",
+    "facts": [
+      [
+        "Duration",
+        "1.20 s"
+      ],
+      [
+        "Takes",
+        "3"
+      ],
+      [
+        "Peak",
+        "-4.5 dBFS"
+      ],
+      [
+        "Format",
+        "Mono WAV"
+      ]
+    ],
+    "video": "Assets/Previews/sound/confetti_cannon.wav"
   },
   {
     "kind": "sound",
@@ -12201,6 +12257,34 @@
   },
   {
     "kind": "sound",
+    "id": "crescent:sound:pool_drop",
+    "name": "Pool Drop",
+    "group": "One-shots",
+    "path": "Assets/Recipes/sound/pool_drop.json",
+    "image": "Assets/Previews/sound/pool_drop.webp",
+    "tags": "Water folds into a cavity, breaks into a sheet, then drips back into the pool. The second, higher splash follows the small object's rebound.",
+    "facts": [
+      [
+        "Duration",
+        "1.15 s"
+      ],
+      [
+        "Takes",
+        "3"
+      ],
+      [
+        "Peak",
+        "-4.5 dBFS"
+      ],
+      [
+        "Format",
+        "Mono WAV"
+      ]
+    ],
+    "video": "Assets/Previews/sound/pool_drop.wav"
+  },
+  {
+    "kind": "sound",
     "id": "crescent:sound:portal_entry",
     "name": "Portal Entry",
     "group": "One-shots",
@@ -12425,6 +12509,34 @@
   },
   {
     "kind": "sound",
+    "id": "crescent:sound:thunder_tear",
+    "name": "Thunder Tear",
+    "group": "One-shots",
+    "path": "Assets/Recipes/sound/thunder_tear.json",
+    "image": "Assets/Previews/sound/thunder_tear.webp",
+    "tags": "A dry initial tear, a displaced second crack and three diminishing pressure waves. Place the tear at the visible ground contact of a nearby strike.",
+    "facts": [
+      [
+        "Duration",
+        "1.17 s"
+      ],
+      [
+        "Takes",
+        "3"
+      ],
+      [
+        "Peak",
+        "-4.5 dBFS"
+      ],
+      [
+        "Format",
+        "Mono WAV"
+      ]
+    ],
+    "video": "Assets/Previews/sound/thunder_tear.wav"
+  },
+  {
+    "kind": "sound",
     "id": "crescent:sound:toggle_switch",
     "name": "Toggle Switch",
     "group": "One-shots",
@@ -12506,6 +12618,62 @@
       ]
     ],
     "video": "Assets/Previews/sound/ui_click.wav"
+  },
+  {
+    "kind": "sound",
+    "id": "crescent:sound:vine_bind",
+    "name": "Vine Bind",
+    "group": "One-shots",
+    "path": "Assets/Recipes/sound/vine_bind.json",
+    "image": "Assets/Previews/sound/vine_bind.webp",
+    "tags": "Roots break through granular soil, wood stresses under tension and a dry second twist catches the ankle. Keep the loudest snap with the closing barbs.",
+    "facts": [
+      [
+        "Duration",
+        "1.60 s"
+      ],
+      [
+        "Takes",
+        "3"
+      ],
+      [
+        "Peak",
+        "-4.5 dBFS"
+      ],
+      [
+        "Format",
+        "Mono WAV"
+      ]
+    ],
+    "video": "Assets/Previews/sound/vine_bind.wav"
+  },
+  {
+    "kind": "sound",
+    "id": "crescent:sound:void_collapse",
+    "name": "Void Collapse",
+    "group": "One-shots",
+    "path": "Assets/Recipes/sound/void_collapse.json",
+    "image": "Assets/Previews/sound/void_collapse.webp",
+    "tags": "Material spirals inward for one second. A narrow metallic edge rises against a falling bass, breaks for a few milliseconds, then collapses with the dark core.",
+    "facts": [
+      [
+        "Duration",
+        "1.59 s"
+      ],
+      [
+        "Takes",
+        "3"
+      ],
+      [
+        "Peak",
+        "-4.5 dBFS"
+      ],
+      [
+        "Format",
+        "Mono WAV"
+      ]
+    ],
+    "video": "Assets/Previews/sound/void_collapse.wav"
   },
   {
     "kind": "sound",
@@ -12654,7 +12822,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/air_jump.json",
     "image": "Assets/Previews/effect/air_jump.webp",
-    "tags": "The second jump sends two curved gusts out from beneath the feet. A crimped band rushes down through them as the avatar rises. Play once at the kick in world space.",
+    "tags": "The second jump sends two curved gusts out from beneath the feet. A crimped band rushes down through them as the avatar rises. Play once at the kick in world space. Double Jump",
     "facts": [
       [
         "Lifetime",
@@ -12666,11 +12834,15 @@
       ],
       [
         "Layers",
-        "12"
+        "13"
       ],
       [
         "Textures",
         "4"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/air_jump.png"
@@ -12710,7 +12882,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/blade_fan.json",
     "image": "Assets/Previews/effect/blade_fan.webp",
-    "tags": "A single overhead sword strike. Three tapered strokes separate as the blade clears the target. Place at the feet at CutStart.",
+    "tags": "A single overhead sword strike. Three tapered strokes separate as the blade clears the target. Place at the feet at CutStart. Sword Whoosh",
     "facts": [
       [
         "Lifetime",
@@ -12727,6 +12899,10 @@
       [
         "Textures",
         "4"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/blade_fan.png"
@@ -12738,7 +12914,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/blink_step.json",
     "image": "Assets/Previews/effect/blink_step.webp",
-    "tags": "An eight-stud dash. Hide the avatar at 0.083 seconds, show it again at 0.24. Two strokes cross the gap and the second gate bursts open. Place at the starting feet and face along the dash.",
+    "tags": "An eight-stud dash. Hide the avatar at 0.083 seconds, show it again at 0.24. Two strokes cross the gap and the second gate bursts open. Place at the starting feet and face along the dash. Dash Dash",
     "facts": [
       [
         "Lifetime",
@@ -12750,11 +12926,15 @@
       ],
       [
         "Layers",
-        "20"
+        "22"
       ],
       [
         "Textures",
         "6"
+      ],
+      [
+        "Sound events",
+        "2"
       ]
     ],
     "video": "Assets/Previews/effect/blink_step.png"
@@ -12766,7 +12946,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/boss_target.json",
     "image": "Assets/Previews/effect/boss_target.webp",
-    "tags": "A five-stud danger zone. The outer line stays put as the amber fill reaches it at 1.36 seconds. Set the server's hit time and radius to match. The rising burst is the impact.",
+    "tags": "A five-stud danger zone. The outer line stays put as the amber fill reaches it at 1.36 seconds. Set the server's hit time and radius to match. The rising burst is the impact. Boss Warning Heavy Hit",
     "facts": [
       [
         "Lifetime",
@@ -12778,11 +12958,15 @@
       ],
       [
         "Layers",
-        "11"
+        "13"
       ],
       [
         "Textures",
         "4"
+      ],
+      [
+        "Sound events",
+        "2"
       ]
     ],
     "video": "Assets/Previews/effect/boss_target.png"
@@ -12794,7 +12978,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/chain_surge.json",
     "image": "Assets/Previews/effect/chain_surge.webp",
-    "tags": "A chain of three electric transfers from the caster's hands. Set the three contact positions to match server-validated targets. The ring at each end marks its own arrival.",
+    "tags": "A chain of three electric transfers from the caster's hands. Set the three contact positions to match server-validated targets. The ring at each end marks its own arrival. Electric Arc Electric Arc Electric Arc",
     "facts": [
       [
         "Lifetime",
@@ -12811,6 +12995,10 @@
       [
         "Textures",
         "5"
+      ],
+      [
+        "Sound events",
+        "3"
       ]
     ],
     "video": "Assets/Previews/effect/chain_surge.png"
@@ -12822,7 +13010,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/checkpoint.json",
     "image": "Assets/Previews/effect/checkpoint.webp",
-    "tags": "A cyan checkpoint catches beneath the feet. Two arcs light the pad. A folded mark rises above the head and the corners shed square fragments. Play at the saved position.",
+    "tags": "A cyan checkpoint catches beneath the feet. Two arcs light the pad. A folded mark rises above the head and the corners shed square fragments. Play at the saved position. Button Confirm Notification",
     "facts": [
       [
         "Lifetime",
@@ -12834,11 +13022,15 @@
       ],
       [
         "Layers",
-        "14"
+        "16"
       ],
       [
         "Textures",
         "5"
+      ],
+      [
+        "Sound events",
+        "2"
       ]
     ],
     "video": "Assets/Previews/effect/checkpoint.png"
@@ -12850,7 +13042,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/coin_collect.json",
     "image": "Assets/Previews/effect/coin_collect.webp",
-    "tags": "A struck gold coin flips once, exposing the thin edge, and rises out of a small bronze shadow. Anchor to the pickup. Keep decorative glints off the gameplay reticle.",
+    "tags": "A struck gold coin flips once, exposing the thin edge, and rises out of a small bronze shadow. Anchor to the pickup. Keep decorative glints off the gameplay reticle. Coin",
     "facts": [
       [
         "Lifetime",
@@ -12862,11 +13054,15 @@
       ],
       [
         "Layers",
-        "8"
+        "9"
       ],
       [
         "Textures",
         "3"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/coin_collect.png"
@@ -12878,7 +13074,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/crate_open.json",
     "image": "Assets/Previews/effect/crate_open.webp",
-    "tags": "A brass lock catches, the lid springs back, and slivers of warm light throw a sea-green prize into view. Use the opening marker to begin. Bind the real award separately on the server.",
+    "tags": "A brass lock catches, the lid springs back, and slivers of warm light throw a sea-green prize into view. Use the opening marker to begin. Bind the real award separately on the server. Chest Open Coin",
     "facts": [
       [
         "Lifetime",
@@ -12890,11 +13086,15 @@
       ],
       [
         "Layers",
-        "16"
+        "18"
       ],
       [
         "Textures",
         "5"
+      ],
+      [
+        "Sound events",
+        "2"
       ]
     ],
     "video": "Assets/Previews/effect/crate_open.png"
@@ -12906,7 +13106,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/drift.json",
     "image": "Assets/Previews/effect/drift.webp",
-    "tags": "Two tires laid into a slide. Rubber stripes hug the contact patches while clay, hot grit and a curl of dust break away. Play on a moving axle attachment aligned to the road at ground height. Stop in the air.",
+    "tags": "Two tires laid into a slide. Rubber stripes hug the contact patches while clay, hot grit and a curl of dust break away. Play on a moving axle attachment aligned to the road at ground height. Stop in the air. Brake Skid Brake Skid",
     "facts": [
       [
         "Lifetime",
@@ -12918,11 +13118,15 @@
       ],
       [
         "Layers",
-        "12"
+        "14"
       ],
       [
         "Textures",
         "7"
+      ],
+      [
+        "Sound events",
+        "2"
       ]
     ],
     "video": "Assets/Previews/effect/drift.png"
@@ -12934,7 +13138,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/dust_landing.json",
     "image": "Assets/Previews/effect/dust_landing.webp",
-    "tags": "A soft landing with two fans of compressed dust. A few broad pebbles roll out over a second, finer puff. Use a fixed contact at the feet.",
+    "tags": "A soft landing with two fans of compressed dust. A few broad pebbles roll out over a second, finer puff. Use a fixed contact at the feet. Land Heavy",
     "facts": [
       [
         "Lifetime",
@@ -12946,11 +13150,15 @@
       ],
       [
         "Layers",
-        "8"
+        "9"
       ],
       [
         "Textures",
         "4"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/dust_landing.png"
@@ -12990,7 +13198,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/energy_beam.json",
     "image": "Assets/Previews/effect/energy_beam.webp",
-    "tags": "An electric lance drawing between two cupped hands. Fire at the Charge marker. The beam, forks and contact follow a world target through the target playback option. Server targeting is separate.",
+    "tags": "An electric lance drawing between two cupped hands. Fire at the Charge marker. The beam, forks and contact follow a world target through the target playback option. Server targeting is separate. Channel Surge",
     "facts": [
       [
         "Lifetime",
@@ -13007,6 +13215,10 @@
       [
         "Textures",
         "9"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/energy_beam.png"
@@ -13018,7 +13230,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/explosion.json",
     "image": "Assets/Previews/effect/explosion.webp",
-    "tags": "Black powder on stone. A compressed white strike splits into five overlapping masses. The bottom rolls out early, then the middle breaks up and the sparks fall back through the smoke. Set at ground contact.",
+    "tags": "Black powder on stone. A compressed white strike splits into five overlapping masses. The bottom rolls out early, then the middle breaks up and the sparks fall back through the smoke. Set at ground contact. Explosion",
     "facts": [
       [
         "Lifetime",
@@ -13035,6 +13247,10 @@
       [
         "Textures",
         "13"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/explosion.png"
@@ -13046,7 +13262,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/finish_line.json",
     "image": "Assets/Previews/effect/finish_line.webp",
-    "tags": "Two confetti cannons fire from the edges of an eight-stud lane. Twisted streamers open above the winner and a checkered stripe lights the finish. Place at ground level across the line.",
+    "tags": "Two confetti cannons fire from the edges of an eight-stud lane. Twisted streamers open above the winner and a checkered stripe lights the finish. Place at ground level across the line. Confetti Cannon Confetti Cannon",
     "facts": [
       [
         "Lifetime",
@@ -13058,11 +13274,15 @@
       ],
       [
         "Layers",
-        "21"
+        "23"
       ],
       [
         "Textures",
         "5"
+      ],
+      [
+        "Sound events",
+        "2"
       ]
     ],
     "video": "Assets/Previews/effect/finish_line.png"
@@ -13102,7 +13322,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/fireball.json",
     "image": "Assets/Previews/effect/fireball.webp",
-    "tags": "A thrown coal with a licking twin wake. It curves outward before diving toward the contact. Anchor at the launcher's feet, facing the target. The landing flash is cosmetic.",
+    "tags": "A thrown coal with a licking twin wake. It curves outward before diving toward the contact. Anchor at the launcher's feet, facing the target. The landing flash is cosmetic. Fire Ignite Magic Blast",
     "facts": [
       [
         "Lifetime",
@@ -13114,11 +13334,15 @@
       ],
       [
         "Layers",
-        "19"
+        "21"
       ],
       [
         "Textures",
         "10"
+      ],
+      [
+        "Sound events",
+        "2"
       ]
     ],
     "video": "Assets/Previews/effect/fireball.png"
@@ -13130,7 +13354,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/fish_bite.json",
     "image": "Assets/Previews/effect/fish_bite.webp",
-    "tags": "A small line tug. A quiet ripple draws inward, the float dips sharply and a white crescent follows it back up. Time the in-game dip at 0.37 seconds.",
+    "tags": "A small line tug. A quiet ripple draws inward, the float dips sharply and a white crescent follows it back up. Time the in-game dip at 0.37 seconds. Bobber Splash Bobber Splash",
     "facts": [
       [
         "Lifetime",
@@ -13142,11 +13366,15 @@
       ],
       [
         "Layers",
-        "11"
+        "13"
       ],
       [
         "Textures",
         "4"
+      ],
+      [
+        "Sound events",
+        "2"
       ]
     ],
     "video": "Assets/Previews/effect/fish_bite.png"
@@ -13158,7 +13386,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/forge_hit.json",
     "image": "Assets/Previews/effect/forge_hit.webp",
-    "tags": "A glancing blow to hot iron. The left spray breaks into short filings, the right one burns on, then a wisp of scale drifts off. Keep the hit 1.19 studs above the floor.",
+    "tags": "A glancing blow to hot iron. The left spray breaks into short filings, the right one burns on, then a wisp of scale drifts off. Keep the hit 1.19 studs above the floor. Anvil Forge",
     "facts": [
       [
         "Lifetime",
@@ -13170,11 +13398,15 @@
       ],
       [
         "Layers",
-        "10"
+        "11"
       ],
       [
         "Textures",
         "6"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/forge_hit.png"
@@ -13186,7 +13418,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/garden_bloom.json",
     "image": "Assets/Previews/effect/garden_bloom.webp",
-    "tags": "Wildflowers open from the middle bud down to two smaller buds. Green stems curl around the plant. A loose petal falls after the yellow pollen drifts away.",
+    "tags": "Wildflowers open from the middle bud down to two smaller buds. Green stems curl around the plant. A loose petal falls after the yellow pollen drifts away. Bud Open",
     "facts": [
       [
         "Lifetime",
@@ -13198,11 +13430,15 @@
       ],
       [
         "Layers",
-        "16"
+        "17"
       ],
       [
         "Textures",
         "4"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/garden_bloom.png"
@@ -13242,7 +13478,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/glacier_break.json",
     "image": "Assets/Previews/effect/glacier_break.webp",
-    "tags": "A rising cut of nine crystals. A travelling rim opens the stone, the middle breaks first and two off-axis teeth answer it. The long spire and the left fork hold while the mist clears. Secondary facets drop out on mobile.",
+    "tags": "A rising cut of nine crystals. A travelling rim opens the stone, the middle breaks first and two off-axis teeth answer it. The long spire and the left fork hold while the mist clears. Secondary facets drop out on mobile. Ice Burst",
     "facts": [
       [
         "Lifetime",
@@ -13259,6 +13495,10 @@
       [
         "Textures",
         "9"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/glacier_break.png"
@@ -13270,7 +13510,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/ground_slam.json",
     "image": "Assets/Previews/effect/ground_slam.webp",
-    "tags": "Break a stone shelf. A short pale impact drives a crack across the ground. The edge of the crater lifts in tilted slabs and drifts back under the dust. Place at the hit, with the character just behind it.",
+    "tags": "Break a stone shelf. A short pale impact drives a crack across the ground. The edge of the crater lifts in tilted slabs and drifts back under the dust. Place at the hit, with the character just behind it. Earth Rupture Heavy Hit",
     "facts": [
       [
         "Lifetime",
@@ -13282,11 +13522,15 @@
       ],
       [
         "Layers",
-        "18"
+        "19"
       ],
       [
         "Textures",
         "9"
+      ],
+      [
+        "Sound events",
+        "2"
       ]
     ],
     "video": "Assets/Previews/effect/ground_slam.png"
@@ -13298,7 +13542,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/guard_crack.json",
     "image": "Assets/Previews/effect/guard_crack.webp",
-    "tags": "A ward buckles, cracks from the hit and sheds plate-shaped fragments. The red accent is brief. A quiet blue residue falls back to the floor.",
+    "tags": "A ward buckles, cracks from the hit and sheds plate-shaped fragments. The red accent is brief. A quiet blue residue falls back to the floor. Shield Break",
     "facts": [
       [
         "Lifetime",
@@ -13315,6 +13559,10 @@
       [
         "Textures",
         "8"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/guard_crack.png"
@@ -13326,7 +13574,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/harvest.json",
     "image": "Assets/Previews/effect/harvest.webp",
-    "tags": "A squash lifts with a little earth stuck to its roots. Loose soil falls back into the bed, green leaves sweep outward and the reward catches a warm glint. Pick up the crop on the server.",
+    "tags": "A squash lifts with a little earth stuck to its roots. Loose soil falls back into the bed, green leaves sweep outward and the reward catches a warm glint. Pick up the crop on the server. Collect Crop",
     "facts": [
       [
         "Lifetime",
@@ -13338,11 +13586,15 @@
       ],
       [
         "Layers",
-        "11"
+        "12"
       ],
       [
         "Textures",
         "5"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/harvest.png"
@@ -13354,7 +13606,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/heal.json",
     "image": "Assets/Previews/effect/heal.webp",
-    "tags": "A gentle heal. Bright shoots curve up through a green rosette and three crosses rise past the shoulders. Keep the motion attached to the player while health is restored.",
+    "tags": "A gentle heal. Bright shoots curve up through a green rosette and three crosses rise past the shoulders. Keep the motion attached to the player while health is restored. Heal",
     "facts": [
       [
         "Lifetime",
@@ -13371,6 +13623,10 @@
       [
         "Textures",
         "6"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/heal.png"
@@ -13382,7 +13638,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/hit_impact.json",
     "image": "Assets/Previews/effect/hit_impact.webp",
-    "tags": "A fast shoulder-height impact. Four dark wedges, an orange silhouette and a thin white core resolve before the fragments slow. Use the target’s ground point minus the forward offset.",
+    "tags": "A fast shoulder-height impact. Four dark wedges, an orange silhouette and a thin white core resolve before the fragments slow. Use the target’s ground point minus the forward offset. Heavy Hit",
     "facts": [
       [
         "Lifetime",
@@ -13399,6 +13655,10 @@
       [
         "Textures",
         "6"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/hit_impact.png"
@@ -13410,7 +13670,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/ice_lance.json",
     "image": "Assets/Previews/effect/ice_lance.webp",
-    "tags": "A shard gathers above the palm, follows an overhand pitch and strikes 13.3 studs forward. Two tapered wakes follow the same cubic path. The exit velocity sends frost out along the floor. Pair the Gather marker with frost_pitch.",
+    "tags": "A shard gathers above the palm, follows an overhand pitch and strikes 13.3 studs forward. Two tapered wakes follow the same cubic path. The exit velocity sends frost out along the floor. Pair the Gather marker with frost_pitch. Frost Flight",
     "facts": [
       [
         "Lifetime",
@@ -13422,11 +13682,15 @@
       ],
       [
         "Layers",
-        "48"
+        "47"
       ],
       [
         "Textures",
         "10"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/ice_lance.png"
@@ -13438,7 +13702,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/kart_boost.json",
     "image": "Assets/Previews/effect/kart_boost.webp",
-    "tags": "A pair of bright exhausts with short pressure diamonds. The upper edge drifts up while the thin afterburner tips peel away. Attach at rear axle ground level, facing forward.",
+    "tags": "A pair of bright exhausts with short pressure diamonds. The upper edge drifts up while the thin afterburner tips peel away. Attach at rear axle ground level, facing forward. Nitro Burst",
     "facts": [
       [
         "Lifetime",
@@ -13450,11 +13714,15 @@
       ],
       [
         "Layers",
-        "15"
+        "16"
       ],
       [
         "Textures",
         "6"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/kart_boost.png"
@@ -13466,7 +13734,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/level_up.json",
     "image": "Assets/Previews/effect/level_up.webp",
-    "tags": "A two-step promotion. A burst of amber light on the last note lifts two folded gold stripes. Confetti falls past the shoulders with a slower second beat.",
+    "tags": "A two-step promotion. A burst of amber light on the last note lifts two folded gold stripes. Confetti falls past the shoulders with a slower second beat. Level Up",
     "facts": [
       [
         "Lifetime",
@@ -13483,6 +13751,10 @@
       [
         "Textures",
         "6"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/level_up.png"
@@ -13494,7 +13766,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/lightning_strike.json",
     "image": "Assets/Previews/effect/lightning_strike.webp",
-    "tags": "A fixed storm call with a clearly marked footprint. A thin leader descends before the main strike at 0.48 seconds. Glowing veins cool to dark scars while light chips fall back.",
+    "tags": "A fixed storm call with a clearly marked footprint. A thin leader descends before the main strike at 0.48 seconds. Glowing veins cool to dark scars while light chips fall back. Electric Arc Thunder Tear",
     "facts": [
       [
         "Lifetime",
@@ -13511,6 +13783,10 @@
       [
         "Textures",
         "10"
+      ],
+      [
+        "Sound events",
+        "2"
       ]
     ],
     "video": "Assets/Previews/effect/lightning_strike.png"
@@ -13522,7 +13798,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/new_companion.json",
     "image": "Assets/Previews/effect/new_companion.webp",
-    "tags": "A honey-colored shell settles, shudders twice and breaks at 0.62 seconds. The halves peel to the sides, leaving room for the new companion to land. Reveal your own rig at the break.",
+    "tags": "A honey-colored shell settles, shudders twice and breaks at 0.62 seconds. The halves peel to the sides, leaving room for the new companion to land. Reveal your own rig at the break. Egg Crack Pet Chirp",
     "facts": [
       [
         "Lifetime",
@@ -13534,11 +13810,15 @@
       ],
       [
         "Layers",
-        "19"
+        "21"
       ],
       [
         "Textures",
         "5"
+      ],
+      [
+        "Sound events",
+        "2"
       ]
     ],
     "video": "Assets/Previews/effect/new_companion.png"
@@ -13550,7 +13830,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/ore_break.json",
     "image": "Assets/Previews/effect/ore_break.webp",
-    "tags": "A pick splits a copper vein. Slate falls away first. Three amber facets lift and turn inside the dusty silhouette before the gold flecks settle.",
+    "tags": "A pick splits a copper vein. Slate falls away first. Three amber facets lift and turn inside the dusty silhouette before the gold flecks settle. Pickaxe Ore Coin",
     "facts": [
       [
         "Lifetime",
@@ -13562,11 +13842,15 @@
       ],
       [
         "Layers",
-        "13"
+        "15"
       ],
       [
         "Textures",
         "7"
+      ],
+      [
+        "Sound events",
+        "2"
       ]
     ],
     "video": "Assets/Previews/effect/ore_break.png"
@@ -13578,7 +13862,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/perfect_parry.json",
     "image": "Assets/Previews/effect/perfect_parry.webp",
-    "tags": "The guard catches at the right wrist. A ring holds for a breath, then metal splinters deflect upward over the forearm. Trigger on Parry with the origin at the character’s feet.",
+    "tags": "The guard catches at the right wrist. A ring holds for a breath, then metal splinters deflect upward over the forearm. Trigger on Parry with the origin at the character’s feet. Parry",
     "facts": [
       [
         "Lifetime",
@@ -13595,6 +13879,10 @@
       [
         "Textures",
         "6"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/perfect_parry.png"
@@ -13606,7 +13894,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/pet_affection.json",
     "image": "Assets/Previews/effect/pet_affection.webp",
-    "tags": "A delighted hop and a heart that bobs twice, followed by two little replies. Trigger near a fox-sized companion at floor level.",
+    "tags": "A delighted hop and a heart that bobs twice, followed by two little replies. Trigger near a fox-sized companion at floor level. Pet Chirp",
     "facts": [
       [
         "Lifetime",
@@ -13618,11 +13906,15 @@
       ],
       [
         "Layers",
-        "13"
+        "14"
       ],
       [
         "Textures",
         "3"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/pet_affection.png"
@@ -13634,7 +13926,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/pit_repair.json",
     "image": "Assets/Previews/effect/pit_repair.webp",
-    "tags": "A pair of rising service lights runs round the chassis. Hot rivets jump from the hubs and the green cross snaps into view when the work is done. Align with the kart's rear axle at the road.",
+    "tags": "A pair of rising service lights runs round the chassis. Hot rivets jump from the hubs and the green cross snaps into view when the work is done. Align with the kart's rear axle at the road. Reel Ratchet Hammer Build Toggle Switch Button Confirm",
     "facts": [
       [
         "Lifetime",
@@ -13646,10 +13938,14 @@
       ],
       [
         "Layers",
-        "14"
+        "18"
       ],
       [
         "Textures",
+        "4"
+      ],
+      [
+        "Sound events",
         "4"
       ]
     ],
@@ -13690,7 +13986,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/slash_barrage.json",
     "image": "Assets/Previews/effect/slash_barrage.webp",
-    "tags": "A dipping violet arc clears the hip. The blade recoils high and cuts back across the first edge. Trace both turns of the sword from the feet at CutStart.",
+    "tags": "A dipping violet arc clears the hip. The blade recoils high and cuts back across the first edge. Trace both turns of the sword from the feet at CutStart. Crossing Blades",
     "facts": [
       [
         "Lifetime",
@@ -13707,6 +14003,10 @@
       [
         "Textures",
         "4"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/slash_barrage.png"
@@ -13718,7 +14018,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/sword_slash.json",
     "image": "Assets/Previews/effect/sword_slash.webp",
-    "tags": "A frost-steel cut with a dark spine and a split edge. The hilt drives across the player, the white tip leads and the fine inner stroke lingers. Play at the CutStart marker of tide_cut. Keep rotation, arc and reach in step with the wrist.",
+    "tags": "A frost-steel cut with a dark spine and a split edge. The hilt drives across the player, the white tip leads and the fine inner stroke lingers. Play at the CutStart marker of tide_cut. Keep rotation, arc and reach in step with the wrist. Sword Whoosh",
     "facts": [
       [
         "Lifetime",
@@ -13735,6 +14035,10 @@
       [
         "Textures",
         "4"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/sword_slash.png"
@@ -13746,11 +14050,11 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/teleport.json",
     "image": "Assets/Previews/effect/teleport.webp",
-    "tags": "A blue and violet gate closes around the traveler. Hide the body at 0.153 seconds. The column pinches to a line, shoots upward, and leaves a broken floor seal. Use a fixed origin at the feet.",
+    "tags": "A blue and violet gate closes around the traveler. Hide the body at 0.153 seconds. The column pinches to a line, shoots upward, and leaves a broken floor seal. Use a fixed origin at the feet. Portal Entry",
     "facts": [
       [
         "Lifetime",
-        "0.91 s"
+        "1.06 s"
       ],
       [
         "Peak particles",
@@ -13758,11 +14062,15 @@
       ],
       [
         "Layers",
-        "16"
+        "17"
       ],
       [
         "Textures",
         "8"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/teleport.png"
@@ -13774,7 +14082,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/thorn_snare.json",
     "image": "Assets/Previews/effect/thorn_snare.webp",
-    "tags": "Reddish barbs break the soil. Two vines lace across the ankles and grow pale tips above the knots. Leaves shake free as the snare releases.",
+    "tags": "Reddish barbs break the soil. Two vines lace across the ankles and grow pale tips above the knots. Leaves shake free as the snare releases. Vine Bind",
     "facts": [
       [
         "Lifetime",
@@ -13786,11 +14094,15 @@
       ],
       [
         "Layers",
-        "20"
+        "21"
       ],
       [
         "Textures",
         "7"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/thorn_snare.png"
@@ -13802,7 +14114,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/timber_chip.json",
     "image": "Assets/Previews/effect/timber_chip.webp",
-    "tags": "A cut across a hardwood stump. Pale heartwood spins clear of dark bark, then the sawdust drops out. Foliage drifts a few beats later.",
+    "tags": "A cut across a hardwood stump. Pale heartwood spins clear of dark bark, then the sawdust drops out. Foliage drifts a few beats later. Axe Log",
     "facts": [
       [
         "Lifetime",
@@ -13814,11 +14126,15 @@
       ],
       [
         "Layers",
-        "13"
+        "14"
       ],
       [
         "Textures",
         "4"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/timber_chip.png"
@@ -13830,7 +14146,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/void_pull.json",
     "image": "Assets/Previews/effect/void_pull.webp",
-    "tags": "A tilted dark core bends three magenta streams around its rim and drags shards inward. The surrounding matter collapses at 1.02 seconds. Keep the force and damage on the server.",
+    "tags": "A tilted dark core bends three magenta streams around its rim and drags shards inward. The surrounding matter collapses at 1.02 seconds. Keep the force and damage on the server. Void Collapse",
     "facts": [
       [
         "Lifetime",
@@ -13842,11 +14158,15 @@
       ],
       [
         "Layers",
-        "18"
+        "19"
       ],
       [
         "Textures",
         "6"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/void_pull.png"
@@ -13858,7 +14178,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/water_entry.json",
     "image": "Assets/Previews/effect/water_entry.webp",
-    "tags": "Cupped water rises around a small falling object. Split blue sheets collapse into bright foam. Two low waves move out after the last drops come down. Place the origin on the surface.",
+    "tags": "Cupped water rises around a small falling object. Split blue sheets collapse into bright foam. Two low waves move out after the last drops come down. Place the origin on the surface. Pool Drop",
     "facts": [
       [
         "Lifetime",
@@ -13870,11 +14190,15 @@
       ],
       [
         "Layers",
-        "18"
+        "19"
       ],
       [
         "Textures",
         "10"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/water_entry.png"
@@ -13886,7 +14210,7 @@
     "group": "Bursts",
     "path": "Assets/Recipes/effect/watering.json",
     "image": "Assets/Previews/effect/watering.webp",
-    "tags": "A narrow continuous stream with a bright glancing edge. The lip stops pouring at 0.77 s and the last water reaches the soil at 0.98 s. Place the bed at the origin.",
+    "tags": "A narrow continuous stream with a bright glancing edge. The lip stops pouring at 0.77 s and the last water reaches the soil at 0.98 s. Place the bed at the origin. Watering Can",
     "facts": [
       [
         "Lifetime",
@@ -13898,11 +14222,15 @@
       ],
       [
         "Layers",
-        "16"
+        "17"
       ],
       [
         "Textures",
         "8"
+      ],
+      [
+        "Sound events",
+        "1"
       ]
     ],
     "video": "Assets/Previews/effect/watering.png"

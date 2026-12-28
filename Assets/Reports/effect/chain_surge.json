@@ -3,6 +3,39 @@
   "lightningBeamsReduced": 85,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 1,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "ElectricArc",
+        "time": 0.093,
+        "key": "ElectricArc",
+        "volume": 0.393,
+        "pitch": 0.973,
+        "seconds": 0.5409
+      },
+      {
+        "name": "ElectricArc",
+        "time": 0.331,
+        "key": "ElectricArc",
+        "volume": 0.393,
+        "pitch": 1.109,
+        "seconds": 0.4746
+      },
+      {
+        "name": "ElectricArc",
+        "time": 0.492,
+        "key": "ElectricArc",
+        "volume": 0.393,
+        "pitch": 1.245,
+        "seconds": 0.4227
+      }
+    ],
+    "peak": 0.2641,
+    "previewGain": 1
+  },
   "facetBeams": 24,
   "facetBeamsReduced": 24,
   "sweepBeams": 24,
@@ -149,7 +182,7 @@
       "kind": "sound",
       "name": "sound",
       "start": 0.093,
-      "end": 0.093,
+      "end": 0.7006,
       "minQuality": 0
     },
     {
@@ -205,7 +238,7 @@
       "kind": "sound",
       "name": "sound",
       "start": 0.331,
-      "end": 0.331,
+      "end": 0.8702,
       "minQuality": 0
     },
     {
@@ -261,7 +294,7 @@
       "kind": "sound",
       "name": "sound",
       "start": 0.492,
-      "end": 0.492,
+      "end": 0.9778,
       "minQuality": 0
     }
   ]

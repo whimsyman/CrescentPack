@@ -97,6 +97,14 @@
       "backAngle": 256,
       "backRise": 24
     },
+    "audio": {
+      "FireIgnite": {
+        "example": "fire_ignite"
+      },
+      "MagicBlast": {
+        "example": "magic_blast"
+      }
+    },
     "layers": [
       {"kind":"shape","name":"White ember","start":0,"time":0.753,"at":[0,3.185,0],"form":"ball","size":[0.61,0.969,1.056,1.081,1.163],"color":["#f78213","#ffc927","#ff970c"],"land":[0,0.756,-18.263],"control":[[1.497,1.329,-3.173],[1.569,2.472,-10.751]],"ease":"linear","brightness":1.377,"fade":[0.1,0,0.02,0]},
       {"kind":"card","name":"Surface tongue","start":0,"time":0.753,"at":[0,3.185,0],"face":"camera","texture":{"shape":"plume","frames":16,"width":0.71,"seed":38},"size":[1.324,2.108],"color":["#fff4ab","#fff98a","#ffed6e"],"land":[0,0.756,-18.263],"control":[[1.497,1.329,-3.173],[1.569,2.472,-10.751]],"ease":"linear","grow":[0.681,1.087,1.169,0.971,1.135],"rotation":57,"spin":74,"fade":[0.073,0.132,0.032,0.058],"brightness":1.626,"z":0.505},
@@ -116,7 +124,9 @@
       {"kind":"particles","name":"Scatter","start":0.753,"time":0.138,"at":[0,0.756,-18.263],"texture":{"shape":"plume","frames":16,"width":0.317,"rough":0.791,"seed":819},"count":11,"life":[0.211,0.593],"speed":[4.278,12.156],"size":[1.172,1.763,0.926,0.028],"color":["#fff288","#ffb829","#f4480b","#9c1b09"],"rate":28,"spread":71,"light":0.411,"face":"camera","brightness":1.14,"flip":"loop","fps":25,"rotation":[-11,14],"spin":[-31,37],"drag":2.21,"gravity":[0,2.187,0],"fade":[0.83,0.013,0.071,0.162,0.41,1]},
       {"kind":"particles","name":"Sparks","start":0.753,"at":[0,0.756,-18.263],"texture":"quill","count":48,"life":[0.139,0.62],"speed":[7,21],"size":[0.651,0.733,0.311,0.011],"color":["#fffada","#ffbf48","#f98024","#a33615"],"spread":[84,87],"drag":3.42,"gravity":[0,-28,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1]},
       {"kind":"light","name":"Fire bloom","start":0.753,"time":0.482,"at":[0,0.756,-18.263],"color":"#ff7614","brightness":6.192,"range":11.186,"fade":[0,0.131,0.742,1]},
-      {"kind":"shake","name":"Light hit","start":0.753,"time":0.136,"at":[0,0.756,-18.263],"amount":0.109,"range":45}
+      {"kind":"shake","name":"Light hit","start":0.753,"time":0.136,"at":[0,0.756,-18.263],"amount":0.109,"range":45},
+      {"kind":"sound","sound":"FireIgnite","start":0,"volume":0.41,"pitch":1.12},
+      {"kind":"sound","sound":"MagicBlast","start":0.753,"volume":0.57,"pitch":0.86}
     ]
   }
 }

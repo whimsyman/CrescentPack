@@ -3,6 +3,31 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 2,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "ChestOpen",
+        "time": 0,
+        "key": "ChestOpen",
+        "volume": 0.62,
+        "pitch": 1,
+        "seconds": 0.7492
+      },
+      {
+        "name": "Coin",
+        "time": 0.359,
+        "key": "Coin",
+        "volume": 0.343,
+        "pitch": 0.91,
+        "seconds": 0.5577
+      }
+    ],
+    "peak": 0.529,
+    "previewGain": 1
+  },
   "facetBeams": 16,
   "facetBeamsReduced": 12,
   "sweepBeams": 5,
@@ -150,6 +175,20 @@
       "name": "Gem",
       "start": 0.354,
       "end": 1.28,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 0.8224,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.359,
+      "end": 0.984,
       "minQuality": 0
     }
   ]

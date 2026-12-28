@@ -6,7 +6,7 @@ summary: "An eight-stud dash. Hide the avatar at 0.083 seconds, show it again at
 
 An eight-stud dash. Hide the avatar at 0.083 seconds, show it again at 0.24. Two strokes cross the gap and the second gate bursts open. Place at the starting feet and face along the dash.
 
-**Lifetime** 0.69 s · **Peak particles** 55 · **Layers** 20 · **Textures** 6
+**Lifetime** 0.69 s · **Peak particles** 55 · **Layers** 22 · **Textures** 6 · **Sound events** 2
 
 ## Layer timeline
 
@@ -32,6 +32,8 @@ An eight-stud dash. Hide the avatar at 0.083 seconds, show it again at 0.24. Two
 | Echo 1 | particles | 0.114 | 0.473 |
 | Unfold | particles | 0.235 | 0.674 |
 | Rush | screen | 0.048 | 0.272 |
+| sound | sound | 0 | 0.4 |
+| sound | sound | 0.171 | 0.708 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.25% in the preview. The renderer counted 57 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

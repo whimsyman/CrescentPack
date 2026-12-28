@@ -6,7 +6,7 @@ summary: "A dipping violet arc clears the hip. The blade recoils high and cuts b
 
 A dipping violet arc clears the hip. The blade recoils high and cuts back across the first edge. Trace both turns of the sword from the feet at CutStart.
 
-**Lifetime** 0.86 s · **Peak particles** 56 · **Layers** 25 · **Textures** 4
+**Lifetime** 0.86 s · **Peak particles** 56 · **Layers** 25 · **Textures** 4 · **Sound events** 1
 
 ## Linked actions
 
@@ -38,7 +38,7 @@ A dipping violet arc clears the hip. The blade recoils high and cuts back across
 | Aftercut flakes | particles | 0.23 | 0.667 |
 | Dark Aftercut flakes | particles | 0.23 | 0.7 |
 | Rebound | light | 0.337 | 0.697 |
-| sound | sound | 0 | 0 |
+| sound | sound | 0 | 0.782 |
 | Suspended glints | particles | 0.093 | 0.585 |
 | Spray to port | particles | 0.295 | 0.787 |
 

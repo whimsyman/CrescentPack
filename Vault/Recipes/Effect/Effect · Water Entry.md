@@ -6,7 +6,7 @@ summary: "Cupped water rises around a small falling object. Split blue sheets co
 
 Cupped water rises around a small falling object. Split blue sheets collapse into bright foam. Two low waves move out after the last drops come down. Place the origin on the surface.
 
-**Lifetime** 1.33 s · **Peak particles** 88 · **Layers** 18 · **Textures** 10
+**Lifetime** 1.33 s · **Peak particles** 88 · **Layers** 19 · **Textures** 10 · **Sound events** 1
 
 ## Layer timeline
 
@@ -30,6 +30,7 @@ Cupped water rises around a small falling object. Split blue sheets collapse int
 | Blue shoulder 1 | sweep | 0.039 | 0.412 |
 | Blue shoulder 2 | sweep | 0.083 | 0.456 |
 | Spray | particles | 0.153 | 0.723 |
+| sound | sound | 0 | 1.237 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.05% in the preview. The renderer counted 88 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

@@ -25,6 +25,11 @@
       "backRise": 27,
       "backDistance": 11.156
     },
+    "audio": {
+      "LevelUp": {
+        "example": "level_up"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Foundation","start":0,"time":1.411,"at":[0,0.064,0],"flat":true,"texture":{"shape":"dial","width":0.379,"seed":16,"points":8},"size":8.567,"color":["#df791c","#ffdc77","#d38034"],"grow":[[0,0.511],[0.129,1],[1,1.117]],"rotation":45,"spin":69,"fade":[0.26,0.124,0.031,0.261,0.369,1],"light":0.327},
       {"kind":"sweep","name":"Note","start":0.093,"time":0.686,"at":[0,0.147,0],"pattern":"ring","radius":4.426,"width":0.276,"color":["#fffada","#ffbf48","#f98024","#a33615"],"grow":[[0,0.08],[0.23,0.76],[0.5,0.941],[1,1]],"size":[0.347,1,0.681,0.122],"fade":[0.34,0.067,0.192,1]},

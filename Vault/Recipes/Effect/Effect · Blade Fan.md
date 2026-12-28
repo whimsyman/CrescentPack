@@ -6,7 +6,7 @@ summary: "A single overhead sword strike. Three tapered strokes separate as the 
 
 A single overhead sword strike. Three tapered strokes separate as the blade clears the target. Place at the feet at CutStart.
 
-**Lifetime** 0.61 s · **Peak particles** 40 · **Layers** 15 · **Textures** 4
+**Lifetime** 0.61 s · **Peak particles** 40 · **Layers** 15 · **Textures** 4 · **Sound events** 1
 
 ## Linked actions
 
@@ -30,7 +30,7 @@ A single overhead sword strike. Three tapered strokes separate as the blade clea
 | Dark Falling flakes | particles | 0.046 | 0.503 |
 | Interference sparks | particles | 0.091 | 0.462 |
 | Light returning from ground | light | 0.095 | 0.408 |
-| sound | sound | 0 | 0 |
+| sound | sound | 0 | 0.49 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 1.10% in the preview. The renderer counted 40 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

@@ -3,6 +3,23 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 1,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "LevelUp",
+        "time": 0,
+        "key": "LevelUp",
+        "volume": 0.8,
+        "pitch": 1,
+        "seconds": 1.2181
+      }
+    ],
+    "peak": 0.6578,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 32,
@@ -184,7 +201,7 @@
       "kind": "sound",
       "name": "sound",
       "start": 0,
-      "end": 0,
+      "end": 1.3057,
       "minQuality": 0
     }
   ]

@@ -3,6 +3,31 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 2,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "ButtonConfirm",
+        "time": 0.062,
+        "key": "ButtonConfirm",
+        "volume": 0.32,
+        "pitch": 0.79,
+        "seconds": 0.2508
+      },
+      {
+        "name": "Notification",
+        "time": 0.132,
+        "key": "Notification",
+        "volume": 0.51,
+        "pitch": 1.09,
+        "seconds": 0.3679
+      }
+    ],
+    "peak": 0.2368,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 32,
@@ -136,6 +161,20 @@
       "name": "Halo",
       "start": 0.077,
       "end": 0.994,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.062,
+      "end": 0.3705,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.132,
+      "end": 0.5613,
       "minQuality": 0
     }
   ]

@@ -6,7 +6,7 @@ summary: "A blue and violet gate closes around the traveler. Hide the body at 0.
 
 A blue and violet gate closes around the traveler. Hide the body at 0.153 seconds. The column pinches to a line, shoots upward, and leaves a broken floor seal. Use a fixed origin at the feet.
 
-**Lifetime** 0.91 s · **Peak particles** 78 · **Layers** 16 · **Textures** 8
+**Lifetime** 1.06 s · **Peak particles** 78 · **Layers** 17 · **Textures** 8 · **Sound events** 1
 
 ## Layer timeline
 
@@ -28,6 +28,7 @@ A blue and violet gate closes around the traveler. Hide the body at 0.153 second
 | Cinders | particles | 0.316 | 0.906 |
 | Halo | card | 0.218 | 0.691 |
 | Glow | light | 0.036 | 0.75 |
+| sound | sound | 0 | 1.449 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.48% in the preview. The renderer counted 78 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

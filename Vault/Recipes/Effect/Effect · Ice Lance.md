@@ -6,7 +6,7 @@ summary: "A shard gathers above the palm, follows an overhand pitch and strikes 
 
 A shard gathers above the palm, follows an overhand pitch and strikes 13.3 studs forward. Two tapered wakes follow the same cubic path. The exit velocity sends frost out along the floor. Pair the Gather marker with frost_pitch.
 
-**Lifetime** 3.13 s · **Peak particles** 88 · **Layers** 48 · **Textures** 10
+**Lifetime** 3.13 s · **Peak particles** 88 · **Layers** 47 · **Textures** 10 · **Sound events** 1
 
 ## Linked actions
 
@@ -62,8 +62,7 @@ A shard gathers above the palm, follows an overhand pitch and strikes 13.3 studs
 | Frost along the ground | particles | 1.763 | 2.601 |
 | Below the ice | light | 1.567 | 2.503 |
 | Heart light | card | 1.541 | 2.661 |
-| sound | sound | 0 | 0 |
-| sound | sound | 1.37 | 1.37 |
+| sound | sound | 0 | 2.912 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 1.61% in the preview. The renderer counted 217 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

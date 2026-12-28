@@ -6,7 +6,7 @@ summary: "A squash lifts with a little earth stuck to its roots. Loose soil fall
 
 A squash lifts with a little earth stuck to its roots. Loose soil falls back into the bed, green leaves sweep outward and the reward catches a warm glint. Pick up the crop on the server.
 
-**Lifetime** 0.96 s · **Peak particles** 58 · **Layers** 11 · **Textures** 5
+**Lifetime** 0.96 s · **Peak particles** 58 · **Layers** 12 · **Textures** 5 · **Sound events** 1
 
 ## Linked actions
 
@@ -27,6 +27,7 @@ A squash lifts with a little earth stuck to its roots. Loose soil falls back int
 | Heel | card | 0.367 | 0.586 |
 | Warm motes | particles | 0.191 | 0.963 |
 | Warm reflection | light | 0.104 | 0.694 |
+| sound | sound | 0.048 | 0.485 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.11% in the preview. The renderer counted 58 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

@@ -25,6 +25,11 @@
       "backRise": 31,
       "backDistance": 8.741
     },
+    "audio": {
+      "Heal": {
+        "example": "heal"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Gold lining","start":0,"time":1.779,"at":[0,0.072,0],"flat":true,"texture":{"shape":"bloom","points":7,"width":0.473,"seed":39},"size":6.953,"color":["#529135","#b1ec66","#629537"],"grow":[[0,0.188],[0.17,1.063],[0.39,1],[0.674,0.977],[1,0.649]],"spin":-40,"light":0.09,"fade":[0.632,0.281,0.363,0.443,0.638,1]},
       {"kind":"sweep","name":"Dew","start":0.101,"time":1.362,"at":[0,0.114,0],"pattern":"ring","radius":2.133,"width":0.063,"color":"#baffb8","grow":[0.477,1.032,0.971,0.837],"size":[0.237,0.913,1,0.289],"fade":[0.671,0.311,0.246,0.401,1],"light":0.147},

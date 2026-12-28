@@ -6,7 +6,7 @@ summary: "Wildflowers open from the middle bud down to two smaller buds. Green s
 
 Wildflowers open from the middle bud down to two smaller buds. Green stems curl around the plant. A loose petal falls after the yellow pollen drifts away.
 
-**Lifetime** 1.63 s · **Peak particles** 53 · **Layers** 16 · **Textures** 4
+**Lifetime** 1.63 s · **Peak particles** 53 · **Layers** 17 · **Textures** 4 · **Sound events** 1
 
 ## Layer timeline
 
@@ -28,6 +28,7 @@ Wildflowers open from the middle bud down to two smaller buds. Green stems curl 
 | Loose petals | particles | 0.494 | 1.631 |
 | Pollen | particles | 0.418 | 1.39 |
 | Sun | light | 0.223 | 1.366 |
+| sound | sound | 0.025 | 1.486 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.01% in the preview. The renderer counted 53 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

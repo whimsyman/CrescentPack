@@ -1,0 +1,29 @@
+{
+  "about": "Water folds into a cavity, breaks into a sheet, then drips back into the pool. The second, higher splash follows the small object's rebound.",
+  "spec": {
+    "mono": true,
+    "variants": 3,
+    "punch": 0.092,
+    "highpass": 58,
+    "peakDb": -4.5,
+    "room": 0.11,
+    "seed": 13715,
+    "layers": [
+      {"wave":"rumble","start":0,"time":0.34,"volume":0.41,"attack":0.002,"high":84,"low":[834,304,133],"curve":3.72,"drive":0.59},
+      {"wave":"sine","start":0.004,"time":0.142,"volume":0.265,"pitch":[347,131,148],"attack":0.0007,"drive":1.4,"curve":3.19},
+      {"wave":"noise","start":0,"time":0.165,"volume":0.438,"attack":0.0017,"low":[2931,8738,2355],"high":641,"curve":3.43},
+      {"wave":"bubbles","start":0.007,"time":0.296,"volume":0.85,"pitch":[152,317,421],"grain":212,"low":2201,"high":121,"drive":0.96,"ringTime":0.135,"scatter":0.71,"attack":0.0013,"curve":1.83},
+      {"wave":"bubbles","start":0.031,"time":0.495,"volume":0.626,"pitch":[631,974,1219],"attack":0.026,"grain":311,"high":423,"curve":2.68,"ringTime":0.089,"scatter":1.42},
+      {"wave":"rustle","start":0.012,"time":0.522,"volume":0.338,"pitch":[1854,4625,2234],"grain":383,"ringTime":0.059,"attack":0.038,"curve":1.78,"high":851,"low":[4236,8544,4173]},
+      {"wave":"rumble","start":0.039,"time":0.513,"volume":0.296,"attack":0.088,"high":119,"low":[726,946,253],"curve":2.67,"drive":0.59},
+      {"wave":"noise","start":0.06,"time":0.613,"volume":0.242,"high":738,"low":[1739,6728,2418],"attack":0.092,"curve":2.32},
+      {"wave":"rustle","start":0.255,"time":0.631,"volume":0.205,"pitch":[2809,1823],"grain":167,"ringTime":0.077,"attack":0.069,"curve":1.39,"high":571,"low":6557,"jitter":0.012},
+      {"wave":"bubbles","start":0.304,"time":0.347,"volume":0.696,"pitch":[441,710],"grain":114,"jitter":0.023,"curve":1.75,"ringTime":0.116},
+      {"wave":"sine","start":0.438,"time":0.075,"volume":0.115,"pitch":[618,1310],"curve":3.2,"jitter":0.043},
+      {"wave":"bubbles","start":0.547,"time":0.514,"volume":0.597,"pitch":[621,1658],"grain":31,"high":363,"jitter":0.058,"ringTime":0.128},
+      {"wave":"rustle","start":0.524,"time":0.67,"volume":0.152,"pitch":[2402,1023],"grain":80,"ringTime":0.062,"attack":0.062,"curve":1.39,"high":466,"low":5334,"jitter":0.024},
+      {"wave":"bubbles","start":0.145,"time":0.588,"volume":0.626,"pitch":[353,614,1434],"grain":195,"ringTime":0.079,"attack":0.116,"scatter":1.52,"curve":1.26},
+      {"wave":"noise","start":0.247,"time":0.317,"volume":0.195,"high":1127,"low":[5935,7421,3882],"attack":0.05,"curve":2,"jitter":0.032}
+    ]
+  }
+}

@@ -6,7 +6,7 @@ summary: "A rising cut of nine crystals. A travelling rim opens the stone, the m
 
 A rising cut of nine crystals. A travelling rim opens the stone, the middle breaks first and two off-axis teeth answer it. The long spire and the left fork hold while the mist clears. Secondary facets drop out on mobile.
 
-**Lifetime** 1.76 s · **Peak particles** 88 · **Layers** 34 · **Textures** 9
+**Lifetime** 1.76 s · **Peak particles** 88 · **Layers** 34 · **Textures** 9 · **Sound events** 1
 
 ## Linked actions
 
@@ -49,7 +49,7 @@ A rising cut of nine crystals. A travelling rim opens the stone, the middle brea
 | Frost along the ground | particles | 0.393 | 1.231 |
 | Below the ice | light | 0.197 | 1.133 |
 | Heart light | card | 0.171 | 1.291 |
-| sound | sound | 0 | 0 |
+| sound | sound | 0 | 1.537 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 1.18% in the preview. The renderer counted 121 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

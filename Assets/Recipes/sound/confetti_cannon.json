@@ -1,0 +1,23 @@
+{
+  "about": "Compressed air and a thin paper cap fire together. The hollow tube rings once underneath the tearing paper. Use one take per cannon with a small offset.",
+  "spec": {
+    "mono": true,
+    "variants": 3,
+    "punch": 0.092,
+    "highpass": 75,
+    "peakDb": -4.5,
+    "room": 0.154,
+    "seed": 59034,
+    "layers": [
+      {"wave":"struck","start":0,"time":0.197,"volume":0.553,"pitch":367,"material":"wood","attack":0.0009,"decay":0.17533,"low":4183},
+      {"wave":"sine","start":0.001,"time":0.169,"volume":0.64,"pitch":[532,257,106],"attack":0.0006,"drive":1.55,"curve":4.52},
+      {"wave":"noise","start":0,"time":0.124,"volume":0.719,"attack":0.0005,"high":732,"low":[9085,11721,2405],"curve":4.22,"drive":1.27},
+      {"wave":"rumble","start":0.005,"time":0.264,"volume":0.715,"attack":0.002,"high":134,"low":[1615,586,243],"curve":3.38,"drive":0.59},
+      {"wave":"rush","start":0.006,"time":0.37,"volume":0.562,"pitch":[893,2145,1368],"closest":0.281,"attack":0.016,"hold":0.0555,"curve":1.27,"low":[3244,6931,2741],"high":251},
+      {"wave":"rustle","start":0.024,"time":0.397,"volume":0.42,"pitch":[2973,4731,1632],"grain":324,"ringTime":0.032,"attack":0.044,"curve":1.39,"high":928,"low":9056},
+      {"wave":"rustle","start":0.125,"time":0.798,"volume":0.275,"pitch":[3284,2149,1764],"grain":169,"ringTime":0.024,"attack":0.121,"curve":1.39,"high":654,"low":6343,"jitter":0.032},
+      {"wave":"flutter","start":0.202,"time":0.72,"volume":0.211,"pitch":[32,13,7],"attack":0.111,"low":4851,"high":1171,"jitter":0.048},
+      {"wave":"rustle","start":0.552,"time":0.684,"volume":0.147,"pitch":[2411,1310],"grain":92,"ringTime":0.031,"attack":0.112,"curve":1.39,"high":927,"low":5764,"jitter":0.042}
+    ]
+  }
+}

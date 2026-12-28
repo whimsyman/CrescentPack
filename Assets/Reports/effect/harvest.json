@@ -3,6 +3,23 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 1,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "CollectCrop",
+        "time": 0.048,
+        "key": "CollectCrop",
+        "volume": 0.564,
+        "pitch": 0.93,
+        "seconds": 0.3756
+      }
+    ],
+    "peak": 0.3559,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 24,
@@ -115,6 +132,13 @@
       "name": "Warm reflection",
       "start": 0.104,
       "end": 0.694,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.048,
+      "end": 0.4852,
       "minQuality": 0
     }
   ]

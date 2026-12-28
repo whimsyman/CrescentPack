@@ -3,6 +3,47 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 4,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "ReelRatchet",
+        "time": 0,
+        "key": "ReelRatchet",
+        "volume": 0.404,
+        "pitch": 0.79,
+        "seconds": 0.4449
+      },
+      {
+        "name": "HammerBuild",
+        "time": 0.371,
+        "key": "HammerBuild",
+        "volume": 0.431,
+        "pitch": 1.13,
+        "seconds": 0.3462
+      },
+      {
+        "name": "ToggleSwitch",
+        "time": 0.706,
+        "key": "ToggleSwitch",
+        "volume": 0.46,
+        "pitch": 0.86,
+        "seconds": 0.0607
+      },
+      {
+        "name": "ButtonConfirm",
+        "time": 0.776,
+        "key": "ButtonConfirm",
+        "volume": 0.4,
+        "pitch": 0.912,
+        "seconds": 0.2172
+      }
+    ],
+    "peak": 0.2018,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 32,
@@ -136,6 +177,34 @@
       "name": "Ready",
       "start": 0.457,
       "end": 1.19,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 0.5087,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.371,
+      "end": 0.7779,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.706,
+      "end": 0.8186,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.776,
+      "end": 1.0499,
       "minQuality": 0
     }
   ]

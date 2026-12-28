@@ -6,7 +6,7 @@ summary: "A narrow continuous stream with a bright glancing edge. The lip stops 
 
 A narrow continuous stream with a bright glancing edge. The lip stops pouring at 0.77 s and the last water reaches the soil at 0.98 s. Place the bed at the origin.
 
-**Lifetime** 1.66 s · **Peak particles** 30 · **Layers** 16 · **Textures** 8
+**Lifetime** 1.66 s · **Peak particles** 30 · **Layers** 17 · **Textures** 8 · **Sound events** 1
 
 ## Layer timeline
 
@@ -28,6 +28,7 @@ A narrow continuous stream with a bright glancing edge. The lip stops pouring at
 | Dew | card | 0.896 | 1.213 |
 | Fresh leaves | particles | 0.897 | 1.66 |
 | Green bounce | light | 0.467 | 1.326 |
+| sound | sound | 0 | 1.373 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.01% in the preview. The renderer counted 69 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

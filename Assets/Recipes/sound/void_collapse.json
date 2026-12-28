@@ -1,0 +1,25 @@
+{
+  "about": "Material spirals inward for one second. A narrow metallic edge rises against a falling bass, breaks for a few milliseconds, then collapses with the dark core.",
+  "spec": {
+    "mono": true,
+    "variants": 3,
+    "punch": 0.092,
+    "highpass": 46,
+    "peakDb": -4.5,
+    "room": 0.266,
+    "seed": 42358,
+    "layers": [
+      {"wave":"sine","start":0,"time":0.918,"volume":0.226,"pitch":[131,97,59,48,42],"attack":0.225,"hold":0.381,"drive":1.763,"curve":1.25},
+      {"wave":"rumble","start":0.032,"time":0.93,"volume":0.377,"attack":0.61,"high":72,"low":[243,1191,324],"curve":1.24,"drive":0.78,"hold":0.152},
+      {"wave":"rush","start":0.008,"time":0.95,"volume":0.463,"pitch":[504,983,2165,733],"closest":0.731,"attack":0.461,"hold":0.31,"curve":1.27,"low":[1063,1613,5418,1011],"high":183},
+      {"wave":"triangle","start":0.12,"time":0.86,"volume":0.061,"pitch":[198,267,433,837,1519],"high":195,"low":[791,2983,2517],"attack":0.723,"curve":2.33},
+      {"wave":"rustle","start":0.289,"time":0.702,"volume":0.31,"pitch":[1648,2589,4632],"grain":137,"ringTime":0.033,"attack":0.536,"curve":1.4,"high":440,"low":7615},
+      {"wave":"crackle","start":0.55,"time":0.422,"volume":0.174,"grain":461,"attack":0.319,"low":[1955,6445,3033],"high":1196},
+      {"wave":"struck","start":1.013,"time":0.322,"volume":0.812,"pitch":383,"material":"stone","attack":0.0009,"decay":0.28658,"low":3307},
+      {"wave":"rumble","start":1.016,"time":0.392,"volume":0.895,"attack":0.002,"high":63,"low":[1463,302,93],"curve":3.36,"drive":2.3},
+      {"wave":"noise","start":1.014,"time":0.131,"volume":0.439,"high":690,"low":[8613,1976],"curve":2.47},
+      {"wave":"sine","start":1.016,"time":0.383,"volume":0.726,"pitch":[206,74,42,38],"attack":0.002,"curve":3.16,"drive":1.813},
+      {"wave":"rush","start":1.034,"time":0.342,"volume":0.482,"pitch":[1984,551,272],"closest":0.226,"attack":0.03762,"hold":0.051300000000000005,"curve":1.27,"low":4997,"high":227}
+    ]
+  }
+}

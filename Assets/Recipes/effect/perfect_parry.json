@@ -25,6 +25,11 @@
       "backAngle": -29,
       "backRise": 29
     },
+    "audio": {
+      "Parry": {
+        "example": "parry"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Negative space","start":0,"time":0.104,"at":[0.228,3.305,-2.26],"face":"camera","texture":{"shape":"impact","seed":147,"points":13,"width":0.31,"rough":0.87},"size":[6.33,5.31],"color":"#181622","rotation":17,"grow":[[0,0.196],[0.147,0.83],[0.404,1],[1,1.127]],"fade":[0.14,0,0.14,1],"spin":4,"light":0},
       {"kind":"card","name":"Guard hit","start":0.005,"time":0.118,"at":[0.228,3.305,-2.26],"face":"camera","texture":{"shape":"impact","seed":147,"points":13,"width":0.31,"rough":0.87},"size":[5.581,4.7],"color":["#fff5bc","#ffbb46","#fe8b25"],"rotation":17,"grow":[[0,0.196],[0.147,0.83],[0.404,1],[1,1.127]],"fade":[0.14,0,0.14,1],"spin":4,"brightness":1.371},

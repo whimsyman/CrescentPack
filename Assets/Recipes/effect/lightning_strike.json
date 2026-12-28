@@ -115,6 +115,14 @@
       "backAngle": -77,
       "backRise": 24
     },
+    "audio": {
+      "ElectricArc": {
+        "example": "electric_arc"
+      },
+      "ThunderTear": {
+        "example": "thunder_tear"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Shadow of charge","start":0,"time":0.51,"at":[0,0.045,0],"flat":true,"texture":"glow","size":10.63,"color":"#170c2c","fade":[0.53,0.282,0.104,0.066,1],"grow":[1,1,1],"light":0},
       {"kind":"card","name":"Strike area","start":0,"time":0.598,"at":[0.05,0.071,-0.08],"flat":true,"texture":{"shape":"dial","points":12,"width":0.24},"size":9.968,"color":["#6854e2","#a984ff","#e5ecff"],"spin":18,"brightness":1.341,"grow":[1,1],"fade":[[0,0.76],[0.17,0.12],[0.749,0.04],[1,1]]},
@@ -137,11 +145,11 @@
       {"kind":"particles","name":"Last static","start":0.512,"at":[0,0.327,0],"texture":"spark","count":37,"life":[0.623,0.981],"speed":[9,18],"size":[0.488,0.294,0.18,0],"color":["#f5faff","#9bd7ff","#976aff","#5944ba"],"spread":[78,75],"drag":3.285,"gravity":[0,-8,0],"brightness":1.87,"fade":[0,0.083,0.21,1],"area":[3,0.32,3]},
       {"kind":"light","name":"Strike spill","start":0.462,"time":0.436,"at":[0,2.49,0],"color":"#8283ff","brightness":9.173,"range":11.84,"fade":[0.46,0,0.43,0.69,1]},
       {"kind":"shake","name":"Thunderclap","start":0.478,"time":0.229,"at":[0.05,0.071,-0.08],"amount":0.311,"range":46},
-      {"kind":"sound","sound":"ElectricArc","start":0.31,"volume":0.42,"pitch":1},
-      {"kind":"sound","sound":"Explosion","start":0.483,"volume":0.33,"pitch":0.78},
       {"kind":"chunks","name":"Stone chips","at":[0,0.119,0],"start":0.499,"time":0.639,"count":7,"range":1.33,"size":[0.136,0.359],"speed":[7.21,13.1],"gravity":47.7,"color":"#4f485f","material":"Slate","minQuality":0.61},
       {"kind":"lightning","name":"Ground current","start":0.504,"time":0.199,"from":[0,0.17,0],"to":[3.417,0.078,-1.315],"width":0.122,"seed":632,"color":["#ad8eff","#a39bfe","#4726de"],"reach":0.08,"edge":"#f2fbff","segments":9,"forks":1,"jagged":0.877,"ripple":3.79,"fade":[[0,0.326],[0.179,0.062],[0.364,0.017],[0.781,0.396],[1,1]],"size":[[0,0.375],[0.258,1],[0.524,0.589],[1,0.013]],"brightness":1.836,"minQuality":0.66},
-      {"kind":"lightning","name":"Ground fork","start":0.554,"time":0.216,"from":[0,0.205,0],"to":[-3.731,0.135,0.484],"width":0.091,"seed":448,"color":["#ad8eff","#a39bfe","#4726de"],"reach":0.061,"edge":"#f2fbff","segments":9,"forks":0,"jagged":0.919,"ripple":3.79,"fade":[[0,0.326],[0.179,0.062],[0.364,0.017],[0.781,0.396],[1,1]],"size":[[0,0.375],[0.258,1],[0.524,0.589],[1,0.013]],"brightness":1.836,"minQuality":0.66}
+      {"kind":"lightning","name":"Ground fork","start":0.554,"time":0.216,"from":[0,0.205,0],"to":[-3.731,0.135,0.484],"width":0.091,"seed":448,"color":["#ad8eff","#a39bfe","#4726de"],"reach":0.061,"edge":"#f2fbff","segments":9,"forks":0,"jagged":0.919,"ripple":3.79,"fade":[[0,0.326],[0.179,0.062],[0.364,0.017],[0.781,0.396],[1,1]],"size":[[0,0.375],[0.258,1],[0.524,0.589],[1,0.013]],"brightness":1.836,"minQuality":0.66},
+      {"kind":"sound","sound":"ElectricArc","start":0.307,"volume":0.437,"pitch":1.12},
+      {"kind":"sound","sound":"ThunderTear","start":0.483,"volume":0.681,"pitch":0.983}
     ]
   }
 }

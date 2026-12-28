@@ -23,6 +23,11 @@
       "pose": "guard_catch",
       "poseTime": 0.12
     },
+    "audio": {
+      "ShieldBreak": {
+        "example": "shield_break"
+      }
+    },
     "layers": [
       {"kind":"shape","name":"Collapsing shell","start":0,"time":0.241,"at":[0,2.614,0],"form":"ball","size":[6.36,5.07,8.54],"color":["#73d3f1","#fff5f4","#ee746f"],"material":"ForceField","fade":[0.314,0.03,0.73,1],"ease":"linear"},
       {"kind":"card","name":"Hex cells","start":0,"time":0.172,"at":[0,2.614,0],"face":"camera","texture":{"shape":"lattice","points":4,"width":0.431},"size":6.839,"color":["#54c3ff","#ffdfdd","#fd6551"],"grow":[1,0.943,1.186],"fade":[0.237,0.034,0.529,1],"brightness":1.251},

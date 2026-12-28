@@ -6,7 +6,7 @@ summary: "A five-stud danger zone. The outer line stays put as the amber fill re
 
 A five-stud danger zone. The outer line stays put as the amber fill reaches it at 1.36 seconds. Set the server's hit time and radius to match. The rising burst is the impact.
 
-**Lifetime** 1.96 s · **Peak particles** 115 · **Layers** 11 · **Textures** 4
+**Lifetime** 1.96 s · **Peak particles** 115 · **Layers** 13 · **Textures** 4 · **Sound events** 2
 
 ## Layer timeline
 
@@ -23,6 +23,8 @@ A five-stud danger zone. The outer line stays put as the amber fill reaches it a
 | Scoria | particles | 1.421 | 1.958 |
 | Impact | light | 1.36 | 1.676 |
 | Strike | shake | 1.36 | 1.59 |
+| sound | sound | 0 | 1.533 |
+| sound | sound | 1.36 | 1.899 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.47% in the preview. The renderer counted 115 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

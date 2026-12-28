@@ -6,7 +6,7 @@ summary: "A cut across a hardwood stump. Pale heartwood spins clear of dark bark
 
 A cut across a hardwood stump. Pale heartwood spins clear of dark bark, then the sawdust drops out. Foliage drifts a few beats later.
 
-**Lifetime** 1.36 s · **Peak particles** 88 · **Layers** 13 · **Textures** 4
+**Lifetime** 1.36 s · **Peak particles** 88 · **Layers** 14 · **Textures** 4 · **Sound events** 1
 
 ## Linked actions
 
@@ -29,6 +29,7 @@ A cut across a hardwood stump. Pale heartwood spins clear of dark bark, then the
 | Pale dust | particles | 0.043 | 0.665 |
 | Dropping leaves | particles | 0.173 | 1.356 |
 | Warm catch | light | 0 | 0.201 |
+| sound | sound | 0 | 0.512 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 88 emitted particles and 6 debris pieces. Check overlapping copies on the intended device.
 

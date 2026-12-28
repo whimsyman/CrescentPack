@@ -90,6 +90,11 @@
         ]
       }
     },
+    "audio": {
+      "PetChirp": {
+        "example": "pet_chirp"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Big heart rim","start":0.019,"time":0.926,"at":[0,2.423,0],"face":"camera","texture":"heart","size":1.46255,"color":"#8f233d","rotation":-13,"spin":22,"move":[0,1.018,0],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.043],[0.233,1.19],[0.373,0.811],[0.571,1.024],[0.749,0.899],[1,0.13]],"ease":"out","z":-0.023},
       {"kind":"card","name":"Big heart shade","start":0.019,"time":0.926,"at":[0,2.423,0],"face":"camera","texture":"heart","size":1.34383,"color":["#ff535f","#ff586c","#fe7691","#f75589"],"rotation":-13,"spin":22,"move":[0,1.018,0],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.043],[0.233,1.19],[0.373,0.811],[0.571,1.024],[0.749,0.899],[1,0.13]],"ease":"out","z":0.002},
@@ -103,7 +108,8 @@
       {"kind":"card","name":"Small 1 shade","start":0.294,"time":0.647,"at":[0.441,1.773,0.017],"face":"camera","texture":"heart","size":0.71182,"color":"#fa6b9f","rotation":36,"spin":-24,"move":[0.843,1.131,0.02],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"z":0.002},
       {"kind":"card","name":"Small 1 face","start":0.294,"time":0.647,"at":[0.441,1.773,0.017],"face":"camera","texture":"heart","size":0.60879,"color":"#fa6b9f","rotation":36,"spin":-24,"move":[0.843,1.131,0.02],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"z":0.013,"brightness":1.36},
       {"kind":"particles","name":"Blush","start":0.163,"at":[0,1.619,0],"texture":"gleam","count":11,"life":[0.236,0.518],"speed":[2.768,5.475],"size":[0.067,0.341,0.219,0.017],"color":["#fff7c9","#ffd889","#fd8882"],"spread":81,"rotation":[-38,34],"spin":[-41,53],"drag":2.157,"gravity":[0,-6.729,0],"brightness":1.437,"fade":[0.338,0.017,0.23,1]},
-      {"kind":"light","name":"Warm cheeks","start":0.101,"time":0.594,"at":[0,1.966,-0.416],"color":"#ff815f","brightness":2.676,"range":4.719,"fade":[0.767,0.391,0.629,1]}
+      {"kind":"light","name":"Warm cheeks","start":0.101,"time":0.594,"at":[0,1.966,-0.416],"color":"#ff815f","brightness":2.676,"range":4.719,"fade":[0.767,0.391,0.629,1]},
+      {"kind":"sound","sound":"PetChirp","start":0.084,"volume":0.554,"pitch":1.011}
     ]
   }
 }

@@ -6,7 +6,7 @@ summary: "A small line tug. A quiet ripple draws inward, the float dips sharply 
 
 A small line tug. A quiet ripple draws inward, the float dips sharply and a white crescent follows it back up. Time the in-game dip at 0.37 seconds.
 
-**Lifetime** 1.38 s · **Peak particles** 25 · **Layers** 11 · **Textures** 4
+**Lifetime** 1.38 s · **Peak particles** 25 · **Layers** 13 · **Textures** 4 · **Sound events** 2
 
 ## Layer timeline
 
@@ -23,6 +23,8 @@ A small line tug. A quiet ripple draws inward, the float dips sharply and a whit
 | Pearls | particles | 0.448 | 1.051 |
 | Flick | particles | 0.573 | 1.056 |
 | Catchlight | card | 0.61 | 0.878 |
+| sound | sound | 0.093 | 0.509 |
+| sound | sound | 0.532 | 1.04 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.04% in the preview. The renderer counted 28 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

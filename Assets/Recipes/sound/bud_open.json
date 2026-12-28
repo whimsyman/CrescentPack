@@ -1,0 +1,29 @@
+{
+  "about": "Tender leaf folds with a dry seed coat at the center, a small spread of soft foliage and falling droplets. The larger leaf opens first.",
+  "spec": {
+    "mono": true,
+    "variants": 3,
+    "punch": 0.092,
+    "highpass": 134,
+    "peakDb": -6.4,
+    "room": 0.258,
+    "seed": 7527,
+    "layers": [
+      {"wave":"rustle","start":0,"time":0.248,"volume":0.112,"pitch":[1228,1831],"grain":142,"ringTime":0.038,"attack":0.009,"curve":1.39,"high":221,"low":4253},
+      {"wave":"cord","start":0.02,"time":0.197,"volume":0.064,"pitch":193,"high":314,"low":2911,"decay":0.103,"drive":0.43},
+      {"wave":"rush","start":0.009,"time":0.428,"volume":0.109,"pitch":[583,892,1493],"closest":0.456,"attack":0.04708,"hold":0.0642,"curve":1.27,"low":[1965,4124,2193],"high":232},
+      {"wave":"struck","start":0.168,"time":0.147,"volume":0.107,"pitch":483,"material":"wood","attack":0.0009,"decay":0.13083,"low":2487,"high":357},
+      {"wave":"sine","start":0.183,"time":0.104,"volume":0.076,"pitch":[491,892,1238],"attack":0.004,"curve":1.67},
+      {"wave":"rustle","start":0.184,"time":0.348,"volume":0.087,"pitch":[2531,3808,1840],"grain":178,"ringTime":0.029,"attack":0.047,"curve":1.39,"high":714,"low":7479,"jitter":0.015},
+      {"wave":"bubbles","start":0.221,"time":0.274,"volume":0.113,"pitch":[918,1390],"grain":32,"curve":1.79,"jitter":0.029,"ringTime":0.151},
+      {"wave":"rustle","start":0.349,"time":0.33,"volume":0.061,"pitch":[1613,2518,1771],"grain":137,"ringTime":0.047,"attack":0.044,"curve":1.39,"high":494,"low":6419,"jitter":0.014},
+      {"wave":"rustle","start":0.523,"time":0.389,"volume":0.072,"pitch":[1284,2781,1340],"grain":158,"ringTime":0.035,"attack":0.063,"curve":1.39,"high":642,"low":5759,"jitter":0.021},
+      {"wave":"bubbles","start":0.59,"time":0.501,"volume":0.075,"pitch":[1291,1867],"grain":12,"curve":1.68,"jitter":0.063,"ringTime":0.21},
+      {"wave":"rustle","start":0.797,"time":0.512,"volume":0.058,"pitch":[2095,1154],"grain":60,"ringTime":0.038,"attack":0.009,"curve":1.39,"high":471,"low":4981,"jitter":0.041},
+      {"wave":"struck","start":0.23,"time":1.014,"volume":0.148,"material":"glass","pitch":752,"low":4827,"attack":0.018,"decay":0.831,"high":531},
+      {"wave":"bubbles","start":0.35,"time":0.572,"volume":0.08,"pitch":[524,941,1327],"grain":20,"attack":0.076,"curve":1.41,"ringTime":0.167},
+      {"wave":"struck","start":0.521,"time":0.864,"volume":0.071,"pitch":1730,"material":"glass","attack":0.026,"decay":0.741,"high":1047,"low":4780},
+      {"wave":"sine","start":0.006,"time":0.391,"pitch":[216,421,656],"attack":0.09,"hold":0.025,"curve":1.21,"volume":0.062}
+    ]
+  }
+}

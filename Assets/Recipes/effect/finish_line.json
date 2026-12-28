@@ -30,6 +30,11 @@
       "backDistance": 11.337,
       "backAngle": 205
     },
+    "audio": {
+      "ConfettiCannon": {
+        "example": "confetti_cannon"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Photo finish","start":0,"time":1.871,"at":[0,0.053,0],"flat":true,"texture":"checker","size":[8.524,1.253],"color":["#ffca67","#fffad7","#ffd481"],"light":0.041,"fade":[0.51,0.024,0.022,0.069,0.11,1],"grow":[[0,0.74],[0.107,1.026],[0.147,1],[1,1]]},
       {"kind":"card","name":"Fuse -1","start":0,"time":0.361,"at":[-4,0.219,0.047],"face":"camera","texture":"gleam","size":2.776,"color":"#fff5bf","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":-29,"spin":11,"fade":[0,0.011,0.32,1]},
@@ -51,7 +56,9 @@
       {"kind":"trail","name":"Gold pennant 1","start":0.013,"time":0.923,"at":[4,0.219,0.047],"move":[-1.731,-5.86503,1.35],"width":0.297,"life":0.467,"color":"#ffdf68","texture":"trail","orbit":[0.368,1.917,11.713,60],"control":[[-0.83261,6.611,0.393],[-1.10611,3.113,0.827]],"size":[1.041,1.197,1.121,0.32],"fade":[0.049,0.038,0.113,0.162,0.211,1],"light":0.271,"minQuality":0.264},
       {"kind":"trail","name":"Blue pennant 1","start":0.042,"time":1.008,"at":[4,0.219,0.047],"move":[-0.387,-4.94911,0.415],"width":0.297,"life":0.467,"color":"#21d2dd","texture":"trail","orbit":[0.368,1.917,11.713,97],"control":[[-0.18615,6.611,-0.034],[-0.24729,3.113,0.398]],"size":[1.041,1.197,1.121,0.32],"fade":[0.049,0.038,0.113,0.162,0.211,1],"light":0.271,"minQuality":0.264},
       {"kind":"trail","name":"Red pennant 1","start":0.071,"time":1.093,"at":[4,0.219,0.047],"move":[-3.112,-5.50976,-0.52],"width":0.297,"life":0.467,"color":"#ff4f61","texture":"trail","orbit":[0.368,1.917,11.713,134],"control":[[-1.49687,6.611,-0.461],[-1.98857,3.113,-0.031]],"size":[1.041,1.197,1.121,0.32],"fade":[0.049,0.038,0.113,0.162,0.211,1],"light":0.271,"minQuality":0.671},
-      {"kind":"light","name":"Flash 1","start":0.027,"time":0.51,"at":[4,0.219,0.047],"color":"#ffaf2c","brightness":3.285,"range":5.723,"fade":[0.12,0.38,0.71,1]}
+      {"kind":"light","name":"Flash 1","start":0.027,"time":0.51,"at":[4,0.219,0.047],"color":"#ffaf2c","brightness":3.285,"range":5.723,"fade":[0.12,0.38,0.71,1]},
+      {"kind":"sound","sound":"ConfettiCannon","start":0,"volume":0.48,"pitch":0.94},
+      {"kind":"sound","sound":"ConfettiCannon","start":0.027,"volume":0.43,"pitch":1.09}
     ]
   }
 }

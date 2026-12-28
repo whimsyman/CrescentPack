@@ -6,7 +6,7 @@ summary: "A chain of three electric transfers from the caster's hands. Set the t
 
 A chain of three electric transfers from the caster's hands. Set the three contact positions to match server-validated targets. The ring at each end marks its own arrival.
 
-**Lifetime** 1.11 s · **Peak particles** 41 · **Layers** 32 · **Textures** 5
+**Lifetime** 1.11 s · **Peak particles** 41 · **Layers** 32 · **Textures** 5 · **Sound events** 3
 
 ## Layer timeline
 
@@ -27,7 +27,7 @@ A chain of three electric transfers from the caster's hands. Set the three conta
 | Flyback 1 | particles | 0.13 | 0.523 |
 | Spent charge 1 | particles | 0.147 | 0.517 |
 | Floor spill 1 | light | 0.13 | 0.497 |
-| sound | sound | 0.093 | 0.093 |
+| sound | sound | 0.093 | 0.701 |
 | Discharge 2 | lightning | 0.137 | 0.598 |
 | Rebound 2 | card | 0.36 | 0.548 |
 | Ionized air 2 | card | 0.345 | 0.709 |
@@ -35,7 +35,7 @@ A chain of three electric transfers from the caster's hands. Set the three conta
 | Flyback 2 | particles | 0.368 | 0.761 |
 | Spent charge 2 | particles | 0.385 | 0.755 |
 | Floor spill 2 | light | 0.368 | 0.735 |
-| sound | sound | 0.331 | 0.331 |
+| sound | sound | 0.331 | 0.87 |
 | Discharge 3 | lightning | 0.37 | 0.785 |
 | Rebound 3 | card | 0.521 | 0.709 |
 | Ionized air 3 | card | 0.506 | 0.87 |
@@ -43,7 +43,7 @@ A chain of three electric transfers from the caster's hands. Set the three conta
 | Flyback 3 | particles | 0.529 | 0.922 |
 | Spent charge 3 | particles | 0.546 | 0.916 |
 | Floor spill 3 | light | 0.529 | 0.896 |
-| sound | sound | 0.492 | 0.492 |
+| sound | sound | 0.492 | 0.978 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.91% in the preview. The renderer counted 63 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

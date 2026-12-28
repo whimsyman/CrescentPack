@@ -3,6 +3,31 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 2,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "EarthRupture",
+        "time": 0,
+        "key": "EarthRupture",
+        "volume": 0.67,
+        "pitch": 1.08,
+        "seconds": 1.6268
+      },
+      {
+        "name": "HeavyHit",
+        "time": 0.016,
+        "key": "HeavyHit",
+        "volume": 0.337,
+        "pitch": 0.73,
+        "seconds": 0.5783
+      }
+    ],
+    "peak": 0.4421,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 24,
@@ -163,7 +188,14 @@
       "kind": "sound",
       "name": "sound",
       "start": 0,
-      "end": 0,
+      "end": 1.7272,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.016,
+      "end": 0.6622,
       "minQuality": 0
     }
   ]

@@ -11,7 +11,7 @@ Review original designs by type, measurements and editable source.
 - [[Material recipes]] · 6
 - [[Motion recipes]] · 29
 - [[Sky recipes]] · 5
-- [[Sound recipes]] · 78
+- [[Sound recipes]] · 84
 - [[Sprite recipes]] · 50
 - [[Terrain recipes]] · 12
 - [[Model collections]]

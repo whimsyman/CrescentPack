@@ -6,7 +6,7 @@ summary: "A brass lock catches, the lid springs back, and slivers of warm light 
 
 A brass lock catches, the lid springs back, and slivers of warm light throw a sea-green prize into view. Use the opening marker to begin. Bind the real award separately on the server.
 
-**Lifetime** 1.60 s · **Peak particles** 30 · **Layers** 16 · **Textures** 5
+**Lifetime** 1.60 s · **Peak particles** 30 · **Layers** 18 · **Textures** 5 · **Sound events** 2
 
 ## Layer timeline
 
@@ -28,6 +28,8 @@ A brass lock catches, the lid springs back, and slivers of warm light throw a se
 | Second edge | card | 0.838 | 1.336 |
 | Ribbon | sweep | 0.495 | 1.342 |
 | Gem | light | 0.354 | 1.28 |
+| sound | sound | 0 | 0.822 |
+| sound | sound | 0.359 | 0.984 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.03% in the preview. The renderer counted 30 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

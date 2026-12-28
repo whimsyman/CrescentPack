@@ -28,6 +28,11 @@
       "backAngle": -25,
       "backRise": 23
     },
+    "audio": {
+      "SwordWhoosh": {
+        "example": "sword_whoosh"
+      }
+    },
     "layers": [
       {"kind":"sweep","name":"Amethyst descent","start":0,"time":0.471,"pattern":"blade","width":2.09,"color":["#d78afa","#b32ed4","#8516b9","#381456"],"trace":[0,0.933],"move":[-0.868,-0.694,-0.917],"ease":"in","ink":"#21092b","edge":"#ffeeff","release":0.173,"size":[[0,0.27],[0.22,1],[0.54,0.87],[0.81,0.39],[1,0]],"fade":[[0,0.16],[0.151,0.09],[0.384,0.064],[0.68,0.29],[0.89,0.85],[1,1]]},
       {"kind":"sweep","name":"Plum echo","start":0.036,"time":0.403,"pattern":"wind","width":0.651,"color":["#c652ff","#924ddd","#6446b2"],"edge":"#ecb1f8","trace":[0.075,0.891],"inset":2.003,"release":0.131,"move":[-0.317,-0.67,-0.943],"ease":"in","size":[0.14,1,0.885,0.21,0],"fade":[0.203,0.102,0.32,1]},

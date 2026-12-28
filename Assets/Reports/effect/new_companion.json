@@ -3,6 +3,31 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 2,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "EggCrack",
+        "time": 0.603,
+        "key": "EggCrack",
+        "volume": 0.55,
+        "pitch": 1,
+        "seconds": 0.6341
+      },
+      {
+        "name": "PetChirp",
+        "time": 0.864,
+        "key": "PetChirp",
+        "volume": 0.4,
+        "pitch": 1.08,
+        "seconds": 0.4153
+      }
+    ],
+    "peak": 0.4216,
+    "previewGain": 1
+  },
   "facetBeams": 136,
   "facetBeamsReduced": 72,
   "sweepBeams": 18,
@@ -171,6 +196,20 @@
       "name": "Dawn",
       "start": 0.161,
       "end": 1.576,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.603,
+      "end": 1.3067,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.864,
+      "end": 1.3421,
       "minQuality": 0
     }
   ]

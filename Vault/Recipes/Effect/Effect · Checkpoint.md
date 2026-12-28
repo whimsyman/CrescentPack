@@ -6,7 +6,7 @@ summary: "A cyan checkpoint catches beneath the feet. Two arcs light the pad. A 
 
 A cyan checkpoint catches beneath the feet. Two arcs light the pad. A folded mark rises above the head and the corners shed square fragments. Play at the saved position.
 
-**Lifetime** 1.30 s · **Peak particles** 26 · **Layers** 14 · **Textures** 5
+**Lifetime** 1.30 s · **Peak particles** 26 · **Layers** 16 · **Textures** 5 · **Sound events** 2
 
 ## Layer timeline
 
@@ -26,6 +26,8 @@ A cyan checkpoint catches beneath the feet. Two arcs light the pad. A folded mar
 | Tip | card | 0.341 | 1.028 |
 | Aura | card | 0.297 | 1.138 |
 | Halo | light | 0.077 | 0.994 |
+| sound | sound | 0.062 | 0.37 |
+| sound | sound | 0.132 | 0.561 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.11% in the preview. The renderer counted 26 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

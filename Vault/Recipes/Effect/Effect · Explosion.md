@@ -6,7 +6,7 @@ summary: "Black powder on stone. A compressed white strike splits into five over
 
 Black powder on stone. A compressed white strike splits into five overlapping masses. The bottom rolls out early, then the middle breaks up and the sparks fall back through the smoke. Set at ground contact.
 
-**Lifetime** 1.98 s · **Peak particles** 235 · **Layers** 28 · **Textures** 13
+**Lifetime** 1.98 s · **Peak particles** 235 · **Layers** 28 · **Textures** 13 · **Sound events** 1
 
 ## Layer timeline
 
@@ -39,7 +39,7 @@ Black powder on stone. A compressed white strike splits into five overlapping ma
 | Masonry | chunks | 0.039 | 1.125 |
 | Flare | light | 0 | 0.914 |
 | Kick | shake | 0.031 | 0.344 |
-| sound | sound | 0 | 0 |
+| sound | sound | 0 | 2.018 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 1.34% in the preview. The renderer counted 253 emitted particles and 8 debris pieces. Check overlapping copies on the intended device.
 

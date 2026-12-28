@@ -6,7 +6,7 @@ summary: "A thrown coal with a licking twin wake. It curves outward before divin
 
 A thrown coal with a licking twin wake. It curves outward before diving toward the contact. Anchor at the launcher's feet, facing the target. The landing flash is cosmetic.
 
-**Lifetime** 1.81 s · **Peak particles** 110 · **Layers** 19 · **Textures** 10
+**Lifetime** 1.81 s · **Peak particles** 110 · **Layers** 21 · **Textures** 10 · **Sound events** 2
 
 ## Layer timeline
 
@@ -31,6 +31,8 @@ A thrown coal with a licking twin wake. It curves outward before diving toward t
 | Sparks | particles | 0.753 | 1.373 |
 | Fire bloom | light | 0.753 | 1.235 |
 | Light hit | shake | 0.753 | 0.889 |
+| sound | sound | 0 | 0.868 |
+| sound | sound | 0.753 | 1.796 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.59% in the preview. The renderer counted 180 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

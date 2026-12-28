@@ -27,6 +27,11 @@
       ],
       "backRise": 17
     },
+    "audio": {
+      "CrossingBlades": {
+        "example": "crossing_blades"
+      }
+    },
     "layers": [
       {"kind":"sweep","name":"Low pass","start":0,"time":0.559,"pattern":"blade","width":2.17,"color":["#b683ff","#8544eb","#5330a8","#2a1747"],"trace":[0,0.354],"move":[-0.639,-0.73,-0.659],"ease":"in","ink":"#180d30","edge":"#dfcaff","release":0.214,"size":[[0,0.27],[0.22,1],[0.54,0.87],[0.81,0.39],[1,0]],"fade":[[0,0.16],[0.151,0.09],[0.384,0.064],[0.68,0.29],[0.89,0.85],[1,1]]},
       {"kind":"sweep","name":"Interior glint","start":0.043,"time":0.343,"pattern":"strand","width":0.107,"color":["#fff4ff","#dfacff","#9672ff","#6336cf"],"trace":[0.118,0.346],"inset":2.46,"move":[-0.47,-0.481,-0.344],"ease":"in","release":0.169,"size":[0.23,1,0.76,0.4,0],"fade":[0.04,0,0.29,1]},

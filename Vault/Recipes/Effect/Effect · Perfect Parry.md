@@ -6,7 +6,7 @@ summary: "The guard catches at the right wrist. A ring holds for a breath, then 
 
 The guard catches at the right wrist. A ring holds for a breath, then metal splinters deflect upward over the forearm. Trigger on Parry with the origin at the character’s feet.
 
-**Lifetime** 0.73 s · **Peak particles** 60 · **Layers** 16 · **Textures** 6
+**Lifetime** 0.73 s · **Peak particles** 60 · **Layers** 16 · **Textures** 6 · **Sound events** 1
 
 ## Linked actions
 
@@ -31,7 +31,7 @@ The guard catches at the right wrist. A ring holds for a breath, then metal spli
 | Guard flakes | particles | 0.034 | 0.404 |
 | Reflected on sleeve | light | 0 | 0.251 |
 | Block | shake | 0 | 0.129 |
-| sound | sound | 0 | 0 |
+| sound | sound | 0 | 0.977 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 2.22% in the preview. The renderer counted 60 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

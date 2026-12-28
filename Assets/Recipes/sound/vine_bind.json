@@ -1,0 +1,26 @@
+{
+  "about": "Roots break through granular soil, wood stresses under tension and a dry second twist catches the ankle. Keep the loudest snap with the closing barbs.",
+  "spec": {
+    "mono": true,
+    "variants": 3,
+    "punch": 0.092,
+    "highpass": 62,
+    "peakDb": -4.5,
+    "room": 0.103,
+    "seed": 47298,
+    "layers": [
+      {"wave":"rumble","start":0,"time":0.509,"volume":0.642,"attack":0.012,"high":103,"low":[837,343,129],"curve":2.36,"drive":0.59},
+      {"wave":"fracture","start":0.017,"time":0.534,"volume":0.512,"material":"stone","pitch":961,"grain":79,"ringTime":0.052,"high":421,"low":5110,"bounces":1,"scatter":1.63},
+      {"wave":"rustle","start":0.006,"time":0.725,"volume":0.234,"pitch":[932,1423,763],"grain":352,"ringTime":0.057,"attack":0.101,"curve":1.39,"high":151,"low":[1873,4662,2272]},
+      {"wave":"cord","start":0.101,"time":0.378,"volume":0.661,"pitch":[126,172],"low":2123,"high":138,"decay":0.23},
+      {"wave":"rush","start":0.153,"time":0.38,"volume":0.522,"pitch":[816,1676,720],"closest":0.42,"attack":0.041800000000000004,"hold":0.056999999999999995,"curve":1.27,"low":4917,"high":428},
+      {"wave":"struck","start":0.328,"time":0.239,"volume":0.733,"pitch":441,"material":"wood","attack":0.0009,"decay":0.21270999999999998,"low":5436},
+      {"wave":"fracture","start":0.335,"time":0.41,"volume":0.352,"pitch":1039,"material":"wood","ringTime":0.052,"grain":85,"high":288,"low":6273,"bounces":1},
+      {"wave":"rustle","start":0.361,"time":0.614,"volume":0.247,"pitch":[927,2642,1473],"grain":262,"ringTime":0.045,"attack":0.043,"curve":1.39,"high":261,"low":5981},
+      {"wave":"cord","start":0.409,"time":0.238,"volume":0.408,"pitch":[236,328],"decay":0.194,"high":226,"low":4215},
+      {"wave":"struck","start":0.512,"time":0.16,"volume":0.35,"pitch":389,"material":"wood","attack":0.0009,"decay":0.1424,"low":2862,"jitter":0.008},
+      {"wave":"scrape","start":0.548,"time":0.649,"volume":0.263,"pitch":[281,382,231],"grain":160,"attack":0.193,"curve":1.24,"high":213,"low":1543},
+      {"wave":"rustle","start":0.788,"time":0.831,"volume":0.254,"pitch":[1440,3127,1291],"grain":83,"ringTime":0.054,"attack":0.147,"curve":1.39,"high":771,"low":5252,"jitter":0.033}
+    ]
+  }
+}

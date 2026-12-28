@@ -3,6 +3,23 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 1,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "Coin",
+        "time": 0.006,
+        "key": "Coin",
+        "volume": 0.56,
+        "pitch": 1.02,
+        "seconds": 0.4976
+      }
+    ],
+    "peak": 0.4505,
+    "previewGain": 1
+  },
   "facetBeams": 98,
   "facetBeamsReduced": 18,
   "sweepBeams": 0,
@@ -94,6 +111,13 @@
       "name": "Lift",
       "start": 0,
       "end": 0.471,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.006,
+      "end": 0.569,
       "minQuality": 0
     }
   ]

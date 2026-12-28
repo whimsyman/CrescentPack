@@ -3,6 +3,23 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 1,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "LandHeavy",
+        "time": 0,
+        "key": "LandHeavy",
+        "volume": 0.514,
+        "pitch": 1.04,
+        "seconds": 0.6398
+      }
+    ],
+    "peak": 0.3048,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 24,
@@ -94,6 +111,13 @@
       "name": "Right gust",
       "start": 0.023,
       "end": 0.315,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 0.7096,
       "minQuality": 0
     }
   ]

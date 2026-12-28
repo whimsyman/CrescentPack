@@ -6,7 +6,7 @@ summary: "A fast shoulder-height impact. Four dark wedges, an orange silhouette 
 
 A fast shoulder-height impact. Four dark wedges, an orange silhouette and a thin white core resolve before the fragments slow. Use the target’s ground point minus the forward offset.
 
-**Lifetime** 0.59 s · **Peak particles** 45 · **Layers** 11 · **Textures** 6
+**Lifetime** 0.59 s · **Peak particles** 45 · **Layers** 11 · **Textures** 6 · **Sound events** 1
 
 ## Layer timeline
 
@@ -22,7 +22,7 @@ A fast shoulder-height impact. Four dark wedges, an orange silhouette and a thin
 | Cinders | particles | 0.032 | 0.582 |
 | Soft contact | light | 0 | 0.132 |
 | Short knock | shake | 0 | 0.092 |
-| sound | sound | 0 | 0 |
+| sound | sound | 0 | 0.485 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 1.17% in the preview. The renderer counted 45 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

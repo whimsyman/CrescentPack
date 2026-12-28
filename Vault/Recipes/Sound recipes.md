@@ -1,10 +1,10 @@
 ---
 tags: ["assets", "directory", "sound"]
-summary: "Choose from 78 original designs. Each entry points to the editable settings in the pack."
+summary: "Choose from 84 original designs. Each entry points to the editable settings in the pack."
 ---
 # Sound recipes
 
-Choose from 78 original designs. Each entry points to the editable settings in the pack.
+Choose from 84 original designs. Each entry points to the editable settings in the pack.
 
 - [[Sound · Anvil Forge]]
 - [[Sound · Arrow Pass]]
@@ -14,6 +14,7 @@ Choose from 78 original designs. Each entry points to the editable settings in t
 - [[Sound · Boss Warning]]
 - [[Sound · Bow Release]]
 - [[Sound · Brake Skid]]
+- [[Sound · Bud Open]]
 - [[Sound · Button Cancel]]
 - [[Sound · Button Confirm]]
 - [[Sound · Campfire Loop]]
@@ -21,6 +22,7 @@ Choose from 78 original designs. Each entry points to the editable settings in t
 - [[Sound · Chest Open]]
 - [[Sound · Coin]]
 - [[Sound · Collect Crop]]
+- [[Sound · Confetti Cannon]]
 - [[Sound · Crash Guardrail]]
 - [[Sound · Crossing Blades]]
 - [[Sound · Dash]]
@@ -68,6 +70,7 @@ Choose from 78 original designs. Each entry points to the editable settings in t
 - [[Sound · Parry]]
 - [[Sound · Pet Chirp]]
 - [[Sound · Pickaxe Ore]]
+- [[Sound · Pool Drop]]
 - [[Sound · Portal Entry]]
 - [[Sound · Rain Canopy]]
 - [[Sound · Reactor Hum]]
@@ -76,9 +79,12 @@ Choose from 78 original designs. Each entry points to the editable settings in t
 - [[Sound · Shore Break]]
 - [[Sound · Start Claxon]]
 - [[Sound · Sword Whoosh]]
+- [[Sound · Thunder Tear]]
 - [[Sound · Toggle Switch]]
 - [[Sound · Tool Break]]
 - [[Sound · Ui Click]]
+- [[Sound · Vine Bind]]
+- [[Sound · Void Collapse]]
 - [[Sound · Waterfall Loop]]
 - [[Sound · Watering Can]]
 - [[Sound · Wind Ambience]]

@@ -98,6 +98,14 @@
         }
       ]
     },
+    "audio": {
+      "ChestOpen": {
+        "example": "chest_open"
+      },
+      "Coin": {
+        "example": "coin"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Key turn","start":0,"time":0.284,"at":[0.116,1.029,-0.833],"face":"camera","texture":"gleam","size":1.091,"color":"#fff8ae","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":7,"spin":11,"fade":[0,0.011,0.32,1]},
       {"kind":"card","name":"First gap","start":0.063,"time":0.432,"at":[0.061,1.11,-0.623],"face":"camera","texture":"glow","size":[3.541,1.021],"color":"#ff9f1b","brightness":1.62,"fade":[0.76,0.284,0.458,1],"grow":[0.174,1,1.18,1.28],"move":[-0.066,0.176,0]},
@@ -114,7 +122,9 @@
       {"kind":"card","name":"Cut edge","start":0.501,"time":0.567,"at":[0.292,2.947,-0.592],"face":"camera","texture":"gleam","size":0.798,"color":"#daffff","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":14,"spin":11,"fade":[0,0.011,0.32,1]},
       {"kind":"card","name":"Second edge","start":0.838,"time":0.498,"at":[-0.352,2.457,-0.691],"face":"camera","texture":"gleam","size":0.692,"color":"#a8fff2","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":-26,"spin":11,"fade":[0,0.011,0.32,1]},
       {"kind":"sweep","name":"Ribbon","start":0.495,"time":0.847,"at":[0,2.381,-0.471],"pattern":"strand","radius":0.816,"width":0.057,"color":"#7bffe5","arc":303,"rotation":-96,"turn":[21,3,-12],"rise":0.593,"reach":0.597,"release":0.253,"bank":62,"twist":27,"fade":[0.491,0.297,0.113,0.187,1]},
-      {"kind":"light","name":"Gem","start":0.354,"time":0.926,"at":[0.017,2.284,-0.661],"color":"#65fff0","brightness":1.514,"range":2.196,"fade":[0.897,0.486,0.217,0.497,1]}
+      {"kind":"light","name":"Gem","start":0.354,"time":0.926,"at":[0.017,2.284,-0.661],"color":"#65fff0","brightness":1.514,"range":2.196,"fade":[0.897,0.486,0.217,0.497,1]},
+      {"kind":"sound","sound":"ChestOpen","start":0,"volume":0.62,"pitch":1},
+      {"kind":"sound","sound":"Coin","start":0.359,"volume":0.343,"pitch":0.91}
     ]
   }
 }

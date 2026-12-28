@@ -1,6 +1,7 @@
 {
   "about": "A blue and violet gate closes around the traveler. Hide the body at 0.153 seconds. The column pinches to a line, shoots upward, and leaves a broken floor seal. Use a fixed origin at the feet.",
   "spec": {
+    "length": 1.058,
     "view": {
       "look": [
         0,
@@ -66,6 +67,11 @@
       "backRise": 31,
       "backDistance": 13.613
     },
+    "audio": {
+      "PortalEntry": {
+        "example": "portal_entry"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Iris","start":0,"time":0.806,"at":[0,0.098,0],"flat":true,"texture":"glow","size":10.234,"color":"#181037","light":0,"fade":[0.02,0.019,0.11,0.46,1],"grow":[[0,0.25],[0.13,1],[0.8,0.96],[1,0.61]]},
       {"kind":"card","name":"Waystone","start":0,"time":0.561,"at":[0,0.098,0],"flat":true,"texture":{"shape":"dial","points":8,"width":0.337,"seed":16},"size":9.477,"color":["#8162cc","#b873ff","#519dfa"],"grow":[[0,0.567],[0.16,0.979],[0.41,0.956],[0.763,0.513],[1,0.091]],"fade":[0.354,0.066,0.026,0.057,1],"spin":51,"light":0.354},
@@ -82,7 +88,8 @@
       {"kind":"sweep","name":"Release","start":0.307,"time":0.413,"at":[0,0.112,0],"pattern":"ring","radius":4.514,"width":0.146,"color":["#b5ffff","#816deb","#3e40b5"],"grow":[[0,0.08],[0.23,0.76],[0.5,0.941],[1,1]],"size":[1,0.72,0.29,0.032],"fade":[0.06,0.13,0.42,1],"light":0.328},
       {"kind":"particles","name":"Cinders","start":0.316,"at":[0,0.683,0],"texture":"shard","count":37,"life":[0.271,0.59],"speed":[2.183,10.137],"size":[0.486,0.43,0.29,0.014],"color":["#ecfeff","#8cc9f3","#8134cc"],"rotation":[0,180],"spin":[-283,392],"gravity":[0,3.17,0],"spread":71,"drag":3.782,"fade":[0,0.019,0.189,1],"light":0.38,"area":[1.277,0.152,1.277]},
       {"kind":"card","name":"Halo","start":0.218,"time":0.473,"at":[0,2.476,0],"face":"camera","texture":"glow","size":8.36,"color":"#6045ff","brightness":1.62,"fade":[0.721,0.42,0.73,1],"grow":[0.174,1,1.18,1.28]},
-      {"kind":"light","name":"Glow","start":0.036,"time":0.714,"at":[0,1.913,0],"color":"#8261ff","brightness":5.369,"range":8.116,"fade":[0.749,0.27,0.311,0.671,1]}
+      {"kind":"light","name":"Glow","start":0.036,"time":0.714,"at":[0,1.913,0],"color":"#8261ff","brightness":5.369,"range":8.116,"fade":[0.749,0.27,0.311,0.671,1]},
+      {"kind":"sound","sound":"PortalEntry","start":0,"volume":0.56,"pitch":1.047}
     ]
   }
 }

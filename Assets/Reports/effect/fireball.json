@@ -3,6 +3,31 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 2,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "FireIgnite",
+        "time": 0,
+        "key": "FireIgnite",
+        "volume": 0.41,
+        "pitch": 1.12,
+        "seconds": 0.7935
+      },
+      {
+        "name": "MagicBlast",
+        "time": 0.753,
+        "key": "MagicBlast",
+        "volume": 0.57,
+        "pitch": 0.86,
+        "seconds": 0.9634
+      }
+    ],
+    "peak": 0.4657,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 8,
@@ -171,6 +196,20 @@
       "name": "Light hit",
       "start": 0.753,
       "end": 0.889,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 0.8681,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.753,
+      "end": 1.7962,
       "minQuality": 0
     }
   ]

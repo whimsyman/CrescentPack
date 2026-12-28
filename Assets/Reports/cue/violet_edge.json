@@ -224,6 +224,7 @@
     "lightningBeamsReduced": 0,
     "previewQuality": 1,
     "phonePreview": false,
+    "mix": null,
     "facetBeams": 0,
     "facetBeamsReduced": 0,
     "sweepBeams": 52,
@@ -363,7 +364,7 @@
         "kind": "sound",
         "name": "sound",
         "start": 0,
-        "end": 0,
+        "end": 0.7675,
         "minQuality": 0
       }
     ]

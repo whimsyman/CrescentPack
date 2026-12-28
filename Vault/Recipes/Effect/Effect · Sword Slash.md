@@ -6,7 +6,7 @@ summary: "A frost-steel cut with a dark spine and a split edge. The hilt drives 
 
 A frost-steel cut with a dark spine and a split edge. The hilt drives across the player, the white tip leads and the fine inner stroke lingers. Play at the CutStart marker of tide_cut. Keep rotation, arc and reach in step with the wrist.
 
-**Lifetime** 0.69 s · **Peak particles** 45 · **Layers** 13 · **Textures** 4
+**Lifetime** 0.69 s · **Peak particles** 45 · **Layers** 13 · **Textures** 4 · **Sound events** 1
 
 ## Linked actions
 
@@ -28,7 +28,7 @@ A frost-steel cut with a dark spine and a split edge. The hilt drives across the
 | Tip spray | particles | 0.121 | 0.491 |
 | Blade bounce | light | 0 | 0.126 |
 | Afterimage | light | 0.089 | 0.347 |
-| sound | sound | 0 | 0 |
+| sound | sound | 0 | 0.49 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 1.70% in the preview. The renderer counted 45 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

@@ -24,6 +24,11 @@
       "backRise": 31,
       "backDistance": 5.173
     },
+    "audio": {
+      "AxeLog": {
+        "example": "axe_log"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Cut","start":0,"time":0.161,"at":[0,1.317,0],"face":"camera","texture":"gleam","size":[4.839,1.147],"color":"#ffdd92","brightness":1.579,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":11,"spin":17,"fade":[0,0.011,0.32,1]},
       {"kind":"shape","name":"Peel 1","start":0.009,"time":0.442,"at":[0,1.317,0],"form":"block","size":[[0.060818000000000004,0.04988000000000001,0.715863],[0.124224,0.107242,0.715863],[0.120342,0.09352500000000001,0.715863],[0.040114000000000004,0.023693000000000002,0.057399]],"color":["#efb36b","#cb864c","#b17138"],"turn":[13,31,17],"move":[-1.771,-0.709,0.756],"control":[[-0.43567,1.656,0.28728],[-1.34419,1.5,0.57456]],"material":"Wood","spin":[93,121,237],"ease":"linear","fade":[0.083,0.014,0,0.246,1]},
@@ -37,7 +42,8 @@
       {"kind":"particles","name":"Sawdust","start":0.019,"at":[0,1.317,0],"texture":"shard","count":32,"life":[0.324,0.703],"speed":[2.144,8.918],"size":[0.115,0.083,0.051,0.017],"color":["#f3d08c","#deb475","#936335"],"rotation":[0,180],"spin":[-693,813],"gravity":[1.728,-21.173,0],"spread":71,"drag":3.514,"fade":[0,0.023,0.13,1],"light":0.051,"minQuality":0.452},
       {"kind":"particles","name":"Pale dust","start":0.043,"at":[0,1.317,0],"texture":"smoke","count":9,"life":[0.239,0.622],"speed":[2.461,4.917],"size":[0.324,1.113,1.624],"color":["#e0b075","#c79766","#99684f"],"spread":67,"rotation":[0,360],"spin":[-44,49],"drag":4.419,"light":0,"fade":[0.87,0.463,0.697,1],"gravity":[1.417,-8.327,0]},
       {"kind":"particles","name":"Dropping leaves","start":0.173,"at":[0,3.417,0],"texture":"leaf","count":5,"life":[0.716,1.183],"speed":[0.616,1.948],"size":[0.151,0.421,0.394,0.164],"color":["#acc478","#7d9e51","#5e773a"],"direction":"down","spread":33,"area":[2.182,0.427,2.438],"spin":[-189,148],"rotation":[0,360],"gravity":[1.818,-7.643,1.061],"drag":1.411,"light":0.077,"fade":[0.833,0.023,0.031,0.013,1]},
-      {"kind":"light","name":"Warm catch","start":0,"time":0.201,"at":[0,1.317,0],"color":"#ffc66f","brightness":1.873,"range":4.477,"fade":[0,0.67,1]}
+      {"kind":"light","name":"Warm catch","start":0,"time":0.201,"at":[0,1.317,0],"color":"#ffc66f","brightness":1.873,"range":4.477,"fade":[0,0.67,1]},
+      {"kind":"sound","sound":"AxeLog","start":0,"volume":0.626,"pitch":0.98}
     ]
   }
 }

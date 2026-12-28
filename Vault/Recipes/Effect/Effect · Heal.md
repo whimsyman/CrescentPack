@@ -6,7 +6,7 @@ summary: "A gentle heal. Bright shoots curve up through a green rosette and thre
 
 A gentle heal. Bright shoots curve up through a green rosette and three crosses rise past the shoulders. Keep the motion attached to the player while health is restored.
 
-**Lifetime** 2.01 s · **Peak particles** 39 · **Layers** 21 · **Textures** 6
+**Lifetime** 2.01 s · **Peak particles** 39 · **Layers** 21 · **Textures** 6 · **Sound events** 1
 
 ## Linked actions
 
@@ -36,7 +36,7 @@ A gentle heal. Bright shoots curve up through a green rosette and three crosses 
 | Restore 2 shade | card | 0.745 | 1.883 |
 | Restore 2 face | card | 0.745 | 1.883 |
 | Leaf light | light | 0.172 | 1.819 |
-| sound | sound | 0 | 0 |
+| sound | sound | 0 | 1.376 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.01% in the preview. The renderer counted 44 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

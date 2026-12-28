@@ -6,7 +6,7 @@ summary: "A pick splits a copper vein. Slate falls away first. Three amber facet
 
 A pick splits a copper vein. Slate falls away first. Three amber facets lift and turn inside the dusty silhouette before the gold flecks settle.
 
-**Lifetime** 0.90 s · **Peak particles** 66 · **Layers** 13 · **Textures** 7
+**Lifetime** 0.90 s · **Peak particles** 66 · **Layers** 15 · **Textures** 7 · **Sound events** 2
 
 ## Linked actions
 
@@ -29,6 +29,8 @@ A pick splits a copper vein. Slate falls away first. Three amber facets lift and
 | Flakes of gold | particles | 0.063 | 0.821 |
 | Dust | particles | 0.035 | 0.751 |
 | Gold bounce | light | 0 | 0.363 |
+| sound | sound | 0 | 0.567 |
+| sound | sound | 0.167 | 0.684 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.27% in the preview. The renderer counted 66 emitted particles and 8 debris pieces. Check overlapping copies on the intended device.
 

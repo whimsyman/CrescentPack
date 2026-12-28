@@ -3,6 +3,31 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 1,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "BrakeSkid",
+        "time": 0.001,
+        "key": "BrakeSkid",
+        "volume": 0.54,
+        "pitch": 0.94,
+        "seconds": 0.7353
+      },
+      {
+        "name": "BrakeSkid",
+        "time": 0.38,
+        "key": "BrakeSkid",
+        "volume": 0.34,
+        "pitch": 1.07,
+        "seconds": 0.6459
+      }
+    ],
+    "peak": 0.34,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 0,
@@ -123,6 +148,20 @@
       "start": 0.062,
       "end": 0.742,
       "minQuality": 0.67
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.001,
+      "end": 0.809,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.38,
+      "end": 1.0959,
+      "minQuality": 0
     }
   ]
 }

@@ -3,6 +3,23 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 1,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "FrostFlight",
+        "time": 0,
+        "key": "FrostFlight",
+        "volume": 0.62,
+        "pitch": 1,
+        "seconds": 2.7764
+      }
+    ],
+    "peak": 0.3823,
+    "previewGain": 1
+  },
   "facetBeams": 116,
   "facetBeamsReduced": 68,
   "sweepBeams": 16,
@@ -366,14 +383,7 @@
       "kind": "sound",
       "name": "sound",
       "start": 0,
-      "end": 0,
-      "minQuality": 0
-    },
-    {
-      "kind": "sound",
-      "name": "sound",
-      "start": 1.37,
-      "end": 1.37,
+      "end": 2.9123,
       "minQuality": 0
     }
   ]

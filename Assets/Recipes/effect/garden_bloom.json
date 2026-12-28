@@ -56,6 +56,11 @@
       "backDistance": 5.057,
       "backRise": 31
     },
+    "audio": {
+      "BudOpen": {
+        "example": "bud_open"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Light through leaves","start":0.041,"time":1.194,"at":[0,0.31,0],"flat":true,"texture":"glow","size":3.038,"color":"#749535","grow":[0.016,0.782,1,1.043],"fade":[1,0.531,0.594,1],"light":0.451},
       {"kind":"sweep","name":"Leaf ribbon -1","start":0.042,"time":0.706,"at":[0,0.311,0],"pattern":"wind","radius":1.073,"width":0.347,"color":["#7caa31","#86d74a","#defa87"],"rotation":-92,"arc":-218,"rise":1.723,"bank":71,"twist":-66,"turn":[-4,13,7],"reach":0.419,"release":0.237,"grow":[0.423,0.947,0.968,0.637],"edge":"#e3ff9e","fade":[0.391,0.09,0.211,0.413,1]},
@@ -72,7 +77,8 @@
       {"kind":"card","name":"Seeds 2","start":0.576,"time":0.645,"at":[0.849,1.357,0.322],"face":"camera","texture":{"shape":"bloom","points":5,"seed":17,"width":0.491},"size":0.22946,"color":"#ffce35","grow":[[0,0.011],[0.274,1.117],[0.496,0.93],[0.781,1.021],[1,0.076]],"spin":34,"rotation":37,"brightness":1.248,"fade":[0.039,0.013,0.017,0.217,1],"z":0.06},
       {"kind":"particles","name":"Loose petals","start":0.494,"at":[0,1.829,0],"texture":"leaf","count":16,"life":[0.592,1.137],"speed":[1.461,5.551],"size":[0.163,0.347,0.259,0.137],"color":["#fffacb","#ffd4c3","#ff90ae","#df5189"],"spread":88,"spin":[-194,287],"rotation":[0,360],"gravity":[1.471,-12.673,0.573],"drag":3.489,"light":0.103,"fade":[0.173,0.041,0.03,0.352,1],"squash":-0.14,"area":[1.524,0.183,1.321]},
       {"kind":"particles","name":"Pollen","start":0.418,"at":[0,1.429,0],"texture":"spark","count":28,"life":[0.346,0.972],"speed":[2.13,6.196],"size":[0.083,0.239,0.117,0.029],"color":["#fff69f","#ffc959","#f5a535"],"rotation":[0,360],"spin":[-36,31],"gravity":[0.473,-5.934,0],"drag":3.347,"fade":[0.652,0.219,0.366,1],"spread":76,"brightness":1.436},
-      {"kind":"light","name":"Sun","start":0.223,"time":1.143,"at":[0,1.631,0.092],"color":"#ffc053","brightness":1.921,"range":4.762,"fade":[0.935,0.292,0.187,0.427,1]}
+      {"kind":"light","name":"Sun","start":0.223,"time":1.143,"at":[0,1.631,0.092],"color":"#ffc053","brightness":1.921,"range":4.762,"fade":[0.935,0.292,0.187,0.427,1]},
+      {"kind":"sound","sound":"BudOpen","start":0.025,"volume":0.56,"pitch":1}
     ]
   }
 }

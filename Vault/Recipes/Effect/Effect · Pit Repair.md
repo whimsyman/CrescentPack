@@ -6,7 +6,7 @@ summary: "A pair of rising service lights runs round the chassis. Hot rivets jum
 
 A pair of rising service lights runs round the chassis. Hot rivets jump from the hubs and the green cross snaps into view when the work is done. Align with the kart's rear axle at the road.
 
-**Lifetime** 1.26 s · **Peak particles** 22 · **Layers** 14 · **Textures** 4
+**Lifetime** 1.26 s · **Peak particles** 22 · **Layers** 18 · **Textures** 4 · **Sound events** 4
 
 ## Layer timeline
 
@@ -26,6 +26,10 @@ A pair of rising service lights runs round the chassis. Hot rivets jump from the
 | All clear face | card | 0.427 | 1.259 |
 | Fresh paint | particles | 0.539 | 1.222 |
 | Ready | card | 0.457 | 1.19 |
+| sound | sound | 0 | 0.509 |
+| sound | sound | 0.371 | 0.778 |
+| sound | sound | 0.706 | 0.819 |
+| sound | sound | 0.776 | 1.05 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.13% in the preview. The renderer counted 39 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

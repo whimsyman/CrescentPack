@@ -6,7 +6,7 @@ summary: "An electric lance drawing between two cupped hands. Fire at the Charge
 
 An electric lance drawing between two cupped hands. Fire at the Charge marker. The beam, forks and contact follow a world target through the target playback option. Server targeting is separate.
 
-**Lifetime** 2.75 s · **Peak particles** 47 · **Layers** 28 · **Textures** 9
+**Lifetime** 2.75 s · **Peak particles** 47 · **Layers** 28 · **Textures** 9 · **Sound events** 1
 
 ## Linked actions
 
@@ -43,7 +43,7 @@ An electric lance drawing between two cupped hands. Fire at the Charge marker. T
 | After smoke | particles | 1.947 | 2.709 |
 | Release | shake | 0.847 | 1.011 |
 | Tightening iris | card | 0.263 | 0.84 |
-| sound | sound | 0 | 0 |
+| sound | sound | 0 | 2.643 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 1.18% in the preview. The renderer counted 218 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

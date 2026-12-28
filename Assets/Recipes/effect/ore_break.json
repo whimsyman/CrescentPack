@@ -24,6 +24,14 @@
       "backRise": 33,
       "backDistance": 7.172
     },
+    "audio": {
+      "Coin": {
+        "example": "coin"
+      },
+      "PickaxeOre": {
+        "example": "pickaxe_ore"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Pressure","start":0,"time":0.897,"at":[0,0.021,0],"flat":true,"texture":"glow","size":5.716,"color":"#121222","light":0,"fade":[0.02,0.019,0.11,0.46,1],"grow":[[0,0.25],[0.13,1],[0.8,0.96],[1,0.61]]},
       {"kind":"card","name":"Peeled ore","start":0,"time":0.669,"at":[0,0.073,0],"flat":true,"texture":{"shape":"fracture","seed":416,"points":8,"width":0.43},"size":5.187,"color":["#fffdad","#ffac33","#e26822","#732810"],"grow":[[0,0.021],[0.139,0.852],[0.36,1],[1,1]],"fade":[0.062,0.088,0.139,0.282,1],"light":0.071},
@@ -37,7 +45,9 @@
       {"kind":"particles","name":"Dust glints","start":0.019,"at":[0,0.958,0],"texture":"quill","count":18,"life":[0.15,0.364],"speed":[7.173,18.436],"size":[0.329,0.683,0.434,0.011],"color":["#fffde4","#ffdf82","#f6a340","#d5631f"],"spread":[84,87],"drag":3.42,"gravity":[0,-28,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1]},
       {"kind":"particles","name":"Flakes of gold","start":0.063,"at":[0,0.958,0],"texture":"gleam","count":12,"life":[0.381,0.758],"speed":[4.17,12.45],"size":[0.321,0.511,0.176,0.076],"color":["#fffada","#ffbf48","#f98024","#a33615"],"spin":[-130,164],"drag":3.821,"spread":67,"gravity":[0,-17.731,0],"fade":[0.543,0.018,0.091,0.414,1],"brightness":1.882},
       {"kind":"particles","name":"Dust","start":0.035,"at":[0,0.62,0],"texture":{"shape":"billow","frames":16,"points":7,"seed":492,"width":0.52,"rough":0.68},"count":13,"life":[0.348,0.716],"speed":[2.411,9.883],"size":[0.359,0.865,1.438,1.239],"color":["#9a7762","#817469","#62565a"],"spread":81,"drag":3.33,"gravity":[0,-2.177,0],"rotation":[-25,31],"spin":[-47,41],"light":0.019,"fade":[0.326,0.251,0.473,0.78,1],"flip":"once"},
-      {"kind":"light","name":"Gold bounce","start":0,"time":0.363,"at":[0,0.958,0],"color":"#ffab31","brightness":3.918,"range":6.118,"fade":[0.151,0.019,0.585,1]}
+      {"kind":"light","name":"Gold bounce","start":0,"time":0.363,"at":[0,0.958,0],"color":"#ffab31","brightness":3.918,"range":6.118,"fade":[0.151,0.019,0.585,1]},
+      {"kind":"sound","sound":"PickaxeOre","start":0,"volume":0.589,"pitch":1},
+      {"kind":"sound","sound":"Coin","start":0.167,"volume":0.245,"pitch":1.12}
     ]
   }
 }

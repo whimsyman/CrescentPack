@@ -6,7 +6,7 @@ summary: "A pair of bright exhausts with short pressure diamonds. The upper edge
 
 A pair of bright exhausts with short pressure diamonds. The upper edge drifts up while the thin afterburner tips peel away. Attach at rear axle ground level, facing forward.
 
-**Lifetime** 0.92 s · **Peak particles** 24 · **Layers** 15 · **Textures** 6
+**Lifetime** 0.92 s · **Peak particles** 24 · **Layers** 16 · **Textures** 6 · **Sound events** 1
 
 ## Layer timeline
 
@@ -27,6 +27,7 @@ A pair of bright exhausts with short pressure diamonds. The upper edge drifts up
 | Speed 1 | particles | 0.046 | 0.92 |
 | Reflected light 1 | light | 0.02 | 0.912 |
 | Wider lens | screen | 0 | 0.809 |
+| sound | sound | 0 | 0.904 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.26% in the preview. The renderer counted 42 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

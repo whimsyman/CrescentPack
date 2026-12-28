@@ -6,7 +6,7 @@ summary: "A honey-colored shell settles, shudders twice and breaks at 0.62 secon
 
 A honey-colored shell settles, shudders twice and breaks at 0.62 seconds. The halves peel to the sides, leaving room for the new companion to land. Reveal your own rig at the break.
 
-**Lifetime** 1.67 s · **Peak particles** 31 · **Layers** 19 · **Textures** 5
+**Lifetime** 1.67 s · **Peak particles** 31 · **Layers** 21 · **Textures** 5 · **Sound events** 2
 
 ## Layer timeline
 
@@ -31,6 +31,8 @@ A honey-colored shell settles, shudders twice and breaks at 0.62 seconds. The ha
 | Landing | particles | 1.024 | 1.438 |
 | Welcome | card | 1.098 | 1.595 |
 | Dawn | light | 0.161 | 1.576 |
+| sound | sound | 0.603 | 1.307 |
+| sound | sound | 0.864 | 1.342 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.41% in the preview. The renderer counted 32 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

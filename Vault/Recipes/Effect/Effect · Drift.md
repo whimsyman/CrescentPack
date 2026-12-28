@@ -6,7 +6,7 @@ summary: "Two tires laid into a slide. Rubber stripes hug the contact patches wh
 
 Two tires laid into a slide. Rubber stripes hug the contact patches while clay, hot grit and a curl of dust break away. Play on a moving axle attachment aligned to the road at ground height. Stop in the air.
 
-**Lifetime** 1.49 s · **Peak particles** 67 · **Layers** 12 · **Textures** 7
+**Lifetime** 1.49 s · **Peak particles** 67 · **Layers** 14 · **Textures** 7 · **Sound events** 2
 
 ## Layer timeline
 
@@ -24,6 +24,8 @@ Two tires laid into a slide. Rubber stripes hug the contact patches while clay, 
 | Pressure 1 | particles | 0.041 | 1.011 |
 | Hot grit 1 | particles | 0.096 | 1.077 |
 | Contact heat 1 | card | 0.062 | 0.742 |
+| sound | sound | 0.001 | 0.809 |
+| sound | sound | 0.38 | 1.096 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.01% in the preview. The renderer counted 132 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

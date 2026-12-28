@@ -28,6 +28,11 @@
         0
       ]
     },
+    "audio": {
+      "Explosion": {
+        "example": "explosion"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Scald","start":0,"time":1.912,"at":[0,0.019,0],"flat":true,"texture":"glow","size":14.046,"color":"#18111a","light":0,"fade":[0.02,0.019,0.11,0.46,1],"grow":[[0,0.271],[0.113,1.032],[0.82,1.021],[1,1.044]]},
       {"kind":"card","name":"Fracture","start":0.023,"time":1.728,"at":[0,0.037,0],"flat":true,"texture":{"shape":"fracture","seed":703,"points":8,"width":0.43},"size":12.179,"color":["#ffba27","#ee5813","#7d2214","#391a24","#221927"],"grow":[[0,0.021],[0.139,0.852],[0.36,1],[1,1]],"fade":[0.062,0.088,0.139,0.282,1],"light":0.071},

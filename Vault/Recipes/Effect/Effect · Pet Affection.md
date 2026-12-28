@@ -6,7 +6,7 @@ summary: "A delighted hop and a heart that bobs twice, followed by two little re
 
 A delighted hop and a heart that bobs twice, followed by two little replies. Trigger near a fox-sized companion at floor level.
 
-**Lifetime** 0.94 s · **Peak particles** 11 · **Layers** 13 · **Textures** 3
+**Lifetime** 0.94 s · **Peak particles** 11 · **Layers** 14 · **Textures** 3 · **Sound events** 1
 
 ## Linked actions
 
@@ -29,6 +29,7 @@ A delighted hop and a heart that bobs twice, followed by two little replies. Tri
 | Small 1 face | card | 0.294 | 0.941 |
 | Blush | particles | 0.163 | 0.681 |
 | Warm cheeks | light | 0.101 | 0.695 |
+| sound | sound | 0.084 | 0.591 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.04% in the preview. The renderer counted 11 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

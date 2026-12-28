@@ -25,6 +25,14 @@
       "backAngle": 139,
       "backDistance": 12.214
     },
+    "audio": {
+      "BossWarning": {
+        "example": "boss_warning"
+      },
+      "HeavyHit": {
+        "example": "heavy_hit"
+      }
+    },
     "layers": [
       {"kind":"shape","name":"Danger zone","start":0,"time":1.426,"at":[0,0.028,0],"form":"cylinder","size":[[9.97,0.042,9.97],[9.97,0.042,9.97]],"color":["#860b1d","#b32221"],"light":0,"fade":[0.796,0.694,0.706,0.724,0.569]},
       {"kind":"sweep","name":"Stay outside","start":0,"time":1.54,"at":[0,0.126,0],"pattern":"ring","radius":4.88,"width":0.228,"color":["#dd2b1f","#fe3f34","#fe2f1d","#ffc664"],"grow":1,"size":1,"fade":[[0,0.042],[0.85,0.019],[0.893,0],[1,1]],"edge":"#ffe2b6","light":0.014},
@@ -36,7 +44,9 @@
       {"kind":"particles","name":"Eruption","start":1.36,"at":[0,0.267,0],"texture":"quill","count":74,"life":[0.171,0.458],"speed":[9.136,26.427],"size":[0.913,1.33,0.579,0.113],"color":["#fffada","#ffbf48","#f98024","#a33615"],"spread":17,"drag":3.613,"gravity":[0,-24,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1],"direction":"up","shape":"disc","area":[8.332,0.01,8.332],"squash":0.721},
       {"kind":"particles","name":"Scoria","start":1.421,"at":[0,0.316,0],"texture":"shard","count":41,"life":[0.214,0.537],"speed":[7.316,17.847],"size":[0.931,0.719,0.317,0.041],"color":["#ffbc59","#b12723","#4f2022"],"rotation":[0,180],"spin":[-283,392],"gravity":[0,-31,0],"spread":26,"drag":2.09,"fade":[0,0.019,0.189,1],"light":0.121,"shape":"disc","area":[7.973,0.17,7.973]},
       {"kind":"light","name":"Impact","start":1.36,"time":0.316,"at":[0,0.941,0],"color":"#ff742d","brightness":6.173,"range":9.713,"fade":[0.026,0.34,0.83,1]},
-      {"kind":"shake","name":"Strike","start":1.36,"time":0.23,"at":[0,0.941,0],"amount":0.17,"range":45}
+      {"kind":"shake","name":"Strike","start":1.36,"time":0.23,"at":[0,0.941,0],"amount":0.17,"range":45},
+      {"kind":"sound","sound":"BossWarning","start":0,"volume":0.47,"pitch":1.1},
+      {"kind":"sound","sound":"HeavyHit","start":1.36,"volume":0.64,"pitch":0.89}
     ]
   }
 }

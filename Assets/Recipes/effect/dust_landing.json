@@ -25,6 +25,11 @@
       "backRise": 43,
       "backDistance": 7.541
     },
+    "audio": {
+      "LandHeavy": {
+        "example": "land_heavy"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Pressure mark","start":0,"time":0.649,"at":[0,0.022,0],"flat":true,"texture":"glow","size":6.473,"color":"#29201c","light":0,"fade":[0.02,0.019,0.11,0.46,1],"grow":[[0,0.25],[0.13,1],[0.8,0.96],[1,0.61]]},
       {"kind":"particles","name":"Contact","start":0.003,"at":[0,0.193,0],"texture":{"shape":"billow","frames":16,"points":7,"seed":492,"width":0.52,"rough":0.68},"count":17,"life":[0.197,0.473],"speed":[5.17,14.21],"size":[0.427,1.047,1.203,0.873],"color":["#d3c7b5","#af9c87","#917a67","#767064"],"spread":[13,7],"drag":4.531,"gravity":[0,4.85,0],"rotation":[-25,31],"spin":[-47,41],"light":0.019,"fade":[0.359,0.251,0.416,0.671,1],"flip":"once","shape":"cylinder","surface":true,"area":[1.661,0.146,1.661]},
@@ -33,7 +38,8 @@
       {"kind":"particles","name":"Little chips","start":0.024,"at":[0,0.137,0],"texture":"shard","count":14,"life":[0.174,0.471],"speed":[3.178,12.231],"size":[0.157,0.181,0.129,0.02],"color":["#ccb699","#927e75","#66564e"],"rotation":[0,180],"spin":[-693,813],"gravity":[0,-43.2,0],"spread":68,"drag":0.273,"fade":[0,0.023,0.13,1],"light":0.051},
       {"kind":"chunks","name":"Stones","start":0.031,"time":0.68,"at":[0,0.139,0],"pattern":"burst","count":5,"size":[0.071,0.197],"speed":[6.68,12.461],"gravity":57,"color":"#796249","form":"wedge","material":"Ground","minQuality":0.54},
       {"kind":"sweep","name":"Left gust","start":0.039,"time":0.292,"at":[-0.171,0.167,0.081],"pattern":"wind","radius":1.928,"width":0.275,"color":["#f7e6c8","#c7b496"],"rotation":-93,"arc":-144,"bank":59,"twist":-21,"grow":[0.421,0.897,1.187,1.473],"reach":0.184,"release":0.081,"fade":[0.351,0.518,0.659,1],"light":0.048,"turn":[0,6,-2]},
-      {"kind":"sweep","name":"Right gust","start":0.023,"time":0.292,"at":[0.171,0.167,0.081],"pattern":"wind","radius":1.928,"width":0.275,"color":["#f7e6c8","#c7b496"],"rotation":44,"arc":137,"bank":59,"twist":-21,"grow":[0.421,0.897,1.187,1.473],"reach":0.184,"release":0.081,"fade":[0.351,0.518,0.659,1],"light":0.048,"turn":[0,6,-2]}
+      {"kind":"sweep","name":"Right gust","start":0.023,"time":0.292,"at":[0.171,0.167,0.081],"pattern":"wind","radius":1.928,"width":0.275,"color":["#f7e6c8","#c7b496"],"rotation":44,"arc":137,"bank":59,"twist":-21,"grow":[0.421,0.897,1.187,1.473],"reach":0.184,"release":0.081,"fade":[0.351,0.518,0.659,1],"light":0.048,"turn":[0,6,-2]},
+      {"kind":"sound","sound":"LandHeavy","start":0,"volume":0.514,"pitch":1.04}
     ]
   }
 }

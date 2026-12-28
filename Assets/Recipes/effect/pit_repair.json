@@ -30,6 +30,20 @@
       ],
       "backDistance": 7.623
     },
+    "audio": {
+      "ButtonConfirm": {
+        "example": "button_confirm"
+      },
+      "HammerBuild": {
+        "example": "hammer_build"
+      },
+      "ReelRatchet": {
+        "example": "reel_ratchet"
+      },
+      "ToggleSwitch": {
+        "example": "toggle_switch"
+      }
+    },
     "layers": [
       {"kind":"sweep","name":"Service bay","start":0,"time":0.96,"at":[0,0.107,-1.623],"pattern":"ring","radius":3.121,"width":0.153,"color":["#149894","#68f9ce","#23a49c"],"grow":[0.917,1,0.994,1],"size":[0.281,1,0.912,0.051],"fade":[0.168,0.079,0.071,0.31,1],"light":0.21},
       {"kind":"sweep","name":"Scan -1","start":0.027,"time":0.712,"at":[0,0.107,-1.623],"pattern":"wind","radius":3.05,"width":0.329,"color":["#19b69a","#84ffc9","#99ffde"],"ink":"#246e75","edge":"#c8ffdc","bank":73,"twist":13,"rotation":0,"spin":143,"arc":293,"rise":2.377,"size":[0.371,1,0.919,0.749,0.087],"grow":[1,0.982,0.917,0.918,0.647],"reach":0.416,"release":0.274,"light":0.26,"fade":[0.32,0.167,0.173,0.236,1]},
@@ -44,7 +58,11 @@
       {"kind":"card","name":"All clear shade","start":0.427,"time":0.832,"at":[0,2.027,-1.184],"face":"camera","texture":"plus","size":1.98968,"color":"#2abb82","rotation":10,"spin":-14,"move":[0,1.217,0],"light":0.067,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"ease":"out","z":0.002},
       {"kind":"card","name":"All clear face","start":0.427,"time":0.832,"at":[0,2.027,-1.184],"face":"camera","texture":"plus","size":1.7017,"color":"#2abb82","rotation":10,"spin":-14,"move":[0,1.217,0],"light":0.067,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"ease":"out","z":0.013,"brightness":1.36},
       {"kind":"particles","name":"Fresh paint","start":0.539,"at":[0,2.671,-1.19],"texture":"gleam","count":13,"life":[0.329,0.683],"speed":[2.376,4.34],"size":[0.053,0.474,0.239,0.019],"color":["#fffbdf","#78fac5"],"spread":64,"rotation":[-38,34],"spin":[-41,53],"drag":2.157,"gravity":[0,-3.713,0],"brightness":1.437,"fade":[0.338,0.017,0.23,1],"area":[3.519,0.493,1.334]},
-      {"kind":"card","name":"Ready","start":0.457,"time":0.733,"at":[0,2.831,-1.184],"face":"camera","texture":"glow","size":3.243,"color":"#2fd696","brightness":1.62,"fade":[0.871,0.472,0.598,1],"grow":[0.174,1,1.18,1.28]}
+      {"kind":"card","name":"Ready","start":0.457,"time":0.733,"at":[0,2.831,-1.184],"face":"camera","texture":"glow","size":3.243,"color":"#2fd696","brightness":1.62,"fade":[0.871,0.472,0.598,1],"grow":[0.174,1,1.18,1.28]},
+      {"kind":"sound","sound":"ReelRatchet","start":0,"volume":0.404,"pitch":0.79},
+      {"kind":"sound","sound":"HammerBuild","start":0.371,"volume":0.431,"pitch":1.13},
+      {"kind":"sound","sound":"ToggleSwitch","start":0.706,"volume":0.46,"pitch":0.86},
+      {"kind":"sound","sound":"ButtonConfirm","start":0.776,"volume":0.4,"pitch":0.912}
     ]
   }
 }

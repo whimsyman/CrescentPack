@@ -3,6 +3,31 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 2,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "PickaxeOre",
+        "time": 0,
+        "key": "PickaxeOre",
+        "volume": 0.589,
+        "pitch": 1,
+        "seconds": 0.5018
+      },
+      {
+        "name": "Coin",
+        "time": 0.167,
+        "key": "Coin",
+        "volume": 0.245,
+        "pitch": 1.12,
+        "seconds": 0.4532
+      }
+    ],
+    "peak": 0.2952,
+    "previewGain": 1
+  },
   "facetBeams": 42,
   "facetBeamsReduced": 30,
   "sweepBeams": 0,
@@ -129,6 +154,20 @@
       "name": "Gold bounce",
       "start": 0,
       "end": 0.363,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 0.5674,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.167,
+      "end": 0.6842,
       "minQuality": 0
     }
   ]

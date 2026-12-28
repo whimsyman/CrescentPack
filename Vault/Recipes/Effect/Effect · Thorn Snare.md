@@ -6,7 +6,7 @@ summary: "Reddish barbs break the soil. Two vines lace across the ankles and gro
 
 Reddish barbs break the soil. Two vines lace across the ankles and grow pale tips above the knots. Leaves shake free as the snare releases.
 
-**Lifetime** 2.22 s · **Peak particles** 40 · **Layers** 20 · **Textures** 7
+**Lifetime** 2.22 s · **Peak particles** 40 · **Layers** 21 · **Textures** 7 · **Sound events** 1
 
 ## Layer timeline
 
@@ -32,6 +32,7 @@ Reddish barbs break the soil. Two vines lace across the ankles and grow pale tip
 | Briar rose 1 | card | 0.497 | 1.509 |
 | Pollen 1 | card | 0.523 | 1.5 |
 | Wax 1 | light | 0.418 | 1.399 |
+| sound | sound | 0 | 1.703 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 70 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

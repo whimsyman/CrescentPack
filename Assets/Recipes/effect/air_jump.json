@@ -100,6 +100,11 @@
       "backRise": 21,
       "backDistance": 12.018
     },
+    "audio": {
+      "DoubleJump": {
+        "example": "double_jump"
+      }
+    },
     "layers": [
       {"kind":"sweep","name":"Release","start":0,"time":0.389,"at":[0,0.86,0],"pattern":"ring","radius":3.781,"width":0.32,"color":["#edffff","#b3faff","#579fc8"],"grow":[[0,0.08],[0.23,0.76],[0.5,0.941],[1,1]],"size":[1,0.72,0.29,0.032],"fade":[0.06,0.13,0.42,1],"turn":[-3,0,5],"light":0.321},
       {"kind":"card","name":"Pressure","start":0.024,"time":0.332,"at":[0,0.871,0],"flat":true,"texture":"shock","size":7.882,"color":"#d8ffff","grow":[0.394,0.934,1.041,1.087],"fade":[0.24,0.551,0.759,1],"brightness":1.371},
@@ -112,7 +117,8 @@
       {"kind":"sweep","name":"Follow -1","start":0.063,"time":0.484,"at":[0,0.86,0],"pattern":"strand","radius":2.941,"width":0.091,"color":["#c3fdff","#e8fcff","#7dbee6"],"bank":61,"rotation":107,"spin":72,"arc":206,"rise":3.21,"grow":[0.429,0.827,0.971,1.037],"size":[0.174,1,0.718,0.023],"reach":0.282,"release":0.147,"light":0.376,"fade":[0.326,0.229,0.361,0.454,1],"minQuality":0.57},
       {"kind":"sweep","name":"Follow 1","start":0.097,"time":0.484,"at":[0,0.86,0],"pattern":"strand","radius":2.941,"width":0.091,"color":["#c3fdff","#e8fcff","#7dbee6"],"bank":61,"rotation":287,"spin":72,"arc":206,"rise":3.21,"grow":[0.429,0.827,0.971,1.037],"size":[0.174,1,0.718,0.023],"reach":0.282,"release":0.147,"light":0.376,"fade":[0.326,0.229,0.361,0.454,1],"minQuality":0.57},
       {"kind":"particles","name":"Lift","start":0.012,"at":[0,0.918,0],"texture":"quill","count":23,"life":[0.172,0.469],"speed":[6.719,19.125],"size":[0.871,0.56,0.24,0.02],"color":["#fff8db","#ccf9ff","#6ccfec"],"spread":32,"drag":3.42,"gravity":[0,-13.277,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1],"area":[1.32,0.177,1.38],"squash":0.519,"light":0.393},
-      {"kind":"light","name":"Push","start":0,"time":0.384,"at":[0,1.317,0],"color":"#88e8ff","brightness":3.716,"range":5.212,"fade":[0.23,0.39,0.76,1]}
+      {"kind":"light","name":"Push","start":0,"time":0.384,"at":[0,1.317,0],"color":"#88e8ff","brightness":3.716,"range":5.212,"fade":[0.23,0.39,0.76,1]},
+      {"kind":"sound","sound":"DoubleJump","start":0,"volume":0.56,"pitch":1}
     ]
   }
 }

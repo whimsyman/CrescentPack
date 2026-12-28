@@ -3,6 +3,23 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 1,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "PetChirp",
+        "time": 0.084,
+        "key": "PetChirp",
+        "volume": 0.554,
+        "pitch": 1.011,
+        "seconds": 0.4436
+      }
+    ],
+    "peak": 0.2205,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 0,
@@ -129,6 +146,13 @@
       "name": "Warm cheeks",
       "start": 0.101,
       "end": 0.695,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.084,
+      "end": 0.5913,
       "minQuality": 0
     }
   ]

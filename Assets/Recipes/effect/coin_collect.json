@@ -23,6 +23,11 @@
       "backDistance": 4.024,
       "backRise": 16
     },
+    "audio": {
+      "Coin": {
+        "example": "coin"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Contact","start":0,"time":0.539,"at":[0,0.023,0],"flat":true,"texture":"glow","size":2.816,"color":"#37231f","light":0,"fade":[0.02,0.019,0.11,0.46,1],"grow":[[0,0.25],[0.13,1],[0.8,0.96],[1,0.61]]},
       {"kind":"facet","name":"Struck rim","start":0,"time":0.572,"at":[0,0.773,0],"form":"coin","radius":0.592,"height":0.146,"color":["#d07719","#f0971d","#f89922","#fab61f"],"turn":[-79,-29,7],"spin":[6,41,397],"move":[0,1.213,0],"ease":"out","size":[[0,0.419],[0.192,1.071],[0.278,0.949],[0.536,1],[0.807,0.817],[1,0.043]],"fade":[0.12,0,0,0.017,0,0.056,1],"light":0,"sides":10,"ink":"#9b3d18","edge":"#fff798"},
@@ -31,7 +36,8 @@
       {"kind":"card","name":"Spark","start":0.173,"time":0.337,"at":[0.432,1.733,-0.189],"face":"camera","texture":"gleam","size":1.44,"color":"#fff6aa","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":18,"spin":11,"fade":[0,0.011,0.32,1],"move":[-0.127,0.478,0]},
       {"kind":"particles","name":"Loose gleams","start":0.057,"at":[0,0.649,0],"texture":"gleam","count":10,"life":[0.236,0.581],"speed":[1.237,5.472],"size":[0.037,0.313,0.236,0.011],"color":["#fffde4","#ffdf82","#f6a340","#d5631f"],"spread":[69,72],"rotation":[-38,34],"spin":[-41,53],"drag":2.157,"gravity":[0,-7.629,0],"brightness":1.437,"fade":[0.338,0.017,0.23,1]},
       {"kind":"particles","name":"Specks","start":0.087,"at":[0,0.371,0],"texture":"square","count":11,"life":[0.296,0.587],"speed":[2.219,6.284],"size":[0.022,0.153,0.088,0.016],"color":["#fff79d","#feb939","#de7723"],"spin":[-241,271],"spread":38,"drag":2.817,"gravity":[0,-8.298,0],"light":0.29,"fade":[0.212,0.071,0.136,1]},
-      {"kind":"light","name":"Lift","start":0,"time":0.471,"at":[0,0.773,0],"color":"#ffb62a","brightness":2.386,"range":3.637,"fade":[0.491,0.154,0.318,1],"move":[0,0.741,0]}
+      {"kind":"light","name":"Lift","start":0,"time":0.471,"at":[0,0.773,0],"color":"#ffb62a","brightness":2.386,"range":3.637,"fade":[0.491,0.154,0.318,1],"move":[0,0.741,0]},
+      {"kind":"sound","sound":"Coin","start":0.006,"volume":0.56,"pitch":1.02}
     ]
   }
 }

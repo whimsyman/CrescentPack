@@ -3,6 +3,31 @@
   "lightningBeamsReduced": 70,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 2,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "ElectricArc",
+        "time": 0.307,
+        "key": "ElectricArc",
+        "volume": 0.437,
+        "pitch": 1.12,
+        "seconds": 0.4699
+      },
+      {
+        "name": "ThunderTear",
+        "time": 0.483,
+        "key": "ThunderTear",
+        "volume": 0.681,
+        "pitch": 0.983,
+        "seconds": 1.1899
+      }
+    ],
+    "peak": 0.4705,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 24,
@@ -35,9 +60,9 @@
   "previewFps": 30,
   "previewFrames": 59,
   "reviewProps": 0,
-  "whiteFraction": 0.0129,
-  "daylightFraction": 0.116,
-  "overdraw": 0.2418,
+  "whiteFraction": 0.0128,
+  "daylightFraction": 0.1161,
+  "overdraw": 0.242,
   "review": [],
   "timeline": [
     {
@@ -188,20 +213,6 @@
       "minQuality": 0
     },
     {
-      "kind": "sound",
-      "name": "sound",
-      "start": 0.31,
-      "end": 0.31,
-      "minQuality": 0
-    },
-    {
-      "kind": "sound",
-      "name": "sound",
-      "start": 0.483,
-      "end": 0.483,
-      "minQuality": 0
-    },
-    {
       "kind": "chunks",
       "name": "Stone chips",
       "start": 0.499,
@@ -221,6 +232,20 @@
       "start": 0.554,
       "end": 0.77,
       "minQuality": 0.66
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.307,
+      "end": 0.8414,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.483,
+      "end": 1.7597,
+      "minQuality": 0
     }
   ]
 }

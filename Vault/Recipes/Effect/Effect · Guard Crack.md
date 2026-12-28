@@ -6,7 +6,7 @@ summary: "A ward buckles, cracks from the hit and sheds plate-shaped fragments. 
 
 A ward buckles, cracks from the hit and sheds plate-shaped fragments. The red accent is brief. A quiet blue residue falls back to the floor.
 
-**Lifetime** 0.83 s · **Peak particles** 89 · **Layers** 15 · **Textures** 8
+**Lifetime** 0.83 s · **Peak particles** 89 · **Layers** 15 · **Textures** 8 · **Sound events** 1
 
 ## Layer timeline
 
@@ -26,7 +26,7 @@ A ward buckles, cracks from the hit and sheds plate-shaped fragments. The red ac
 | Shell wash | light | 0 | 0.184 |
 | Hit on guard | light | 0.081 | 0.304 |
 | Stagger | shake | 0.078 | 0.226 |
-| sound | sound | 0.014 | 0.014 |
+| sound | sound | 0.014 | 0.814 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.45% in the preview. The renderer counted 89 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 

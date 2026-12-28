@@ -3,6 +3,23 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 1,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "CrossingBlades",
+        "time": 0,
+        "key": "CrossingBlades",
+        "volume": 0.634,
+        "pitch": 1,
+        "seconds": 0.7098
+      }
+    ],
+    "peak": 0.3289,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 75,
@@ -198,7 +215,7 @@
       "kind": "sound",
       "name": "sound",
       "start": 0,
-      "end": 0,
+      "end": 0.7818,
       "minQuality": 0
     },
     {

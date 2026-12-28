@@ -30,6 +30,14 @@
       "backAngle": 231,
       "backDistance": 16.134
     },
+    "audio": {
+      "EarthRupture": {
+        "example": "earth_rupture"
+      },
+      "HeavyHit": {
+        "example": "heavy_hit"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Pressed dirt","start":0,"time":1.576,"at":[0,0.029,0],"flat":true,"texture":"glow","size":18.157,"color":"#150e1b","light":0,"fade":[0.02,0.019,0.11,0.46,1],"grow":[[0,0.25],[0.13,1],[0.8,0.96],[1,0.61]]},
       {"kind":"card","name":"Burning fault","start":0,"time":1.557,"at":[0,0.041,0],"flat":true,"texture":{"shape":"fracture","seed":67,"width":0.613,"points":13},"size":16.579,"color":["#fff6b9","#f7b032","#d25917","#731e13","#2c1615"],"grow":[[0,0.17],[0.111,0.847],[0.276,1],[1,1]],"fade":[0.062,0.088,0.139,0.282,1],"light":0.071},
@@ -48,7 +56,8 @@
       {"kind":"sweep","name":"Pushed air 1","start":0.07,"time":0.461,"at":[0,0.399,0],"pattern":"wind","radius":6.429,"width":0.724,"color":"#fde1b0","bank":73,"twist":-16,"rise":0.389,"rotation":26,"arc":145,"reach":0.203,"release":0.183,"grow":[[0,0.172],[0.51,0.953],[1,1.216]],"fade":[0.165,0.221,0.491,1],"turn":[0,-24,0],"light":0.079},
       {"kind":"light","name":"Emissive flecks","start":0,"time":0.569,"at":[0,0.947,0],"color":"#ff9827","brightness":4.719,"range":14.17,"fade":[0,0.076,0.739,1]},
       {"kind":"shake","name":"Hit","start":0.017,"time":0.287,"at":[0,0.513,0],"amount":0.298,"range":45},
-      {"kind":"sound","sound":"HeavyHit","start":0,"volume":0.712,"pitch":1}
+      {"kind":"sound","sound":"EarthRupture","start":0,"volume":0.67,"pitch":1.08},
+      {"kind":"sound","sound":"HeavyHit","start":0.016,"volume":0.337,"pitch":0.73}
     ]
   }
 }

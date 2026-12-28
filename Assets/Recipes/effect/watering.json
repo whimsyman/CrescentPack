@@ -64,6 +64,11 @@
         }
       ]
     },
+    "audio": {
+      "WateringCan": {
+        "example": "watering_can"
+      }
+    },
     "layers": [
       {"kind":"beam","name":"Blue edge","start":0,"time":0.976,"from":[1.426,2.192,0.154],"to":[-0.471,0.349,-0.189],"width":[0.351,0.503],"color":["#1a74a4","#2891c3","#216395"],"curve":[[-0.591,-0.187,-0.112],[0.606,1.071,0.114]],"reach":0.209,"release":0.767,"grow":[0.237,1,0.82,0.959,0.761,0.596],"fade":[0.032,0.026,0.04,0.081,0.187,0.671],"segments":23,"texture":"stream","tile":1.591,"scroll":2.141,"light":0.073},
       {"kind":"beam","name":"Water","start":0.013,"time":0.976,"from":[1.433,2.21,0.192],"to":[-0.464,0.367,-0.151],"width":[0.242,0.369],"color":["#388bcc","#59d8fb","#47bbea"],"curve":[[-0.591,-0.187,-0.112],[0.606,1.071,0.114]],"reach":0.209,"release":0.767,"grow":[0.237,1,0.82,0.959,0.761,0.596],"fade":[0.032,0.026,0.04,0.081,0.187,0.671],"segments":23,"texture":"stream","tile":1.591,"scroll":2.141,"light":0.191,"brightness":1.38},
@@ -80,7 +85,8 @@
       {"kind":"card","name":"Sun flicker","start":0.44,"time":0.379,"at":[-0.647,0.593,-0.266],"face":"camera","texture":"gleam","size":0.61,"color":"#d3fffb","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":-9,"spin":11,"fade":[0,0.011,0.32,1]},
       {"kind":"card","name":"Dew","start":0.896,"time":0.317,"at":[0.321,0.788,0.246],"face":"camera","texture":"gleam","size":0.498,"color":"#def899","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":-8,"spin":11,"fade":[0,0.011,0.32,1]},
       {"kind":"particles","name":"Fresh leaves","start":0.897,"at":[0,0.766,0],"texture":"leaf","count":6,"life":[0.416,0.763],"speed":[1.897,4.451],"size":[0.12,0.27,0.246,0.023],"color":["#b6d35f","#84c455","#58a445","#446d42"],"spread":[58,59],"spin":[-461,391],"rotation":[0,360],"gravity":[0,-8.261,0.41],"drag":2.397,"light":0.103,"fade":[0.173,0.041,0.03,0.352,1]},
-      {"kind":"light","name":"Green bounce","start":0.467,"time":0.859,"at":[0,1.038,0],"color":"#b9ec7f","brightness":1.768,"range":4.163,"fade":[1,0.386,0.239,1]}
+      {"kind":"light","name":"Green bounce","start":0.467,"time":0.859,"at":[0,1.038,0],"color":"#b9ec7f","brightness":1.768,"range":4.163,"fade":[1,0.386,0.239,1]},
+      {"kind":"sound","sound":"WateringCan","start":0,"volume":0.531,"pitch":1}
     ]
   }
 }

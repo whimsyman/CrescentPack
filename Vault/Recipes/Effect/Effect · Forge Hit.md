@@ -6,7 +6,7 @@ summary: "A glancing blow to hot iron. The left spray breaks into short filings,
 
 A glancing blow to hot iron. The left spray breaks into short filings, the right one burns on, then a wisp of scale drifts off. Keep the hit 1.19 studs above the floor.
 
-**Lifetime** 0.90 s · **Peak particles** 97 · **Layers** 10 · **Textures** 6
+**Lifetime** 0.90 s · **Peak particles** 97 · **Layers** 11 · **Textures** 6 · **Sound events** 1
 
 ## Linked actions
 
@@ -26,6 +26,7 @@ A glancing blow to hot iron. The left spray breaks into short filings, the right
 | Iron flakes | chunks | 0.041 | 0.753 |
 | Scale vapor | particles | 0.103 | 0.898 |
 | Light on tool | light | 0 | 0.318 |
+| sound | sound | 0 | 1.012 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.50% in the preview. The renderer counted 97 emitted particles and 5 debris pieces. Check overlapping copies on the intended device.
 

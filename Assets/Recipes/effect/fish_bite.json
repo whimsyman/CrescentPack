@@ -114,6 +114,11 @@
       "backDistance": 2.981,
       "backRise": 51
     },
+    "audio": {
+      "BobberSplash": {
+        "example": "bobber_splash"
+      }
+    },
     "layers": [
       {"kind":"card","name":"Surface","start":0,"time":1.377,"at":[0,0.013,0],"flat":true,"texture":"glow","size":4.781,"color":"#13415d","light":0.031,"grow":[0.61,0.928,1,1.13],"fade":[0.641,0.191,0.298,1]},
       {"kind":"sweep","name":"Quiet pull","start":0,"time":0.36,"at":[0,0.046,0],"pattern":"ring","radius":0.887,"width":0.029,"color":"#4fbde2","grow":[0.967,0.831,0.617,0.177],"size":[0.213,0.897,1,0.466],"fade":[0.637,0.169,0.134,0.743],"bank":19,"edge":"#e5fcff","light":0.367},
@@ -125,7 +130,9 @@
       {"kind":"card","name":"Pulling foam","start":0.544,"time":0.468,"at":[0.043,0.026,-0.01],"flat":true,"texture":{"shape":"foam","width":0.682,"rough":0.657,"seed":491,"points":11},"size":1.932,"color":["#c4f6fb","#5cbae5","#2b7198"],"grow":[[0,0.039],[0.263,0.671],[0.627,0.925],[1,1]],"rotation":119,"spin":39,"fade":[0.147,0.126,0.468,1],"light":0.314},
       {"kind":"particles","name":"Pearls","start":0.448,"at":[0.114,0.061,-0.129],"texture":"bead","count":9,"life":[0.35,0.603],"speed":[0.172,1.312],"size":[0.031,0.169,0.144,0.021],"color":["#8fe7f4","#91e5fa","#4795bc"],"area":[0.706,0.051,0.821],"shape":"disc","direction":"up","spread":34,"light":0.131,"drag":4.061,"gravity":[0,-1.661,0],"rotation":0,"fade":[0.81,0.149,0.094,0.247,1]},
       {"kind":"particles","name":"Flick","start":0.573,"at":[0.117,0.099,-0.093],"texture":"bead","count":8,"life":[0.203,0.483],"speed":[2.521,5.117],"size":[0.102,0.156,0.077,0.011],"color":["#f2ffff","#a2f3ff","#5cc8eb","#3795bf"],"face":"velocity","spread":77,"spin":[-61,53],"drag":1.37,"gravity":[0,-23.261,0],"fade":[0.012,0.036,0.067,0.219,1],"light":0.36},
-      {"kind":"card","name":"Catchlight","start":0.61,"time":0.268,"at":[0.211,0.261,-0.195],"face":"camera","texture":"gleam","size":0.662,"color":"#c6ffff","brightness":1.244,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":-8,"spin":11,"fade":[0,0.011,0.32,1]}
+      {"kind":"card","name":"Catchlight","start":0.61,"time":0.268,"at":[0.211,0.261,-0.195],"face":"camera","texture":"gleam","size":0.662,"color":"#c6ffff","brightness":1.244,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":-8,"spin":11,"fade":[0,0.011,0.32,1]},
+      {"kind":"sound","sound":"BobberSplash","start":0.093,"volume":0.38,"pitch":1.39},
+      {"kind":"sound","sound":"BobberSplash","start":0.532,"volume":0.281,"pitch":1.11}
     ]
   }
 }

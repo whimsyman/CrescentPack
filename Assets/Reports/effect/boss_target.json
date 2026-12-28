@@ -3,6 +3,31 @@
   "lightningBeamsReduced": 0,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 2,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "BossWarning",
+        "time": 0,
+        "key": "BossWarning",
+        "volume": 0.47,
+        "pitch": 1.1,
+        "seconds": 1.4385
+      },
+      {
+        "name": "HeavyHit",
+        "time": 1.36,
+        "key": "HeavyHit",
+        "volume": 0.64,
+        "pitch": 0.89,
+        "seconds": 0.4744
+      }
+    ],
+    "peak": 0.3991,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 24,
@@ -115,6 +140,20 @@
       "name": "Strike",
       "start": 1.36,
       "end": 1.59,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 1.533,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 1.36,
+      "end": 1.899,
       "minQuality": 0
     }
   ]

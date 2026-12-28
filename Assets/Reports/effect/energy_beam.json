@@ -3,6 +3,23 @@
   "lightningBeamsReduced": 39,
   "previewQuality": 1,
   "phonePreview": false,
+  "mix": {
+    "audible": true,
+    "files": 1,
+    "trimmed": false,
+    "events": [
+      {
+        "name": "ChannelSurge",
+        "time": 0,
+        "key": "ChannelSurge",
+        "volume": 0.521,
+        "pitch": 1,
+        "seconds": 2.5155
+      }
+    ],
+    "peak": 0.2896,
+    "previewGain": 1
+  },
   "facetBeams": 0,
   "facetBeamsReduced": 0,
   "sweepBeams": 16,
@@ -233,7 +250,7 @@
       "kind": "sound",
       "name": "sound",
       "start": 0,
-      "end": 0,
+      "end": 2.6433,
       "minQuality": 0
     }
   ]

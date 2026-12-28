@@ -1,0 +1,27 @@
+{
+  "about": "A dry initial tear, a displaced second crack and three diminishing pressure waves. Place the tear at the visible ground contact of a nearby strike.",
+  "spec": {
+    "mono": true,
+    "variants": 3,
+    "punch": 0.092,
+    "highpass": 39,
+    "peakDb": -4.5,
+    "room": 0.261,
+    "seed": 69124,
+    "layers": [
+      {"wave":"noise","start":0,"time":0.116,"volume":1.27,"attack":0.0004,"high":547,"low":[11704,3214,1704],"drive":1.8,"curve":3.16},
+      {"wave":"rumble","start":0,"time":0.322,"volume":0.75,"attack":0.002,"high":116,"low":[4624,2921,614],"curve":4.21,"drive":2.3},
+      {"wave":"sine","start":0.003,"time":0.416,"volume":0.33,"pitch":[183,89,53,41],"drive":1.471,"curve":4.2,"attack":0.002},
+      {"wave":"rumble","start":0.009,"time":0.69,"volume":0.529,"attack":0.002,"high":52,"low":[823,216,121],"curve":3.09,"drive":1.46},
+      {"wave":"crackle","start":0.007,"time":0.12,"volume":0.611,"high":1388,"low":8341,"attack":0.005,"grain":1223},
+      {"wave":"rumble","start":0.078,"time":0.38,"volume":0.818,"attack":0.004,"high":123,"low":[3447,971,418],"curve":3.25,"drive":1.73,"jitter":0.005},
+      {"wave":"noise","start":0.081,"time":0.21,"volume":0.51,"high":435,"low":[6631,1773,1042],"curve":2.5,"jitter":0.009},
+      {"wave":"rumble","start":0.071,"time":0.876,"volume":0.541,"attack":0.134,"high":63,"low":[393,627,219,95],"curve":1.76,"drive":0.59,"hold":0.067,"jitter":0.031},
+      {"wave":"rumble","start":0.227,"time":0.733,"volume":0.503,"attack":0.052,"high":44,"low":[185,527,104],"curve":2.72,"drive":0.73,"jitter":0.023},
+      {"wave":"rumble","start":0.364,"time":0.79,"volume":0.338,"attack":0.132,"high":48,"low":[141,222,83],"curve":2.08,"drive":0.51,"jitter":0.046},
+      {"wave":"rumble","start":0.52,"time":0.541,"volume":0.359,"attack":0.058,"high":137,"low":[635,142],"curve":1.7,"drive":0.59,"jitter":0.019},
+      {"wave":"noise","start":0.046,"time":0.395,"volume":0.658,"attack":0.00091,"high":361,"low":[3756,1771,423],"curve":3.35,"drive":0.84},
+      {"wave":"noise","start":0.154,"time":0.771,"volume":0.514,"attack":0.098,"high":241,"low":[1671,1095,327,554],"curve":1.34}
+    ]
+  }
+}

@@ -6,7 +6,7 @@ summary: "A tilted dark core bends three magenta streams around its rim and drag
 
 A tilted dark core bends three magenta streams around its rim and drags shards inward. The surrounding matter collapses at 1.02 seconds. Keep the force and damage on the server.
 
-**Lifetime** 1.48 s · **Peak particles** 71 · **Layers** 18 · **Textures** 6
+**Lifetime** 1.48 s · **Peak particles** 71 · **Layers** 19 · **Textures** 6 · **Sound events** 1
 
 ## Layer timeline
 
@@ -30,6 +30,7 @@ A tilted dark core bends three magenta streams around its rim and drags shards i
 | Recoil | sweep | 1.02 | 1.369 |
 | Dust | particles | 1.023 | 1.476 |
 | Pinch | shake | 1.014 | 1.194 |
+| sound | sound | 0 | 1.694 |
 
 Inspect the brightest frame at normal camera distance. White coverage reaches 0.80% in the preview. The renderer counted 109 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
