@@ -7,6 +7,9 @@
     "size": 384,
     "water": 0.31,
     "height": 146,
-    "spawn": 0
+    "spawn": 0,
+    "resolution": 62,
+    "roughness": 0.64,
+    "dressing": 0.53
   }
 }

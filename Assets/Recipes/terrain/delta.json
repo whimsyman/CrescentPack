@@ -10,6 +10,7 @@
     "spawn": 26,
     "roughness": 0.44,
     "dressing": 0.81,
-    "resolution": 66
+    "resolution": 66,
+    "trails": 2
   }
 }

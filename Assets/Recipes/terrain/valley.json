@@ -7,6 +7,8 @@
     "size": 384,
     "water": 0.17,
     "height": 102,
-    "spawn": 21
+    "spawn": 21,
+    "trails": 1,
+    "dressing": 0.603
   }
 }

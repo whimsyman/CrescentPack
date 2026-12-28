@@ -9,8 +9,172 @@
     "spawn": 27,
     "roughness": 0.73,
     "dressing": 0.85,
-    "resolution": 62
+    "resolution": 62,
+    "trails": 1
   },
+  "camera": {
+    "position": [
+      -31.607711791992188,
+      76.90052032470703,
+      73.20864868164062
+    ],
+    "lookVector": [
+      -0.03595355898141861,
+      -0.12989723682403564,
+      0.9908754229545593
+    ],
+    "verticalFov": 56.78603744506836
+  },
+  "trails": [
+    [
+      [
+        -1.2741241455078125,
+        64.37000274658203,
+        -1.4737548828125
+      ],
+      [
+        -8.431854248046875,
+        64.37000274658203,
+        8.895355224609375
+      ],
+      [
+        -7.7075653076171875,
+        64.37000274658203,
+        15.30596923828125
+      ],
+      [
+        -9.661605834960938,
+        64.37000274658203,
+        23.633758544921875
+      ],
+      [
+        -15.351409912109375,
+        64.57349395751953,
+        32.260955810546875
+      ],
+      [
+        -16.757965087890625,
+        65.25812530517578,
+        42.4654541015625
+      ],
+      [
+        -16.795684814453125,
+        65.9807357788086,
+        48.816375732421875
+      ],
+      [
+        -25.475189208984375,
+        65.4600601196289,
+        56.847412109375
+      ],
+      [
+        -32.07695007324219,
+        65.04586791992188,
+        64.9388427734375
+      ],
+      [
+        -31.607711791992188,
+        65.63652038574219,
+        73.20864868164062
+      ],
+      [
+        -34.484954833984375,
+        64.60478210449219,
+        81.24337768554688
+      ],
+      [
+        -34.64811706542969,
+        63.51265335083008,
+        92.26654052734375
+      ],
+      [
+        -32.67698669433594,
+        63.785423278808594,
+        99.6766357421875
+      ],
+      [
+        -33.4901123046875,
+        64.1944351196289,
+        106.00906372070312
+      ],
+      [
+        -33.19963073730469,
+        65.63583374023438,
+        117.08172607421875
+      ],
+      [
+        -34.278839111328125,
+        64.45564270019531,
+        125.0194091796875
+      ],
+      [
+        -32.34931945800781,
+        63.483238220214844,
+        130.906494140625
+      ],
+      [
+        -33.06962585449219,
+        62.85210418701172,
+        140.98834228515625
+      ],
+      [
+        -31.344940185546875,
+        64.43059539794922,
+        149.95916748046875
+      ],
+      [
+        -32.02442932128906,
+        64.561279296875,
+        156.53134155273438
+      ],
+      [
+        -23.838302612304688,
+        64.52285766601562,
+        166.94180297851562
+      ],
+      [
+        -17.905609130859375,
+        65.3162841796875,
+        171.71026611328125
+      ],
+      [
+        -15.787460327148438,
+        65.46253204345703,
+        181.30438232421875
+      ],
+      [
+        -8.613861083984375,
+        66.43253326416016,
+        189.01766967773438
+      ],
+      [
+        -9.113510131835938,
+        65.91024780273438,
+        199.01141357421875
+      ],
+      [
+        -7.469451904296875,
+        64.84244537353516,
+        206.49798583984375
+      ],
+      [
+        -7.3337554931640625,
+        63.94879150390625,
+        215.553466796875
+      ],
+      [
+        -8.160812377929688,
+        63.3380126953125,
+        221.26348876953125
+      ],
+      [
+        -1.678924560546875,
+        62.696109771728516,
+        223.68374633789062
+      ]
+    ]
+  ],
+  "trailWidth": 7.597419261932373,
   "size": [
     512.0,
     157.0,
@@ -40,18 +204,20 @@
   },
   "materials": {
     "Grass": 173,
-    "LeafyGrass": 3661,
+    "Ground": 122,
+    "LeafyGrass": 3539,
     "Rock": 1719,
     "Sand": 3277,
     "Slate": 2000,
     "Snow": 5554
   },
   "notes": [
-    "fjord · 512 studs square · 157.0 studs high · 8184 land triangles · 1571 water triangles.",
+    "fjord · 512 studs square · 157.0 studs high · 9414 land triangles · 2087 water triangles.",
     "Native map estimate: 81% dry, 42% at or below 35° on dry land, 9% of the total map reachable by slope from center. Green is walkable, rust is steep, blue is underwater.",
     "Use fjord.glb at one stud per unit for the mesh. Anchor Land, use precise collision for paths and disable collision on Water. For editable native terrain, import height.png and materials.png together in Terrain Editor at 512 × 157 × 512 studs. Fill native water separately up to 45.5 studs above the bottom.",
     "Yellow cross on traversal.png marks a possible start. Ground at (2.0, 64.4, 2.0) relative to the map base center, 28 studs across and 9% connected by slope. Check headroom, props and collision in Studio.",
-    "17322 decorative triangles. Disable collisions for Scenery. Native heightmaps contain ground only.",
+    "12444 decorative triangles. Disable collisions for Scenery. Native heightmaps contain ground only.",
+    "Footpaths found: 1. Map-relative centerlines are stored in terrain.json. Test their width and collision with your avatar, especially near slopes and riverbanks.",
     "The center has little connected walkable ground. Widen spawn, lower height or move the start before playtesting."
   ]
 }

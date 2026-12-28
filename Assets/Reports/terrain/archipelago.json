@@ -6,48 +6,202 @@
     "size": 384,
     "water": 0.25,
     "height": 86,
-    "spawn": 21
+    "spawn": 21,
+    "trails": 1,
+    "resolution": 74,
+    "roughness": 0.482,
+    "dressing": 0.615
   },
+  "camera": {
+    "position": [
+      -52.81013488769531,
+      48.191551208496094,
+      -113.39884185791016
+    ],
+    "lookVector": [
+      0.5609121918678284,
+      -0.12181640416383743,
+      0.8188640475273132
+    ],
+    "verticalFov": 56.78603744506836
+  },
+  "trails": [
+    [
+      [
+        1.1067123413085938,
+        48.59000015258789,
+        -0.5684394836425781
+      ],
+      [
+        0.6062164306640625,
+        48.59000015258789,
+        -5.62811279296875
+      ],
+      [
+        0.0539703369140625,
+        48.59000015258789,
+        -9.32101821899414
+      ],
+      [
+        -4.389862060546875,
+        48.59000015258789,
+        -11.512779235839844
+      ],
+      [
+        -6.293163299560547,
+        48.59000015258789,
+        -14.486766815185547
+      ],
+      [
+        -4.102970123291016,
+        48.59333038330078,
+        -21.158226013183594
+      ],
+      [
+        -5.088191986083984,
+        48.830482482910156,
+        -26.03573226928711
+      ],
+      [
+        -5.5545501708984375,
+        49.0650520324707,
+        -32.09284973144531
+      ],
+      [
+        -9.798580169677734,
+        48.614952087402344,
+        -36.871307373046875
+      ],
+      [
+        -15.743213653564453,
+        48.76167297363281,
+        -41.57098388671875
+      ],
+      [
+        -21.491180419921875,
+        48.03944778442383,
+        -42.085121154785156
+      ],
+      [
+        -26.266239166259766,
+        47.4835205078125,
+        -45.68331527709961
+      ],
+      [
+        -32.05472946166992,
+        45.40336608886719,
+        -47.04560852050781
+      ],
+      [
+        -31.253402709960938,
+        43.43723678588867,
+        -51.11111068725586
+      ],
+      [
+        -30.969234466552734,
+        40.85122299194336,
+        -56.65331268310547
+      ],
+      [
+        -32.071231842041016,
+        41.38026428222656,
+        -61.476802825927734
+      ],
+      [
+        -31.624431610107422,
+        40.837249755859375,
+        -66.54174041748047
+      ],
+      [
+        -32.21867752075195,
+        40.21721267700195,
+        -72.37626647949219
+      ],
+      [
+        -32.09564208984375,
+        40.20022964477539,
+        -78.00203704833984
+      ],
+      [
+        -35.93228530883789,
+        40.05009841918945,
+        -83.74507141113281
+      ],
+      [
+        -36.26721954345703,
+        40.269893646240234,
+        -89.24818420410156
+      ],
+      [
+        -36.84305191040039,
+        40.205894470214844,
+        -92.8570556640625
+      ],
+      [
+        -41.45332717895508,
+        40.11355209350586,
+        -98.00012969970703
+      ],
+      [
+        -46.48553466796875,
+        40.13010025024414,
+        -104.89967346191406
+      ],
+      [
+        -47.51986312866211,
+        39.99435043334961,
+        -110.01022338867188
+      ],
+      [
+        -52.81013488769531,
+        39.743553161621094,
+        -113.39884185791016
+      ]
+    ]
+  ],
+  "trailWidth": 4.774054050445557,
   "size": [
     384.0,
     86.0,
     384.0
   ],
   "seaLevel": 21.5,
-  "centerHeight": 55.03999710083008,
+  "centerHeight": 48.59000015258789,
   "spawnRadius": 21.0,
   "seed": 51,
   "grid": 96,
-  "walkable": 616,
-  "dry": 3416,
-  "connected": 282,
-  "regions": 39,
+  "walkable": 1580,
+  "dry": 3629,
+  "connected": 827,
+  "regions": 32,
   "suggestedSpawn": {
     "ground": [
       1.9999923706054688,
-      55.03999710083008,
+      48.59000015258789,
       1.9999923706054688
     ],
     "sample": [
       48,
       48
     ],
-    "connected": 282,
+    "connected": 827,
     "width": 28
   },
   "materials": {
-    "Grass": 117,
-    "LeafyGrass": 586,
-    "Rock": 1849,
-    "Sand": 6177,
-    "Slate": 487
+    "Grass": 462,
+    "Ground": 46,
+    "LeafyGrass": 1136,
+    "Rock": 1247,
+    "Sand": 6005,
+    "Slate": 320
   },
   "notes": [
-    "archipelago · 384 studs square · 86.0 studs high · 4224 land triangles · 2962 water triangles.",
-    "Native map estimate: 37% dry, 18% at or below 35° on dry land, 3% of the total map reachable by slope from center. Green is walkable, rust is steep, blue is underwater.",
+    "archipelago · 384 studs square · 86.0 studs high · 12950 land triangles · 8823 water triangles.",
+    "Native map estimate: 39% dry, 43% at or below 35° on dry land, 8% of the total map reachable by slope from center. Green is walkable, rust is steep, blue is underwater.",
     "Use archipelago.glb at one stud per unit for the mesh. Anchor Land, use precise collision for paths and disable collision on Water. For editable native terrain, import height.png and materials.png together in Terrain Editor at 384 × 86 × 384 studs. Fill native water separately up to 21.5 studs above the bottom.",
-    "Yellow cross on traversal.png marks a possible start. Ground at (2.0, 55.0, 2.0) relative to the map base center, 28 studs across and 3% connected by slope. Check headroom, props and collision in Studio.",
-    "4734 decorative triangles. Disable collisions for Scenery. Native heightmaps contain ground only.",
+    "Yellow cross on traversal.png marks a possible start. Ground at (2.0, 48.6, 2.0) relative to the map base center, 28 studs across and 8% connected by slope. Check headroom, props and collision in Studio.",
+    "6916 decorative triangles. Disable collisions for Scenery. Native heightmaps contain ground only.",
+    "Footpaths found: 1. Map-relative centerlines are stored in terrain.json. Test their width and collision with your avatar, especially near slopes and riverbanks.",
     "The center has little connected walkable ground. Widen spawn, lower height or move the start before playtesting."
   ]
 }

@@ -9561,7 +9561,7 @@
         "10% by slope"
       ]
     ],
-    "video": ""
+    "video": "Assets/Previews/terrain/alpine.png"
   },
   {
     "kind": "terrain",
@@ -9570,7 +9570,7 @@
     "group": "Low-Poly",
     "path": "Assets/Recipes/terrain/archipelago.json",
     "image": "Assets/Previews/terrain/archipelago.webp",
-    "tags": "A low-poly archipelago landscape with editable Studio maps. Inspect traversal before you place the start. Grass LeafyGrass Rock Sand Slate",
+    "tags": "A low-poly archipelago landscape with editable Studio maps. Inspect traversal before you place the start. paths trails waypoints Grass Ground LeafyGrass Rock Sand Slate",
     "facts": [
       [
         "Width",
@@ -9582,7 +9582,7 @@
       ],
       [
         "Walkable dry samples",
-        "18%"
+        "44%"
       ],
       [
         "Output",
@@ -9590,14 +9590,18 @@
       ],
       [
         "Suggested ground",
-        "2.0 / 55.0 / 2.0 studs"
+        "2.0 / 48.6 / 2.0 studs"
       ],
       [
         "Reachable from start",
-        "3% by slope"
+        "9% by slope"
+      ],
+      [
+        "Footpaths",
+        "1"
       ]
     ],
-    "video": ""
+    "video": "Assets/Previews/terrain/archipelago.png"
   },
   {
     "kind": "terrain",
@@ -9606,7 +9610,7 @@
     "group": "Low-Poly",
     "path": "Assets/Recipes/terrain/caldera.json",
     "image": "Assets/Previews/terrain/caldera.webp",
-    "tags": "A low-poly caldera landscape with editable Studio maps. Inspect traversal before you place the start. Basalt Grass LeafyGrass Sand",
+    "tags": "A low-poly caldera landscape with editable Studio maps. Inspect traversal before you place the start. Basalt Slate",
     "facts": [
       [
         "Width",
@@ -9618,7 +9622,7 @@
       ],
       [
         "Walkable dry samples",
-        "14%"
+        "17%"
       ],
       [
         "Output",
@@ -9626,14 +9630,14 @@
       ],
       [
         "Suggested ground",
-        "58.0 / 126.9 / 2.0 studs"
+        "-18.0 / 51.9 / 122.0 studs"
       ],
       [
         "Reachable from start",
-        "4% by slope"
+        "2% by slope"
       ]
     ],
-    "video": ""
+    "video": "Assets/Previews/terrain/caldera.png"
   },
   {
     "kind": "terrain",
@@ -9642,7 +9646,7 @@
     "group": "Low-Poly",
     "path": "Assets/Recipes/terrain/canyon.json",
     "image": "Assets/Previews/terrain/canyon.webp",
-    "tags": "A low-poly canyon landscape with editable Studio maps. Inspect traversal before you place the start. Ground Sand Sandstone",
+    "tags": "A low-poly canyon landscape with editable Studio maps. Inspect traversal before you place the start. paths trails waypoints Ground Sand Sandstone",
     "facts": [
       [
         "Width",
@@ -9654,7 +9658,7 @@
       ],
       [
         "Walkable dry samples",
-        "72%"
+        "79%"
       ],
       [
         "Output",
@@ -9662,14 +9666,18 @@
       ],
       [
         "Suggested ground",
-        "54.0 / 53.5 / -66.0 studs"
+        "-70.0 / 58.4 / 6.0 studs"
       ],
       [
         "Reachable from start",
-        "26% by slope"
+        "40% by slope"
+      ],
+      [
+        "Footpaths",
+        "1"
       ]
     ],
-    "video": ""
+    "video": "Assets/Previews/terrain/canyon.png"
   },
   {
     "kind": "terrain",
@@ -9678,7 +9686,7 @@
     "group": "Low-Poly",
     "path": "Assets/Recipes/terrain/delta.json",
     "image": "Assets/Previews/terrain/delta.webp",
-    "tags": "Three winding channels split a floodplain into quiet wetlands with clustered trees and dry natural levees. Grass LeafyGrass Rock Sand",
+    "tags": "Three winding channels split a floodplain into quiet wetlands with clustered trees and dry natural levees. paths trails waypoints Grass Ground LeafyGrass Rock Sand",
     "facts": [
       [
         "Width",
@@ -9703,9 +9711,13 @@
       [
         "Reachable from start",
         "47% by slope"
+      ],
+      [
+        "Footpaths",
+        "2"
       ]
     ],
-    "video": ""
+    "video": "Assets/Previews/terrain/delta.png"
   },
   {
     "kind": "terrain",
@@ -9741,7 +9753,7 @@
         "41% by slope"
       ]
     ],
-    "video": ""
+    "video": "Assets/Previews/terrain/dunes.png"
   },
   {
     "kind": "terrain",
@@ -9750,7 +9762,7 @@
     "group": "Low-Poly",
     "path": "Assets/Recipes/terrain/fjord.json",
     "image": "Assets/Previews/terrain/fjord.webp",
-    "tags": "A long, flooded inlet between pine-covered ridges. Start on the near bank and cross by boat to the snow line. Grass LeafyGrass Rock Sand Slate Snow",
+    "tags": "A long, flooded inlet between pine-covered ridges. Start on the near bank and cross by boat to the snow line. paths trails waypoints Grass Ground LeafyGrass Rock Sand Slate Snow",
     "facts": [
       [
         "Width",
@@ -9775,9 +9787,13 @@
       [
         "Reachable from start",
         "10% by slope"
+      ],
+      [
+        "Footpaths",
+        "1"
       ]
     ],
-    "video": ""
+    "video": "Assets/Previews/terrain/fjord.png"
   },
   {
     "kind": "terrain",
@@ -9786,7 +9802,7 @@
     "group": "Low-Poly",
     "path": "Assets/Recipes/terrain/highlands.json",
     "image": "Assets/Previews/terrain/highlands.webp",
-    "tags": "Ochre pasture on a folded plateau above two glacial tarns. A generous dry saddle gives room for a camp. Grass Rock Sand",
+    "tags": "Ochre pasture on a folded plateau above two glacial tarns. A generous dry saddle gives room for a camp. paths trails waypoints Grass Ground Rock Sand",
     "facts": [
       [
         "Width",
@@ -9811,9 +9827,13 @@
       [
         "Reachable from start",
         "64% by slope"
+      ],
+      [
+        "Footpaths",
+        "3"
       ]
     ],
-    "video": ""
+    "video": "Assets/Previews/terrain/highlands.png"
   },
   {
     "kind": "terrain",
@@ -9822,7 +9842,7 @@
     "group": "Low-Poly",
     "path": "Assets/Recipes/terrain/island.json",
     "image": "Assets/Previews/terrain/island.webp",
-    "tags": "A low-poly island landscape with editable Studio maps. Inspect traversal before you place the start. Grass LeafyGrass Rock Sand Slate",
+    "tags": "A low-poly island landscape with editable Studio maps. Inspect traversal before you place the start. paths trails waypoints Grass Ground LeafyGrass Rock Sand Slate",
     "facts": [
       [
         "Width",
@@ -9834,7 +9854,7 @@
       ],
       [
         "Walkable dry samples",
-        "84%"
+        "63%"
       ],
       [
         "Output",
@@ -9846,10 +9866,14 @@
       ],
       [
         "Reachable from start",
-        "31% by slope"
+        "21% by slope"
+      ],
+      [
+        "Footpaths",
+        "2"
       ]
     ],
-    "video": ""
+    "video": "Assets/Previews/terrain/island.png"
   },
   {
     "kind": "terrain",
@@ -9858,7 +9882,7 @@
     "group": "Low-Poly",
     "path": "Assets/Recipes/terrain/mesa.json",
     "image": "Assets/Previews/terrain/mesa.webp",
-    "tags": "Wind-cut sandstone towers, stone pinnacles and a terraced desert shelf above a flat racing floor. Ground Sand Sandstone",
+    "tags": "Wind-cut sandstone towers, stone pinnacles and a terraced desert shelf above a flat racing floor. paths trails waypoints Ground Sand Sandstone",
     "facts": [
       [
         "Width",
@@ -9883,9 +9907,13 @@
       [
         "Reachable from start",
         "55% by slope"
+      ],
+      [
+        "Footpaths",
+        "3"
       ]
     ],
-    "video": ""
+    "video": "Assets/Previews/terrain/mesa.png"
   },
   {
     "kind": "terrain",
@@ -9921,7 +9949,7 @@
         "35% by slope"
       ]
     ],
-    "video": ""
+    "video": "Assets/Previews/terrain/tundra.png"
   },
   {
     "kind": "terrain",
@@ -9930,7 +9958,7 @@
     "group": "Realistic",
     "path": "Assets/Recipes/terrain/valley.json",
     "image": "Assets/Previews/terrain/valley.webp",
-    "tags": "A realistic valley landscape with editable Studio maps. Inspect traversal before you place the start. Grass LeafyGrass Rock Sand Slate Snow",
+    "tags": "A realistic valley landscape with editable Studio maps. Inspect traversal before you place the start. paths trails waypoints Grass Ground LeafyGrass Rock Sand Slate Snow",
     "facts": [
       [
         "Width",
@@ -9942,7 +9970,7 @@
       ],
       [
         "Walkable dry samples",
-        "55%"
+        "64%"
       ],
       [
         "Output",
@@ -9950,14 +9978,18 @@
       ],
       [
         "Suggested ground",
-        "2.0 / 39.8 / 2.0 studs"
+        "2.0 / 32.4 / 2.0 studs"
       ],
       [
         "Reachable from start",
-        "29% by slope"
+        "37% by slope"
+      ],
+      [
+        "Footpaths",
+        "1"
       ]
     ],
-    "video": ""
+    "video": "Assets/Previews/terrain/valley.png"
   },
   {
     "kind": "cue",

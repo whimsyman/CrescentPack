@@ -6,47 +6,63 @@
     "size": 384,
     "water": 0.31,
     "height": 146,
-    "spawn": 0
+    "spawn": 0,
+    "resolution": 62,
+    "roughness": 0.64,
+    "dressing": 0.53
   },
+  "camera": {
+    "position": [
+      152.53529357910156,
+      80.86399841308594,
+      -110.82339477539062
+    ],
+    "lookVector": [
+      -0.808628499507904,
+      0.030985113233327866,
+      0.5875030755996704
+    ],
+    "verticalFov": 56.78603744506836
+  },
+  "trails": [],
+  "trailWidth": 0.0,
   "size": [
     384.0,
     146.0,
     384.0
   ],
   "seaLevel": 45.26000213623047,
-  "centerHeight": 17.520000457763672,
+  "centerHeight": 16.352001190185547,
   "spawnRadius": 0.0,
   "seed": 465,
   "grid": 96,
-  "walkable": 515,
-  "dry": 3740,
+  "walkable": 602,
+  "dry": 3476,
   "connected": 0,
-  "regions": 19,
+  "regions": 56,
   "suggestedSpawn": {
     "ground": [
-      58.00000762939453,
-      126.86035919189453,
-      1.9999923706054688
+      -18.0,
+      51.88692855834961,
+      121.99999237060547
     ],
     "sample": [
-      62,
-      48
+      43,
+      78
     ],
-    "connected": 326,
-    "width": 20
+    "connected": 194,
+    "width": 12
   },
   "materials": {
-    "Basalt": 5404,
-    "Grass": 4,
-    "LeafyGrass": 14,
-    "Sand": 3794
+    "Basalt": 8941,
+    "Slate": 275
   },
   "notes": [
-    "caldera · 384 studs square · 146.0 studs high · 4224 land triangles · 2775 water triangles.",
-    "Native map estimate: 40% dry, 13% at or below 35° on dry land, 0% of the total map reachable by slope from center. Green is walkable, rust is steep, blue is underwater.",
+    "caldera · 384 studs square · 146.0 studs high · 9176 land triangles · 6127 water triangles.",
+    "Native map estimate: 37% dry, 17% at or below 35° on dry land, 0% of the total map reachable by slope from center. Green is walkable, rust is steep, blue is underwater.",
     "Use caldera.glb at one stud per unit for the mesh. Anchor Land, use precise collision for paths and disable collision on Water. For editable native terrain, import height.png and materials.png together in Terrain Editor at 384 × 146 × 384 studs. Fill native water separately up to 45.3 studs above the bottom.",
-    "Yellow cross on traversal.png marks a possible start. Ground at (58.0, 126.9, 2.0) relative to the map base center, 20 studs across and 3% connected by slope. Check headroom, props and collision in Studio.",
-    "1350 decorative triangles. Disable collisions for Scenery. Native heightmaps contain ground only.",
+    "Yellow cross on traversal.png marks a possible start. Ground at (-18.0, 51.9, 122.0) relative to the map base center, 12 studs across and 2% connected by slope. Check headroom, props and collision in Studio.",
+    "2226 decorative triangles. Disable collisions for Scenery. Native heightmaps contain ground only.",
     "The center has little connected walkable ground. Widen spawn, lower height or move the start before playtesting."
   ]
 }

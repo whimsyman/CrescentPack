@@ -6,8 +6,237 @@
     "size": 384,
     "water": 0.32,
     "height": 112,
-    "spawn": 21
+    "spawn": 21,
+    "trails": 2,
+    "resolution": 66,
+    "roughness": 0.52,
+    "dressing": 0.64
   },
+  "camera": {
+    "position": [
+      0.680328369140625,
+      80.12799835205078,
+      0.12215423583984375
+    ],
+    "lookVector": [
+      0.87641841173172,
+      -0.12805470824241638,
+      -0.46421223878860474
+    ],
+    "verticalFov": 56.78603744506836
+  },
+  "trails": [
+    [
+      [
+        0.680328369140625,
+        71.68000030517578,
+        0.12215423583984375
+      ],
+      [
+        0.6866226196289062,
+        71.68000030517578,
+        5.3993682861328125
+      ],
+      [
+        -5.1540069580078125,
+        71.68000030517578,
+        10.711669921875
+      ],
+      [
+        -11.395832061767578,
+        71.68000030517578,
+        17.20946502685547
+      ],
+      [
+        -12.39385986328125,
+        71.65100860595703,
+        23.26306915283203
+      ],
+      [
+        -16.670700073242188,
+        71.64924621582031,
+        28.3150634765625
+      ],
+      [
+        -22.554279327392578,
+        71.71790313720703,
+        34.81718444824219
+      ],
+      [
+        -30.256633758544922,
+        72.13198852539062,
+        39.9884033203125
+      ],
+      [
+        -35.19221878051758,
+        71.32058715820312,
+        45.65064239501953
+      ],
+      [
+        -39.449363708496094,
+        70.52281951904297,
+        47.30060577392578
+      ],
+      [
+        -41.17422866821289,
+        68.38583374023438,
+        53.32573699951172
+      ],
+      [
+        -46.34812545776367,
+        66.55097961425781,
+        52.246238708496094
+      ],
+      [
+        -52.100337982177734,
+        64.46955871582031,
+        53.00958251953125
+      ],
+      [
+        -58.36497116088867,
+        61.680904388427734,
+        51.868492126464844
+      ],
+      [
+        -65.02125549316406,
+        59.805015563964844,
+        47.06755828857422
+      ],
+      [
+        -70.91876220703125,
+        58.41607666015625,
+        45.392120361328125
+      ],
+      [
+        -74.66146087646484,
+        56.883262634277344,
+        47.58515167236328
+      ],
+      [
+        -81.44515991210938,
+        54.329376220703125,
+        47.263023376464844
+      ],
+      [
+        -87.42678833007812,
+        52.36994171142578,
+        46.35319519042969
+      ],
+      [
+        -94.36793518066406,
+        48.970558166503906,
+        46.82666015625
+      ],
+      [
+        -97.87677001953125,
+        48.43524932861328,
+        39.972267150878906
+      ]
+    ],
+    [
+      [
+        0.680328369140625,
+        71.68000030517578,
+        0.12215423583984375
+      ],
+      [
+        5.393646240234375,
+        71.68000030517578,
+        -4.739147186279297
+      ],
+      [
+        10.629661560058594,
+        71.68000030517578,
+        -6.846794128417969
+      ],
+      [
+        17.61481475830078,
+        71.68000030517578,
+        -11.405570983886719
+      ],
+      [
+        23.679473876953125,
+        71.7864990234375,
+        -12.059795379638672
+      ],
+      [
+        28.408859252929688,
+        72.10244750976562,
+        -12.068675994873047
+      ],
+      [
+        30.3336181640625,
+        73.0064468383789,
+        -18.43143081665039
+      ],
+      [
+        35.13256072998047,
+        74.08636474609375,
+        -18.429176330566406
+      ],
+      [
+        40.2608642578125,
+        75.48822021484375,
+        -18.08136749267578
+      ],
+      [
+        45.62757110595703,
+        77.12691497802734,
+        -17.77001953125
+      ],
+      [
+        51.09077453613281,
+        78.22506713867188,
+        -16.751140594482422
+      ],
+      [
+        51.930267333984375,
+        79.97396087646484,
+        -22.34429168701172
+      ],
+      [
+        58.068145751953125,
+        82.2788314819336,
+        -28.05215835571289
+      ],
+      [
+        58.502197265625,
+        83.27804565429688,
+        -34.34391403198242
+      ],
+      [
+        58.963897705078125,
+        86.68534088134766,
+        -41.71025848388672
+      ],
+      [
+        63.25847625732422,
+        85.99276733398438,
+        -46.374183654785156
+      ],
+      [
+        68.55928802490234,
+        86.30670928955078,
+        -47.14082336425781
+      ],
+      [
+        70.13131713867188,
+        86.17605590820312,
+        -51.2358512878418
+      ],
+      [
+        75.53166961669922,
+        85.2535400390625,
+        -58.49107360839844
+      ],
+      [
+        75.98446655273438,
+        83.61357116699219,
+        -64.61274719238281
+      ]
+    ]
+  ],
+  "trailWidth": 5.35272741317749,
   "size": [
     384.0,
     112.0,
@@ -18,10 +247,10 @@
   "spawnRadius": 21.0,
   "seed": 31,
   "grid": 96,
-  "walkable": 2889,
-  "dry": 3421,
-  "connected": 2837,
-  "regions": 11,
+  "walkable": 2130,
+  "dry": 3371,
+  "connected": 1973,
+  "regions": 20,
   "suggestedSpawn": {
     "ground": [
       1.9999923706054688,
@@ -32,21 +261,23 @@
       48,
       48
     ],
-    "connected": 2837,
+    "connected": 1973,
     "width": 28
   },
   "materials": {
-    "Grass": 955,
-    "LeafyGrass": 1872,
-    "Rock": 162,
-    "Sand": 6222,
-    "Slate": 5
+    "Grass": 581,
+    "Ground": 88,
+    "LeafyGrass": 1532,
+    "Rock": 564,
+    "Sand": 6167,
+    "Slate": 284
   },
   "notes": [
-    "island · 384 studs square · 112.0 studs high · 4224 land triangles · 2864 water triangles.",
-    "Native map estimate: 37% dry, 84% at or below 35° on dry land, 30% of the total map reachable by slope from center. Green is walkable, rust is steep, blue is underwater.",
+    "island · 384 studs square · 112.0 studs high · 10642 land triangles · 6722 water triangles.",
+    "Native map estimate: 36% dry, 63% at or below 35° on dry land, 21% of the total map reachable by slope from center. Green is walkable, rust is steep, blue is underwater.",
     "Use island.glb at one stud per unit for the mesh. Anchor Land, use precise collision for paths and disable collision on Water. For editable native terrain, import height.png and materials.png together in Terrain Editor at 384 × 112 × 384 studs. Fill native water separately up to 35.8 studs above the bottom.",
-    "Yellow cross on traversal.png marks a possible start. Ground at (2.0, 71.7, 2.0) relative to the map base center, 28 studs across and 30% connected by slope. Check headroom, props and collision in Studio.",
-    "13242 decorative triangles. Disable collisions for Scenery. Native heightmaps contain ground only."
+    "Yellow cross on traversal.png marks a possible start. Ground at (2.0, 71.7, 2.0) relative to the map base center, 28 studs across and 21% connected by slope. Check headroom, props and collision in Studio.",
+    "8082 decorative triangles. Disable collisions for Scenery. Native heightmaps contain ground only.",
+    "Footpaths found: 2. Map-relative centerlines are stored in terrain.json. Test their width and collision with your avatar, especially near slopes and riverbanks."
   ]
 }
