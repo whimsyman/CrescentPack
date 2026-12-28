@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 1.3666666746139526,
+  "loop": false,
+  "frames": 42,
+  "peakSpeed": 9.661263465881348,
+  "peakTime": 1.149999976158142,
+  "maxTurn": 20.361032485961914,
+  "turnJoint": "RightUpperArm",
+  "floorPenetration": 0.10256028175354004,
+  "markers": [
+    {
+      "name": "Drink",
+      "value": "",
+      "authored": 0.7099999785423279,
+      "frame": 21,
+      "time": 0.699999988079071
+    }
+  ],
+  "review": []
+}

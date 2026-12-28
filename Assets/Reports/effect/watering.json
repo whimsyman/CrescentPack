@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "duration": 1.49,
+  "loop": false,
+  "samples": [
+    0.0542,
+    0.1987,
+    0.336,
+    0.5167,
+    0.6757,
+    0.8347,
+    1.1309
+  ],
+  "peakParticles": 12,
+  "emitted": 22,
+  "debris": 0,
+  "textures": 4,
+  "whiteFraction": 0,
+  "daylightFraction": 0.024,
+  "overdraw": 0.0508,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "beam",
+      "name": "arc",
+      "start": 0,
+      "end": 0.73
+    },
+    {
+      "kind": "particles",
+      "name": "bubble",
+      "start": 0.12,
+      "end": 1.07
+    },
+    {
+      "kind": "card",
+      "name": "ring",
+      "start": 0.17,
+      "end": 0.67
+    },
+    {
+      "kind": "card",
+      "name": "ring",
+      "start": 0.49,
+      "end": 0.99
+    },
+    {
+      "kind": "particles",
+      "name": "petal",
+      "start": 0.71,
+      "end": 1.49
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "about": "Two fountains of confetti fire from the sides as the winner raises both hands.",
+  "spec": {
+    "animation": "celebrate",
+    "marker": "Cheer",
+    "effect": "finish_line",
+    "sound": "level_up",
+    "volume": 0.56,
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "view": {
+      "distance": 14.2,
+      "angle": 38
+    }
+  }
+}

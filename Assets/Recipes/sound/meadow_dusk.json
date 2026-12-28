@@ -1,0 +1,59 @@
+{
+  "about": "Sparse wing chatter and a soft high breeze. Keep the flutter layer low enough that it never competes with UI sounds.",
+  "spec": {
+    "variants": 1,
+    "mono": false,
+    "peakDb": -11,
+    "room": 0,
+    "punch": 0.02,
+    "seed": 19907,
+    "layers": [
+      {
+        "wave": "wind",
+        "time": 8.65,
+        "volume": 0.47,
+        "wide": 0.93,
+        "low": 2316,
+        "high": 250,
+        "pitch": 298,
+        "attack": 0.006,
+        "hold": 8.638,
+        "decay": 0.006
+      },
+      {
+        "wave": "flutter",
+        "time": 8.65,
+        "volume": 0.217,
+        "low": 4791,
+        "high": 2570,
+        "wide": 1,
+        "tremolo": [
+          1.31,
+          0.962
+        ],
+        "pitch": 27,
+        "attack": 0.006,
+        "hold": 8.638,
+        "decay": 0.006
+      },
+      {
+        "wave": "crackle",
+        "time": 8.65,
+        "volume": 0.057,
+        "high": 910,
+        "low": 3167,
+        "grain": 28,
+        "wide": 0.95,
+        "tremolo": [
+          0.29,
+          0.74
+        ],
+        "attack": 0.006,
+        "hold": 8.638,
+        "decay": 0.006
+      }
+    ],
+    "loop": true,
+    "highpass": 35
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "about": "Small water entry with a center cavity pop and shrinking bubbles. Scale the low layer for a bigger catch.",
+  "spec": {
+    "variants": 5,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 23222,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.142,
+        "volume": 0.43,
+        "drive": 1.6,
+        "pitch": [
+          408,
+          113
+        ]
+      },
+      {
+        "wave": "droplets",
+        "time": 0.43,
+        "volume": 0.48,
+        "grain": 169,
+        "pitch": [
+          441,
+          921
+        ]
+      },
+      {
+        "wave": "noise",
+        "time": 0.239,
+        "volume": 0.77,
+        "high": 545,
+        "low": 7842,
+        "start": 0.009
+      },
+      {
+        "wave": "sine",
+        "time": 0.094,
+        "volume": 0.33,
+        "pitch": [
+          284,
+          693
+        ],
+        "start": 0.07
+      }
+    ]
+  }
+}

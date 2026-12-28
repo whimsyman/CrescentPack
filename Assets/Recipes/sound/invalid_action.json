@@ -1,0 +1,37 @@
+{
+  "about": "A brief buzzy double pulse for insufficient currency or an unavailable action. Pair with text that explains the reason.",
+  "spec": {
+    "variants": 1,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0.01,
+    "punch": 0.19,
+    "seed": 25092,
+    "layers": [
+      {
+        "wave": "triangle",
+        "time": 0.096,
+        "volume": 0.53,
+        "repeat": 2,
+        "every": 0.111,
+        "fm": [
+          1.7,
+          1.6
+        ],
+        "pitch": [
+          253,
+          147
+        ]
+      },
+      {
+        "wave": "noise",
+        "time": 0.034,
+        "volume": 0.15,
+        "high": 714,
+        "low": 2336,
+        "repeat": 2,
+        "every": 0.111
+      }
+    ]
+  }
+}

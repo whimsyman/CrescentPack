@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 1.2000000476837158,
+  "loop": false,
+  "frames": 37,
+  "peakSpeed": 18.333730697631836,
+  "peakTime": 0.5833333134651184,
+  "maxTurn": 14.212072372436523,
+  "turnJoint": "LeftLowerLeg",
+  "floorPenetration": 0.13114219903945923,
+  "markers": [
+    {
+      "name": "Place",
+      "value": "",
+      "authored": 0.6000000238418579,
+      "frame": 18,
+      "time": 0.6000000238418579
+    }
+  ],
+  "review": []
+}

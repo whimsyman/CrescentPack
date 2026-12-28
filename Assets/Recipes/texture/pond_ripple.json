@@ -1,0 +1,9 @@
+{
+  "about": "A soft circle to stamp on water with a second, delayed, smaller ripple.",
+  "spec": {
+    "shape": "ring",
+    "color": "#b5eafb",
+    "size": 1024,
+    "width": 0.06
+  }
+}

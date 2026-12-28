@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 0.6000000238418579,
+  "loop": true,
+  "frames": 19,
+  "peakSpeed": 16.307533264160156,
+  "peakTime": 0.11666666716337204,
+  "maxTurn": 56.47343063354492,
+  "turnJoint": "LeftUpperLeg",
+  "floorPenetration": 0.1613975167274475,
+  "markers": [
+    {
+      "name": "Step",
+      "value": "Right",
+      "authored": 0.019999999552965164,
+      "frame": 1,
+      "time": 0.03333333507180214
+    },
+    {
+      "name": "Step",
+      "value": "Left",
+      "authored": 0.3199999928474426,
+      "frame": 10,
+      "time": 0.3333333432674408
+    }
+  ],
+  "review": []
+}

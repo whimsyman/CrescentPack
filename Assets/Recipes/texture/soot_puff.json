@@ -1,0 +1,10 @@
+{
+  "about": "A looping sheet of soft billows for a train exhaust or fading footprint.",
+  "spec": {
+    "shape": "smoke",
+    "color": "#e8caa4",
+    "size": 1024,
+    "seed": 981,
+    "frames": 16
+  }
+}

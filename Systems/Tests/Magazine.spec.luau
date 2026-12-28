@@ -1,0 +1,16 @@
+-- Pure Luau. Pass in the server module and fresh fixtures.
+return function(M)
+	local gun = M.new(2, 3, 0.25, 1)
+	assert(gun:fire(1, 0))
+	assert(not gun:fire(1, 0.3))
+	assert(not gun:fire(2, 0.2))
+	assert(gun:fire(2, 0.25))
+	assert(not gun:fire(3, 1))
+	assert(gun:reload(1))
+	assert(not gun:fire(3, 1.5))
+	assert(gun:cancel(1.6))
+	assert(gun:read(2).spare == 3 and gun:read(2).ammo == 0)
+	assert(gun:reload(2))
+	assert(gun:fire(3, 3))
+	assert(gun:read(3).spare == 1 and not gun:read(1))
+end

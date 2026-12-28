@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "duration": 2.2,
+  "loop": true,
+  "samples": [
+    0.02,
+    0.3647,
+    0.7093,
+    1.054,
+    1.3987,
+    1.7433,
+    2.088
+  ],
+  "peakParticles": 39,
+  "emitted": 53,
+  "debris": 0,
+  "textures": 3,
+  "whiteFraction": 0,
+  "daylightFraction": 0.0224,
+  "overdraw": 0.0582,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "particles",
+      "name": "glow",
+      "start": 0,
+      "end": 4.33
+    },
+    {
+      "kind": "particles",
+      "name": "glow",
+      "start": 0,
+      "end": 4.33
+    },
+    {
+      "kind": "particles",
+      "name": "spark",
+      "start": 0,
+      "end": 3.57
+    },
+    {
+      "kind": "particles",
+      "name": "petal",
+      "start": 0,
+      "end": 4.22
+    }
+  ]
+}

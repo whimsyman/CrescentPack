@@ -1,0 +1,12 @@
+{
+  "about": "Wind for an open place, 11 seconds, seamless. Two noise bands breathe at different slow speeds, so the pattern never becomes obvious, with a low bed underneath.",
+  "spec": {
+    "loop": true,
+    "variants": 1,
+    "layers": [
+      {"wave": "noise", "time": 14, "attack": 0.05, "hold": 13.9, "decay": 0.05, "low": [[0, 500], [0.2, 900], [0.45, 450], [0.7, 1100], [1, 500]], "high": 160, "peak": 0.55, "tremolo": [0.17, 0.45], "wide": 0.9, "volume": 0.8},
+      {"wave": "noise", "time": 14, "attack": 0.05, "hold": 13.9, "decay": 0.05, "low": [[0, 2400], [0.3, 1500], [0.6, 2800], [1, 2400]], "high": 900, "peak": 0.65, "tremolo": [0.29, 0.7], "wide": 0.8, "volume": 0.22},
+      {"wave": "rumble", "time": 14, "attack": 0.05, "hold": 13.9, "decay": 0.05, "low": 300, "wide": 0.6, "volume": 0.35}
+    ]
+  }
+}

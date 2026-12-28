@@ -1,0 +1,80 @@
+{
+  "about": "A small uneven four-stroke idle. Place it on the rear axle and crossfade into the load recording as the throttle opens.",
+  "spec": {
+    "variants": 1,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0,
+    "punch": 0.02,
+    "seed": 16031,
+    "layers": [
+      {
+        "wave": "motor",
+        "time": 3.45,
+        "volume": 0.42,
+        "low": 917,
+        "vibrato": [
+          6.2,
+          0.027
+        ],
+        "pitch": 49,
+        "attack": 0.006,
+        "hold": 3.438,
+        "decay": 0.006
+      },
+      {
+        "wave": "motor",
+        "time": 3.45,
+        "volume": 0.16,
+        "low": 1634,
+        "tremolo": [
+          4.6,
+          0.29
+        ],
+        "pitch": 98,
+        "attack": 0.006,
+        "hold": 3.438,
+        "decay": 0.006
+      },
+      {
+        "wave": "noise",
+        "time": 3.45,
+        "volume": 0.112,
+        "high": 520,
+        "low": 3200,
+        "tremolo": [
+          23,
+          0.52
+        ],
+        "attack": 0.006,
+        "hold": 3.438,
+        "decay": 0.006
+      },
+      {
+        "wave": "crackle",
+        "time": 3.45,
+        "volume": 0.066,
+        "high": 1400,
+        "low": 4015,
+        "grain": 24,
+        "attack": 0.006,
+        "hold": 3.438,
+        "decay": 0.006
+      },
+      {
+        "wave": "motor",
+        "time": 3.45,
+        "volume": 0.233,
+        "hold": 3.45,
+        "low": 1571,
+        "tremolo": [
+          7.07,
+          0.381
+        ],
+        "pitch": 293
+      }
+    ],
+    "loop": true,
+    "highpass": 32
+  }
+}

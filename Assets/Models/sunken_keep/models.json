@@ -1,0 +1,183 @@
+{
+  "models": [
+    {
+      "name": "VaultArch",
+      "dims": [
+        8.56,
+        2.0,
+        10.529
+      ],
+      "tris": 1100,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "IronGate",
+      "dims": [
+        8.56,
+        2.0,
+        10.539
+      ],
+      "tris": 1660,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {
+        "IronGate_Portcullis": [
+          0.0,
+          3.62,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "KeepWall",
+      "dims": [
+        8.0,
+        1.66,
+        7.895
+      ],
+      "tris": 572,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "RuneColumn",
+      "dims": [
+        2.0,
+        2.0,
+        8.055
+      ],
+      "tris": 352,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Flagstones",
+      "dims": [
+        8.0,
+        8.0,
+        0.74
+      ],
+      "tris": 440,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "KeepStairs",
+      "dims": [
+        8.0,
+        8.025,
+        4.0
+      ],
+      "tris": 704,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Reliquary",
+      "dims": [
+        4.55,
+        4.55,
+        5.99
+      ],
+      "tris": 844,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "EmberBowl",
+      "dims": [
+        3.1,
+        2.948,
+        5.436
+      ],
+      "tris": 702,
+      "collide": "hull",
+      "extra": {
+        "EmberBowl_Glow": {
+          "color": "#ff9252",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "SkeletonKey",
+      "dims": [
+        2.0,
+        0.709,
+        4.55
+      ],
+      "tris": 456,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "SpikeTrap",
+      "dims": [
+        5.0,
+        5.0,
+        2.515
+      ],
+      "tris": 476,
+      "collide": "box",
+      "extra": {},
+      "pivots": {
+        "SpikeTrap_Spikes": [
+          0.0,
+          0.58,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "AncientBanner",
+      "dims": [
+        4.914,
+        0.765,
+        6.442
+      ],
+      "tris": 472,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "MimicChest",
+      "dims": [
+        4.21,
+        2.97,
+        3.563
+      ],
+      "tris": 932,
+      "collide": "hull",
+      "extra": {
+        "MimicChest_Jaw_Glow": {
+          "color": "#ff9252",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "MimicChest_Jaw": [
+          -0.0,
+          1.847,
+          1.0739
+        ],
+        "MimicChest_Jaw_Glow": [
+          -0.0,
+          1.847,
+          1.0739
+        ]
+      }
+    }
+  ]
+}

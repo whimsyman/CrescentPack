@@ -1,0 +1,19 @@
+{
+  "about": "Leaves and a tiny reward glint lift away as the avatar gathers the crop. Award the crop on the server.",
+  "spec": {
+    "animation": "gather_crop",
+    "marker": "Harvest",
+    "effect": "harvest",
+    "sound": "collect_crop",
+    "volume": 0.56,
+    "offset": [
+      0,
+      0,
+      -2.25
+    ],
+    "view": {
+      "distance": 10.4,
+      "angle": 53
+    }
+  }
+}

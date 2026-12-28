@@ -1,0 +1,10 @@
+{
+  "about": "Five divisions and loose symbols for a potion station seal.",
+  "spec": {
+    "shape": "rune",
+    "color": "#ffc588",
+    "size": 1024,
+    "points": 5,
+    "seed": 550
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "about": "A clean long sweep that follows a blade on its cutting plane.",
+  "spec": {
+    "shape": "arc",
+    "color": "#86f7e6",
+    "size": 1024,
+    "sweep": 215,
+    "width": 0.38,
+    "rough": 0.18
+  }
+}

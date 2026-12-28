@@ -1,0 +1,57 @@
+{
+  "about": "Small glass shards scatter over a cold sustained resonance. Use on freeze confirmation.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.452,
+    "punch": 0.19,
+    "seed": 16320,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 0.646,
+        "volume": 0.69,
+        "material": "glass",
+        "decay": 0.62016,
+        "pitch": 1011
+      },
+      {
+        "wave": "struck",
+        "time": 0.504,
+        "volume": 0.45,
+        "material": "glass",
+        "decay": 0.48384,
+        "pitch": 669,
+        "start": 0.021
+      },
+      {
+        "wave": "scrape",
+        "time": 0.288,
+        "volume": 0.447,
+        "low": 7732,
+        "grain": 1500,
+        "pitch": [
+          1800,
+          3202
+        ]
+      },
+      {
+        "wave": "crackle",
+        "time": 0.512,
+        "volume": 0.532,
+        "high": 2208,
+        "low": 9980,
+        "grain": 363,
+        "start": 0.062
+      },
+      {
+        "wave": "noise",
+        "time": 0.31,
+        "volume": 0.553,
+        "high": 660,
+        "low": 4575
+      }
+    ]
+  }
+}

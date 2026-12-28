@@ -1,0 +1,20 @@
+{
+  "about": "Fourteen cuts in under a second from two layers with copies: each copy starts 55 ms later, thrown to a random angle and place around the target. A final wide cross cut lands after a short gap, and that gap is what makes the last hit feel heavy.",
+  "spec": {
+    "length": 1.6,
+    "view": {"look": [0, 3.4, -5], "distance": 17},
+    "layers": [
+      {"kind": "card", "name": "cuts", "texture": {"shape": "slash", "frames": 16, "width": 0.45}, "copies": 14, "every": 0.055, "start": 0, "time": 0.17, "at": [0, 3.2, -7], "atRandom": [2.2, 1.8, 1.6], "turnRandom": [80, 180, 180], "size": 11.5, "grow": [0.8, 1.15], "spin": -60, "color": ["#ffffff", "#7fd0ff"], "fade": [0, 0, 1], "brightness": 2},
+      {"kind": "card", "name": "dark cuts", "texture": {"shape": "slash", "width": 0.35}, "copies": 8, "every": 0.09, "start": 0.03, "time": 0.26, "at": [0, 3.2, -7], "atRandom": [2.4, 2, 1.6], "turnRandom": [80, 180, 180], "size": 13, "spin": -40, "color": ["#2450d8", "#0b1440"], "fade": [0.1, 0.3, 1]},
+      {"kind": "particles", "name": "chips", "texture": "streak", "start": 0, "time": 0.8, "rate": 70, "life": [0.15, 0.3], "at": [0, 3.2, -7], "area": [3, 3, 3], "shape": "ball", "speed": [16, 34], "face": "velocity", "size": [0.9, 0], "color": ["#ffffff", "#7fd0ff"], "fade": [0, 1]},
+      {"kind": "screen", "name": "last hit frame", "start": 1.0, "time": 0.08, "contrast": 1.2, "saturation": -1, "fade": [0, 0, 1]},
+      {"kind": "card", "name": "cross cut A", "texture": {"shape": "streak"}, "start": 1.0, "time": 0.3, "at": [0, 3.2, -7], "face": "camera", "rotation": 52, "size": [3.2, 26], "grow": [[0, 0.5], [0.2, 1], [1, 1.1]], "color": ["#ffffff", "#58b4ff"], "fade": [0, 0.1, 1], "brightness": 2},
+      {"kind": "card", "name": "cross cut B", "texture": {"shape": "streak"}, "start": 1.04, "time": 0.3, "at": [0, 3.2, -7], "face": "camera", "rotation": -48, "size": [3.2, 26], "grow": [[0, 0.5], [0.2, 1], [1, 1.1]], "color": ["#ffffff", "#58b4ff"], "fade": [0, 0.1, 1], "brightness": 2},
+      {"kind": "card", "name": "last ring", "texture": "shock", "start": 1.02, "time": 0.4, "at": [0, 3.2, -7], "face": "camera", "size": 20, "grow": [0.1, 0.9, 1], "color": ["#d8f1ff", "#2450c8"], "fade": [0, 0.4, 1]},
+      {"kind": "particles", "name": "burst", "texture": "shard", "start": 1.02, "time": 0.05, "count": 26, "life": [0.3, 0.6], "at": [0, 3.2, -7], "area": [1, 1, 1], "shape": "ball", "speed": [24, 48], "drag": 4, "rotation": [0, 360], "spin": [-300, 300], "size": [0.9, 0], "color": ["#ffffff", "#3a7bff"], "fade": [0, 0, 1]},
+      {"kind": "light", "start": 1.0, "time": 0.35, "at": [0, 4, -7], "range": 26, "brightness": 7, "color": "#7fc4ff", "fade": [0, 1]},
+      {"kind": "shake", "start": 0, "time": 0.9, "amount": 0.18},
+      {"kind": "shake", "start": 1.0, "time": 0.35, "amount": 0.9}
+    ]
+  }
+}

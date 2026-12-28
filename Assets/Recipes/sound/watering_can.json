@@ -1,0 +1,52 @@
+{
+  "about": "A metal lip taps against the can, then uneven streams of droplets and a gentle ground splash.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 21522,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 0.227,
+        "volume": 0.32,
+        "material": "metal",
+        "decay": 0.21792,
+        "pitch": 693
+      },
+      {
+        "wave": "droplets",
+        "time": 1.217,
+        "volume": 0.44,
+        "grain": 303,
+        "attack": 0.08,
+        "hold": 0.53,
+        "pitch": [
+          701,
+          942
+        ],
+        "start": 0.072
+      },
+      {
+        "wave": "noise",
+        "time": 1.177,
+        "volume": 0.34,
+        "high": 664,
+        "low": 5514,
+        "attack": 0.108,
+        "hold": 0.52,
+        "start": 0.09
+      },
+      {
+        "wave": "droplets",
+        "time": 0.842,
+        "volume": 0.16,
+        "grain": 75,
+        "pitch": 322,
+        "start": 0.192
+      }
+    ]
+  }
+}

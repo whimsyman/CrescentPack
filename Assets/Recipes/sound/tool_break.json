@@ -1,0 +1,57 @@
+{
+  "about": "Sharp tensile snap with separated high fragments and a short low fall. Use once as a durability boundary is crossed.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 17986,
+    "layers": [
+      {
+        "wave": "noise",
+        "time": 0.046,
+        "volume": 0.9,
+        "high": 410,
+        "low": 9474
+      },
+      {
+        "wave": "struck",
+        "time": 0.386,
+        "volume": 0.56,
+        "material": "glass",
+        "decay": 0.37056,
+        "pitch": 764
+      },
+      {
+        "wave": "scrape",
+        "time": 0.17,
+        "volume": 0.63,
+        "grain": 841,
+        "pitch": [
+          932,
+          303
+        ]
+      },
+      {
+        "wave": "crackle",
+        "time": 0.412,
+        "volume": 0.56,
+        "high": 530,
+        "low": 6919,
+        "grain": 118,
+        "start": 0.031
+      },
+      {
+        "wave": "sine",
+        "time": 0.182,
+        "volume": 0.56,
+        "drive": 1.6,
+        "pitch": [
+          166,
+          67
+        ]
+      }
+    ]
+  }
+}

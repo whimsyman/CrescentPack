@@ -1,0 +1,176 @@
+{
+  "about": "An arched stream slopes down to a bed, followed by ripples, droplets and deep green leaves.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0,
+        "time": 0.73,
+        "to": [
+          0,
+          0.09,
+          0
+        ],
+        "width": [
+          0.27,
+          0.64
+        ],
+        "color": "#43baf2",
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0,
+          0.1,
+          0.16,
+          1
+        ],
+        "light": 0.35,
+        "from": [
+          1.72,
+          2.53,
+          0.5
+        ],
+        "reach": 0.18,
+        "curve": [
+          0.8,
+          1
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "bubble",
+        "texture": "bubble",
+        "start": 0.12,
+        "time": 0.5,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "count": 3,
+        "color": "#43baf2",
+        "light": 0.18,
+        "life": [
+          0.2,
+          0.45
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.4,
+          0.28,
+          0.16
+        ],
+        "speed": [
+          3,
+          6
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          -20,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "rate": 22
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.17,
+        "time": 0.5,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 3.45,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#43baf2",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true,
+        "copies": 2,
+        "every": 0.32
+      },
+      {
+        "kind": "particles",
+        "name": "petal",
+        "texture": "petal",
+        "start": 0.71,
+        "time": 0.2,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "count": 8,
+        "color": "#3cb785",
+        "light": 0.18,
+        "life": [
+          0.52,
+          0.78
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.5,
+          0.35,
+          0
+        ],
+        "speed": [
+          2,
+          4
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          1.3,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ]
+      }
+    ],
+    "view": {
+      "person": false,
+      "distance": 5.8
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "models": [
+    {
+      "name": "greatsword",
+      "dims": [
+        2.816,
+        0.7,
+        7.9
+      ],
+      "tris": 2184,
+      "collide": "none",
+      "extra": {
+        "greatsword_Handle_Glow": {
+          "color": "#7fe0ff",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "greatsword_Handle": [
+          0.0,
+          1.548,
+          -0.0
+        ],
+        "greatsword_Handle_Glow": [
+          0.0,
+          1.548,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "oak_tree",
+      "dims": [
+        6.984,
+        5.822,
+        10.548
+      ],
+      "tris": 1076,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "pet_dragon",
+      "dims": [
+        2.564,
+        2.479,
+        2.747
+      ],
+      "tris": 2822,
+      "collide": "none",
+      "extra": {},
+      "pivots": {
+        "pet_dragon_WingR": [
+          0.28,
+          1.3133,
+          0.1216
+        ],
+        "pet_dragon_WingL": [
+          -0.28,
+          1.3133,
+          0.1216
+        ]
+      }
+    },
+    {
+      "name": "plasma_blaster",
+      "dims": [
+        5.055,
+        0.975,
+        2.23
+      ],
+      "tris": 3692,
+      "collide": "none",
+      "extra": {
+        "plasma_blaster_Handle_Glow": {
+          "color": "#4fe3ff",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "plasma_blaster_Handle": [
+          -0.9925,
+          0.534,
+          0.0977
+        ],
+        "plasma_blaster_Handle_Glow": [
+          -0.9925,
+          0.534,
+          0.0977
+        ],
+        "plasma_blaster_Trigger": [
+          -0.5175,
+          1.02,
+          0.0977
+        ]
+      }
+    },
+    {
+      "name": "street_lantern",
+      "dims": [
+        2.38,
+        1.582,
+        6.724
+      ],
+      "tris": 1952,
+      "collide": "hull",
+      "extra": {
+        "street_lantern_Lamp_Glass": {
+          "color": "#ffd98a",
+          "material": "Glass",
+          "transparency": 0.55
+        },
+        "street_lantern_Lamp_Glow": {
+          "color": "#ffb648",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "street_lantern_Lamp": [
+          -0.7499,
+          5.9639,
+          -0.0097
+        ],
+        "street_lantern_Lamp_Glass": [
+          -0.7499,
+          5.9639,
+          -0.0097
+        ],
+        "street_lantern_Lamp_Glow": [
+          -0.7499,
+          5.9639,
+          -0.0097
+        ]
+      }
+    },
+    {
+      "name": "treasure_chest",
+      "dims": [
+        4.959,
+        2.992,
+        2.885
+      ],
+      "tris": 5412,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {
+        "treasure_chest_Lid": [
+          -0.0,
+          1.8,
+          1.284
+        ]
+      }
+    }
+  ]
+}

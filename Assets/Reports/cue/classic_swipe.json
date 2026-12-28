@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "marker": "Hit",
+  "time": 0.3333333432674408,
+  "events": [
+    {
+      "name": "Hit",
+      "value": "",
+      "authored": 0.3199999928474426,
+      "frame": 10,
+      "time": 0.3333333432674408
+    }
+  ],
+  "maxAudioOnsetMs": 6.00907039642334,
+  "animation": {
+    "schema": 1,
+    "rig": "R6",
+    "fps": 30.0,
+    "duration": 0.7333333492279053,
+    "loop": false,
+    "frames": 23,
+    "peakSpeed": 39.20322036743164,
+    "peakTime": 0.28333333134651184,
+    "maxTurn": 33.39601135253906,
+    "turnJoint": "Right Arm",
+    "floorPenetration": 0.11180680990219116,
+    "markers": [
+      {
+        "name": "Hit",
+        "value": "",
+        "authored": 0.3199999928474426,
+        "frame": 10,
+        "time": 0.3333333432674408
+      }
+    ],
+    "review": []
+  },
+  "effect": {
+    "schema": 1,
+    "duration": 0.55,
+    "loop": false,
+    "samples": [
+      0.0147,
+      0.0493,
+      0.0814,
+      0.1107,
+      0.1507,
+      0.2201,
+      0.3268
+    ],
+    "peakParticles": 18,
+    "emitted": 18,
+    "debris": 0,
+    "textures": 4,
+    "whiteFraction": 0.0069,
+    "daylightFraction": 0.0494,
+    "overdraw": 0.0511,
+    "review": [],
+    "timeline": [
+      {
+        "kind": "card",
+        "name": "main arc",
+        "start": 0,
+        "end": 0.24
+      },
+      {
+        "kind": "card",
+        "name": "after arc",
+        "start": 0.03,
+        "end": 0.37
+      },
+      {
+        "kind": "card",
+        "name": "thin edge",
+        "start": 0,
+        "end": 0.18
+      },
+      {
+        "kind": "particles",
+        "name": "sparks",
+        "start": 0.05,
+        "end": 0.43
+      },
+      {
+        "kind": "light",
+        "name": "light",
+        "start": 0,
+        "end": 0.2
+      },
+      {
+        "kind": "sound",
+        "name": "sound",
+        "start": 0,
+        "end": 0
+      }
+    ]
+  },
+  "sound": {
+    "versions": [
+      {
+        "seconds": 0.494875283446712,
+        "peakDb": -1.6999997119851575,
+        "rmsDb": -15.734268253012145,
+        "monoDb": -0.16677505598702147,
+        "seamRatio": 0.0,
+        "onsetMs": 4.44444465637207
+      },
+      {
+        "seconds": 0.4731065759637188,
+        "peakDb": -1.6999997119851575,
+        "rmsDb": -15.787171045494484,
+        "monoDb": -0.16982246459402092,
+        "seamRatio": 0.0,
+        "onsetMs": 6.00907039642334
+      },
+      {
+        "seconds": 0.4845804988662131,
+        "peakDb": -1.6999997119851575,
+        "rmsDb": -14.915555914179045,
+        "monoDb": -0.17073162473991543,
+        "seamRatio": 0.0,
+        "onsetMs": 3.2879817485809326
+      },
+      {
+        "seconds": 0.4854195011337869,
+        "peakDb": -1.6999997119851575,
+        "rmsDb": -14.58527165421694,
+        "monoDb": -0.17040469151073484,
+        "seamRatio": 0.0,
+        "onsetMs": 4.149659633636475
+      }
+    ],
+    "sampleRate": 44100,
+    "channels": "stereo",
+    "loop": false,
+    "bandsPercent": [
+      0.09805824607610704,
+      36.68876647949219,
+      63.21317672729492
+    ]
+  },
+  "review": []
+}

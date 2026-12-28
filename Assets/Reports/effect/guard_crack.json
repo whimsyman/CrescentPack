@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "duration": 1.33,
+  "loop": false,
+  "samples": [
+    0.0742,
+    0.1967,
+    0.3516,
+    0.429,
+    0.5644,
+    0.745,
+    1.0224
+  ],
+  "peakParticles": 36,
+  "emitted": 36,
+  "debris": 0,
+  "textures": 3,
+  "whiteFraction": 0.0003,
+  "daylightFraction": 0.179,
+  "overdraw": 0.2603,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "shape",
+      "name": "shape",
+      "start": 0,
+      "end": 0.35
+    },
+    {
+      "kind": "card",
+      "name": "crack",
+      "start": 0.1,
+      "end": 0.55
+    },
+    {
+      "kind": "particles",
+      "name": "shard",
+      "start": 0.32,
+      "end": 1.33
+    },
+    {
+      "kind": "card",
+      "name": "shock",
+      "start": 0.35,
+      "end": 0.79
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 0.31,
+      "end": 0.66
+    }
+  ]
+}

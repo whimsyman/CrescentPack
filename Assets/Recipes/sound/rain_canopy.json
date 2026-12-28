@@ -1,0 +1,60 @@
+{
+  "about": "A wide curtain of rain on leaves. Soft impacts under the canopy sit in a separate register from open-air drizzle.",
+  "spec": {
+    "variants": 1,
+    "mono": false,
+    "peakDb": -11,
+    "room": 0,
+    "punch": 0.02,
+    "seed": 19907,
+    "layers": [
+      {
+        "wave": "noise",
+        "time": 8.69,
+        "volume": 0.42,
+        "high": 419,
+        "low": 4628,
+        "wide": 0.94,
+        "attack": 0.006,
+        "hold": 8.677999999999999,
+        "decay": 0.006
+      },
+      {
+        "wave": "crackle",
+        "time": 8.69,
+        "volume": 0.64,
+        "high": 586,
+        "low": 4571,
+        "grain": 426,
+        "wide": 0.98,
+        "attack": 0.006,
+        "hold": 8.677999999999999,
+        "decay": 0.006
+      },
+      {
+        "wave": "droplets",
+        "time": 8.69,
+        "volume": 0.127,
+        "wide": 1,
+        "grain": 87,
+        "pitch": 1343,
+        "attack": 0.006,
+        "hold": 8.677999999999999,
+        "decay": 0.006
+      },
+      {
+        "wave": "wind",
+        "time": 8.69,
+        "volume": 0.29,
+        "wide": 0.6,
+        "low": 611,
+        "pitch": 122,
+        "attack": 0.006,
+        "hold": 8.677999999999999,
+        "decay": 0.006
+      }
+    ],
+    "loop": true,
+    "highpass": 35
+  }
+}

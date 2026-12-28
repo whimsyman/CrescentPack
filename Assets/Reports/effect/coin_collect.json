@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "duration": 0.94,
+  "loop": false,
+  "samples": [
+    0.0388,
+    0.1299,
+    0.1983,
+    0.2895,
+    0.4263,
+    0.5722,
+    0.7454
+  ],
+  "peakParticles": 10,
+  "emitted": 10,
+  "debris": 0,
+  "textures": 4,
+  "whiteFraction": 0,
+  "daylightFraction": 0.0246,
+  "overdraw": 0.2235,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "card",
+      "name": "ring",
+      "start": 0,
+      "end": 0.32
+    },
+    {
+      "kind": "card",
+      "name": "star",
+      "start": 0.09,
+      "end": 0.94
+    },
+    {
+      "kind": "card",
+      "name": "glow",
+      "start": 0.135,
+      "end": 0.835
+    },
+    {
+      "kind": "particles",
+      "name": "square",
+      "start": 0.12,
+      "end": 0.66
+    }
+  ]
+}

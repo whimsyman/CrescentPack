@@ -1,0 +1,12 @@
+{
+  "about": "A low-poly canyon landscape with editable Studio maps. Inspect traversal before you place the start.",
+  "spec": {
+    "biome": "canyon",
+    "seed": 166,
+    "style": "low-poly",
+    "size": 384,
+    "water": 0.16,
+    "height": 74,
+    "spawn": 21
+  }
+}

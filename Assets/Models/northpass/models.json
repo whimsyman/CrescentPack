@@ -1,0 +1,148 @@
+{
+  "models": [
+    {
+      "name": "WindPine",
+      "dims": [
+        13.133,
+        12.812,
+        27.268
+      ],
+      "tris": 678,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "CragPine",
+      "dims": [
+        11.026,
+        9.045,
+        17.187
+      ],
+      "tris": 612,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "TarnSpruce",
+      "dims": [
+        12.185,
+        11.316,
+        32.302
+      ],
+      "tris": 776,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "SplitGneiss",
+      "dims": [
+        9.095,
+        5.254,
+        5.924
+      ],
+      "tris": 122,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "GraniteBench",
+      "dims": [
+        10.421,
+        7.207,
+        2.281
+      ],
+      "tris": 102,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "TarnCabin",
+      "dims": [
+        19.664,
+        25.789,
+        19.979
+      ],
+      "tris": 4080,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "LogSaw",
+      "dims": [
+        3.157,
+        2.426,
+        4.437
+      ],
+      "tris": 300,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "DriftPier",
+      "dims": [
+        6.18,
+        16.65,
+        6.897
+      ],
+      "tris": 1248,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "SplitRail",
+      "dims": [
+        9.577,
+        0.682,
+        3.932
+      ],
+      "tris": 60,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "DrySedge",
+      "dims": [
+        2.919,
+        1.944,
+        1.701
+      ],
+      "tris": 96,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "AshSkiff",
+      "dims": [
+        4.054,
+        13.303,
+        1.999
+      ],
+      "tris": 240,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "RidgeBirch",
+      "dims": [
+        9.346,
+        6.996,
+        19.274
+      ],
+      "tris": 578,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "about": "A bubble shield that loops while it is up. The ball is a ForceField, which only shows at its rim, so the player sees out. Slow hexagon-like flecks and a turning ring keep it alive without covering the view.",
+  "spec": {
+    "length": 2,
+    "loop": true,
+    "layers": [
+      {"kind": "shape", "name": "bubble", "form": "ball", "material": "ForceField", "start": 0, "time": 2, "at": [0, 3, 0], "size": [9, 9.25, 9], "ease": "linear", "color": ["#6fd0ff", "#a8e6ff", "#6fd0ff"], "fade": [0, 0]},
+      {"kind": "card", "name": "rim", "texture": "bubble", "start": 0, "time": 2, "at": [0, 3, 0], "face": "camera", "size": [10.2, 10.2], "color": "#4fb8ff", "fade": [0.25, 0.4, 0.25]},
+      {"kind": "card", "name": "ground ring", "texture": "ring", "flat": true, "start": 0, "time": 2, "at": [0, 0.12, 0], "size": 10.5, "color": "#2f8ce0", "fade": [0.2, 0.35, 0.2]},
+      {"kind": "card", "name": "rune ring", "texture": {"shape": "rune", "points": 6}, "flat": true, "start": 0, "time": 2, "at": [0, 0.1, 0], "size": 8.5, "spin": 60, "ease": "linear", "color": "#3f9be8", "fade": [0.45, 0.45]},
+      {"kind": "particles", "name": "flecks", "texture": {"shape": "square"}, "start": 0, "time": 2, "rate": 12, "life": [0.6, 1.0], "at": [0, 3, 0], "shape": "ball", "surface": true, "area": [9, 9, 9], "speed": [0, 0.2], "size": [[0, 0], [0.3, 0.55], [1, 0]], "rotation": [45, 45], "color": "#c8f0ff", "fade": [0.2, 0.3, 1]},
+      {"kind": "particles", "name": "motes", "texture": "glow", "start": 0, "time": 2, "rate": 10, "life": [0.8, 1.4], "at": [0, 0.3, 0], "shape": "disc", "surface": true, "area": [9.5, 0, 9.5], "speed": [2, 4], "direction": "up", "size": [0.35, 0], "color": "#8fdcff", "fade": [0.1, 0.2, 1]},
+      {"kind": "light", "start": 0, "time": 2, "at": [0, 3, 0], "range": 13, "brightness": 1.2, "color": "#6fc8ff", "fade": [0, 0.2, 0]}
+    ]
+  }
+}

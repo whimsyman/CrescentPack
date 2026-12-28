@@ -1,0 +1,12 @@
+{
+  "about": "A low-poly archipelago landscape with editable Studio maps. Inspect traversal before you place the start.",
+  "spec": {
+    "biome": "archipelago",
+    "seed": 51,
+    "style": "low-poly",
+    "size": 384,
+    "water": 0.25,
+    "height": 86,
+    "spawn": 21
+  }
+}

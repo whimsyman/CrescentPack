@@ -1,0 +1,61 @@
+{
+  "about": "Two swell periods overlap in a wide ocean wash. Use at the shoreline with a slow distance fade.",
+  "spec": {
+    "variants": 1,
+    "mono": false,
+    "peakDb": -10,
+    "room": 0,
+    "punch": 0.02,
+    "seed": 19669,
+    "layers": [
+      {
+        "wave": "noise",
+        "time": 9.3,
+        "volume": 0.65,
+        "high": 217,
+        "low": 3882,
+        "wide": 0.94,
+        "tremolo": [
+          0.177,
+          0.77
+        ],
+        "attack": 0.006,
+        "hold": 9.288,
+        "decay": 0.006
+      },
+      {
+        "wave": "rumble",
+        "time": 9.3,
+        "volume": 0.38,
+        "low": 1104,
+        "high": 62,
+        "wide": 0.59,
+        "tremolo": [
+          0.21,
+          0.72
+        ],
+        "attack": 0.006,
+        "hold": 9.288,
+        "decay": 0.006
+      },
+      {
+        "wave": "crackle",
+        "time": 9.3,
+        "volume": 0.22,
+        "high": 1103,
+        "low": 7764,
+        "grain": 1112,
+        "wide": 1,
+        "tremolo": [
+          0.171,
+          0.844
+        ],
+        "attack": 0.006,
+        "hold": 9.288,
+        "decay": 0.006
+      }
+    ],
+    "loop": true,
+    "highpass": 35
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 0.8333333134651184,
+  "loop": false,
+  "frames": 26,
+  "peakSpeed": 12.69681167602539,
+  "peakTime": 0.28333333134651184,
+  "maxTurn": 26.61357879638672,
+  "turnJoint": "RightUpperArm",
+  "floorPenetration": 0.2159019112586975,
+  "markers": [
+    {
+      "name": "Evade",
+      "value": "",
+      "authored": 0.14000000059604645,
+      "frame": 4,
+      "time": 0.13333334028720856
+    },
+    {
+      "name": "Plant",
+      "value": "",
+      "authored": 0.3799999952316284,
+      "frame": 11,
+      "time": 0.36666667461395264
+    }
+  ],
+  "review": []
+}

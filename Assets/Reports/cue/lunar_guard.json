@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "marker": "Parry",
+  "time": 0.20000000298023224,
+  "events": [
+    {
+      "name": "Parry",
+      "value": "",
+      "authored": 0.20000000298023224,
+      "frame": 6,
+      "time": 0.20000000298023224
+    }
+  ],
+  "maxAudioOnsetMs": 0.22675736248493195,
+  "animation": {
+    "schema": 1,
+    "rig": "R15",
+    "fps": 30.0,
+    "duration": 0.7333333492279053,
+    "loop": false,
+    "frames": 23,
+    "peakSpeed": 29.098968505859375,
+    "peakTime": 0.18333333730697632,
+    "maxTurn": 44.04739761352539,
+    "turnJoint": "LeftUpperArm",
+    "floorPenetration": 0.12531763315200806,
+    "markers": [
+      {
+        "name": "Parry",
+        "value": "",
+        "authored": 0.20000000298023224,
+        "frame": 6,
+        "time": 0.20000000298023224
+      },
+      {
+        "name": "Recover",
+        "value": "",
+        "authored": 0.47999998927116394,
+        "frame": 14,
+        "time": 0.46666666865348816
+      }
+    ],
+    "review": []
+  },
+  "effect": {
+    "schema": 1,
+    "duration": 0.84,
+    "loop": false,
+    "samples": [
+      0.0428,
+      0.108,
+      0.1568,
+      0.2017,
+      0.275,
+      0.4054,
+      0.6091
+    ],
+    "peakParticles": 31,
+    "emitted": 31,
+    "debris": 0,
+    "textures": 6,
+    "whiteFraction": 0.0002,
+    "daylightFraction": 0.1074,
+    "overdraw": 0.3729,
+    "review": [],
+    "timeline": [
+      {
+        "kind": "card",
+        "name": "shock",
+        "start": 0.06,
+        "end": 0.38
+      },
+      {
+        "kind": "card",
+        "name": "arc",
+        "start": 0.04,
+        "end": 0.3
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "start": 0,
+        "end": 0.155
+      },
+      {
+        "kind": "card",
+        "name": "arc",
+        "start": 0.075,
+        "end": 0.335
+      },
+      {
+        "kind": "card",
+        "name": "arc",
+        "start": 0.09,
+        "end": 0.35
+      },
+      {
+        "kind": "card",
+        "name": "star",
+        "start": 0.11,
+        "end": 0.29
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "start": 0.135,
+        "end": 0.455
+      },
+      {
+        "kind": "light",
+        "name": "light",
+        "start": 0.11,
+        "end": 0.3
+      },
+      {
+        "kind": "particles",
+        "name": "spark",
+        "start": 0.112,
+        "end": 0.822
+      },
+      {
+        "kind": "particles",
+        "name": "shard",
+        "start": 0.13,
+        "end": 0.84
+      },
+      {
+        "kind": "sound",
+        "name": "sound",
+        "start": 0,
+        "end": 0
+      }
+    ]
+  },
+  "sound": {
+    "versions": [
+      {
+        "seconds": 0.629092970521542,
+        "peakDb": -3.9999997170243584,
+        "rmsDb": -21.426407515253707,
+        "monoDb": 9.643274665532861e-15,
+        "seamRatio": 0.0,
+        "onsetMs": 0.11337868124246596
+      },
+      {
+        "seconds": 0.6099319727891156,
+        "peakDb": -3.9999997170243584,
+        "rmsDb": -20.71009572953761,
+        "monoDb": -1.8370438237840509e-13,
+        "seamRatio": 0.0,
+        "onsetMs": 0.22675736248493197
+      },
+      {
+        "seconds": 0.5741723356009071,
+        "peakDb": -3.9999997170243584,
+        "rmsDb": -20.667048907643427,
+        "monoDb": -9.305760052239321e-14,
+        "seamRatio": 0.0,
+        "onsetMs": 0.11337868124246596
+      }
+    ],
+    "sampleRate": 44100,
+    "channels": "mono",
+    "loop": false,
+    "bandsPercent": [
+      6.774618625640869,
+      83.52454376220703,
+      9.700836181640623
+    ]
+  },
+  "review": []
+}

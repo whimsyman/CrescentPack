@@ -1,0 +1,17 @@
+{
+  "about": "A small hit spark for normal attacks, over in 0.3 s because it plays constantly. One star, one ring and a few streaks, each a different size and speed. If it hides the character it is too big.",
+  "spec": {
+    "length": 0.4,
+    "view": {"look": [0, 3.2, -3], "distance": 13},
+    "layers": [
+      {"kind": "card", "name": "star", "texture": {"shape": "star", "points": 6}, "start": 0, "time": 0.1, "at": [0, 3.2, -3], "face": "camera", "size": 6.5, "grow": [0.5, 1.1], "rotation": 18, "spin": 20, "color": ["#ffffff", "#ffe08a"], "fade": [0, 0, 1]},
+      {"kind": "card", "name": "ring", "texture": "ring", "start": 0.02, "time": 0.2, "at": [0, 3.2, -3], "face": "camera", "size": 7, "grow": [0.2, 0.9, 1], "color": ["#ffffff", "#ff9a2e"], "fade": [0, 0.3, 1]},
+      {"kind": "card", "name": "dark burst", "texture": {"shape": "lines", "points": 14}, "start": 0, "time": 0.2, "at": [0, 3.2, -3], "face": "camera", "size": 11, "grow": [0.6, 1.1], "color": "#3a1608", "fade": [0.05, 0.25, 1]},
+      {"kind": "particles", "name": "streaks", "texture": "streak", "start": 0, "time": 0.03, "count": 12, "life": [0.12, 0.24], "at": [0, 3.2, -3], "shape": "ball", "area": [0.6, 0.6, 0.6], "speed": [24, 46], "drag": 5, "face": "velocity", "size": [1.2, 0.1], "color": ["#ffffff", "#ffb03a"], "fade": [0, 1]},
+      {"kind": "particles", "name": "bits", "texture": "glow", "start": 0, "time": 0.03, "count": 8, "life": [0.2, 0.38], "at": [0, 3.2, -3], "speed": [8, 18], "spread": [80, 80], "direction": "up", "gravity": [0, -50, 0], "size": [0.4, 0], "color": ["#fff2c0", "#ff7a1e"], "fade": [0, 1]},
+      {"kind": "light", "start": 0, "time": 0.12, "at": [0, 3.2, -3.5], "range": 9, "brightness": 3, "color": "#ffc46a", "fade": [0, 1]},
+      {"kind": "shake", "start": 0, "time": 0.12, "amount": 0.22},
+      {"kind": "sound", "sound": "HeavyHit", "start": 0, "volume": 0.6}
+    ]
+  }
+}

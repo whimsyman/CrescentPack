@@ -1,0 +1,47 @@
+{
+  "about": "Taut fiber release followed by the body of the bow and a fast air tail. Play at release, not impact.",
+  "spec": {
+    "variants": 4,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 19720,
+    "layers": [
+      {
+        "wave": "pluck",
+        "time": 0.237,
+        "volume": 0.79,
+        "pitch": 146
+      },
+      {
+        "wave": "struck",
+        "time": 0.22,
+        "volume": 0.6,
+        "material": "wood",
+        "decay": 0.2112,
+        "pitch": 257
+      },
+      {
+        "wave": "noise",
+        "time": 0.221,
+        "volume": 0.74,
+        "high": 717,
+        "low": [
+          4205,
+          1607
+        ],
+        "start": 0.008
+      },
+      {
+        "wave": "sine",
+        "time": 0.213,
+        "volume": 0.17,
+        "pitch": [
+          783,
+          221
+        ]
+      }
+    ]
+  }
+}

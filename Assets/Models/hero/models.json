@@ -1,0 +1,149 @@
+{
+  "models": [
+    {
+      "name": "greatsword",
+      "dims": [
+        2.8395,
+        0.7,
+        7.9
+      ],
+      "tris": 7182,
+      "collide": "none",
+      "pivots": {
+        "greatsword_Glow": [
+          0.0,
+          1.548,
+          -0.0
+        ],
+        "greatsword": [
+          0.0,
+          1.548,
+          -0.0
+        ]
+      },
+      "extra": {
+        "greatsword_Glow": {
+          "material": "Neon",
+          "color": "#7fe0ff",
+          "transparency": 0
+        }
+      }
+    },
+    {
+      "name": "oak_tree",
+      "dims": [
+        7.2326,
+        5.9733,
+        10.7065
+      ],
+      "tris": 9170,
+      "collide": "hull",
+      "pivots": {},
+      "extra": {}
+    },
+    {
+      "name": "pet_dragon",
+      "dims": [
+        2.5657,
+        2.4811,
+        2.7658
+      ],
+      "tris": 6392,
+      "collide": "none",
+      "pivots": {
+        "WingL": [
+          -0.28,
+          1.3317,
+          0.1204
+        ],
+        "WingR": [
+          0.28,
+          1.3317,
+          0.1204
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "name": "plasma_blaster",
+      "dims": [
+        5.055,
+        0.9761,
+        2.23
+      ],
+      "tris": 8148,
+      "collide": "none",
+      "pivots": {
+        "Trigger": [
+          -0.5175,
+          1.02,
+          0.0981
+        ],
+        "plasma_blaster_Glow": [
+          -0.9925,
+          0.534,
+          0.0981
+        ],
+        "plasma_blaster": [
+          -0.9925,
+          0.534,
+          0.0981
+        ]
+      },
+      "extra": {
+        "plasma_blaster_Glow": {
+          "material": "Neon",
+          "color": "#4fe3ff",
+          "transparency": 0
+        }
+      }
+    },
+    {
+      "name": "street_lantern",
+      "dims": [
+        2.388,
+        1.58,
+        6.7357
+      ],
+      "tris": 3954,
+      "collide": "hull",
+      "pivots": {
+        "Lamp_Glow": [
+          -0.754,
+          5.9757,
+          0.0023
+        ],
+        "Lamp": [
+          -0.754,
+          5.9757,
+          0.0023
+        ]
+      },
+      "extra": {
+        "Lamp_Glow": {
+          "material": "Neon",
+          "color": "#ffb648",
+          "transparency": 0
+        }
+      }
+    },
+    {
+      "name": "treasure_chest",
+      "dims": [
+        4.9587,
+        2.9928,
+        2.902
+      ],
+      "tris": 9336,
+      "collide": "hull",
+      "pivots": {
+        "Lid": [
+          -0.0,
+          1.8,
+          1.2836
+        ]
+      },
+      "extra": {}
+    }
+  ]
+}

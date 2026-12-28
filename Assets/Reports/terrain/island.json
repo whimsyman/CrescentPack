@@ -1,0 +1,52 @@
+{
+  "spec": {
+    "biome": "island",
+    "seed": 31,
+    "style": "low-poly",
+    "size": 384,
+    "water": 0.32,
+    "height": 112,
+    "spawn": 21
+  },
+  "size": [
+    384.0,
+    112.0,
+    384.0
+  ],
+  "seaLevel": 35.84000015258789,
+  "centerHeight": 71.68000030517578,
+  "spawnRadius": 21.0,
+  "seed": 31,
+  "grid": 96,
+  "walkable": 2889,
+  "dry": 3421,
+  "connected": 2837,
+  "regions": 11,
+  "suggestedSpawn": {
+    "ground": [
+      1.9999923706054688,
+      71.68000030517578,
+      1.9999923706054688
+    ],
+    "sample": [
+      48,
+      48
+    ],
+    "connected": 2837,
+    "width": 28
+  },
+  "materials": {
+    "Grass": 955,
+    "LeafyGrass": 1872,
+    "Rock": 162,
+    "Sand": 6222,
+    "Slate": 5
+  },
+  "notes": [
+    "island · 384 studs square · 112.0 studs high · 4224 land triangles · 2864 water triangles.",
+    "Native map estimate: 37% dry, 84% at or below 35° on dry land, 30% of the total map reachable by slope from center. Green is walkable, rust is steep, blue is underwater.",
+    "Use island.glb at one stud per unit for the mesh. Anchor Land, use precise collision for paths and disable collision on Water. For editable native terrain, import height.png and materials.png together in Terrain Editor at 384 × 112 × 384 studs. Fill native water separately up to 35.8 studs above the bottom.",
+    "Yellow cross on traversal.png marks a possible start. Ground at (2.0, 71.7, 2.0) relative to the map base center, 28 studs across and 30% connected by slope. Check headroom, props and collision in Studio.",
+    "13242 decorative triangles. Disable collisions for Scenery. Native heightmaps contain ground only."
+  ]
+}

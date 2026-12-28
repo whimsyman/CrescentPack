@@ -1,0 +1,13 @@
+{
+  "about": "One step on stone. Heel, then sole 45 ms later, then grit. Play the variants at random and never the same twice in a row.",
+  "spec": {
+    "variants": 6,
+    "room": 0.1,
+    "layers": [
+      {"wave": "struck", "material": "stone", "time": 0.09, "pitch": 210, "decay": 0.08, "volume": 0.9},
+      {"wave": "noise", "time": 0.05, "attack": 0.001, "decay": 0.04, "low": 2600, "high": 250, "volume": 0.8},
+      {"wave": "noise", "time": 0.07, "start": 0.045, "attack": 0.006, "decay": 0.055, "low": 4200, "high": 700, "volume": 0.45},
+      {"wave": "crackle", "time": 0.1, "start": 0.04, "decay": 0.09, "grain": 420, "low": 6500, "high": 1500, "volume": 0.5}
+    ]
+  }
+}

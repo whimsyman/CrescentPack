@@ -1,0 +1,9 @@
+{
+  "about": "A smooth ribbon with a soft edge for a moving projectile.",
+  "spec": {
+    "shape": "trail",
+    "color": "#ffd58d",
+    "size": 1024,
+    "rough": 0.15
+  }
+}

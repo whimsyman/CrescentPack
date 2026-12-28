@@ -1,0 +1,19 @@
+{
+  "about": "Puffs of clay appear where a construction block would touch down as the hands release it.",
+  "spec": {
+    "animation": "place_block",
+    "marker": "Place",
+    "effect": "dust_landing",
+    "sound": "hammer_build",
+    "volume": 0.56,
+    "offset": [
+      0,
+      0,
+      -2.5
+    ],
+    "view": {
+      "distance": 10.4,
+      "angle": 53
+    }
+  }
+}

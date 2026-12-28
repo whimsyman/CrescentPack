@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "duration": 1.82,
+  "loop": false,
+  "samples": [
+    0.0662,
+    0.1721,
+    0.331,
+    0.5252,
+    0.7635,
+    1.046,
+    1.3903
+  ],
+  "peakParticles": 78,
+  "emitted": 78,
+  "debris": 0,
+  "textures": 3,
+  "whiteFraction": 0,
+  "daylightFraction": 0.0667,
+  "overdraw": 0.1253,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "particles",
+      "name": "square",
+      "start": 0,
+      "end": 1.73
+    },
+    {
+      "kind": "particles",
+      "name": "square",
+      "start": 0,
+      "end": 1.73
+    },
+    {
+      "kind": "particles",
+      "name": "square",
+      "start": 0.045,
+      "end": 1.775
+    },
+    {
+      "kind": "particles",
+      "name": "square",
+      "start": 0.045,
+      "end": 1.775
+    },
+    {
+      "kind": "particles",
+      "name": "square",
+      "start": 0.09,
+      "end": 1.82
+    },
+    {
+      "kind": "particles",
+      "name": "square",
+      "start": 0.09,
+      "end": 1.82
+    },
+    {
+      "kind": "card",
+      "name": "star",
+      "start": 0.09,
+      "end": 0.78
+    },
+    {
+      "kind": "card",
+      "name": "star",
+      "start": 0.09,
+      "end": 0.78
+    },
+    {
+      "kind": "card",
+      "name": "shock",
+      "start": 0.085,
+      "end": 0.555
+    }
+  ]
+}

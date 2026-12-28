@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 1.2999999523162842,
+  "loop": false,
+  "frames": 40,
+  "peakSpeed": 57.194740295410156,
+  "peakTime": 0.4166666567325592,
+  "maxTurn": 63.44602966308594,
+  "turnJoint": "LeftUpperArm",
+  "floorPenetration": 0.2152203917503357,
+  "markers": [
+    {
+      "name": "Hit",
+      "value": "",
+      "authored": 0.1599999964237213,
+      "frame": 5,
+      "time": 0.1666666716337204
+    },
+    {
+      "name": "Hit",
+      "value": "",
+      "authored": 0.46000000834465027,
+      "frame": 14,
+      "time": 0.46666666865348816
+    },
+    {
+      "name": "Hit",
+      "value": "",
+      "authored": 0.9200000166893005,
+      "frame": 28,
+      "time": 0.9333333373069763
+    }
+  ],
+  "review": []
+}

@@ -1,0 +1,165 @@
+{
+  "about": "A small splash at water level. Two waves outlive the spray, so a fishing float stays visible.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0,
+        "time": 0.83,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 6.2,
+        "grow": [
+          0.25,
+          0.83,
+          1
+        ],
+        "color": "#317bab",
+        "fade": [
+          0.16,
+          0.42,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.13,
+        "time": 0.82,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 4.5,
+        "grow": [
+          0.25,
+          0.83,
+          1
+        ],
+        "color": "#dcf8ff",
+        "fade": [
+          0.16,
+          0.42,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "particles",
+        "name": "bubble",
+        "texture": "bubble",
+        "start": 0.02,
+        "time": 0.2,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "count": 13,
+        "color": [
+          "#dcf8ff",
+          "#43baf2"
+        ],
+        "light": 0.18,
+        "life": [
+          0.27,
+          0.48
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.43,
+          0.37,
+          0
+        ],
+        "speed": [
+          3,
+          8
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          -23,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "streak",
+        "texture": "streak",
+        "start": 0.01,
+        "time": 0.2,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "count": 15,
+        "color": "#43baf2",
+        "light": 0.18,
+        "life": [
+          0.17,
+          0.32
+        ],
+        "rotation": 0,
+        "spin": 0,
+        "size": [
+          0.7,
+          0.38,
+          0.21
+        ],
+        "speed": [
+          5,
+          13
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          -27,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "squash": 0.5,
+        "face": "velocity"
+      }
+    ],
+    "view": {
+      "person": false,
+      "distance": 6,
+      "look": [
+        0,
+        0.69,
+        0
+      ]
+    }
+  }
+}

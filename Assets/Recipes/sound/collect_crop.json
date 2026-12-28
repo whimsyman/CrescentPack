@@ -1,0 +1,48 @@
+{
+  "about": "A leafy pull and soft root pop followed by small dirt particles. The high band keeps this legible on phones.",
+  "spec": {
+    "variants": 4,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 21641,
+    "layers": [
+      {
+        "wave": "flutter",
+        "time": 0.199,
+        "volume": 0.62,
+        "low": 4300,
+        "pitch": 23
+      },
+      {
+        "wave": "sine",
+        "time": 0.138,
+        "volume": 0.41,
+        "pitch": [
+          363,
+          838
+        ],
+        "start": 0.029
+      },
+      {
+        "wave": "struck",
+        "time": 0.142,
+        "volume": 0.62,
+        "material": "wood",
+        "decay": 0.13631999999999997,
+        "pitch": 318,
+        "start": 0.038
+      },
+      {
+        "wave": "crackle",
+        "time": 0.172,
+        "volume": 0.51,
+        "high": 958,
+        "low": 4300,
+        "grain": 226,
+        "start": 0.046
+      }
+    ]
+  }
+}

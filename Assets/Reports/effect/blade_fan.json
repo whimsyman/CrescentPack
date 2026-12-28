@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "duration": 0.87,
+  "loop": false,
+  "samples": [
+    0.0359,
+    0.0949,
+    0.1456,
+    0.1962,
+    0.2595,
+    0.3987,
+    0.6224
+  ],
+  "peakParticles": 28,
+  "emitted": 28,
+  "debris": 0,
+  "textures": 4,
+  "whiteFraction": 0.0001,
+  "daylightFraction": 0.0791,
+  "overdraw": 0.1908,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "card",
+      "name": "arc",
+      "start": 0.035,
+      "end": 0.285
+    },
+    {
+      "kind": "particles",
+      "name": "shard",
+      "start": 0.08,
+      "end": 0.43
+    },
+    {
+      "kind": "card",
+      "name": "arc",
+      "start": 0,
+      "end": 0.26
+    },
+    {
+      "kind": "card",
+      "name": "arc",
+      "start": 0.055,
+      "end": 0.315
+    },
+    {
+      "kind": "card",
+      "name": "arc",
+      "start": 0.11,
+      "end": 0.37
+    },
+    {
+      "kind": "card",
+      "name": "streak",
+      "start": 0.14,
+      "end": 0.285
+    },
+    {
+      "kind": "particles",
+      "name": "spark",
+      "start": 0.16,
+      "end": 0.87
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 0.15,
+      "end": 0.37
+    }
+  ]
+}

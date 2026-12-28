@@ -1,0 +1,12 @@
+{
+  "about": "A low-poly island landscape with editable Studio maps. Inspect traversal before you place the start.",
+  "spec": {
+    "biome": "island",
+    "seed": 31,
+    "style": "low-poly",
+    "size": 384,
+    "water": 0.32,
+    "height": 112,
+    "spawn": 21
+  }
+}

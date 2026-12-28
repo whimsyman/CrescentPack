@@ -1,0 +1,8 @@
+{
+  "about": "A health symbol with a clean outline at small world sizes.",
+  "spec": {
+    "shape": "plus",
+    "color": "#52efa4",
+    "size": 1024
+  }
+}

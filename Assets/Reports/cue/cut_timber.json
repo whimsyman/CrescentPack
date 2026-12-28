@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "marker": "Hit",
+  "time": 0.5,
+  "events": [
+    {
+      "name": "Hit",
+      "value": "",
+      "authored": 0.49300000071525574,
+      "frame": 15,
+      "time": 0.5
+    }
+  ],
+  "maxAudioOnsetMs": 0.3401360511779785,
+  "animation": {
+    "schema": 1,
+    "rig": "R15",
+    "fps": 30.0,
+    "duration": 1.100000023841858,
+    "loop": false,
+    "frames": 34,
+    "peakSpeed": 60.08082580566406,
+    "peakTime": 0.44999998807907104,
+    "maxTurn": 26.836612701416016,
+    "turnJoint": "RightLowerArm",
+    "floorPenetration": 0.1535344123840332,
+    "markers": [
+      {
+        "name": "Hit",
+        "value": "",
+        "authored": 0.49300000071525574,
+        "frame": 15,
+        "time": 0.5
+      }
+    ],
+    "review": []
+  },
+  "effect": {
+    "schema": 1,
+    "duration": 2,
+    "loop": false,
+    "samples": [
+      0.0631,
+      0.1601,
+      0.2862,
+      0.4705,
+      0.6741,
+      0.9651,
+      1.4502
+    ],
+    "peakParticles": 32,
+    "emitted": 32,
+    "debris": 6,
+    "textures": 4,
+    "whiteFraction": 0,
+    "daylightFraction": 0.0233,
+    "overdraw": 0.0824,
+    "review": [],
+    "timeline": [
+      {
+        "kind": "card",
+        "name": "arc",
+        "start": 0,
+        "end": 0.26
+      },
+      {
+        "kind": "chunks",
+        "name": "fragments",
+        "start": 0.06,
+        "end": 0.78
+      },
+      {
+        "kind": "particles",
+        "name": "shard",
+        "start": 0.065,
+        "end": 0.775
+      },
+      {
+        "kind": "particles",
+        "name": "smoke",
+        "start": 0.08,
+        "end": 1.18
+      },
+      {
+        "kind": "particles",
+        "name": "petal",
+        "start": 0.15,
+        "end": 2
+      },
+      {
+        "kind": "particles",
+        "name": "shard",
+        "start": 0.061,
+        "end": 0.771
+      },
+      {
+        "kind": "particles",
+        "name": "smoke",
+        "start": 0.057,
+        "end": 1.157
+      },
+      {
+        "kind": "sound",
+        "name": "sound",
+        "start": 0,
+        "end": 0
+      }
+    ]
+  },
+  "sound": {
+    "versions": [
+      {
+        "seconds": 0.40263038548752833,
+        "peakDb": -3.9999997170243584,
+        "rmsDb": -15.431237805460574,
+        "monoDb": 1.0993333118707333e-13,
+        "seamRatio": 0.0,
+        "onsetMs": 0.13605442643165588
+      },
+      {
+        "seconds": 0.3919501133786848,
+        "peakDb": -3.9999997170243584,
+        "rmsDb": -15.361394052110366,
+        "monoDb": 7.232455999149594e-14,
+        "seamRatio": 0.0,
+        "onsetMs": 0.3401360511779785
+      },
+      {
+        "seconds": 0.40077097505668935,
+        "peakDb": -3.9999997170243584,
+        "rmsDb": -15.306523548094422,
+        "monoDb": 8.582514452324172e-14,
+        "seamRatio": 0.0,
+        "onsetMs": 0.20408163964748385
+      },
+      {
+        "seconds": 0.40260770975056687,
+        "peakDb": -3.9999997170243584,
+        "rmsDb": -16.09008804141013,
+        "monoDb": 3.7608771195578034e-14,
+        "seamRatio": 0.0,
+        "onsetMs": 0.06802721321582794
+      },
+      {
+        "seconds": 0.40224489795918367,
+        "peakDb": -3.9999997170243584,
+        "rmsDb": -15.684006623310587,
+        "monoDb": 5.785964799319684e-14,
+        "seamRatio": 0.0,
+        "onsetMs": 0.13605442643165588
+      }
+    ],
+    "sampleRate": 44100,
+    "channels": "mono",
+    "loop": false,
+    "bandsPercent": [
+      82.58772277832031,
+      14.389063835144045,
+      3.0232229232788086
+    ]
+  },
+  "review": []
+}

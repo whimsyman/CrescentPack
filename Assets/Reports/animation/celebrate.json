@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 1.7333333492279053,
+  "loop": false,
+  "frames": 53,
+  "peakSpeed": 42.75901794433594,
+  "peakTime": 0.25,
+  "maxTurn": 63.020023345947266,
+  "turnJoint": "RightUpperArm",
+  "floorPenetration": 0.12577968835830688,
+  "markers": [
+    {
+      "name": "Cheer",
+      "value": "",
+      "authored": 0.38999998569488525,
+      "frame": 12,
+      "time": 0.4000000059604645
+    }
+  ],
+  "review": []
+}

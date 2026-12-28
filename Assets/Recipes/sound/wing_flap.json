@@ -1,0 +1,39 @@
+{
+  "about": "Air pressure from a single downstroke followed by much softer feather rustle. Trigger by wing pose rather than a timer.",
+  "spec": {
+    "variants": 5,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 16167,
+    "layers": [
+      {
+        "wave": "flutter",
+        "time": 0.317,
+        "volume": 0.518,
+        "low": 2441,
+        "pitch": 7
+      },
+      {
+        "wave": "wind",
+        "time": 0.34,
+        "volume": 0.54,
+        "low": 1367,
+        "attack": 0.028,
+        "pitch": 271
+      },
+      {
+        "wave": "noise",
+        "time": 0.32,
+        "volume": 0.45,
+        "high": 417,
+        "low": [
+          4345,
+          896
+        ],
+        "attack": 0.031
+      }
+    ]
+  }
+}

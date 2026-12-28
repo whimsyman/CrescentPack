@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "rig": "R6",
+  "fps": 30.0,
+  "duration": 1.9333332777023315,
+  "loop": true,
+  "frames": 59,
+  "peakSpeed": 2.5058834552764893,
+  "peakTime": 0.28333333134651184,
+  "maxTurn": 3.3064188957214355,
+  "turnJoint": "Right Arm",
+  "floorPenetration": 0.07131564617156982,
+  "markers": [
+    {
+      "name": "Pulse",
+      "value": "",
+      "authored": 0.5,
+      "frame": 15,
+      "time": 0.5
+    }
+  ],
+  "review": []
+}

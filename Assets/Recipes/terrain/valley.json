@@ -1,0 +1,12 @@
+{
+  "about": "A realistic valley landscape with editable Studio maps. Inspect traversal before you place the start.",
+  "spec": {
+    "biome": "valley",
+    "seed": 810,
+    "style": "realistic",
+    "size": 384,
+    "water": 0.17,
+    "height": 102,
+    "spawn": 21
+  }
+}

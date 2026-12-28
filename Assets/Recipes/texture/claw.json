@@ -1,0 +1,11 @@
+{
+  "about": "A short, rough crescent to layer as three claw marks on a target.",
+  "spec": {
+    "shape": "arc",
+    "color": "#ff875a",
+    "size": 1024,
+    "sweep": 105,
+    "width": 0.23,
+    "rough": 0.86
+  }
+}

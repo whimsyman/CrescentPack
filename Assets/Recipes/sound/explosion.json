@@ -1,0 +1,15 @@
+{
+  "about": "A big explosion in 2 seconds: crack, boom, body, debris. The crack is over before the boom peaks. Debris is crackle that thins out, starting late, so the ear believes something broke.",
+  "spec": {
+    "variants": 3,
+    "room": 0.45,
+    "punch": 0.75,
+    "layers": [
+      {"wave": "noise", "time": 0.06, "attack": 0.0005, "decay": 0.05, "high": 900, "volume": 1.0},
+      {"wave": "sine", "time": 0.9, "attack": 0.002, "pitch": [[0, 150], [0.15, 62], [1, 30]], "decay": 0.8, "drive": 3, "volume": 0.6},
+      {"wave": "noise", "time": 1.4, "attack": 0.004, "decay": 1.2, "curve": 4, "low": [[0, 6500], [0.2, 1500], [1, 220]], "drive": 4, "wide": 0.6, "volume": 0.9},
+      {"wave": "rumble", "time": 2.0, "attack": 0.03, "decay": 1.8, "low": 240, "wide": 0.7, "volume": 0.7},
+      {"wave": "crackle", "time": 1.3, "start": 0.18, "decay": 1.1, "grain": 130, "low": 4200, "high": 450, "wide": 0.9, "volume": 0.8}
+    ]
+  }
+}

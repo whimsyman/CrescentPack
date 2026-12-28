@@ -1,0 +1,56 @@
+{
+  "about": "Compressed air cracks open first, a low jet follows and a narrow turbine whine leaves a clear speed cue.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.39,
+    "seed": 20587,
+    "layers": [
+      {
+        "wave": "noise",
+        "time": 0.063,
+        "volume": 0.94,
+        "high": 1364,
+        "low": 8627
+      },
+      {
+        "wave": "rumble",
+        "time": 0.719,
+        "volume": 0.69,
+        "low": [
+          1138,
+          380
+        ],
+        "high": 57
+      },
+      {
+        "wave": "noise",
+        "time": 0.842,
+        "volume": 0.7,
+        "high": 342,
+        "low": [
+          3782,
+          773
+        ],
+        "attack": 0.027
+      },
+      {
+        "wave": "saw",
+        "time": 0.735,
+        "volume": 0.31,
+        "voices": [
+          3,
+          17
+        ],
+        "low": 2953,
+        "pitch": [
+          320,
+          1352
+        ],
+        "start": 0.022
+      }
+    ]
+  }
+}

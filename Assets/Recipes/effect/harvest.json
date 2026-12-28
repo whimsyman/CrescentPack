@@ -1,0 +1,209 @@
+{
+  "about": "Green leaves lift in an arc above a warm soil puff. A small gold star marks the harvested crop.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "particles",
+        "name": "smoke",
+        "texture": "smoke",
+        "start": 0,
+        "time": 0.2,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "count": 6,
+        "color": "#ab8050",
+        "light": 0,
+        "life": [
+          0.5,
+          1.1
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -45,
+          45
+        ],
+        "size": [
+          0.3,
+          1.48,
+          1.97
+        ],
+        "speed": [
+          1,
+          4
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          0.9,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0.22,
+          0.46,
+          1
+        ],
+        "area": [
+          2,
+          0.2,
+          2
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "petal",
+        "texture": "petal",
+        "start": 0.035,
+        "time": 0.2,
+        "at": [
+          0,
+          0.5,
+          0
+        ],
+        "count": 14,
+        "color": [
+          "#a5d659",
+          "#3cb785"
+        ],
+        "light": 0.18,
+        "life": [
+          0.38,
+          0.71
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.39,
+          0.65,
+          0.12
+        ],
+        "speed": [
+          5,
+          12
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          -17,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ]
+      },
+      {
+        "kind": "card",
+        "name": "star",
+        "texture": "star",
+        "start": 0.15,
+        "time": 0.85,
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "size": 1.8,
+        "grow": [
+          0.1,
+          1.14,
+          0.96,
+          0.98,
+          0.78
+        ],
+        "color": "#ffb334",
+        "fade": [
+          0,
+          0,
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.12,
+        "face": "camera",
+        "move": [
+          0,
+          1.6,
+          0
+        ],
+        "ease": "out"
+      },
+      {
+        "kind": "card",
+        "name": "glow",
+        "texture": "glow",
+        "start": 0.195,
+        "time": 0.7,
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "size": 3.7,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#ffb334",
+        "fade": [
+          0.39,
+          0.62,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera",
+        "move": [
+          0,
+          1.6,
+          0
+        ]
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.035,
+        "time": 0.35,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 4,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#78c74e",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true
+      }
+    ],
+    "view": {
+      "person": false,
+      "distance": 6.7
+    }
+  }
+}

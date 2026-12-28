@@ -1,0 +1,79 @@
+{
+  "about": "Close footfall with resonant boards. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "spec": {
+    "variants": 5,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0.028,
+    "punch": 0.055,
+    "seed": 27676,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.111,
+        "volume": 0.24,
+        "drive": 0.4,
+        "pitch": [
+          245,
+          96
+        ],
+        "attack": 0.009,
+        "curve": 1.6
+      },
+      {
+        "wave": "struck",
+        "time": 0.14950000000000002,
+        "volume": 0.224,
+        "material": "wood",
+        "decay": 0.14352,
+        "pitch": 241,
+        "attack": 0.004
+      },
+      {
+        "wave": "noise",
+        "time": 0.1173,
+        "volume": 0.68,
+        "high": 480,
+        "low": [
+          2792.9999999999995,
+          4900
+        ],
+        "attack": 0.009,
+        "curve": 1.35
+      },
+      {
+        "wave": "struck",
+        "time": 0.234,
+        "volume": 0.3784,
+        "material": "wood",
+        "decay": 0.22464,
+        "pitch": 121,
+        "start": 0.042,
+        "attack": 0.017
+      },
+      {
+        "wave": "noise",
+        "time": 0.11960000000000001,
+        "volume": 0.57,
+        "high": 312.0,
+        "low": 3185.0,
+        "attack": 0.018,
+        "start": 0.089,
+        "curve": 1.9
+      },
+      {
+        "wave": "scrape",
+        "time": 0.122,
+        "volume": 0.144,
+        "attack": 0.032,
+        "low": 1482,
+        "grain": 240,
+        "pitch": [
+          326,
+          576
+        ],
+        "start": 0.078
+      }
+    ]
+  }
+}

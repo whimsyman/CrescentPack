@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "duration": 1.03,
+  "loop": false,
+  "samples": [
+    0.0425,
+    0.1324,
+    0.2123,
+    0.2922,
+    0.3672,
+    0.4821,
+    0.7169
+  ],
+  "peakParticles": 27,
+  "emitted": 27,
+  "debris": 0,
+  "textures": 4,
+  "whiteFraction": 0.0016,
+  "daylightFraction": 0.0304,
+  "overdraw": 0.1748,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "card",
+      "name": "ring",
+      "start": 0.024,
+      "end": 0.254
+    },
+    {
+      "kind": "card",
+      "name": "ring",
+      "start": 0.154,
+      "end": 0.384
+    },
+    {
+      "kind": "card",
+      "name": "ring",
+      "start": 0.284,
+      "end": 0.514
+    },
+    {
+      "kind": "beam",
+      "name": "arc",
+      "start": 0,
+      "end": 0.24
+    },
+    {
+      "kind": "card",
+      "name": "bolt",
+      "start": 0.03,
+      "end": 0.31
+    },
+    {
+      "kind": "particles",
+      "name": "spark",
+      "start": 0.06,
+      "end": 0.77
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 0.06,
+      "end": 0.26
+    },
+    {
+      "kind": "beam",
+      "name": "arc",
+      "start": 0.13,
+      "end": 0.37
+    },
+    {
+      "kind": "card",
+      "name": "bolt",
+      "start": 0.16,
+      "end": 0.44
+    },
+    {
+      "kind": "particles",
+      "name": "spark",
+      "start": 0.19,
+      "end": 0.9
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 0.19,
+      "end": 0.39
+    },
+    {
+      "kind": "beam",
+      "name": "arc",
+      "start": 0.26,
+      "end": 0.5
+    },
+    {
+      "kind": "card",
+      "name": "bolt",
+      "start": 0.29,
+      "end": 0.57
+    },
+    {
+      "kind": "particles",
+      "name": "spark",
+      "start": 0.32,
+      "end": 1.03
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 0.32,
+      "end": 0.52
+    }
+  ]
+}

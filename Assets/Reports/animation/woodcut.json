@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 1.100000023841858,
+  "loop": false,
+  "frames": 34,
+  "peakSpeed": 60.08082580566406,
+  "peakTime": 0.44999998807907104,
+  "maxTurn": 26.836612701416016,
+  "turnJoint": "RightLowerArm",
+  "floorPenetration": 0.1535344123840332,
+  "markers": [
+    {
+      "name": "Hit",
+      "value": "",
+      "authored": 0.49300000071525574,
+      "frame": 15,
+      "time": 0.5
+    }
+  ],
+  "review": []
+}

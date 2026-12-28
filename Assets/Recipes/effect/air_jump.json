@@ -1,0 +1,251 @@
+{
+  "about": "Two thin rings drop below the feet while a pair of white curl marks climb up either side.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "shock",
+        "texture": "shock",
+        "start": 0,
+        "time": 0.39,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 7.55,
+        "grow": [
+          0.33,
+          0.86,
+          1.07
+        ],
+        "color": "#267493",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.04,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "card",
+        "name": "swirl",
+        "texture": "swirl",
+        "start": 0.01,
+        "time": 0.42,
+        "at": [
+          0,
+          0.4,
+          0
+        ],
+        "size": [
+          6.35,
+          2.65
+        ],
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#22d2d0",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.06,
+        "face": "camera",
+        "spin": 32
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.0,
+        "time": 0.42,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 6,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#22d2d0",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true,
+        "move": [
+          0,
+          -0.75,
+          0
+        ]
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.088,
+        "time": 0.42,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 4.3,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#dcf8ff",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true,
+        "move": [
+          0,
+          -0.75,
+          0
+        ]
+      },
+      {
+        "kind": "trail",
+        "texture": "trail",
+        "name": "curl",
+        "start": 0.065,
+        "time": 0.38,
+        "at": [
+          0,
+          0.18,
+          0
+        ],
+        "orbit": [
+          1.86,
+          0.54,
+          2.28,
+          0
+        ],
+        "life": 0.2,
+        "width": 0.63,
+        "size": [
+          1,
+          0.7,
+          0
+        ],
+        "ease": "linear",
+        "fade": [
+          0.08,
+          1
+        ],
+        "light": 0.5,
+        "color": [
+          "#dcf8ff",
+          "#43baf2"
+        ]
+      },
+      {
+        "kind": "trail",
+        "texture": "trail",
+        "name": "curl",
+        "start": 0.065,
+        "time": 0.38,
+        "at": [
+          0,
+          0.18,
+          0
+        ],
+        "orbit": [
+          1.86,
+          0.54,
+          2.28,
+          180
+        ],
+        "life": 0.2,
+        "width": 0.63,
+        "size": [
+          1,
+          0.7,
+          0
+        ],
+        "ease": "linear",
+        "fade": [
+          0.08,
+          1
+        ],
+        "light": 0.5,
+        "color": [
+          "#dcf8ff",
+          "#43baf2"
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "streak",
+        "texture": "streak",
+        "start": 0.1,
+        "time": 0.2,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "count": 13,
+        "color": "#43baf2",
+        "light": 0.18,
+        "life": [
+          0.19,
+          0.42
+        ],
+        "rotation": 0,
+        "spin": 0,
+        "size": [
+          0.5,
+          0.35,
+          0
+        ],
+        "speed": [
+          4,
+          8
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          0,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "direction": "down",
+        "face": "velocity",
+        "area": [
+          2,
+          0.1,
+          2
+        ]
+      }
+    ],
+    "view": {
+      "person": true,
+      "distance": 10
+    }
+  }
+}

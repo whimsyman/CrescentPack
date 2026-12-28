@@ -1,0 +1,79 @@
+{
+  "about": "Close footfall with short metal resonance. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "spec": {
+    "variants": 5,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0.028,
+    "punch": 0.055,
+    "seed": 25670,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.111,
+        "volume": 0.24,
+        "drive": 0.4,
+        "pitch": [
+          245,
+          96
+        ],
+        "attack": 0.009,
+        "curve": 1.6
+      },
+      {
+        "wave": "struck",
+        "time": 0.20800000000000002,
+        "volume": 0.224,
+        "material": "metal",
+        "decay": 0.19968,
+        "pitch": 317,
+        "attack": 0.004
+      },
+      {
+        "wave": "noise",
+        "time": 0.1632,
+        "volume": 0.68,
+        "high": 1540,
+        "low": [
+          4902.0,
+          8600
+        ],
+        "attack": 0.009,
+        "curve": 1.35
+      },
+      {
+        "wave": "struck",
+        "time": 0.34,
+        "volume": 0.1848,
+        "material": "metal",
+        "decay": 0.3264,
+        "pitch": 744,
+        "start": 0.031,
+        "attack": 0.017
+      },
+      {
+        "wave": "noise",
+        "time": 0.16640000000000002,
+        "volume": 0.57,
+        "high": 1001.0,
+        "low": 5590.0,
+        "attack": 0.018,
+        "start": 0.089,
+        "curve": 1.9
+      },
+      {
+        "wave": "scrape",
+        "time": 0.122,
+        "volume": 0.144,
+        "attack": 0.032,
+        "low": 1482,
+        "grain": 240,
+        "pitch": [
+          326,
+          576
+        ],
+        "start": 0.078
+      }
+    ]
+  }
+}

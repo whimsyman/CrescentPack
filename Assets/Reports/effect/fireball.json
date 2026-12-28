@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "duration": 1.9,
+  "loop": false,
+  "samples": [
+    0.0415,
+    0.152,
+    0.3271,
+    0.5206,
+    0.7234,
+    0.9445,
+    1.3316
+  ],
+  "peakParticles": 59,
+  "emitted": 124,
+  "debris": 0,
+  "textures": 6,
+  "whiteFraction": 0.0004,
+  "daylightFraction": 0.1176,
+  "overdraw": 0.1872,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "shape",
+      "name": "core",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "kind": "card",
+      "name": "shell",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "kind": "card",
+      "name": "halo",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "kind": "trail",
+      "name": "hot trail",
+      "start": 0,
+      "end": 1.28
+    },
+    {
+      "kind": "particles",
+      "name": "flames",
+      "start": 0,
+      "end": 1.45
+    },
+    {
+      "kind": "particles",
+      "name": "smoke",
+      "start": 0.04,
+      "end": 1.9
+    },
+    {
+      "kind": "particles",
+      "name": "sparks",
+      "start": 0,
+      "end": 1.6
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 0,
+      "end": 1
+    }
+  ]
+}

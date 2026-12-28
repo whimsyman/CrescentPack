@@ -1,0 +1,80 @@
+{
+  "about": "Rock breaks under pressure with one clear hit, a lower aftershock and falling fragments. Keep the crack above the rumble.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.262,
+    "punch": 0.39,
+    "seed": 24106,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 0.33,
+        "volume": 0.79,
+        "material": "stone",
+        "decay": 0.3168,
+        "pitch": 174
+      },
+      {
+        "wave": "sine",
+        "time": 0.51,
+        "volume": 0.53,
+        "drive": 1.6,
+        "pitch": [
+          175,
+          39
+        ]
+      },
+      {
+        "wave": "noise",
+        "time": 0.209,
+        "volume": 0.831,
+        "high": 380,
+        "low": 4342
+      },
+      {
+        "wave": "rumble",
+        "time": 1.32,
+        "volume": 0.4,
+        "low": 602,
+        "high": 46
+      },
+      {
+        "wave": "crackle",
+        "time": 0.823,
+        "volume": 0.733,
+        "high": 185,
+        "low": 3981,
+        "grain": 186,
+        "start": 0.054
+      },
+      {
+        "wave": "struck",
+        "time": 0.359,
+        "volume": 0.41,
+        "material": "stone",
+        "decay": 0.34463999999999995,
+        "pitch": 316,
+        "start": 0.336
+      },
+      {
+        "wave": "struck",
+        "time": 0.183,
+        "volume": 0.741,
+        "material": "wood",
+        "decay": 0.17568,
+        "pitch": 472
+      },
+      {
+        "wave": "noise",
+        "time": 0.144,
+        "volume": 0.55,
+        "high": 496,
+        "low": 2682,
+        "attack": 0.009,
+        "start": 0.026
+      }
+    ]
+  }
+}

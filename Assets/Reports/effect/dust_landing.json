@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "duration": 1.125,
+  "loop": false,
+  "samples": [
+    0.0409,
+    0.1119,
+    0.1992,
+    0.3192,
+    0.4611,
+    0.6193,
+    0.8103
+  ],
+  "peakParticles": 18,
+  "emitted": 18,
+  "debris": 6,
+  "textures": 3,
+  "whiteFraction": 0,
+  "daylightFraction": 0.0279,
+  "overdraw": 0.0749,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "card",
+      "name": "shock",
+      "start": 0,
+      "end": 0.42
+    },
+    {
+      "kind": "particles",
+      "name": "smoke",
+      "start": 0.025,
+      "end": 1.125
+    },
+    {
+      "kind": "chunks",
+      "name": "fragments",
+      "start": 0.04,
+      "end": 0.76
+    },
+    {
+      "kind": "particles",
+      "name": "dust",
+      "start": 0.1,
+      "end": 0.96
+    }
+  ]
+}

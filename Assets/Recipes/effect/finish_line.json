@@ -1,0 +1,420 @@
+{
+  "about": "Confetti fountains fire inwards from both flag posts. The winner stays visible in a clear middle lane.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "particles",
+        "name": "square",
+        "texture": "square",
+        "start": 0.0,
+        "time": 0.2,
+        "at": [
+          -3.6,
+          0.4,
+          0
+        ],
+        "count": 13,
+        "color": "#ffb334",
+        "light": 0.02,
+        "life": [
+          0.87,
+          1.73
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.34,
+          0.42,
+          0.16
+        ],
+        "speed": [
+          11,
+          20
+        ],
+        "spread": 27,
+        "gravity": [
+          3.8520000000000003,
+          -17,
+          0
+        ],
+        "drag": 0.32,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "squash": [
+          0.55,
+          -0.55,
+          0.37
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "square",
+        "texture": "square",
+        "start": 0.0,
+        "time": 0.2,
+        "at": [
+          3.6,
+          0.4,
+          0
+        ],
+        "count": 13,
+        "color": "#ffb334",
+        "light": 0.02,
+        "life": [
+          0.87,
+          1.73
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.34,
+          0.42,
+          0.16
+        ],
+        "speed": [
+          11,
+          20
+        ],
+        "spread": 27,
+        "gravity": [
+          -3.8520000000000003,
+          -17,
+          0
+        ],
+        "drag": 0.32,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "squash": [
+          0.55,
+          -0.55,
+          0.37
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "square",
+        "texture": "square",
+        "start": 0.045,
+        "time": 0.2,
+        "at": [
+          -3.6,
+          0.4,
+          0
+        ],
+        "count": 13,
+        "color": "#22d2d0",
+        "light": 0.02,
+        "life": [
+          0.87,
+          1.73
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.34,
+          0.42,
+          0.16
+        ],
+        "speed": [
+          11,
+          20
+        ],
+        "spread": 27,
+        "gravity": [
+          3.8520000000000003,
+          -17,
+          0
+        ],
+        "drag": 0.32,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "squash": [
+          0.55,
+          -0.55,
+          0.37
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "square",
+        "texture": "square",
+        "start": 0.045,
+        "time": 0.2,
+        "at": [
+          3.6,
+          0.4,
+          0
+        ],
+        "count": 13,
+        "color": "#22d2d0",
+        "light": 0.02,
+        "life": [
+          0.87,
+          1.73
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.34,
+          0.42,
+          0.16
+        ],
+        "speed": [
+          11,
+          20
+        ],
+        "spread": 27,
+        "gravity": [
+          -3.8520000000000003,
+          -17,
+          0
+        ],
+        "drag": 0.32,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "squash": [
+          0.55,
+          -0.55,
+          0.37
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "square",
+        "texture": "square",
+        "start": 0.09,
+        "time": 0.2,
+        "at": [
+          -3.6,
+          0.4,
+          0
+        ],
+        "count": 13,
+        "color": "#f46baf",
+        "light": 0.02,
+        "life": [
+          0.87,
+          1.73
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.34,
+          0.42,
+          0.16
+        ],
+        "speed": [
+          11,
+          20
+        ],
+        "spread": 27,
+        "gravity": [
+          3.8520000000000003,
+          -17,
+          0
+        ],
+        "drag": 0.32,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "squash": [
+          0.55,
+          -0.55,
+          0.37
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "square",
+        "texture": "square",
+        "start": 0.09,
+        "time": 0.2,
+        "at": [
+          3.6,
+          0.4,
+          0
+        ],
+        "count": 13,
+        "color": "#f46baf",
+        "light": 0.02,
+        "life": [
+          0.87,
+          1.73
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.34,
+          0.42,
+          0.16
+        ],
+        "speed": [
+          11,
+          20
+        ],
+        "spread": 27,
+        "gravity": [
+          -3.8520000000000003,
+          -17,
+          0
+        ],
+        "drag": 0.32,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "squash": [
+          0.55,
+          -0.55,
+          0.37
+        ]
+      },
+      {
+        "kind": "card",
+        "name": "star",
+        "texture": "star",
+        "start": 0.09,
+        "time": 0.69,
+        "at": [
+          -3.6,
+          2,
+          0
+        ],
+        "size": 3,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#ffb334",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera",
+        "move": [
+          0,
+          2.7,
+          0
+        ],
+        "spin": 55
+      },
+      {
+        "kind": "card",
+        "name": "star",
+        "texture": "star",
+        "start": 0.09,
+        "time": 0.69,
+        "at": [
+          3.6,
+          2,
+          0
+        ],
+        "size": 3,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#ffb334",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera",
+        "move": [
+          0,
+          2.7,
+          0
+        ],
+        "spin": 55
+      },
+      {
+        "kind": "card",
+        "name": "shock",
+        "texture": "shock",
+        "start": 0.085,
+        "time": 0.47,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 10,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#f46baf",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true
+      }
+    ],
+    "view": {
+      "person": true,
+      "distance": 13
+    }
+  }
+}

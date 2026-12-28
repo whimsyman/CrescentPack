@@ -1,0 +1,19 @@
+{
+  "about": "A companion chirps when the palm lands. Each of two pats uses a different take when both IDs are present.",
+  "spec": {
+    "animation": "pet_pat",
+    "marker": "Pat",
+    "effect": "pet_affection",
+    "sound": "pet_chirp",
+    "volume": 0.56,
+    "offset": [
+      0,
+      0,
+      -2.35
+    ],
+    "view": {
+      "distance": 10.4,
+      "angle": 53
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "models": [
+    {
+      "name": "NorthpassLake",
+      "dims": [
+        478.3231,
+        423.4499,
+        100.822
+      ],
+      "tris": 42847,
+      "pivots": {},
+      "extra": {
+        "Lake_Water1": {
+          "material": "Glass",
+          "transparency": 0.22,
+          "color": "#467476"
+        }
+      },
+      "collide": "none",
+      "collision": {
+        "Lake_Hillside1": "fit",
+        "Lake_Horizon1": "none",
+        "Lake_Water1": "none",
+        "Lake_Ripple1": "none",
+        "Lake_Cabin1": "fit",
+        "Lake_Timber1": "none",
+        "Lake_Forest1": "none",
+        "Lake_Forest2": "none",
+        "Lake_Rock1": "fit",
+        "Lake_Pier1": "fit",
+        "Lake_Boat1": "none"
+      }
+    }
+  ]
+}

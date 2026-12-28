@@ -1,0 +1,45 @@
+{
+  "about": "Narrow UI movement, ending with a soft magnetic snap. Short enough to fit a common inventory open tween.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -9,
+    "room": 0.025,
+    "punch": 0.19,
+    "seed": 19584,
+    "layers": [
+      {
+        "wave": "noise",
+        "time": 0.214,
+        "volume": 0.65,
+        "high": 693,
+        "low": [
+          1241,
+          5557,
+          1564
+        ],
+        "attack": 0.082,
+        "peak": 0.33
+      },
+      {
+        "wave": "triangle",
+        "time": 0.19,
+        "volume": 0.171,
+        "attack": 0.04,
+        "pitch": [
+          362,
+          576
+        ]
+      },
+      {
+        "wave": "struck",
+        "time": 0.106,
+        "volume": 0.43,
+        "material": "wood",
+        "decay": 0.10175999999999999,
+        "pitch": 636,
+        "start": 0.153
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "about": "Close footfall with dry sand shifting. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "spec": {
+    "variants": 5,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0.028,
+    "punch": 0.055,
+    "seed": 23817,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.111,
+        "volume": 0.24,
+        "drive": 0.4,
+        "pitch": [
+          245,
+          96
+        ],
+        "attack": 0.009,
+        "curve": 1.6
+      },
+      {
+        "wave": "struck",
+        "time": 0.2015,
+        "volume": 0.224,
+        "material": "stone",
+        "decay": 0.19344,
+        "pitch": 104,
+        "attack": 0.004
+      },
+      {
+        "wave": "noise",
+        "time": 0.1581,
+        "volume": 0.68,
+        "high": 490,
+        "low": [
+          1823.9999999999998,
+          3200
+        ],
+        "attack": 0.009,
+        "curve": 1.35
+      },
+      {
+        "wave": "scrape",
+        "time": 0.193,
+        "volume": 0.3872,
+        "grain": 1250,
+        "low": 2750,
+        "pitch": 615,
+        "start": 0.025,
+        "attack": 0.017
+      },
+      {
+        "wave": "noise",
+        "time": 0.1612,
+        "volume": 0.57,
+        "high": 318.5,
+        "low": 2080.0,
+        "attack": 0.018,
+        "start": 0.089,
+        "curve": 1.9
+      },
+      {
+        "wave": "scrape",
+        "time": 0.122,
+        "volume": 0.144,
+        "attack": 0.032,
+        "low": 1482,
+        "grain": 240,
+        "pitch": [
+          326,
+          576
+        ],
+        "start": 0.078
+      }
+    ]
+  }
+}

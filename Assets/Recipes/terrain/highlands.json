@@ -1,0 +1,15 @@
+{
+  "about": "Ochre pasture on a folded plateau above two glacial tarns. A generous dry saddle gives room for a camp.",
+  "spec": {
+    "biome": "highlands",
+    "style": "low-poly",
+    "seed": 84,
+    "size": 448,
+    "height": 98,
+    "water": 0.31,
+    "spawn": 25,
+    "roughness": 0.58,
+    "dressing": 0.76,
+    "resolution": 58
+  }
+}

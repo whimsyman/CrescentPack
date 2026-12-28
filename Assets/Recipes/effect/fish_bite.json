@@ -1,0 +1,145 @@
+{
+  "about": "A quick dip pulls two ripples inward, then a larger outward ring and six bubbles confirm the bite.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0,
+        "time": 0.3,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 5.4,
+        "grow": [
+          1,
+          0.68,
+          0.25
+        ],
+        "color": "#0b7590",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.04,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.075,
+        "time": 0.27,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 4.1,
+        "grow": [
+          1,
+          0.71,
+          0.2
+        ],
+        "color": "#dcf8ff",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "card",
+        "name": "shock",
+        "texture": "shock",
+        "start": 0.27,
+        "time": 0.5,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 5.2,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#43baf2",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "particles",
+        "name": "bubble",
+        "texture": "bubble",
+        "start": 0.25,
+        "time": 0.2,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "count": 8,
+        "color": "#43baf2",
+        "light": 0.18,
+        "life": [
+          0.38,
+          0.7
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.22,
+          0.46,
+          0.08
+        ],
+        "speed": [
+          2,
+          4
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          1,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ]
+      }
+    ],
+    "view": {
+      "person": false,
+      "distance": 5,
+      "look": [
+        0,
+        0.6,
+        0
+      ]
+    }
+  }
+}

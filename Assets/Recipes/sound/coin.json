@@ -1,0 +1,14 @@
+{
+  "about": "Picking up a coin. Two notes a fourth apart, the second held longer; that interval is why it reads as a reward. Bell partials keep it metallic, a touch of blade adds the clink.",
+  "spec": {
+    "variants": 3,
+    "room": 0.12,
+    "layers": [
+      {"wave": "struck", "material": "bell", "time": 0.12, "pitch": 1976, "decay": 0.1, "volume": 0.7},
+      {"wave": "struck", "material": "bell", "time": 0.6, "start": 0.075, "pitch": 2637, "decay": 0.45, "volume": 0.8},
+      {"wave": "sine", "time": 0.4, "start": 0.075, "pitch": 2637, "decay": 0.35, "volume": 0.25},
+      {"wave": "struck", "material": "blade", "time": 0.08, "pitch": 3100, "decay": 0.06, "volume": 0.25},
+      {"wave": "triangle", "time": 0.1, "start": 0.0, "pitch": 988, "decay": 0.09, "volume": 0.2}
+    ]
+  }
+}

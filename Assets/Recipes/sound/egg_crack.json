@@ -1,0 +1,58 @@
+{
+  "about": "Tiny shell fractures lead to a broad opening sound. The avatar reveal can follow the second crack.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 15606,
+    "layers": [
+      {
+        "wave": "crackle",
+        "time": 0.231,
+        "volume": 0.671,
+        "high": 1522,
+        "low": 8894,
+        "grain": 104
+      },
+      {
+        "wave": "struck",
+        "time": 0.151,
+        "volume": 0.469,
+        "material": "wood",
+        "decay": 0.14495999999999998,
+        "pitch": 584,
+        "start": 0.037
+      },
+      {
+        "wave": "crackle",
+        "time": 0.319,
+        "volume": 0.82,
+        "high": 476,
+        "low": 7051,
+        "grain": 303,
+        "start": 0.252
+      },
+      {
+        "wave": "sine",
+        "time": 0.2,
+        "volume": 0.449,
+        "drive": 1.6,
+        "pitch": [
+          302,
+          95
+        ],
+        "start": 0.247
+      },
+      {
+        "wave": "noise",
+        "time": 0.106,
+        "volume": 0.743,
+        "high": 732,
+        "low": 6423,
+        "start": 0.25
+      }
+    ]
+  }
+}

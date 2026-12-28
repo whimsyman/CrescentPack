@@ -1,0 +1,12 @@
+{
+  "about": "A realistic tundra landscape with editable Studio maps. Inspect traversal before you place the start.",
+  "spec": {
+    "biome": "tundra",
+    "seed": 26,
+    "style": "realistic",
+    "size": 384,
+    "water": 0.15,
+    "height": 102,
+    "spawn": 21
+  }
+}

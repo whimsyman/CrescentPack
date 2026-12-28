@@ -1,0 +1,15 @@
+{
+  "about": "Three winding channels split a floodplain into quiet wetlands with clustered trees and dry natural levees.",
+  "spec": {
+    "biome": "delta",
+    "style": "low-poly",
+    "seed": 44,
+    "size": 440,
+    "height": 69,
+    "water": 0.34,
+    "spawn": 26,
+    "roughness": 0.44,
+    "dressing": 0.81,
+    "resolution": 66
+  }
+}

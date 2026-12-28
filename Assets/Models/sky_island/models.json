@@ -1,0 +1,100 @@
+{
+  "models": [
+    {
+      "name": "Island_Large",
+      "dims": [
+        50.486,
+        50.788,
+        19.781
+      ],
+      "tris": 2930,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Island_Small",
+      "dims": [
+        16.831,
+        17.286,
+        8.884
+      ],
+      "tris": 1580,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Bridge",
+      "dims": [
+        18.681,
+        4.798,
+        4.715
+      ],
+      "tris": 3220,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Stepping_Stones",
+      "dims": [
+        8.77,
+        2.853,
+        0.4
+      ],
+      "tris": 320,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Cloud",
+      "dims": [
+        11.478,
+        4.782,
+        2.98
+      ],
+      "tris": 560,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Crystal",
+      "dims": [
+        3.316,
+        2.718,
+        4.929
+      ],
+      "tris": 398,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Hut",
+      "dims": [
+        9.444,
+        8.949,
+        10.3
+      ],
+      "tris": 724,
+      "collide": "fit",
+      "extra": {
+        "Hut_Glow": {
+          "color": "#ffe09a",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "Hut_Door": [
+          0.8434,
+          2.2,
+          -3.3001
+        ]
+      }
+    }
+  ]
+}

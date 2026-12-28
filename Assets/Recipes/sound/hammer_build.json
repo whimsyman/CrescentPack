@@ -1,0 +1,47 @@
+{
+  "about": "Two densities of wood contact and a short nail ping. Play a single take on each confirmed construction action.",
+  "spec": {
+    "variants": 4,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 21369,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 0.223,
+        "volume": 0.82,
+        "material": "wood",
+        "decay": 0.21408,
+        "pitch": 248
+      },
+      {
+        "wave": "struck",
+        "time": 0.356,
+        "volume": 0.38,
+        "material": "metal",
+        "decay": 0.34175999999999995,
+        "pitch": 729,
+        "start": 0.004
+      },
+      {
+        "wave": "noise",
+        "time": 0.094,
+        "volume": 0.67,
+        "high": 430,
+        "low": 6334
+      },
+      {
+        "wave": "sine",
+        "time": 0.097,
+        "volume": 0.36,
+        "drive": 1.6,
+        "pitch": [
+          300,
+          103
+        ]
+      }
+    ]
+  }
+}

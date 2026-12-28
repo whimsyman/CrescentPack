@@ -1,0 +1,260 @@
+{
+  "about": "Jagged ice teeth burst in a ring, frost lifts from its edge, then the broken pieces settle.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "crack",
+        "texture": "crack",
+        "start": 0,
+        "time": 1.27,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 11,
+        "grow": [
+          0.3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "color": "#2869a0",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "card",
+        "name": "shock",
+        "texture": "shock",
+        "start": 0.07,
+        "time": 0.56,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 12,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#dcf8ff",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "chunks",
+        "pattern": "ring",
+        "time": 1.15,
+        "start": 0.12,
+        "range": 3.72,
+        "count": 13,
+        "size": [
+          0.84,
+          1.73
+        ],
+        "color": [
+          "#dcf8ff",
+          "#43baf2"
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "shard",
+        "texture": "shard",
+        "start": 0.14,
+        "time": 0.2,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "count": 23,
+        "color": [
+          "#dcf8ff",
+          "#43baf2"
+        ],
+        "light": 0.18,
+        "life": [
+          0.38,
+          0.71
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.96,
+          0.77,
+          0.18
+        ],
+        "speed": [
+          7,
+          22
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          -22,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "smoke",
+        "texture": "smoke",
+        "start": 0.18,
+        "time": 0.2,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "count": 8,
+        "color": "#a0d7ee",
+        "light": 0,
+        "life": [
+          0.5,
+          1.1
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -45,
+          45
+        ],
+        "size": [
+          0.6,
+          2.2,
+          3.4
+        ],
+        "speed": [
+          1,
+          4
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          0.9,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0.22,
+          0.46,
+          1
+        ],
+        "area": [
+          7,
+          0.1,
+          7
+        ],
+        "shape": "disc"
+      },
+      {
+        "kind": "particles",
+        "name": "flake",
+        "texture": "flake",
+        "start": 0.22,
+        "time": 0.2,
+        "at": [
+          0,
+          4,
+          0
+        ],
+        "count": 12,
+        "color": "#dcf8ff",
+        "light": 0.18,
+        "life": [
+          0.8,
+          1.85
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -80,
+          85
+        ],
+        "size": [
+          0.18,
+          0.55,
+          0.39,
+          0.19
+        ],
+        "speed": [
+          1,
+          3
+        ],
+        "spread": 67,
+        "gravity": [
+          1,
+          -9,
+          0.6
+        ],
+        "drag": 0.7,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "area": [
+          6,
+          0.25,
+          6
+        ]
+      },
+      {
+        "kind": "light",
+        "start": 0.12,
+        "time": 0.5,
+        "at": [
+          0,
+          2.65,
+          0
+        ],
+        "color": "#43baf2",
+        "brightness": 1.4,
+        "range": 11,
+        "fade": [
+          0,
+          0.54,
+          1
+        ]
+      }
+    ],
+    "view": {
+      "person": true,
+      "distance": 14
+    }
+  }
+}

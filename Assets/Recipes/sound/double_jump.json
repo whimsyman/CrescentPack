@@ -1,0 +1,46 @@
+{
+  "about": "A springy second impulse with a quick upward bend and feathered shoes. Pairs with cloud rings.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 19958,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.225,
+        "volume": 0.6,
+        "glide": "out",
+        "pitch": [
+          236,
+          771
+        ]
+      },
+      {
+        "wave": "noise",
+        "time": 0.25,
+        "volume": 0.518,
+        "high": 814,
+        "low": 4281,
+        "attack": 0.019
+      },
+      {
+        "wave": "flutter",
+        "time": 0.243,
+        "volume": 0.51,
+        "low": 2361,
+        "pitch": 36
+      },
+      {
+        "wave": "struck",
+        "time": 0.144,
+        "volume": 0.46,
+        "material": "drum",
+        "decay": 0.13823999999999997,
+        "pitch": 158
+      }
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "models": [
+    {
+      "name": "EmberFox",
+      "dims": [
+        2.596,
+        2.18,
+        2.407
+      ],
+      "tris": 1286,
+      "collide": "none",
+      "extra": {},
+      "pivots": {
+        "EmberFox_Brush": [
+          0.1717,
+          0.867,
+          0.2801
+        ]
+      }
+    },
+    {
+      "name": "TidePup",
+      "dims": [
+        2.207,
+        1.916,
+        2.035
+      ],
+      "tris": 1360,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "MoonKitten",
+      "dims": [
+        2.207,
+        1.685,
+        2.407
+      ],
+      "tris": 1312,
+      "collide": "none",
+      "extra": {},
+      "pivots": {
+        "MoonKitten_Tail": [
+          -0.1742,
+          0.703,
+          0.5742
+        ]
+      }
+    },
+    {
+      "name": "CloverBun",
+      "dims": [
+        1.712,
+        1.919,
+        3.055
+      ],
+      "tris": 1160,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "SproutSlime",
+      "dims": [
+        2.034,
+        2.082,
+        2.142
+      ],
+      "tris": 672,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "LanternBee",
+      "dims": [
+        2.59,
+        2.362,
+        2.293
+      ],
+      "tris": 920,
+      "collide": "none",
+      "extra": {},
+      "pivots": {
+        "LanternBee_WingR": [
+          0.4953,
+          1.355,
+          0.0625
+        ],
+        "LanternBee_WingL": [
+          -0.5047,
+          1.355,
+          0.0625
+        ]
+      }
+    },
+    {
+      "name": "PebbleOwl",
+      "dims": [
+        1.983,
+        1.69,
+        2.403
+      ],
+      "tris": 1096,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "StarWhale",
+      "dims": [
+        2.706,
+        3.116,
+        2.21
+      ],
+      "tris": 1036,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "PeachChick",
+      "dims": [
+        2.055,
+        1.735,
+        2.17
+      ],
+      "tris": 1000,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "LotusFrog",
+      "dims": [
+        2.183,
+        1.731,
+        1.767
+      ],
+      "tris": 1046,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "CocoaBear",
+      "dims": [
+        1.94,
+        1.666,
+        2.126
+      ],
+      "tris": 1372,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "GlacierCub",
+      "dims": [
+        1.872,
+        1.875,
+        2.79
+      ],
+      "tris": 1288,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 0.5333333611488342,
+  "loop": false,
+  "frames": 17,
+  "peakSpeed": 19.766307830810547,
+  "peakTime": 0.01666666753590107,
+  "maxTurn": 42.78837966918945,
+  "turnJoint": "RightLowerLeg",
+  "floorPenetration": 0.1346646547317505,
+  "markers": [
+    {
+      "name": "Land",
+      "value": "",
+      "authored": 0.032999999821186066,
+      "frame": 1,
+      "time": 0.03333333507180214
+    }
+  ],
+  "review": []
+}

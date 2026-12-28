@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "rig": "R6",
+  "fps": 30.0,
+  "duration": 0.6666666865348816,
+  "loop": true,
+  "frames": 21,
+  "peakSpeed": 11.393842697143555,
+  "peakTime": 0.550000011920929,
+  "maxTurn": 12.45651912689209,
+  "turnJoint": "Right Leg",
+  "floorPenetration": 0.05351293087005615,
+  "markers": [
+    {
+      "name": "Step",
+      "value": "",
+      "authored": 0.032999999821186066,
+      "frame": 1,
+      "time": 0.03333333507180214
+    },
+    {
+      "name": "Step",
+      "value": "",
+      "authored": 0.367000013589859,
+      "frame": 11,
+      "time": 0.36666667461395264
+    }
+  ],
+  "review": []
+}

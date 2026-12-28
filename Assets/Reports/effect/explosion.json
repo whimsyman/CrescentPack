@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "duration": 2.2,
+  "loop": false,
+  "samples": [
+    0.048,
+    0.1654,
+    0.3895,
+    0.6562,
+    0.955,
+    1.2751,
+    1.6272
+  ],
+  "peakParticles": 112,
+  "emitted": 112,
+  "debris": 12,
+  "textures": 7,
+  "whiteFraction": 0.0118,
+  "daylightFraction": 0.4853,
+  "overdraw": 0.8033,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "screen",
+      "name": "impact frame",
+      "start": 0,
+      "end": 0.08
+    },
+    {
+      "kind": "card",
+      "name": "flash",
+      "start": 0,
+      "end": 0.11
+    },
+    {
+      "kind": "card",
+      "name": "ring",
+      "start": 0.02,
+      "end": 0.42
+    },
+    {
+      "kind": "card",
+      "name": "ground ring",
+      "start": 0.03,
+      "end": 0.53
+    },
+    {
+      "kind": "particles",
+      "name": "fire",
+      "start": 0,
+      "end": 0.75
+    },
+    {
+      "kind": "particles",
+      "name": "smoke",
+      "start": 0.06,
+      "end": 1.96
+    },
+    {
+      "kind": "particles",
+      "name": "streaks",
+      "start": 0,
+      "end": 0.6
+    },
+    {
+      "kind": "particles",
+      "name": "embers",
+      "start": 0.05,
+      "end": 1.85
+    },
+    {
+      "kind": "chunks",
+      "name": "debris",
+      "start": 0,
+      "end": 1.6
+    },
+    {
+      "kind": "card",
+      "name": "scorch",
+      "start": 0.05,
+      "end": 2.15
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 0,
+      "end": 0.7
+    },
+    {
+      "kind": "shake",
+      "name": "shake",
+      "start": 0,
+      "end": 0.6
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 0
+    }
+  ]
+}

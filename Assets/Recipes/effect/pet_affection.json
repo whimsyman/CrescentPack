@@ -1,0 +1,196 @@
+{
+  "about": "A clear heart floats just above a small companion. Two offset hearts trail behind at different speeds.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "heart",
+        "texture": "heart",
+        "start": 0,
+        "time": 0.85,
+        "at": [
+          0,
+          2.32,
+          0
+        ],
+        "size": 1.8,
+        "grow": [
+          0.1,
+          1.14,
+          0.96,
+          0.98,
+          0.78
+        ],
+        "color": "#f46baf",
+        "fade": [
+          0,
+          0,
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.12,
+        "face": "camera",
+        "move": [
+          0,
+          1.6,
+          0
+        ],
+        "ease": "out"
+      },
+      {
+        "kind": "card",
+        "name": "glow",
+        "texture": "glow",
+        "start": 0.045,
+        "time": 0.7,
+        "at": [
+          0,
+          2.32,
+          0
+        ],
+        "size": 3.7,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#f46baf",
+        "fade": [
+          0.39,
+          0.62,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera",
+        "move": [
+          0,
+          1.6,
+          0
+        ]
+      },
+      {
+        "kind": "card",
+        "name": "heart",
+        "texture": "heart",
+        "start": 0.115,
+        "time": 0.64,
+        "at": [
+          0.79,
+          2.19,
+          0
+        ],
+        "size": 0.87,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#af3359",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.06,
+        "face": "camera",
+        "move": [
+          0.2844,
+          1,
+          0
+        ],
+        "rotation": 18.96,
+        "spin": -14.22
+      },
+      {
+        "kind": "card",
+        "name": "heart",
+        "texture": "heart",
+        "start": 0.21,
+        "time": 0.64,
+        "at": [
+          -0.76,
+          2.19,
+          0
+        ],
+        "size": 0.87,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#af3359",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.06,
+        "face": "camera",
+        "move": [
+          -0.2736,
+          1,
+          0
+        ],
+        "rotation": -18.240000000000002,
+        "spin": 13.68
+      },
+      {
+        "kind": "particles",
+        "name": "spark",
+        "texture": "spark",
+        "start": 0.11,
+        "time": 0.2,
+        "at": [
+          0,
+          2.2,
+          0
+        ],
+        "count": 7,
+        "color": [
+          "#dcf8ff",
+          "#ffb334"
+        ],
+        "light": 0.67,
+        "life": [
+          0.38,
+          0.71
+        ],
+        "rotation": 0,
+        "spin": 0,
+        "size": [
+          0.34,
+          0.47,
+          0
+        ],
+        "speed": [
+          1,
+          5
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          0.3,
+          0
+        ],
+        "drag": 2,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "face": "velocity",
+        "squash": 0.75
+      }
+    ],
+    "view": {
+      "person": false,
+      "distance": 5.4,
+      "look": [
+        0,
+        2.95,
+        0
+      ]
+    }
+  }
+}

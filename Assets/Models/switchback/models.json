@@ -1,0 +1,211 @@
+{
+  "models": [
+    {
+      "name": "Sprinter",
+      "dims": [
+        5.948,
+        8.357,
+        3.197
+      ],
+      "tris": 2888,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {
+        "Sprinter_FrontRight": [
+          2.38,
+          0.837,
+          -2.5135
+        ],
+        "Sprinter_RearRight": [
+          2.38,
+          0.837,
+          2.5485
+        ],
+        "Sprinter_FrontLeft": [
+          -2.38,
+          0.837,
+          -2.5135
+        ],
+        "Sprinter_RearLeft": [
+          -2.38,
+          0.837,
+          2.5485
+        ]
+      }
+    },
+    {
+      "name": "RallySport",
+      "dims": [
+        5.948,
+        8.408,
+        3.533
+      ],
+      "tris": 3632,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {
+        "RallySport_FrontRight": [
+          2.38,
+          1.007,
+          -2.4882
+        ],
+        "RallySport_RearRight": [
+          2.38,
+          1.007,
+          2.5738
+        ],
+        "RallySport_FrontLeft": [
+          -2.38,
+          1.007,
+          -2.4883
+        ],
+        "RallySport_RearLeft": [
+          -2.38,
+          1.007,
+          2.5737
+        ]
+      }
+    },
+    {
+      "name": "Kart",
+      "dims": [
+        5.274,
+        6.31,
+        2.898
+      ],
+      "tris": 2504,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {
+        "Kart_FrontRight": [
+          2.043,
+          0.715,
+          -1.789
+        ],
+        "Kart_RearRight": [
+          2.043,
+          0.715,
+          1.921
+        ],
+        "Kart_FrontLeft": [
+          -2.043,
+          0.715,
+          -1.789
+        ],
+        "Kart_RearLeft": [
+          -2.043,
+          0.715,
+          1.921
+        ]
+      }
+    },
+    {
+      "name": "FinishGate",
+      "dims": [
+        17.828,
+        2.744,
+        11.081
+      ],
+      "tris": 1276,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "StartLights",
+      "dims": [
+        17.828,
+        2.744,
+        11.081
+      ],
+      "tris": 1448,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "HairpinSign",
+      "dims": [
+        6.052,
+        0.917,
+        4.688
+      ],
+      "tris": 380,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "RoadCone",
+      "dims": [
+        2.177,
+        2.177,
+        2.907
+      ],
+      "tris": 272,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "TireWall",
+      "dims": [
+        5.918,
+        1.908,
+        2.412
+      ],
+      "tris": 2880,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Barrier",
+      "dims": [
+        6.002,
+        2.432,
+        2.856
+      ],
+      "tris": 352,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "SpeedStrip",
+      "dims": [
+        8.002,
+        7.994,
+        0.566
+      ],
+      "tris": 336,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Cup",
+      "dims": [
+        3.502,
+        2.225,
+        3.12
+      ],
+      "tris": 716,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "PitStop",
+      "dims": [
+        4.877,
+        2.158,
+        5.777
+      ],
+      "tris": 464,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    }
+  ]
+}

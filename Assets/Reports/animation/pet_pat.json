@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 1.3333333730697632,
+  "loop": false,
+  "frames": 41,
+  "peakSpeed": 9.023894309997559,
+  "peakTime": 0.15000000596046448,
+  "maxTurn": 11.797765731811523,
+  "turnJoint": "RightLowerLeg",
+  "floorPenetration": 0.1691722869873047,
+  "markers": [
+    {
+      "name": "Pat",
+      "value": "",
+      "authored": 0.47999998927116394,
+      "frame": 14,
+      "time": 0.46666666865348816
+    },
+    {
+      "name": "Pat",
+      "value": "",
+      "authored": 0.7900000214576721,
+      "frame": 24,
+      "time": 0.800000011920929
+    }
+  ],
+  "review": []
+}

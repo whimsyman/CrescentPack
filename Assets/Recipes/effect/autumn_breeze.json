@@ -1,0 +1,199 @@
+{
+  "about": "A narrow passing gust pulls red and yellow leaves down a trail. Restart on a randomized cooldown.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "particles",
+        "name": "petal",
+        "texture": "petal",
+        "start": 0,
+        "time": 0.2,
+        "at": [
+          -3.8,
+          2.8,
+          0
+        ],
+        "count": 11,
+        "color": "#e5973e",
+        "light": 0.09,
+        "life": [
+          1.22,
+          1.76
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -126,
+          126
+        ],
+        "size": [
+          0.17,
+          0.78,
+          0.57,
+          0.05
+        ],
+        "speed": [
+          5,
+          9
+        ],
+        "spread": 15,
+        "gravity": [
+          0.36,
+          -4,
+          0
+        ],
+        "drag": 0.53,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "area": [
+          1,
+          3,
+          5
+        ],
+        "direction": "right"
+      },
+      {
+        "kind": "particles",
+        "name": "petal",
+        "texture": "petal",
+        "start": 0.17,
+        "time": 0.2,
+        "at": [
+          -3.8,
+          2.8,
+          0
+        ],
+        "count": 11,
+        "color": "#b34740",
+        "light": 0.09,
+        "life": [
+          1.22,
+          1.76
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -126,
+          126
+        ],
+        "size": [
+          0.17,
+          0.78,
+          0.57,
+          0.05
+        ],
+        "speed": [
+          5,
+          9
+        ],
+        "spread": 15,
+        "gravity": [
+          0.36,
+          -4,
+          0
+        ],
+        "drag": 0.53,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "area": [
+          1,
+          3,
+          5
+        ],
+        "direction": "right"
+      },
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0.32,
+        "time": 0.63,
+        "to": [
+          3,
+          1.28,
+          -1
+        ],
+        "width": 0.21,
+        "color": "#fff2c1",
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0.74,
+          0.42,
+          1
+        ],
+        "light": 0.7,
+        "from": [
+          -4,
+          1,
+          0
+        ],
+        "curve": [
+          0.4,
+          -0.44
+        ],
+        "move": [
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0.49,
+        "time": 0.63,
+        "to": [
+          3,
+          2.2800000000000002,
+          -1
+        ],
+        "width": 0.21,
+        "color": "#fff2c1",
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0.74,
+          0.42,
+          1
+        ],
+        "light": 0.7,
+        "from": [
+          -4,
+          2,
+          0
+        ],
+        "curve": [
+          0.4,
+          -0.44
+        ],
+        "move": [
+          2,
+          0,
+          0
+        ]
+      }
+    ],
+    "view": {
+      "person": false,
+      "distance": 10
+    }
+  }
+}

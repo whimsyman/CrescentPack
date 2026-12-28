@@ -1,0 +1,21 @@
+{
+  "about": "A run cycle, 0.6 s for two steps. The body is lowest just after a foot lands and highest between steps. Hips and chest turn against each other, arms swing opposite to the legs, and the foot leaves the ground behind the body. Match it to 16 studs a second with AdjustSpeed.",
+  "spec": {
+    "loop": true,
+    "length": 0.6,
+    "priority": "Movement",
+    "overlap": 0.012,
+    "view": {"angle": 60},
+    "keys": [
+      {"t": 0, "ease": "linear", "pose": {"hips": [0, -0.32, 0], "hipsTurn": [-10, 14, 0], "spine": [-6, -24, 0], "head": [8, 10, 0], "armR": [-48, 0, 8], "elbowR": 75, "armL": [52, 0, -6], "elbowL": 95, "footR": [0.28, 0.0, -1.05], "footTurnR": [12, 0, 0], "footL": [-0.28, 1.15, 1.35], "footTurnL": [-70, 0, 0]}},
+      {"t": 0.075, "ease": "linear", "pose": {"hips": [0, -0.45, 0], "hipsTurn": [-12, 9, -2], "spine": [-7, -16, 2], "head": [9, 7, 0], "armR": [-34, 0, 8], "elbowR": 72, "armL": [38, 0, -6], "elbowL": 88, "footR": [0.26, 0.0, -0.35], "footTurnR": [0, 0, 0], "footL": [-0.28, 1.45, 0.75], "footTurnL": [-60, 0, 0]}},
+      {"t": 0.15, "ease": "linear", "pose": {"hips": [0, -0.3, 0], "hipsTurn": [-11, 0, -2], "spine": [-6, 0, 2], "head": [8, 0, 0], "armR": [2, 0, 8], "elbowR": 80, "armL": [2, 0, -8], "elbowL": 80, "footR": [0.24, 0.0, 0.4], "footTurnR": [-14, 0, 0], "footL": [-0.28, 1.25, -0.45], "footTurnL": [-25, 0, 0]}},
+      {"t": 0.225, "ease": "linear", "pose": {"hips": [0, -0.12, 0], "hipsTurn": [-10, -9, 0], "spine": [-6, 16, 0], "head": [8, -7, 0], "armR": [34, 0, 8], "elbowR": 90, "armL": [-32, 0, -8], "elbowL": 74, "footR": [0.26, 0.35, 1.15], "footTurnR": [-48, 0, 0], "footL": [-0.28, 0.7, -1.15], "footTurnL": [4, 0, 0]}},
+      {"t": 0.3, "ease": "linear", "pose": {"hips": [0, -0.32, 0], "hipsTurn": [-10, -14, 0], "spine": [-6, 24, 0], "head": [8, -10, 0], "armR": [52, 0, 6], "elbowR": 95, "armL": [-48, 0, -8], "elbowL": 75, "footL": [-0.28, 0.0, -1.05], "footTurnL": [12, 0, 0], "footR": [0.28, 1.15, 1.35], "footTurnR": [-70, 0, 0]}},
+      {"t": 0.375, "ease": "linear", "pose": {"hips": [0, -0.45, 0], "hipsTurn": [-12, -9, 2], "spine": [-7, 16, -2], "head": [9, -7, 0], "armR": [38, 0, 6], "elbowR": 88, "armL": [-34, 0, -8], "elbowL": 72, "footL": [-0.26, 0.0, -0.35], "footTurnL": [0, 0, 0], "footR": [0.28, 1.45, 0.75], "footTurnR": [-60, 0, 0]}},
+      {"t": 0.45, "ease": "linear", "pose": {"hips": [0, -0.3, 0], "hipsTurn": [-11, 0, 2], "spine": [-6, 0, -2], "head": [8, 0, 0], "armR": [2, 0, 8], "elbowR": 80, "armL": [2, 0, -8], "elbowL": 80, "footL": [-0.24, 0.0, 0.4], "footTurnL": [-14, 0, 0], "footR": [0.28, 1.25, -0.45], "footTurnR": [-25, 0, 0]}},
+      {"t": 0.525, "ease": "linear", "pose": {"hips": [0, -0.12, 0], "hipsTurn": [-10, 9, 0], "spine": [-6, -16, 0], "head": [8, 7, 0], "armR": [-32, 0, 8], "elbowR": 74, "armL": [34, 0, -8], "elbowL": 90, "footL": [-0.26, 0.35, 1.15], "footTurnL": [-48, 0, 0], "footR": [0.28, 0.7, -1.15], "footTurnR": [4, 0, 0]}}
+    ],
+    "markers": [{"t": 0.02, "name": "Step", "value": "Right"}, {"t": 0.32, "name": "Step", "value": "Left"}]
+  }
+}

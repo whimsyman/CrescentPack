@@ -1,0 +1,68 @@
+{
+  "about": "A wedge bites into wood with a low knock and splitting fibers. Keep the thunk centered even on wide ambience.",
+  "spec": {
+    "variants": 5,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 12495,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 0.34,
+        "volume": 0.87,
+        "material": "wood",
+        "decay": 0.3264,
+        "pitch": 168
+      },
+      {
+        "wave": "sine",
+        "time": 0.212,
+        "volume": 0.57,
+        "drive": 1.6,
+        "pitch": [
+          195,
+          62
+        ]
+      },
+      {
+        "wave": "scrape",
+        "time": 0.142,
+        "volume": 0.52,
+        "grain": 1134,
+        "pitch": [
+          693,
+          304
+        ],
+        "start": 0.01
+      },
+      {
+        "wave": "crackle",
+        "time": 0.292,
+        "volume": 0.6,
+        "high": 314,
+        "low": 4391,
+        "grain": 410,
+        "start": 0.026
+      },
+      {
+        "wave": "struck",
+        "time": 0.183,
+        "volume": 0.741,
+        "material": "wood",
+        "decay": 0.17568,
+        "pitch": 472
+      },
+      {
+        "wave": "noise",
+        "time": 0.144,
+        "volume": 0.55,
+        "high": 496,
+        "low": 2682,
+        "attack": 0.009,
+        "start": 0.026
+      }
+    ]
+  }
+}

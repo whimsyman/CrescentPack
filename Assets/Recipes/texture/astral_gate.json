@@ -1,0 +1,10 @@
+{
+  "about": "Eight bearings break up a quiet gate seal. Rotate the outer ring on another card.",
+  "spec": {
+    "shape": "rune",
+    "color": "#a6d0ff",
+    "size": 1024,
+    "points": 8,
+    "seed": 19
+  }
+}

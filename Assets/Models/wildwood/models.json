@@ -1,0 +1,148 @@
+{
+  "models": [
+    {
+      "name": "Fir",
+      "dims": [
+        6.079,
+        5.178,
+        11.254
+      ],
+      "tris": 552,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Saplings",
+      "dims": [
+        5.339,
+        3.662,
+        7.329
+      ],
+      "tris": 968,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "WhitePine",
+      "dims": [
+        6.533,
+        6.999,
+        12.605
+      ],
+      "tris": 392,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Redcaps",
+      "dims": [
+        2.527,
+        2.061,
+        1.73
+      ],
+      "tris": 642,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Stump",
+      "dims": [
+        3.293,
+        3.396,
+        1.828
+      ],
+      "tris": 1526,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "LogStack",
+      "dims": [
+        5.042,
+        2.24,
+        2.24
+      ],
+      "tris": 1176,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Firepit",
+      "dims": [
+        3.459,
+        3.44,
+        2.704
+      ],
+      "tris": 2032,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "TrailMarker",
+      "dims": [
+        3.847,
+        0.925,
+        5.72
+      ],
+      "tris": 364,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "StoneCairn",
+      "dims": [
+        2.504,
+        2.061,
+        3.072
+      ],
+      "tris": 842,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Wildflowers",
+      "dims": [
+        2.334,
+        1.869,
+        1.495
+      ],
+      "tris": 790,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "BerryBush",
+      "dims": [
+        2.999,
+        2.916,
+        2.42
+      ],
+      "tris": 780,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "MossRock",
+      "dims": [
+        6.041,
+        3.621,
+        3.923
+      ],
+      "tris": 800,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    }
+  ]
+}

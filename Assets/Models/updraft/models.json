@@ -1,0 +1,229 @@
+{
+  "models": [
+    {
+      "name": "StartTile",
+      "dims": [
+        8.0,
+        8.0,
+        1.54
+      ],
+      "tris": 608,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "SafeTile",
+      "dims": [
+        8.0,
+        8.0,
+        1.56
+      ],
+      "tris": 492,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "BoostTile",
+      "dims": [
+        8.0,
+        8.0,
+        1.563
+      ],
+      "tris": 424,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "FinishTile",
+      "dims": [
+        8.0,
+        8.0,
+        1.563
+      ],
+      "tris": 1460,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "ShatterTile",
+      "dims": [
+        8.0,
+        8.0,
+        1.565
+      ],
+      "tris": 668,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "SaveBeacon",
+      "dims": [
+        6.22,
+        6.22,
+        7.802
+      ],
+      "tris": 892,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "BounceSpring",
+      "dims": [
+        4.873,
+        4.873,
+        4.238
+      ],
+      "tris": 1274,
+      "collide": "box",
+      "extra": {},
+      "pivots": {
+        "BounceSpring_Cap": [
+          0.0,
+          3.521,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "SpinHazard",
+      "dims": [
+        16.456,
+        2.125,
+        2.57
+      ],
+      "tris": 1404,
+      "collide": "box",
+      "extra": {},
+      "pivots": {
+        "SpinHazard_Bar": [
+          0.0,
+          1.82,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "LaserGate",
+      "dims": [
+        8.313,
+        0.947,
+        5.884
+      ],
+      "tris": 1312,
+      "collide": "none",
+      "extra": {
+        "LaserGate_Bottom_Glow": {
+          "color": "#ff4557",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "LaserGate_Top_Glow": {
+          "color": "#ff4557",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "LaserGate_Bottom_Glow": [
+          0.0,
+          1.7,
+          -0.0
+        ],
+        "LaserGate_Top_Glow": [
+          0.0,
+          3.661,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "WindFan",
+      "dims": [
+        6.336,
+        6.336,
+        2.319
+      ],
+      "tris": 916,
+      "collide": "hull",
+      "extra": {
+        "WindFan_Fan_Glow": {
+          "color": "#82fff8",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "WindFan_Fan": [
+          0.0,
+          1.861,
+          -0.0
+        ],
+        "WindFan_Fan_Glow": [
+          0.0,
+          1.861,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "TimeToken",
+      "dims": [
+        2.45,
+        0.638,
+        2.45
+      ],
+      "tris": 648,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Hoop",
+      "dims": [
+        8.488,
+        1.071,
+        8.488
+      ],
+      "tris": 704,
+      "collide": "none",
+      "extra": {
+        "Hoop_Glow": {
+          "color": "#82fff8",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "SpikeField",
+      "dims": [
+        8.0,
+        8.0,
+        3.183
+      ],
+      "tris": 632,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "BalanceRail",
+      "dims": [
+        1.466,
+        11.988,
+        1.153
+      ],
+      "tris": 396,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    }
+  ]
+}

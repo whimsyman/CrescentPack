@@ -1,0 +1,79 @@
+{
+  "about": "Close footfall with small stones moving. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "spec": {
+    "variants": 5,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0.028,
+    "punch": 0.055,
+    "seed": 27540,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.111,
+        "volume": 0.24,
+        "drive": 0.4,
+        "pitch": [
+          245,
+          96
+        ],
+        "attack": 0.009,
+        "curve": 1.6
+      },
+      {
+        "wave": "struck",
+        "time": 0.18200000000000002,
+        "volume": 0.224,
+        "material": "stone",
+        "decay": 0.17472000000000001,
+        "pitch": 182,
+        "attack": 0.004
+      },
+      {
+        "wave": "noise",
+        "time": 0.1428,
+        "volume": 0.68,
+        "high": 530,
+        "low": [
+          4628.4,
+          8120
+        ],
+        "attack": 0.009,
+        "curve": 1.35
+      },
+      {
+        "wave": "crackle",
+        "time": 0.196,
+        "volume": 0.6864,
+        "high": 1051,
+        "low": 6544,
+        "grain": 463,
+        "start": 0.037,
+        "attack": 0.017
+      },
+      {
+        "wave": "noise",
+        "time": 0.1456,
+        "volume": 0.57,
+        "high": 344.5,
+        "low": 5278.0,
+        "attack": 0.018,
+        "start": 0.089,
+        "curve": 1.9
+      },
+      {
+        "wave": "scrape",
+        "time": 0.122,
+        "volume": 0.144,
+        "attack": 0.032,
+        "low": 1482,
+        "grain": 240,
+        "pitch": [
+          326,
+          576
+        ],
+        "start": 0.078
+      }
+    ]
+  }
+}

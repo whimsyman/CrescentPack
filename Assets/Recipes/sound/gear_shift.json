@@ -1,0 +1,79 @@
+{
+  "about": "Throttle release followed by fork contact, clutch clunk and the next gear catching. Trigger once when the ratio changes.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 17884,
+    "layers": [
+      {
+        "wave": "motor",
+        "time": 0.16,
+        "volume": 0.38,
+        "low": 1023,
+        "pitch": [
+          146,
+          67
+        ]
+      },
+      {
+        "wave": "struck",
+        "time": 0.146,
+        "volume": 0.44,
+        "material": "metal",
+        "decay": 0.14015999999999998,
+        "pitch": 317,
+        "start": 0.052
+      },
+      {
+        "wave": "noise",
+        "time": 0.051,
+        "volume": 0.6,
+        "high": 780,
+        "low": 3490,
+        "start": 0.046
+      },
+      {
+        "wave": "sine",
+        "time": 0.144,
+        "volume": 0.37,
+        "drive": 1.6,
+        "pitch": [
+          166,
+          56
+        ],
+        "start": 0.061
+      },
+      {
+        "wave": "motor",
+        "time": 0.173,
+        "volume": 0.41,
+        "low": 1887,
+        "pitch": [
+          78,
+          96
+        ],
+        "start": 0.117
+      },
+      {
+        "wave": "struck",
+        "time": 0.183,
+        "volume": 0.741,
+        "material": "wood",
+        "decay": 0.17568,
+        "pitch": 472
+      },
+      {
+        "wave": "noise",
+        "time": 0.144,
+        "volume": 0.55,
+        "high": 496,
+        "low": 2682,
+        "attack": 0.009,
+        "start": 0.026
+      }
+    ]
+  }
+}

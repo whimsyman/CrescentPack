@@ -1,0 +1,8 @@
+{
+  "about": "A hollow sphere with a rim highlight for a potion or a diver.",
+  "spec": {
+    "shape": "bubble",
+    "color": "#55d6fa",
+    "size": 1024
+  }
+}

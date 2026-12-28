@@ -1,0 +1,51 @@
+{
+  "about": "A rod bends, air slips over the tip, and line rasps from the spool. Trigger the splash separately on water entry.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 21522,
+    "layers": [
+      {
+        "wave": "pluck",
+        "time": 0.39,
+        "volume": 0.49,
+        "pitch": 131
+      },
+      {
+        "wave": "noise",
+        "time": 0.57,
+        "volume": 0.82,
+        "high": 260,
+        "low": [
+          529,
+          5493,
+          1211
+        ],
+        "attack": 0.128,
+        "peak": 0.42
+      },
+      {
+        "wave": "scrape",
+        "time": 0.51,
+        "volume": 0.361,
+        "grain": 447,
+        "pitch": [
+          1243,
+          2722
+        ],
+        "start": 0.145
+      },
+      {
+        "wave": "struck",
+        "time": 0.174,
+        "volume": 0.26,
+        "material": "wood",
+        "decay": 0.16704,
+        "pitch": 277
+      }
+    ]
+  }
+}

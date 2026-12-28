@@ -1,0 +1,148 @@
+{
+  "models": [
+    {
+      "name": "MeadowElm",
+      "dims": [
+        8.324,
+        6.599,
+        10.646
+      ],
+      "tris": 708,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "FlameMaple",
+      "dims": [
+        9.271,
+        7.236,
+        11.424
+      ],
+      "tris": 1100,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "BlushCherry",
+      "dims": [
+        8.324,
+        6.864,
+        10.295
+      ],
+      "tris": 1608,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "TallBirch",
+      "dims": [
+        5.452,
+        5.468,
+        13.209
+      ],
+      "tris": 1050,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "RiverWillow",
+      "dims": [
+        9.482,
+        8.957,
+        9.873
+      ],
+      "tris": 1538,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "BlueCypress",
+      "dims": [
+        4.844,
+        4.465,
+        11.416
+      ],
+      "tris": 1134,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "MossShelf",
+      "dims": [
+        5.597,
+        3.944,
+        4.03
+      ],
+      "tris": 1044,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "SlateColumns",
+      "dims": [
+        5.194,
+        4.261,
+        4.932
+      ],
+      "tris": 680,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Bluebells",
+      "dims": [
+        2.275,
+        1.633,
+        2.223
+      ],
+      "tris": 1850,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "ReedBed",
+      "dims": [
+        4.134,
+        3.186,
+        3.084
+      ],
+      "tris": 1612,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "ForestFern",
+      "dims": [
+        2.17,
+        2.225,
+        1.96
+      ],
+      "tris": 1160,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "RiverStones",
+      "dims": [
+        3.65,
+        2.026,
+        0.884
+      ],
+      "tris": 338,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    }
+  ]
+}

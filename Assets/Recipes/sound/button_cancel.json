@@ -1,0 +1,38 @@
+{
+  "about": "A muted downward tick with a cushioned low register. Distinguishable from confirm at low volume.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0.01,
+    "punch": 0.19,
+    "seed": 23409,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.107,
+        "volume": 0.38,
+        "drive": 1.6,
+        "pitch": [
+          516,
+          224
+        ]
+      },
+      {
+        "wave": "struck",
+        "time": 0.123,
+        "volume": 0.35,
+        "material": "wood",
+        "decay": 0.11807999999999999,
+        "pitch": 357
+      },
+      {
+        "wave": "noise",
+        "time": 0.024,
+        "volume": 0.37,
+        "high": 666,
+        "low": 2819
+      }
+    ]
+  }
+}

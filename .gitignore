@@ -1,0 +1,9 @@
+/Library/
+/build/
+/target/
+/.obsidian/
+**/.obsidian/
+*.log
+__pycache__/
+*.tmp
+*.part

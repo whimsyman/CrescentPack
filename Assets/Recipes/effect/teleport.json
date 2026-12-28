@@ -1,0 +1,15 @@
+{
+  "about": "Vanishing in 0.7 s. A column snaps thin instead of fading, because a shrinking width reads as leaving while a fade reads as a bug. Play it again at the arrival point, and hide the character at 0.12 s.",
+  "spec": {
+    "length": 1.0,
+    "layers": [
+      {"kind": "shape", "name": "column", "form": "cylinder", "start": 0, "time": 0.34, "at": [0, 6, 0], "size": [[3.4, 12, 3.4], [3.8, 13, 3.8], [0.1, 17, 0.1]], "ease": "in", "color": ["#ffffff", "#a86bff"], "fade": [0.1, 0.15, 0.3]},
+      {"kind": "card", "name": "ground ring", "texture": "ring", "flat": true, "start": 0, "time": 0.4, "at": [0, 0.15, 0], "size": 14, "grow": [1, 0.2], "color": ["#6a2ee0", "#ffffff"], "fade": [1, 0.1, 0]},
+      {"kind": "card", "name": "release ring", "texture": "shock", "flat": true, "start": 0.32, "time": 0.4, "at": [0, 0.15, 0], "size": 20, "grow": [0.1, 0.9, 1], "color": ["#ffffff", "#7a3cf0"], "fade": [0, 0.4, 1]},
+      {"kind": "particles", "name": "slices", "texture": "square", "start": 0.02, "time": 0.26, "rate": 90, "life": [0.25, 0.5], "at": [0, 3, 0], "area": [3, 5, 2], "speed": [10, 26], "direction": "up", "size": [[0, 0.5], [1, 0]], "squash": [0, 2], "color": ["#ffffff", "#8a4bff"], "fade": [0, 0.1, 1]},
+      {"kind": "particles", "name": "dark wisps", "texture": "smoke", "start": 0.05, "time": 0.3, "rate": 36, "life": [0.4, 0.7], "at": [0, 2.6, 0], "area": [2.6, 4, 2.6], "speed": [2, 5], "direction": "up", "size": [2.2, 0.8], "rotation": [0, 360], "color": ["#3a1c78", "#150a30"], "fade": [0.35, 0.5, 1], "light": 0},
+      {"kind": "particles", "name": "left behind", "texture": "glow", "start": 0.32, "time": 0.05, "count": 24, "life": [0.3, 0.65], "at": [0, 3, 0], "area": [1.5, 5, 1.5], "shape": "cylinder", "speed": [4, 14], "drag": 4, "size": [0.5, 0], "color": ["#ffffff", "#a86bff"], "fade": [0, 1]},
+      {"kind": "light", "start": 0, "time": 0.5, "at": [0, 3, 0], "range": 18, "brightness": 5, "color": "#a86bff", "fade": [0.5, 0, 1]}
+    ]
+  }
+}

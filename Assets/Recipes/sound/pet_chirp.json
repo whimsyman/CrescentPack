@@ -1,0 +1,59 @@
+{
+  "about": "An original tiny creature voice. A rising squeak has a soft airy attack and a vibrato tail.",
+  "spec": {
+    "variants": 6,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 16286,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.316,
+        "volume": 0.54,
+        "attack": 0.028,
+        "vibrato": [
+          23,
+          0.045
+        ],
+        "fm": [
+          2.3,
+          0.77
+        ],
+        "pitch": [
+          [
+            0,
+            643
+          ],
+          [
+            0.35,
+            1377
+          ],
+          [
+            0.63,
+            1252
+          ],
+          [
+            1,
+            766
+          ]
+        ]
+      },
+      {
+        "wave": "flutter",
+        "time": 0.297,
+        "volume": 0.159,
+        "low": 2881,
+        "pitch": 84
+      },
+      {
+        "wave": "noise",
+        "time": 0.18,
+        "volume": 0.12,
+        "high": 997,
+        "low": 4317
+      }
+    ]
+  }
+}

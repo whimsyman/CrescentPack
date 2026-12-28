@@ -1,0 +1,220 @@
+{
+  "about": "A grounded cyan seal expands on contact, followed by ascending square motes and a single star.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "rune",
+        "texture": "rune",
+        "start": 0,
+        "time": 1.2,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 7,
+        "grow": [
+          0.65,
+          1,
+          1,
+          1,
+          1
+        ],
+        "color": "#22d2d0",
+        "fade": [
+          1,
+          0.13,
+          0.16,
+          0.25,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true,
+        "spin": 60
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.055,
+        "time": 1.056,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 6.16,
+        "grow": [
+          0.7,
+          1,
+          1
+        ],
+        "color": [
+          "#dcf8ff",
+          "#22d2d0"
+        ],
+        "fade": [
+          0.36,
+          0.44,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "particles",
+        "name": "square",
+        "texture": "square",
+        "start": 0.06,
+        "time": 0.2,
+        "at": [
+          0,
+          0.4,
+          0
+        ],
+        "count": 24,
+        "color": [
+          "#22d2d0",
+          "#dcf8ff"
+        ],
+        "light": 0.18,
+        "life": [
+          0.53,
+          1.15
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -92,
+          92
+        ],
+        "size": [
+          0.5,
+          0.35,
+          0
+        ],
+        "speed": [
+          3,
+          7
+        ],
+        "spread": 12,
+        "gravity": [
+          0,
+          3,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "area": [
+          4,
+          0.15,
+          4
+        ],
+        "shape": "disc"
+      },
+      {
+        "kind": "card",
+        "name": "star",
+        "texture": "star",
+        "start": 0.31,
+        "time": 0.85,
+        "at": [
+          0,
+          4.5,
+          0
+        ],
+        "size": 1.8,
+        "grow": [
+          0.1,
+          1.14,
+          0.96,
+          0.98,
+          0.78
+        ],
+        "color": "#ffb334",
+        "fade": [
+          0,
+          0,
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.12,
+        "face": "camera",
+        "move": [
+          0,
+          1.6,
+          0
+        ],
+        "ease": "out"
+      },
+      {
+        "kind": "card",
+        "name": "glow",
+        "texture": "glow",
+        "start": 0.355,
+        "time": 0.7,
+        "at": [
+          0,
+          4.5,
+          0
+        ],
+        "size": 3.7,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#ffb334",
+        "fade": [
+          0.39,
+          0.62,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera",
+        "move": [
+          0,
+          1.6,
+          0
+        ]
+      },
+      {
+        "kind": "light",
+        "start": 0.16,
+        "time": 0.66,
+        "at": [
+          0,
+          2.65,
+          0
+        ],
+        "color": "#22d2d0",
+        "brightness": 1.4,
+        "range": 11,
+        "fade": [
+          0,
+          0.54,
+          1
+        ]
+      }
+    ],
+    "view": {
+      "person": true,
+      "distance": 12,
+      "look": [
+        0,
+        3,
+        0
+      ]
+    }
+  }
+}

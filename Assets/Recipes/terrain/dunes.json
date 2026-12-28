@@ -1,0 +1,12 @@
+{
+  "about": "A low-poly dunes landscape with editable Studio maps. Inspect traversal before you place the start.",
+  "spec": {
+    "biome": "dunes",
+    "seed": 257,
+    "style": "low-poly",
+    "size": 384,
+    "water": 0,
+    "height": 58,
+    "spawn": 21
+  }
+}

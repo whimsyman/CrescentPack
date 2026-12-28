@@ -1,0 +1,81 @@
+{
+  "about": "Close footfall with a hard sole slipping. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "spec": {
+    "variants": 5,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0.028,
+    "punch": 0.055,
+    "seed": 21828,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.111,
+        "volume": 0.24,
+        "drive": 0.4,
+        "pitch": [
+          245,
+          96
+        ],
+        "attack": 0.009,
+        "curve": 1.6
+      },
+      {
+        "wave": "struck",
+        "time": 0.17550000000000002,
+        "volume": 0.224,
+        "material": "glass",
+        "decay": 0.16848000000000002,
+        "pitch": 456,
+        "attack": 0.004
+      },
+      {
+        "wave": "noise",
+        "time": 0.13770000000000002,
+        "volume": 0.68,
+        "high": 972,
+        "low": [
+          4075.4999999999995,
+          7150
+        ],
+        "attack": 0.009,
+        "curve": 1.35
+      },
+      {
+        "wave": "scrape",
+        "time": 0.132,
+        "volume": 0.33440000000000003,
+        "grain": 279,
+        "pitch": [
+          1250,
+          2214
+        ],
+        "start": 0.039,
+        "attack": 0.017
+      },
+      {
+        "wave": "noise",
+        "time": 0.14040000000000002,
+        "volume": 0.57,
+        "high": 631.8000000000001,
+        "low": 4647.5,
+        "attack": 0.018,
+        "start": 0.089,
+        "curve": 1.9
+      },
+      {
+        "wave": "scrape",
+        "time": 0.122,
+        "volume": 0.144,
+        "attack": 0.032,
+        "low": 1482,
+        "grain": 240,
+        "pitch": [
+          326,
+          576
+        ],
+        "start": 0.078
+      }
+    ]
+  }
+}

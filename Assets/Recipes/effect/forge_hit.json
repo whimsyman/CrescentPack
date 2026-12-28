@@ -1,0 +1,251 @@
+{
+  "about": "A white hot contact glances off an anvil, sends sparks both ways and leaves a wisp of charcoal.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "star",
+        "texture": "star",
+        "start": 0,
+        "time": 0.18,
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "size": 3.7,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": [
+          "#dcf8ff",
+          "#ffb334"
+        ],
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera",
+        "spin": 42
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.025,
+        "time": 0.32,
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "size": 4.625,
+        "grow": [
+          0.24,
+          0.88,
+          1.1
+        ],
+        "color": "#ffb334",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera"
+      },
+      {
+        "kind": "light",
+        "start": 0,
+        "time": 0.19,
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "color": "#ffb334",
+        "brightness": 1.4,
+        "range": 11,
+        "fade": [
+          0,
+          0.54,
+          1
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "spark",
+        "texture": "spark",
+        "start": 0.023,
+        "time": 0.2,
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "count": 11,
+        "color": [
+          "#dcf8ff",
+          "#ffb334"
+        ],
+        "light": 0.67,
+        "life": [
+          0.38,
+          0.71
+        ],
+        "rotation": 0,
+        "spin": 0,
+        "size": [
+          0.5,
+          0.35,
+          0
+        ],
+        "speed": [
+          8,
+          17
+        ],
+        "spread": 32,
+        "gravity": [
+          0,
+          -18,
+          0
+        ],
+        "drag": 2,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "face": "velocity",
+        "squash": 0.75,
+        "direction": "left"
+      },
+      {
+        "kind": "particles",
+        "name": "spark",
+        "texture": "spark",
+        "start": 0.023,
+        "time": 0.2,
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "count": 11,
+        "color": [
+          "#dcf8ff",
+          "#ffb334"
+        ],
+        "light": 0.67,
+        "life": [
+          0.38,
+          0.71
+        ],
+        "rotation": 0,
+        "spin": 0,
+        "size": [
+          0.5,
+          0.35,
+          0
+        ],
+        "speed": [
+          8,
+          17
+        ],
+        "spread": 32,
+        "gravity": [
+          0,
+          -18,
+          0
+        ],
+        "drag": 2,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "face": "velocity",
+        "squash": 0.75,
+        "direction": "right"
+      },
+      {
+        "kind": "particles",
+        "name": "smoke",
+        "texture": "smoke",
+        "start": 0.085,
+        "time": 0.2,
+        "at": [
+          0,
+          1.05,
+          0
+        ],
+        "count": 4,
+        "color": "#63545a",
+        "light": 0,
+        "life": [
+          0.5,
+          1.1
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -45,
+          45
+        ],
+        "size": [
+          0.5,
+          1.2,
+          1.5
+        ],
+        "speed": [
+          1,
+          4
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          0.9,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0.22,
+          0.46,
+          1
+        ]
+      },
+      {
+        "kind": "chunks",
+        "name": "fragments",
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "start": 0.049,
+        "time": 0.72,
+        "count": 4,
+        "gravity": 49,
+        "speed": [
+          6,
+          13
+        ],
+        "size": [
+          0.2,
+          0.55
+        ],
+        "color": "#453f47"
+      }
+    ],
+    "view": {
+      "person": false,
+      "distance": 8
+    }
+  }
+}

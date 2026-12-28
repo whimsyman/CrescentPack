@@ -1,0 +1,11 @@
+{
+  "about": "A soft interface click. Short, mid-high and quiet; the tiny pitch drop makes it feel pressed. No room, because buttons are not in the world.",
+  "spec": {
+    "variants": 3,
+    "layers": [
+      {"wave": "sine", "time": 0.05, "attack": 0.0008, "decay": 0.045, "pitch": [1250, 820], "volume": 0.7},
+      {"wave": "struck", "material": "wood", "time": 0.06, "pitch": 1500, "decay": 0.05, "volume": 0.45},
+      {"wave": "noise", "time": 0.008, "attack": 0.0005, "decay": 0.007, "high": 3000, "volume": 0.35}
+    ]
+  }
+}

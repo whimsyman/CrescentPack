@@ -1,0 +1,200 @@
+{
+  "models": [
+    {
+      "name": "CoveSofa",
+      "dims": [
+        8.985,
+        3.47,
+        3.996
+      ],
+      "tris": 2036,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "ReadingChair",
+      "dims": [
+        3.765,
+        3.47,
+        3.996
+      ],
+      "tris": 1128,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "OakDesk",
+      "dims": [
+        6.86,
+        3.515,
+        3.257
+      ],
+      "tris": 848,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {
+        "OakDesk_Drawer": [
+          -1.931,
+          2.394,
+          -1.4413
+        ]
+      }
+    },
+    {
+      "name": "WorkStation",
+      "dims": [
+        3.33,
+        1.576,
+        2.533
+      ],
+      "tris": 1336,
+      "collide": "none",
+      "extra": {
+        "WorkStation_Glow": {
+          "color": "#ffd888",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "BlossomBed",
+      "dims": [
+        5.972,
+        8.267,
+        3.868
+      ],
+      "tris": 880,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "FloorLight",
+      "dims": [
+        2.828,
+        2.828,
+        6.627
+      ],
+      "tris": 748,
+      "collide": "none",
+      "extra": {
+        "FloorLight_Glow": {
+          "color": "#ffd888",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "FloorLight_Pull": [
+          -0.688,
+          5.172,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "ParlourPlant",
+      "dims": [
+        5.076,
+        5.997,
+        4.515
+      ],
+      "tris": 888,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "CoffeeTable",
+      "dims": [
+        4.729,
+        2.571,
+        1.829
+      ],
+      "tris": 492,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "FrameTV",
+      "dims": [
+        6.384,
+        1.395,
+        4.21
+      ],
+      "tris": 236,
+      "collide": "box",
+      "extra": {
+        "FrameTV_Glow": {
+          "color": "#ffd888",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "Bookcase",
+      "dims": [
+        4.933,
+        1.984,
+        6.768
+      ],
+      "tris": 1760,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "HazelWardrobe",
+      "dims": [
+        5.123,
+        3.089,
+        7.073
+      ],
+      "tris": 940,
+      "collide": "box",
+      "extra": {},
+      "pivots": {
+        "HazelWardrobe_DoorA": [
+          2.327,
+          3.749,
+          -1.2847
+        ],
+        "HazelWardrobe_DoorB": [
+          -2.327,
+          3.749,
+          -1.2848
+        ]
+      }
+    },
+    {
+      "name": "SunClock",
+      "dims": [
+        3.292,
+        0.596,
+        3.292
+      ],
+      "tris": 1272,
+      "collide": "none",
+      "extra": {},
+      "pivots": {
+        "SunClock_Minute": [
+          0.0,
+          1.646,
+          -0.16
+        ],
+        "SunClock_Hour": [
+          0.0,
+          1.646,
+          -0.231
+        ]
+      }
+    }
+  ]
+}

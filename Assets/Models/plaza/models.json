@@ -1,0 +1,219 @@
+{
+  "models": [
+    {
+      "name": "Bench",
+      "dims": [
+        4.917,
+        1.833,
+        2.783
+      ],
+      "tris": 884,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Lamp",
+      "dims": [
+        1.8,
+        1.559,
+        8.69
+      ],
+      "tris": 696,
+      "collide": "hull",
+      "extra": {
+        "Lamp_Glow": {
+          "color": "#ffd98a",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "Fountain",
+      "dims": [
+        13.0,
+        13.0,
+        7.55
+      ],
+      "tris": 1630,
+      "collide": "fit",
+      "extra": {
+        "Fountain_Water": {
+          "color": "#69a5b3",
+          "material": "SmoothPlastic",
+          "transparency": 0.25
+        },
+        "Fountain_Glow": {
+          "color": "#7fe4ff",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "Gate",
+      "dims": [
+        16.567,
+        4.167,
+        14.59
+      ],
+      "tris": 1192,
+      "collide": "fit",
+      "extra": {
+        "Gate_Glow": {
+          "color": "#6fd8ff",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "Tree_Round",
+      "dims": [
+        6.333,
+        5.708,
+        9.642
+      ],
+      "tris": 694,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Tree_Tall",
+      "dims": [
+        4.528,
+        4.612,
+        9.039
+      ],
+      "tris": 240,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Bush",
+      "dims": [
+        3.465,
+        2.165,
+        1.684
+      ],
+      "tris": 560,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Rock",
+      "dims": [
+        3.485,
+        2.114,
+        1.784
+      ],
+      "tris": 356,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Flowers",
+      "dims": [
+        1.871,
+        1.776,
+        1.191
+      ],
+      "tris": 768,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Planter",
+      "dims": [
+        3.62,
+        1.76,
+        2.338
+      ],
+      "tris": 576,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Signpost",
+      "dims": [
+        5.811,
+        1.577,
+        6.31
+      ],
+      "tris": 548,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Stall",
+      "dims": [
+        6.61,
+        4.169,
+        5.711
+      ],
+      "tris": 1536,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Banner",
+      "dims": [
+        2.85,
+        1.276,
+        8.62
+      ],
+      "tris": 440,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Crate",
+      "dims": [
+        2.16,
+        2.16,
+        2.08
+      ],
+      "tris": 660,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Fence",
+      "dims": [
+        6.209,
+        0.509,
+        3.05
+      ],
+      "tris": 368,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Inlay",
+      "dims": [
+        16.0,
+        16.0,
+        0.5
+      ],
+      "tris": 1592,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    }
+  ]
+}

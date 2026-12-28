@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 1.1666666269302368,
+  "loop": false,
+  "frames": 36,
+  "peakSpeed": 26.77469253540039,
+  "peakTime": 0.44999998807907104,
+  "maxTurn": 42.26958465576172,
+  "turnJoint": "RightLowerArm",
+  "floorPenetration": 0.1478087306022644,
+  "markers": [
+    {
+      "name": "Harvest",
+      "value": "",
+      "authored": 0.41999998688697815,
+      "frame": 13,
+      "time": 0.4333333373069763
+    },
+    {
+      "name": "Store",
+      "value": "",
+      "authored": 0.8700000047683716,
+      "frame": 26,
+      "time": 0.8666666746139526
+    }
+  ],
+  "review": []
+}

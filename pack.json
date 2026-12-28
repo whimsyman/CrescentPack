@@ -1,0 +1,23 @@
+{
+  "id": "crescent-pack",
+  "schema": 1,
+  "version": "1.0.0",
+  "notes": 446,
+  "systems": 128,
+  "assets": 1169,
+  "models": 243,
+  "materials": 720,
+  "maps": 2280,
+  "bytes": 32662641559,
+  "kinds": {
+    "model": 243,
+    "terrain": 12,
+    "cue": 12,
+    "sound": 75,
+    "vfx": 44,
+    "animation": 24,
+    "texture": 28,
+    "sky": 5,
+    "material": 6
+  }
+}

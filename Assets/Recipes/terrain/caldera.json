@@ -1,0 +1,12 @@
+{
+  "about": "A low-poly caldera landscape with editable Studio maps. Inspect traversal before you place the start.",
+  "spec": {
+    "biome": "caldera",
+    "seed": 465,
+    "style": "low-poly",
+    "size": 384,
+    "water": 0.31,
+    "height": 146,
+    "spawn": 0
+  }
+}

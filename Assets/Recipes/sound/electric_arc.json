@@ -1,0 +1,53 @@
+{
+  "about": "An unstable arc made of narrow electric buzz and broken static with a brief final snap.",
+  "spec": {
+    "variants": 4,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 21216,
+    "layers": [
+      {
+        "wave": "saw",
+        "time": 0.487,
+        "volume": 0.422,
+        "tremolo": [
+          39,
+          0.87
+        ],
+        "low": 2987,
+        "pitch": [
+          153,
+          69
+        ]
+      },
+      {
+        "wave": "sine",
+        "time": 0.285,
+        "volume": 0.14,
+        "fm": [
+          1.7,
+          3.8
+        ],
+        "pitch": 1773
+      },
+      {
+        "wave": "crackle",
+        "time": 0.479,
+        "volume": 0.9,
+        "high": 457,
+        "low": 10139,
+        "grain": 781
+      },
+      {
+        "wave": "noise",
+        "time": 0.043,
+        "volume": 0.49,
+        "high": 1288,
+        "low": 8997,
+        "start": 0.263
+      }
+    ]
+  }
+}

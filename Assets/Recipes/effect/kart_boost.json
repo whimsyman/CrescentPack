@@ -1,0 +1,375 @@
+{
+  "about": "Twin exhaust cones have blue outer edges, a short bright core and a spray of fast embers.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0.012,
+        "time": 0.85,
+        "to": [
+          -0.89,
+          0.73,
+          4.7
+        ],
+        "width": [
+          1.46,
+          0.15
+        ],
+        "color": "#43baf2",
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0.08,
+          0.13,
+          0.23,
+          1
+        ],
+        "light": 0.32,
+        "from": [
+          -0.89,
+          0.74,
+          0
+        ],
+        "reach": 0.11
+      },
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0.012,
+        "time": 0.85,
+        "to": [
+          0.89,
+          0.73,
+          4.7
+        ],
+        "width": [
+          1.46,
+          0.15
+        ],
+        "color": "#22d2d0",
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0.08,
+          0.13,
+          0.23,
+          1
+        ],
+        "light": 0.32,
+        "from": [
+          0.89,
+          0.74,
+          0
+        ],
+        "reach": 0.11
+      },
+      {
+        "kind": "particles",
+        "name": "flame",
+        "texture": "flame",
+        "start": 0.033,
+        "time": 0.66,
+        "at": [
+          -0.89,
+          0.7,
+          0
+        ],
+        "count": 3,
+        "color": [
+          "#dcf8ff",
+          "#43baf2"
+        ],
+        "light": 0.52,
+        "life": [
+          0.15,
+          0.3
+        ],
+        "rotation": 0,
+        "spin": 0,
+        "size": [
+          1.31,
+          0.92,
+          0
+        ],
+        "speed": [
+          7,
+          14
+        ],
+        "spread": 6,
+        "gravity": [
+          0,
+          0,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "rate": 21,
+        "direction": "back",
+        "face": "velocity"
+      },
+      {
+        "kind": "particles",
+        "name": "flame",
+        "texture": "flame",
+        "start": 0.033,
+        "time": 0.66,
+        "at": [
+          0.89,
+          0.7,
+          0
+        ],
+        "count": 3,
+        "color": [
+          "#dcf8ff",
+          "#43baf2"
+        ],
+        "light": 0.52,
+        "life": [
+          0.15,
+          0.3
+        ],
+        "rotation": 0,
+        "spin": 0,
+        "size": [
+          1.31,
+          0.92,
+          0
+        ],
+        "speed": [
+          7,
+          14
+        ],
+        "spread": 6,
+        "gravity": [
+          0,
+          0,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "rate": 21,
+        "direction": "back",
+        "face": "velocity"
+      },
+      {
+        "kind": "particles",
+        "name": "spark",
+        "texture": "spark",
+        "start": 0.067,
+        "time": 0.2,
+        "at": [
+          0,
+          0.7,
+          0
+        ],
+        "count": 12,
+        "color": [
+          "#dcf8ff",
+          "#ffb334"
+        ],
+        "light": 0.67,
+        "life": [
+          0.38,
+          0.71
+        ],
+        "rotation": 0,
+        "spin": 0,
+        "size": [
+          0.5,
+          0.35,
+          0
+        ],
+        "speed": [
+          10,
+          17
+        ],
+        "spread": 12,
+        "gravity": [
+          0,
+          0,
+          0
+        ],
+        "drag": 2,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "face": "velocity",
+        "squash": 0.75,
+        "area": [
+          2,
+          0.2,
+          0.2
+        ],
+        "direction": "back"
+      },
+      {
+        "kind": "light",
+        "start": 0.04,
+        "time": 0.7,
+        "at": [
+          0,
+          0.6,
+          1
+        ],
+        "color": "#22d2d0",
+        "brightness": 1.4,
+        "range": 11,
+        "fade": [
+          0,
+          0.54,
+          1
+        ]
+      },
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0.024,
+        "time": 0.87,
+        "to": [
+          -0.89,
+          0.73,
+          4.9
+        ],
+        "width": [
+          2.3,
+          0.31
+        ],
+        "color": "#2c45a7",
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0.18,
+          0.28,
+          0.38,
+          1
+        ],
+        "light": 0.08,
+        "from": [
+          -0.89,
+          0.74,
+          0
+        ],
+        "reach": 0.14
+      },
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0.024,
+        "time": 0.87,
+        "to": [
+          0.89,
+          0.73,
+          4.9
+        ],
+        "width": [
+          2.3,
+          0.31
+        ],
+        "color": "#2c45a7",
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0.18,
+          0.28,
+          0.38,
+          1
+        ],
+        "light": 0.08,
+        "from": [
+          0.89,
+          0.74,
+          0
+        ],
+        "reach": 0.14
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.05,
+        "time": 0.46,
+        "at": [
+          -0.89,
+          0.77,
+          0.47
+        ],
+        "size": 1.71,
+        "grow": [
+          0.56,
+          1,
+          0.4
+        ],
+        "color": "#244f98",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.05,
+        "face": "camera"
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.05,
+        "time": 0.46,
+        "at": [
+          0.89,
+          0.77,
+          0.47
+        ],
+        "size": 1.71,
+        "grow": [
+          0.56,
+          1,
+          0.4
+        ],
+        "color": "#244f98",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.05,
+        "face": "camera"
+      }
+    ],
+    "view": {
+      "person": false,
+      "distance": 7.8,
+      "look": [
+        0,
+        0.69,
+        1.8
+      ]
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "about": "A fast narrow flyby with a smooth Doppler drop. Place this near the listener on a confirmed near miss.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 18513,
+    "layers": [
+      {
+        "wave": "noise",
+        "time": 0.45,
+        "volume": 0.84,
+        "high": 554,
+        "low": [
+          1234,
+          7668,
+          899
+        ],
+        "attack": 0.188,
+        "peak": 0.3
+      },
+      {
+        "wave": "sine",
+        "time": 0.38,
+        "volume": 0.27,
+        "attack": 0.155,
+        "voices": [
+          3,
+          12
+        ],
+        "pitch": [
+          [
+            0,
+            1421
+          ],
+          [
+            0.46,
+            1250
+          ],
+          [
+            0.58,
+            642
+          ],
+          [
+            1,
+            458
+          ]
+        ]
+      },
+      {
+        "wave": "flutter",
+        "time": 0.423,
+        "volume": 0.12,
+        "attack": 0.174,
+        "low": 2367,
+        "pitch": 130
+      }
+    ]
+  }
+}

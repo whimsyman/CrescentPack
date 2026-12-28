@@ -1,0 +1,293 @@
+{
+  "about": "Open a violet portal around the ankles, drag two tight strands forward and leave an expanding wisp at the exit.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "shock",
+        "texture": "shock",
+        "start": 0.026,
+        "time": 0.44,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 8.68,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#6544a5",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.04,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "card",
+        "name": "swirl",
+        "texture": "swirl",
+        "start": 0.16,
+        "time": 0.38,
+        "at": [
+          0,
+          2,
+          -8
+        ],
+        "size": 5.37,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#6351a6",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.14,
+        "face": "camera",
+        "spin": 54
+      },
+      {
+        "kind": "card",
+        "name": "swirl",
+        "texture": "swirl",
+        "start": 0,
+        "time": 0.36,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 6.8,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#8e64d7",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true,
+        "spin": 140
+      },
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0.045,
+        "time": 0.38,
+        "to": [
+          -0.7,
+          0.6,
+          -8
+        ],
+        "width": 0.5,
+        "color": "#8e64d7",
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0,
+          0.1,
+          0.16,
+          1
+        ],
+        "light": 0.7,
+        "from": [
+          -0.7,
+          1.3,
+          0
+        ],
+        "curve": [
+          2,
+          0.5
+        ],
+        "reach": 0.16
+      },
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0.045,
+        "time": 0.38,
+        "to": [
+          0.7,
+          0.6,
+          -8
+        ],
+        "width": 0.5,
+        "color": "#22d2d0",
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0,
+          0.1,
+          0.16,
+          1
+        ],
+        "light": 0.7,
+        "from": [
+          0.7,
+          1.3,
+          0
+        ],
+        "curve": [
+          2,
+          0.5
+        ],
+        "reach": 0.16
+      },
+      {
+        "kind": "particles",
+        "name": "square",
+        "texture": "square",
+        "start": 0.04,
+        "time": 0.2,
+        "at": [
+          0,
+          2.65,
+          0
+        ],
+        "count": 22,
+        "color": "#8e64d7",
+        "light": 0.18,
+        "life": [
+          0.38,
+          0.71
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.5,
+          0.35,
+          0
+        ],
+        "speed": [
+          10,
+          21
+        ],
+        "spread": 18,
+        "gravity": [
+          0,
+          0,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "direction": "front"
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.19,
+        "time": 0.3,
+        "at": [
+          0,
+          2,
+          -8
+        ],
+        "size": 5,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#22d2d0",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera"
+      },
+      {
+        "kind": "particles",
+        "name": "smoke",
+        "texture": "smoke",
+        "start": 0.23,
+        "time": 0.2,
+        "at": [
+          0,
+          1,
+          -8
+        ],
+        "count": 6,
+        "color": "#8e64d7",
+        "light": 0,
+        "life": [
+          0.5,
+          1.1
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -45,
+          45
+        ],
+        "size": [
+          0.6,
+          2.2,
+          3.4
+        ],
+        "speed": [
+          1,
+          4
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          0.9,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0.22,
+          0.46,
+          1
+        ]
+      }
+    ],
+    "view": {
+      "person": true,
+      "distance": 13,
+      "look": [
+        0,
+        1,
+        -3
+      ]
+    }
+  }
+}

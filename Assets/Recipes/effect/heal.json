@@ -1,0 +1,16 @@
+{
+  "about": "A calm heal. Everything rises slowly, nothing flashes, and motion eases in as well as out. A rune turns on the ground, two ribbons climb around the body and plus signs drift up. Green is deep, not neon, so it reads on grass.",
+  "spec": {
+    "length": 2.0,
+    "layers": [
+      {"kind": "card", "name": "rune", "texture": "rune", "flat": true, "start": 0, "time": 1.8, "at": [0, 0.1, 0], "size": 10, "grow": [[0, 0.4], [0.2, 1], [1, 1]], "spin": 70, "ease": "linear", "color": ["#d6ffd0", "#3fc46a"], "fade": [[0, 1], [0.15, 0.1], [0.7, 0.2], [1, 1]]},
+      {"kind": "card", "name": "ground light", "texture": "glow", "flat": true, "start": 0, "time": 1.8, "at": [0, 0.14, 0], "size": 13, "color": "#2fae5a", "fade": [[0, 1], [0.2, 0.45], [0.7, 0.55], [1, 1]]},
+      {"kind": "trail", "name": "ribbon A", "texture": "trail", "start": 0.1, "time": 1.3, "ease": "inout", "at": [0, 0.4, 0], "orbit": [2.3, 1.6, 5.4, 0], "life": 0.42, "width": 0.9, "size": [1, 0], "color": ["#f2fff0", "#4fd67c"], "fade": [0, 1], "brightness": 1.4},
+      {"kind": "trail", "name": "ribbon B", "texture": "trail", "start": 0.1, "time": 1.3, "ease": "inout", "at": [0, 0.4, 0], "orbit": [2.3, 1.6, 5.4, 180], "life": 0.42, "width": 0.9, "size": [1, 0], "color": ["#f2fff0", "#4fd67c"], "fade": [0, 1], "brightness": 1.4},
+      {"kind": "particles", "name": "plus signs", "texture": "plus", "start": 0.15, "time": 1.0, "rate": 11, "life": [0.7, 1.0], "at": [0, 1.2, 0], "area": [4, 2.4, 4], "shape": "cylinder", "speed": [0, 0.2], "gravity": [0, 5, 0], "size": [[0, 0], [0.2, 1.0], [1, 0.5]], "color": ["#eaffea", "#3fd06e"], "fade": [[0, 0], [0.6, 0.1], [1, 1]], "light": 0.35},
+      {"kind": "particles", "name": "motes", "texture": "glow", "start": 0, "time": 1.5, "rate": 26, "life": [0.6, 1.2], "at": [0, 0.4, 0], "area": [6, 0.4, 6], "shape": "disc", "speed": [3, 7], "direction": "up", "size": [0.4, 0], "color": ["#ffffff", "#5fe08a"], "fade": [0.1, 0.1, 1]},
+      {"kind": "light", "start": 0, "time": 1.8, "at": [0, 3, 0], "range": 14, "brightness": 2.4, "color": "#5fe08a", "fade": [[0, 1], [0.25, 0], [0.6, 0.2], [1, 1]]},
+      {"kind": "sound", "sound": "Heal", "start": 0, "volume": 0.6}
+    ]
+  }
+}

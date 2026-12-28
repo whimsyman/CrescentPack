@@ -1,0 +1,51 @@
+{
+  "about": "Sparse water resonances and a distant wind tunnel with a slowly shifting low band. Leave space for footsteps.",
+  "spec": {
+    "variants": 1,
+    "mono": false,
+    "peakDb": -11,
+    "room": 0,
+    "punch": 0.02,
+    "seed": 19516,
+    "layers": [
+      {
+        "wave": "wind",
+        "time": 9.74,
+        "volume": 0.53,
+        "low": 560,
+        "high": 61,
+        "wide": 0.74,
+        "pitch": 143,
+        "attack": 0.006,
+        "hold": 9.728,
+        "decay": 0.006
+      },
+      {
+        "wave": "droplets",
+        "time": 9.74,
+        "volume": 0.37,
+        "grain": 1.34,
+        "wide": 0.91,
+        "pitch": 518,
+        "attack": 0.006,
+        "hold": 9.728,
+        "decay": 0.006
+      },
+      {
+        "wave": "rumble",
+        "time": 9.74,
+        "volume": 0.26,
+        "low": 390,
+        "tremolo": [
+          0.41,
+          0.79
+        ],
+        "attack": 0.006,
+        "hold": 9.728,
+        "decay": 0.006
+      }
+    ],
+    "loop": true,
+    "highpass": 35
+  }
+}

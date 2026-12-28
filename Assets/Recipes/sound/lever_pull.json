@@ -1,0 +1,53 @@
+{
+  "about": "A ratchet and spring snap with a mechanical stop. Trigger the state change at the final stop.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 18394,
+    "layers": [
+      {
+        "wave": "scrape",
+        "time": 0.316,
+        "volume": 0.54,
+        "grain": 278,
+        "pitch": [
+          537,
+          283
+        ]
+      },
+      {
+        "wave": "struck",
+        "time": 0.052,
+        "volume": 0.438,
+        "material": "metal",
+        "decay": 0.04992,
+        "repeat": 3,
+        "every": 0.088,
+        "pitch": 546
+      },
+      {
+        "wave": "struck",
+        "time": 0.232,
+        "volume": 0.71,
+        "material": "wood",
+        "decay": 0.22272,
+        "pitch": 236,
+        "start": 0.26
+      },
+      {
+        "wave": "sine",
+        "time": 0.15,
+        "volume": 0.551,
+        "drive": 1.6,
+        "pitch": [
+          230,
+          74
+        ],
+        "start": 0.26
+      }
+    ]
+  }
+}

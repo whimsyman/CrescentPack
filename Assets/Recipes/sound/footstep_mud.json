@@ -1,0 +1,81 @@
+{
+  "about": "Close footfall with wet ground releasing. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "spec": {
+    "variants": 5,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0.028,
+    "punch": 0.055,
+    "seed": 22185,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.111,
+        "volume": 0.24,
+        "drive": 0.4,
+        "pitch": [
+          245,
+          96
+        ],
+        "attack": 0.009,
+        "curve": 1.6
+      },
+      {
+        "wave": "struck",
+        "time": 0.24375000000000002,
+        "volume": 0.224,
+        "material": "drum",
+        "decay": 0.234,
+        "pitch": 119,
+        "attack": 0.004
+      },
+      {
+        "wave": "noise",
+        "time": 0.19125,
+        "volume": 0.68,
+        "high": 397,
+        "low": [
+          1379.3999999999999,
+          2420
+        ],
+        "attack": 0.009,
+        "curve": 1.35
+      },
+      {
+        "wave": "droplets",
+        "time": 0.207,
+        "volume": 0.2376,
+        "grain": 80,
+        "pitch": [
+          186,
+          493
+        ],
+        "start": 0.082,
+        "attack": 0.017
+      },
+      {
+        "wave": "noise",
+        "time": 0.195,
+        "volume": 0.57,
+        "high": 258.05,
+        "low": 1573.0,
+        "attack": 0.018,
+        "start": 0.089,
+        "curve": 1.9
+      },
+      {
+        "wave": "scrape",
+        "time": 0.122,
+        "volume": 0.144,
+        "attack": 0.032,
+        "low": 1482,
+        "grain": 240,
+        "pitch": [
+          326,
+          576
+        ],
+        "start": 0.078
+      }
+    ]
+  }
+}

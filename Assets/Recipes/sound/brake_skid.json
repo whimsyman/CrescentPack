@@ -1,0 +1,57 @@
+{
+  "about": "A short tire squeal with three friction voices and a granular tail. Trigger above slip threshold with hysteresis.",
+  "spec": {
+    "variants": 4,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 17663,
+    "layers": [
+      {
+        "wave": "scrape",
+        "time": 0.692,
+        "volume": 0.67,
+        "grain": 1901,
+        "low": 5600,
+        "pitch": [
+          1270,
+          553
+        ]
+      },
+      {
+        "wave": "sine",
+        "time": 0.536,
+        "volume": 0.187,
+        "vibrato": [
+          26,
+          0.08
+        ],
+        "fm": [
+          0.73,
+          0.8
+        ],
+        "pitch": [
+          1521,
+          974
+        ]
+      },
+      {
+        "wave": "noise",
+        "time": 0.492,
+        "volume": 0.62,
+        "high": 401,
+        "low": 3190,
+        "peak": 0.32
+      },
+      {
+        "wave": "scrape",
+        "time": 0.373,
+        "volume": 0.36,
+        "grain": 463,
+        "pitch": 634,
+        "start": 0.124
+      }
+    ]
+  }
+}

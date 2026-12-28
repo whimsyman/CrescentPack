@@ -1,0 +1,8 @@
+{
+  "about": "A pinprick highlight for coins, pickups or polished metal on a moving hand.",
+  "spec": {
+    "shape": "spark",
+    "color": "#caf3ff",
+    "size": 1024
+  }
+}

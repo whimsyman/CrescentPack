@@ -1,0 +1,50 @@
+{
+  "about": "A brass catch gives way before the lid swings. Keep the reward effect on its own trigger after the lid reaches the top.",
+  "spec": {
+    "variants": 2,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 18088,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 0.18,
+        "volume": 0.67,
+        "material": "metal",
+        "decay": 0.17279999999999998,
+        "pitch": 462
+      },
+      {
+        "wave": "scrape",
+        "time": 0.462,
+        "volume": 0.38,
+        "grain": 226,
+        "pitch": [
+          330,
+          643
+        ],
+        "start": 0.042
+      },
+      {
+        "wave": "struck",
+        "time": 0.224,
+        "volume": 0.78,
+        "material": "wood",
+        "decay": 0.21504,
+        "pitch": 176,
+        "start": 0.458
+      },
+      {
+        "wave": "crackle",
+        "time": 0.239,
+        "volume": 0.48,
+        "high": 1001,
+        "low": 7422,
+        "grain": 164,
+        "start": 0.49
+      }
+    ]
+  }
+}

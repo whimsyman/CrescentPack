@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "duration": 1.5,
+  "loop": false,
+  "samples": [
+    0.1491,
+    0.3819,
+    0.462,
+    0.5784,
+    0.7675,
+    0.993,
+    1.2477
+  ],
+  "peakParticles": 41,
+  "emitted": 51,
+  "debris": 9,
+  "textures": 11,
+  "whiteFraction": 0.0149,
+  "daylightFraction": 0.4246,
+  "overdraw": 0.1851,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "card",
+      "name": "warning",
+      "start": 0,
+      "end": 0.42
+    },
+    {
+      "kind": "card",
+      "name": "leader",
+      "start": 0.1,
+      "end": 0.32
+    },
+    {
+      "kind": "card",
+      "name": "bolt 1",
+      "start": 0.35,
+      "end": 0.44
+    },
+    {
+      "kind": "card",
+      "name": "bolt 2",
+      "start": 0.42,
+      "end": 0.48
+    },
+    {
+      "kind": "card",
+      "name": "bolt 3",
+      "start": 0.48,
+      "end": 0.64
+    },
+    {
+      "kind": "card",
+      "name": "flash",
+      "start": 0.35,
+      "end": 0.49
+    },
+    {
+      "kind": "card",
+      "name": "ring",
+      "start": 0.36,
+      "end": 0.81
+    },
+    {
+      "kind": "card",
+      "name": "scorch",
+      "start": 0.35,
+      "end": 1.5
+    },
+    {
+      "kind": "particles",
+      "name": "ground arcs",
+      "start": 0.36,
+      "end": 1.02
+    },
+    {
+      "kind": "particles",
+      "name": "sparks",
+      "start": 0.35,
+      "end": 0.95
+    },
+    {
+      "kind": "particles",
+      "name": "smoke",
+      "start": 0.4,
+      "end": 1.4
+    },
+    {
+      "kind": "chunks",
+      "name": "rocks",
+      "start": 0.35,
+      "end": 1.45
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 0.35,
+      "end": 0.7
+    },
+    {
+      "kind": "screen",
+      "name": "impact frame",
+      "start": 0.35,
+      "end": 0.42
+    },
+    {
+      "kind": "shake",
+      "name": "shake",
+      "start": 0.35,
+      "end": 0.75
+    }
+  ]
+}

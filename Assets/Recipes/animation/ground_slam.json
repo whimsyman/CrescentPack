@@ -1,0 +1,21 @@
+{
+  "about": "A two-fisted slam. The body stretches tall before it drops, because contrast between the two shapes is what the eye measures. Down takes 0.13 s; then the hands use reach to stay stuck to the ground while the hips bounce once.",
+  "spec": {
+    "priority": "Action",
+    "overlap": 0.015,
+    "keys": [
+      {"t": 0, "ease": "inout", "pose": {"hips": [0, -0.15, 0], "hipsTurn": [0, 0, 0], "spine": [0, 0, 0], "head": [0, 0, 0], "carryR": [1.45, 2.75, -0.5], "carryL": [-1.45, 2.75, -0.5], "footR": [0.75, 0, 0.1], "footL": [-0.75, 0, -0.1]}},
+      {"t": 0.16, "ease": "out", "pose": {"hips": [0, -0.7, 0.1], "hipsTurn": [-10, 0, 0], "spine": [-14, 0, 0], "head": [14, 0, 0], "carryR": [1.65, 2.6, 0.1], "carryL": [-1.65, 2.6, 0.1]}},
+      {"t": 0.29, "ease": "inout", "pose": {"hips": [0, -0.3, 0.1], "hipsTurn": [0, 0, 0], "spine": [2, 0, 0], "head": [8, 0, 0], "carryR": [1.55, 4.2, -1.35], "carryL": [-1.55, 4.2, -1.35]}},
+      {"t": 0.42, "ease": "out", "pose": {"hips": [0, 0.0, 0.1], "hipsTurn": [8, 0, 0], "spine": [16, 0, 0], "head": [10, 0, 0], "carryR": [0.75, 5.5, -0.5], "carryL": [-0.75, 5.5, -0.5]}},
+      {"t": 0.54, "ease": "inout", "pose": {"hips": [0, 0.0, 0.12], "hipsTurn": [9, 0, 0], "spine": [19, 0, 0], "head": [10, 0, 0], "carryR": [0.75, 5.55, -0.4], "carryL": [-0.75, 5.55, -0.4]}},
+      {"t": 0.62, "ease": "in", "pose": {"hips": [0, -0.6, -0.05], "hipsTurn": [-18, 0, 0], "spine": [-18, 0, 0], "head": [12, 0, 0], "carryR": [0.65, 4.6, -1.55], "carryL": [-0.65, 4.6, -1.55]}},
+      {"t": 0.67, "ease": "linear", "pose": {"hips": [0, -1.2, -0.1], "hipsTurn": [-38, 0, 0], "spine": [-36, 0, 0], "head": [34, 0, 0], "reachR": [0.6, 0.85, -2.1], "reachL": [-0.6, 0.85, -2.1]}},
+      {"t": 0.76, "ease": "out", "pose": {"hips": [0, -1.05, -0.1], "hipsTurn": [-37, 0, 0], "spine": [-34, 0, 0], "head": [36, 0, 0], "reachR": [0.6, 0.85, -2.1], "reachL": [-0.6, 0.85, -2.1]}},
+      {"t": 1.0, "ease": "inout", "pose": {"hips": [0, -1.15, -0.1], "hipsTurn": [-37, 0, 0], "spine": [-34, 0, 0], "head": [40, 0, 0], "reachR": [0.6, 0.85, -2.1], "reachL": [-0.6, 0.85, -2.1]}},
+      {"t": 1.2, "ease": "inout", "pose": {"hips": [0, -0.7, 0], "hipsTurn": [-20, 0, 0], "spine": [-20, 0, 0], "head": [24, 0, 0], "carryR": [1.35, 2.9, -0.9], "carryL": [-1.35, 2.9, -0.9]}},
+      {"t": 1.5, "ease": "out", "pose": {"hips": [0, -0.15, 0], "hipsTurn": [0, 0, 0], "spine": [0, 0, 0], "head": [0, 0, 0], "carryR": [1.45, 2.75, -0.5], "carryL": [-1.45, 2.75, -0.5], "footR": [0.75, 0, 0.1], "footL": [-0.75, 0, -0.1]}}
+    ],
+    "markers": [{"t": 0.67, "name": "Hit"}]
+  }
+}

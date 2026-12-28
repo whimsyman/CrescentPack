@@ -1,0 +1,78 @@
+{
+  "about": "Close footfall with muffled fabric. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "spec": {
+    "variants": 5,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0.028,
+    "punch": 0.055,
+    "seed": 27506,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.111,
+        "volume": 0.24,
+        "drive": 0.4,
+        "pitch": [
+          245,
+          96
+        ],
+        "attack": 0.009,
+        "curve": 1.6
+      },
+      {
+        "wave": "struck",
+        "time": 0.0975,
+        "volume": 0.224,
+        "material": "drum",
+        "decay": 0.0936,
+        "pitch": 128,
+        "attack": 0.004
+      },
+      {
+        "wave": "noise",
+        "time": 0.0765,
+        "volume": 0.68,
+        "high": 180,
+        "low": [
+          937.0799999999999,
+          1644
+        ],
+        "attack": 0.009,
+        "curve": 1.35
+      },
+      {
+        "wave": "noise",
+        "time": 0.133,
+        "volume": 0.35200000000000004,
+        "high": 137,
+        "low": 1200,
+        "attack": 0.017,
+        "start": 0.019
+      },
+      {
+        "wave": "noise",
+        "time": 0.078,
+        "volume": 0.57,
+        "high": 117.0,
+        "low": 1068.6000000000001,
+        "attack": 0.018,
+        "start": 0.089,
+        "curve": 1.9
+      },
+      {
+        "wave": "scrape",
+        "time": 0.122,
+        "volume": 0.144,
+        "attack": 0.032,
+        "low": 1482,
+        "grain": 240,
+        "pitch": [
+          326,
+          576
+        ],
+        "start": 0.078
+      }
+    ]
+  }
+}

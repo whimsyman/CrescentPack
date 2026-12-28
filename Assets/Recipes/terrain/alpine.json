@@ -1,0 +1,12 @@
+{
+  "about": "A realistic alpine landscape with editable Studio maps. Inspect traversal before you place the start.",
+  "spec": {
+    "biome": "alpine",
+    "seed": 217,
+    "style": "realistic",
+    "size": 384,
+    "water": 0.15,
+    "height": 158,
+    "spawn": 21
+  }
+}

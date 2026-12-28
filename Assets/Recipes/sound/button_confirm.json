@@ -1,0 +1,38 @@
+{
+  "about": "Soft interface confirm with a short tactile tap and a rounded rising chirp. Kept mono for centered playback.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0.013,
+    "punch": 0.19,
+    "seed": 25721,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 0.091,
+        "volume": 0.36,
+        "material": "wood",
+        "decay": 0.08736,
+        "pitch": 681
+      },
+      {
+        "wave": "sine",
+        "time": 0.173,
+        "volume": 0.47,
+        "glide": "out",
+        "pitch": [
+          633,
+          1044
+        ]
+      },
+      {
+        "wave": "noise",
+        "time": 0.031,
+        "volume": 0.19,
+        "high": 1513,
+        "low": 5892
+      }
+    ]
+  }
+}

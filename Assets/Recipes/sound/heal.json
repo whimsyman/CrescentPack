@@ -1,0 +1,13 @@
+{
+  "about": "A gentle heal. Soft attacks, a rising fifth and slow shimmer; nothing below 150 Hz and nothing harsh, so it reads as safe even under combat noise.",
+  "spec": {
+    "variants": 2,
+    "room": 0.45,
+    "layers": [
+      {"wave": "sine", "voices": [3, 9], "time": 1.0, "attack": 0.09, "decay": 0.85, "pitch": 587.33, "wide": 0.5, "volume": 0.6},
+      {"wave": "sine", "voices": [3, 9], "time": 1.1, "start": 0.14, "attack": 0.08, "decay": 0.95, "pitch": 880, "wide": 0.5, "volume": 0.55},
+      {"wave": "struck", "material": "glass", "time": 0.7, "start": 0.16, "attack": 0.01, "pitch": 1760, "decay": 0.6, "volume": 0.18, "repeat": 4, "every": 0.09},
+      {"wave": "noise", "time": 1.0, "attack": 0.3, "decay": 0.65, "low": 9000, "high": 4500, "peak": 0.4, "wide": 0.9, "volume": 0.1}
+    ]
+  }
+}

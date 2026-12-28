@@ -1,0 +1,19 @@
+{
+  "about": "A grounded dust burst with impact audio. Trigger the landing animation once on a confirmed fall.",
+  "spec": {
+    "animation": "quick_land",
+    "marker": "Land",
+    "effect": "dust_landing",
+    "sound": "land_heavy",
+    "volume": 0.56,
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "view": {
+      "distance": 10.4,
+      "angle": 38
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "about": "A strained kart under load. Map pitch over a modest RPM interval. Fade this bus out under the gear-change transient.",
+  "spec": {
+    "variants": 1,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0,
+    "punch": 0.02,
+    "seed": 16065,
+    "layers": [
+      {
+        "wave": "motor",
+        "time": 3.72,
+        "volume": 0.55,
+        "low": 3183,
+        "vibrato": [
+          8,
+          0.016
+        ],
+        "pitch": 111,
+        "attack": 0.006,
+        "hold": 3.708,
+        "decay": 0.006
+      },
+      {
+        "wave": "saw",
+        "time": 3.72,
+        "volume": 0.23,
+        "low": 1740,
+        "voices": [
+          3,
+          8
+        ],
+        "pitch": 224,
+        "attack": 0.006,
+        "hold": 3.708,
+        "decay": 0.006
+      },
+      {
+        "wave": "noise",
+        "time": 3.72,
+        "volume": 0.19,
+        "high": 1544,
+        "low": 4327,
+        "tremolo": [
+          47,
+          0.49
+        ],
+        "attack": 0.006,
+        "hold": 3.708,
+        "decay": 0.006
+      },
+      {
+        "wave": "motor",
+        "time": 3.72,
+        "volume": 0.38,
+        "drive": 0.9,
+        "low": 1523,
+        "pitch": 55.5,
+        "attack": 0.006,
+        "hold": 3.708,
+        "decay": 0.006
+      }
+    ],
+    "loop": true,
+    "highpass": 35
+  }
+}

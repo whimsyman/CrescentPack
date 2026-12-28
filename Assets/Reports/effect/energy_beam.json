@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "duration": 3.35,
+  "loop": false,
+  "samples": [
+    0.1219,
+    0.5605,
+    1.0317,
+    1.2592,
+    1.6004,
+    1.9578,
+    2.3965
+  ],
+  "peakParticles": 34,
+  "emitted": 130,
+  "debris": 0,
+  "textures": 7,
+  "whiteFraction": 0.0364,
+  "daylightFraction": 0.4613,
+  "overdraw": 0.4546,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "particles",
+      "name": "gather",
+      "start": 0,
+      "end": 1.15
+    },
+    {
+      "kind": "shape",
+      "name": "ball",
+      "start": 0.05,
+      "end": 1
+    },
+    {
+      "kind": "card",
+      "name": "ball glow",
+      "start": 0.05,
+      "end": 1
+    },
+    {
+      "kind": "card",
+      "name": "charge ring",
+      "start": 0.1,
+      "end": 0.4
+    },
+    {
+      "kind": "card",
+      "name": "charge ring",
+      "start": 0.36,
+      "end": 0.66
+    },
+    {
+      "kind": "card",
+      "name": "charge ring",
+      "start": 0.62,
+      "end": 0.92
+    },
+    {
+      "kind": "beam",
+      "name": "dark edge",
+      "start": 1,
+      "end": 2.35
+    },
+    {
+      "kind": "beam",
+      "name": "colour",
+      "start": 1,
+      "end": 2.35
+    },
+    {
+      "kind": "beam",
+      "name": "core",
+      "start": 1,
+      "end": 2.3
+    },
+    {
+      "kind": "card",
+      "name": "muzzle",
+      "start": 1,
+      "end": 2.3
+    },
+    {
+      "kind": "particles",
+      "name": "rings along it",
+      "start": 1.05,
+      "end": 2.55
+    },
+    {
+      "kind": "particles",
+      "name": "hit burst",
+      "start": 1.12,
+      "end": 2.82
+    },
+    {
+      "kind": "particles",
+      "name": "hit smoke",
+      "start": 1.15,
+      "end": 3.35
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 0.1,
+      "end": 1
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 1,
+      "end": 2.3
+    },
+    {
+      "kind": "screen",
+      "name": "release frame",
+      "start": 1,
+      "end": 1.09
+    },
+    {
+      "kind": "shake",
+      "name": "shake",
+      "start": 0.3,
+      "end": 0.95
+    },
+    {
+      "kind": "shake",
+      "name": "shake",
+      "start": 1,
+      "end": 2.2
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 1,
+      "end": 1
+    }
+  ]
+}

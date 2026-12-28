@@ -1,0 +1,14 @@
+{
+  "about": "One sword cut. Two arcs do the work: a white-hot one that burns away over a 16-frame flipbook in 0.24 s and a dark red one 30 ms behind it that lingers. Both turn while they fade, so the cut has direction. Tilt turn[2] to match the swing.",
+  "spec": {
+    "length": 0.55,
+    "layers": [
+      {"kind": "card", "name": "main arc", "texture": {"shape": "slash", "frames": 16}, "start": 0, "time": 0.24, "at": [0, 3, -2.2], "turn": [-80, 0, 18], "size": 12, "grow": [0.85, 1.08], "spin": -70, "color": ["#ffffff", "#ff5a6e"], "fade": [0, 0, 1], "brightness": 2},
+      {"kind": "card", "name": "after arc", "texture": "slash", "start": 0.03, "time": 0.34, "at": [0, 3, -2.2], "turn": [-80, 0, 18], "size": 13, "spin": -55, "color": ["#ff2a4a", "#5a0a24"], "fade": [0.35, 0.5, 1]},
+      {"kind": "card", "name": "thin edge", "texture": {"shape": "slash", "width": 0.12, "rough": 0}, "start": 0, "time": 0.18, "at": [0, 3.05, -2.2], "turn": [-80, 0, 18], "size": 14.5, "spin": -80, "color": "#ffffff", "fade": [0, 0.2, 1], "brightness": 2},
+      {"kind": "particles", "name": "sparks", "texture": "spark", "start": 0.05, "time": 0.08, "count": 18, "life": [0.18, 0.38], "at": [1.5, 3, -5], "speed": [14, 30], "spread": [50, 50], "direction": "front", "face": "velocity", "size": [0.7, 0], "color": ["#fff2d0", "#ff5a6e"], "fade": [0, 1]},
+      {"kind": "light", "start": 0, "time": 0.2, "at": [0, 3, -4], "range": 14, "brightness": 4, "color": "#ff5a6e", "fade": [0, 1]},
+      {"kind": "sound", "sound": "SwordWhoosh", "start": 0, "volume": 0.7}
+    ]
+  }
+}

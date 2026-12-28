@@ -1,0 +1,195 @@
+{
+  "models": [
+    {
+      "name": "WillowCottage",
+      "dims": [
+        15.565,
+        14.515,
+        13.391
+      ],
+      "tris": 2820,
+      "collide": "box",
+      "extra": {
+        "WillowCottage_Glass": {
+          "color": "#e6bf81",
+          "material": "Glass",
+          "transparency": 0.55
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "CopperInn",
+      "dims": [
+        17.773,
+        17.624,
+        20.716
+      ],
+      "tris": 3872,
+      "collide": "box",
+      "extra": {
+        "CopperInn_Glass": {
+          "color": "#e6bf81",
+          "material": "Glass",
+          "transparency": 0.55
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "VillageBakery",
+      "dims": [
+        16.356,
+        15.234,
+        14.568
+      ],
+      "tris": 3544,
+      "collide": "box",
+      "extra": {
+        "VillageBakery_Glass": {
+          "color": "#e6bf81",
+          "material": "Glass",
+          "transparency": 0.55
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "TownWell",
+      "dims": [
+        6.579,
+        6.24,
+        8.617
+      ],
+      "tris": 1668,
+      "collide": "hull",
+      "extra": {
+        "TownWell_Glass": {
+          "color": "#e6bf81",
+          "material": "Glass",
+          "transparency": 0.55
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "WindowWall",
+      "dims": [
+        8.172,
+        1.341,
+        8.019
+      ],
+      "tris": 556,
+      "collide": "box",
+      "extra": {
+        "WindowWall_Glass": {
+          "color": "#e6bf81",
+          "material": "Glass",
+          "transparency": 0.55
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "DoorFrame",
+      "dims": [
+        8.0,
+        0.84,
+        8.019
+      ],
+      "tris": 440,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "TimberDoor",
+      "dims": [
+        3.94,
+        0.637,
+        6.647
+      ],
+      "tris": 616,
+      "collide": "box",
+      "extra": {},
+      "pivots": {
+        "TimberDoor_Hinge": [
+          1.8714,
+          3.3235,
+          0.1593
+        ]
+      }
+    },
+    {
+      "name": "FlowerBox",
+      "dims": [
+        4.716,
+        1.8,
+        2.314
+      ],
+      "tris": 648,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "BannerPost",
+      "dims": [
+        4.337,
+        1.053,
+        8.557
+      ],
+      "tris": 300,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "PitchedRoof",
+      "dims": [
+        9.371,
+        8.939,
+        3.593
+      ],
+      "tris": 220,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Paving",
+      "dims": [
+        7.996,
+        7.996,
+        0.444
+      ],
+      "tris": 748,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Handcart",
+      "dims": [
+        3.903,
+        8.075,
+        3.001
+      ],
+      "tris": 1844,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {
+        "Handcart_WheelR": [
+          1.691,
+          1.342,
+          1.6258
+        ],
+        "Handcart_WheelL": [
+          -1.691,
+          1.342,
+          1.6257
+        ]
+      }
+    }
+  ]
+}

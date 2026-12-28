@@ -1,0 +1,19 @@
+{
+  "about": "A lumber swing comes through from the right. Chips burst at the foot of the tree on the Hit marker.",
+  "spec": {
+    "animation": "woodcut",
+    "marker": "Hit",
+    "effect": "timber_chip",
+    "sound": "axe_log",
+    "volume": 0.56,
+    "offset": [
+      0,
+      0,
+      -2.7
+    ],
+    "view": {
+      "distance": 10.4,
+      "angle": 53
+    }
+  }
+}

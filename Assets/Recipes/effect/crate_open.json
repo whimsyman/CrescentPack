@@ -1,0 +1,220 @@
+{
+  "about": "A chest opens with a golden column of light. It falls away quickly to give the loot a clean silhouette.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.05,
+        "time": 0.41,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 6.8,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#ffb334",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0.02,
+        "time": 0.65,
+        "to": [
+          0,
+          4.7,
+          0
+        ],
+        "width": [
+          0.65,
+          2.2
+        ],
+        "color": [
+          "#fff6a4",
+          "#ffb334"
+        ],
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0.39,
+          0.58,
+          0.71,
+          1
+        ],
+        "light": 0.42,
+        "from": [
+          0,
+          0.55,
+          0
+        ]
+      },
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0.065,
+        "time": 0.65,
+        "to": [
+          -1.1,
+          4.7,
+          0
+        ],
+        "width": [
+          0.65,
+          2.2
+        ],
+        "color": [
+          "#fff6a4",
+          "#ffb334"
+        ],
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0.39,
+          0.58,
+          0.71,
+          1
+        ],
+        "light": 0.42,
+        "from": [
+          0,
+          0.55,
+          0
+        ]
+      },
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0.11,
+        "time": 0.65,
+        "to": [
+          1.1,
+          4.7,
+          0
+        ],
+        "width": [
+          0.65,
+          2.2
+        ],
+        "color": [
+          "#fff6a4",
+          "#ffb334"
+        ],
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0.39,
+          0.58,
+          0.71,
+          1
+        ],
+        "light": 0.42,
+        "from": [
+          0,
+          0.55,
+          0
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "star",
+        "texture": "star",
+        "start": 0.12,
+        "time": 0.2,
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "count": 14,
+        "color": "#ffb334",
+        "light": 0.18,
+        "life": [
+          0.62,
+          1.12
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -88,
+          88
+        ],
+        "size": [
+          0.34,
+          0.75,
+          0
+        ],
+        "speed": [
+          3,
+          9
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          -6,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ]
+      },
+      {
+        "kind": "light",
+        "start": 0.09,
+        "time": 0.73,
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "color": "#ffb334",
+        "brightness": 1.4,
+        "range": 11,
+        "fade": [
+          0,
+          0.54,
+          1
+        ]
+      }
+    ],
+    "view": {
+      "person": false,
+      "distance": 8.5,
+      "look": [
+        0,
+        2,
+        0
+      ]
+    }
+  }
+}

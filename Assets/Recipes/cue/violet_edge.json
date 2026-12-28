@@ -1,0 +1,19 @@
+{
+  "about": "The sword cut leaves three painted edges in space. Use it with a short, fast melee attack.",
+  "spec": {
+    "animation": "sword_strike",
+    "marker": "Hit",
+    "effect": "blade_fan",
+    "sound": "sword_whoosh",
+    "volume": 0.56,
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "view": {
+      "distance": 14.2,
+      "angle": 38
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "about": "Directional lines for a compact burst behind a racing kart.",
+  "spec": {
+    "shape": "lines",
+    "color": "#ff9b6c",
+    "size": 1024,
+    "points": 22,
+    "seed": 257
+  }
+}

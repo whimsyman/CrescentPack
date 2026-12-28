@@ -1,0 +1,51 @@
+{
+  "about": "A pressure pop rolls into a short flame roar with fine embers. Transition to campfire_loop for sustained flames.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 19669,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.208,
+        "volume": 0.35,
+        "drive": 1.6,
+        "pitch": [
+          283,
+          61
+        ]
+      },
+      {
+        "wave": "rumble",
+        "time": 0.787,
+        "volume": 0.67,
+        "low": 2559,
+        "high": 73
+      },
+      {
+        "wave": "noise",
+        "time": 0.63,
+        "volume": 0.69,
+        "high": 316,
+        "low": [
+          931,
+          3487,
+          691
+        ],
+        "attack": 0.039
+      },
+      {
+        "wave": "crackle",
+        "time": 0.824,
+        "volume": 0.72,
+        "high": 1572,
+        "low": 7990,
+        "grain": 186,
+        "start": 0.078
+      }
+    ]
+  }
+}

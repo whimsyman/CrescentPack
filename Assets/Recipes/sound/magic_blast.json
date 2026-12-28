@@ -1,0 +1,16 @@
+{
+  "about": "The release after a charge. A sub drop gives the size, a resonant sweep downward is the energy leaving, glass partials are the sparkle, and a wide tail says how big the place is.",
+  "spec": {
+    "variants": 3,
+    "room": 0.4,
+    "punch": 0.5,
+    "layers": [
+      {"wave": "noise", "time": 0.05, "attack": 0.0005, "decay": 0.04, "high": 1200, "volume": 0.9},
+      {"wave": "sine", "time": 0.7, "attack": 0.002, "pitch": [[0, 210], [0.15, 80], [1, 38]], "decay": 0.6, "drive": 2, "volume": 0.5},
+      {"wave": "saw", "voices": [5, 30], "time": 0.5, "attack": 0.002, "pitch": [[0, 520], [1, 90]], "low": [[0, 8000], [0.3, 2200], [1, 400]], "peak": 0.6, "decay": 0.42, "wide": 0.5, "volume": 1.0},
+      {"wave": "noise", "time": 0.7, "attack": 0.003, "low": [[0, 9000], [1, 500]], "high": 350, "decay": 0.6, "wide": 0.8, "volume": 0.6},
+      {"wave": "struck", "material": "glass", "time": 0.9, "pitch": 1560, "decay": 0.6, "volume": 0.35, "pan": 0.3},
+      {"wave": "struck", "material": "glass", "time": 0.8, "start": 0.06, "pitch": 2093, "decay": 0.5, "volume": 0.22, "pan": -0.4}
+    ]
+  }
+}

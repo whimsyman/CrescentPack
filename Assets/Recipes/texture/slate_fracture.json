@@ -1,0 +1,9 @@
+{
+  "about": "A broken ground decal. Tint dark near the player and fade after an impact.",
+  "spec": {
+    "shape": "crack",
+    "color": "#d3905c",
+    "size": 1024,
+    "seed": 36
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "about": "A ringing anvil hit with a close hammer tap and a distant metallic answer. Use for crafting stations.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.36,
+    "punch": 0.19,
+    "seed": 19788,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 1.12,
+        "volume": 0.737,
+        "material": "metal",
+        "decay": 1.0752000000000002,
+        "pitch": 341
+      },
+      {
+        "wave": "struck",
+        "time": 0.47,
+        "volume": 0.44,
+        "material": "blade",
+        "decay": 0.45119999999999993,
+        "pitch": 852,
+        "start": 0.012
+      },
+      {
+        "wave": "noise",
+        "time": 0.043,
+        "volume": 0.47,
+        "high": 1100,
+        "low": 8840
+      },
+      {
+        "wave": "sine",
+        "time": 0.129,
+        "volume": 0.24,
+        "drive": 1.6,
+        "pitch": [
+          183,
+          83
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "about": "A fast, sharp electric perimeter to show the edge of a hazardous zone.",
+  "spec": {
+    "shape": "shock",
+    "color": "#ad80ff",
+    "size": 1024,
+    "width": 0.12,
+    "rough": 1,
+    "seed": 713
+  }
+}

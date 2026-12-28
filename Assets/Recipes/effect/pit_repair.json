@@ -1,0 +1,163 @@
+{
+  "about": "A mint ring sweeps up from the ground while spare parts and tool sparks vanish into the chassis.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0,
+        "time": 0.8,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 7,
+        "grow": [
+          0.95,
+          1,
+          0.72
+        ],
+        "color": "#22d2d0",
+        "fade": [
+          0.16,
+          0,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true,
+        "move": [
+          0,
+          2.85,
+          0
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "square",
+        "texture": "square",
+        "start": 0.12,
+        "time": 0.2,
+        "at": [
+          0,
+          1.21,
+          0
+        ],
+        "count": 24,
+        "color": "#ffb334",
+        "light": 0.18,
+        "life": [
+          0.34,
+          0.67
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.5,
+          0.35,
+          0
+        ],
+        "speed": 4.7,
+        "spread": 0,
+        "gravity": [
+          0,
+          0,
+          0
+        ],
+        "drag": 0,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "shape": "ball",
+        "area": [
+          6,
+          3,
+          6
+        ],
+        "surface": true,
+        "out": "in"
+      },
+      {
+        "kind": "card",
+        "name": "plus",
+        "texture": "plus",
+        "start": 0.47,
+        "time": 0.85,
+        "at": [
+          0,
+          2.34,
+          0
+        ],
+        "size": 1.8,
+        "grow": [
+          0.1,
+          1.14,
+          0.96,
+          0.98,
+          0.78
+        ],
+        "color": "#3cb785",
+        "fade": [
+          0,
+          0,
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.12,
+        "face": "camera",
+        "move": [
+          0,
+          1.6,
+          0
+        ],
+        "ease": "out"
+      },
+      {
+        "kind": "card",
+        "name": "glow",
+        "texture": "glow",
+        "start": 0.515,
+        "time": 0.7,
+        "at": [
+          0,
+          2.34,
+          0
+        ],
+        "size": 3.7,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#3cb785",
+        "fade": [
+          0.39,
+          0.62,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera",
+        "move": [
+          0,
+          1.6,
+          0
+        ]
+      }
+    ],
+    "view": {
+      "person": false,
+      "distance": 8.6
+    }
+  }
+}

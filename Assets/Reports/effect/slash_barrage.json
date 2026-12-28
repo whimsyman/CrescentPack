@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "duration": 1.62,
+  "loop": false,
+  "samples": [
+    0.0668,
+    0.2239,
+    0.3811,
+    0.5382,
+    0.6953,
+    1.0175,
+    1.1982
+  ],
+  "peakParticles": 26,
+  "emitted": 82,
+  "debris": 0,
+  "textures": 5,
+  "whiteFraction": 0.0177,
+  "daylightFraction": 0.1319,
+  "overdraw": 0.2829,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "card",
+      "name": "cuts",
+      "start": 0,
+      "end": 0.17
+    },
+    {
+      "kind": "card",
+      "name": "cuts",
+      "start": 0.055,
+      "end": 0.225
+    },
+    {
+      "kind": "card",
+      "name": "cuts",
+      "start": 0.11,
+      "end": 0.28
+    },
+    {
+      "kind": "card",
+      "name": "cuts",
+      "start": 0.165,
+      "end": 0.335
+    },
+    {
+      "kind": "card",
+      "name": "cuts",
+      "start": 0.22,
+      "end": 0.39
+    },
+    {
+      "kind": "card",
+      "name": "cuts",
+      "start": 0.275,
+      "end": 0.445
+    },
+    {
+      "kind": "card",
+      "name": "cuts",
+      "start": 0.33,
+      "end": 0.5
+    },
+    {
+      "kind": "card",
+      "name": "cuts",
+      "start": 0.385,
+      "end": 0.555
+    },
+    {
+      "kind": "card",
+      "name": "cuts",
+      "start": 0.44,
+      "end": 0.61
+    },
+    {
+      "kind": "card",
+      "name": "cuts",
+      "start": 0.495,
+      "end": 0.665
+    },
+    {
+      "kind": "card",
+      "name": "cuts",
+      "start": 0.55,
+      "end": 0.72
+    },
+    {
+      "kind": "card",
+      "name": "cuts",
+      "start": 0.605,
+      "end": 0.775
+    },
+    {
+      "kind": "card",
+      "name": "cuts",
+      "start": 0.66,
+      "end": 0.83
+    },
+    {
+      "kind": "card",
+      "name": "cuts",
+      "start": 0.715,
+      "end": 0.885
+    },
+    {
+      "kind": "card",
+      "name": "dark cuts",
+      "start": 0.03,
+      "end": 0.29
+    },
+    {
+      "kind": "card",
+      "name": "dark cuts",
+      "start": 0.12,
+      "end": 0.38
+    },
+    {
+      "kind": "card",
+      "name": "dark cuts",
+      "start": 0.21,
+      "end": 0.47
+    },
+    {
+      "kind": "card",
+      "name": "dark cuts",
+      "start": 0.3,
+      "end": 0.56
+    },
+    {
+      "kind": "card",
+      "name": "dark cuts",
+      "start": 0.39,
+      "end": 0.65
+    },
+    {
+      "kind": "card",
+      "name": "dark cuts",
+      "start": 0.48,
+      "end": 0.74
+    },
+    {
+      "kind": "card",
+      "name": "dark cuts",
+      "start": 0.57,
+      "end": 0.83
+    },
+    {
+      "kind": "card",
+      "name": "dark cuts",
+      "start": 0.66,
+      "end": 0.92
+    },
+    {
+      "kind": "particles",
+      "name": "chips",
+      "start": 0,
+      "end": 1.1
+    },
+    {
+      "kind": "screen",
+      "name": "last hit frame",
+      "start": 1,
+      "end": 1.08
+    },
+    {
+      "kind": "card",
+      "name": "cross cut A",
+      "start": 1,
+      "end": 1.3
+    },
+    {
+      "kind": "card",
+      "name": "cross cut B",
+      "start": 1.04,
+      "end": 1.34
+    },
+    {
+      "kind": "card",
+      "name": "last ring",
+      "start": 1.02,
+      "end": 1.42
+    },
+    {
+      "kind": "particles",
+      "name": "burst",
+      "start": 1.02,
+      "end": 1.62
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 1,
+      "end": 1.35
+    },
+    {
+      "kind": "shake",
+      "name": "shake",
+      "start": 0,
+      "end": 0.9
+    },
+    {
+      "kind": "shake",
+      "name": "shake",
+      "start": 1,
+      "end": 1.35
+    }
+  ]
+}

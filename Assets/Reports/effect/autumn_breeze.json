@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "duration": 1.93,
+  "loop": false,
+  "samples": [
+    0.0608,
+    0.2481,
+    0.4353,
+    0.6318,
+    0.8471,
+    1.1186,
+    1.4836
+  ],
+  "peakParticles": 22,
+  "emitted": 22,
+  "debris": 0,
+  "textures": 2,
+  "whiteFraction": 0,
+  "daylightFraction": 0.0235,
+  "overdraw": 0.0355,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "particles",
+      "name": "petal",
+      "start": 0,
+      "end": 1.76
+    },
+    {
+      "kind": "particles",
+      "name": "petal",
+      "start": 0.17,
+      "end": 1.93
+    },
+    {
+      "kind": "beam",
+      "name": "arc",
+      "start": 0.32,
+      "end": 0.95
+    },
+    {
+      "kind": "beam",
+      "name": "arc",
+      "start": 0.49,
+      "end": 1.12
+    }
+  ]
+}

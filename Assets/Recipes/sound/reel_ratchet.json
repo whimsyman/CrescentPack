@@ -1,0 +1,38 @@
+{
+  "about": "Small reel pawl clicks with nylon tension. Repeat only while line is actually being recovered.",
+  "spec": {
+    "variants": 4,
+    "mono": true,
+    "peakDb": -7,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 21522,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 0.047,
+        "volume": 0.45,
+        "material": "metal",
+        "decay": 0.04512,
+        "repeat": 5,
+        "every": 0.043,
+        "pitch": 893
+      },
+      {
+        "wave": "noise",
+        "time": 0.198,
+        "volume": 0.4,
+        "high": 950,
+        "low": 4400,
+        "hold": 0.138
+      },
+      {
+        "wave": "pluck",
+        "time": 0.114,
+        "volume": 0.15,
+        "pitch": 441,
+        "start": 0.054
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "rig": "R6",
+  "fps": 30.0,
+  "duration": 1.399999976158142,
+  "loop": false,
+  "frames": 43,
+  "peakSpeed": 22.45508575439453,
+  "peakTime": 0.25,
+  "maxTurn": 30.060455322265625,
+  "turnJoint": "Right Arm",
+  "floorPenetration": 0.08868837356567383,
+  "markers": [
+    {
+      "name": "Greet",
+      "value": "",
+      "authored": 0.3799999952316284,
+      "frame": 11,
+      "time": 0.36666667461395264
+    }
+  ],
+  "review": []
+}

@@ -1,0 +1,251 @@
+{
+  "about": "Small rock chips, a gemstone flash and slow gold flecks distinguish a valuable mining hit from a normal one.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "chunks",
+        "name": "fragments",
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "start": 0,
+        "time": 0.72,
+        "count": 10,
+        "gravity": 49,
+        "speed": [
+          6,
+          13
+        ],
+        "size": [
+          0.2,
+          0.55
+        ],
+        "color": "#715669"
+      },
+      {
+        "kind": "card",
+        "name": "star",
+        "texture": "star",
+        "start": 0.02,
+        "time": 0.18,
+        "at": [
+          0,
+          0.83,
+          0
+        ],
+        "size": 3.35,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": [
+          "#dcf8ff",
+          "#ffb334"
+        ],
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera",
+        "spin": 42
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.045,
+        "time": 0.32,
+        "at": [
+          0,
+          0.83,
+          0
+        ],
+        "size": 4.1875,
+        "grow": [
+          0.24,
+          0.88,
+          1.1
+        ],
+        "color": "#ffb334",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera"
+      },
+      {
+        "kind": "light",
+        "start": 0.02,
+        "time": 0.19,
+        "at": [
+          0,
+          0.83,
+          0
+        ],
+        "color": "#ffb334",
+        "brightness": 1.4,
+        "range": 11,
+        "fade": [
+          0,
+          0.54,
+          1
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "shard",
+        "texture": "shard",
+        "start": 0.04,
+        "time": 0.2,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "count": 13,
+        "color": "#ffb334",
+        "light": 0.18,
+        "life": [
+          0.38,
+          0.71
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.6,
+          0.4,
+          0.2
+        ],
+        "speed": [
+          5,
+          14
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          -22,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "smoke",
+        "texture": "smoke",
+        "start": 0.07,
+        "time": 0.2,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "count": 6,
+        "color": "#b5a087",
+        "light": 0,
+        "life": [
+          0.5,
+          1.1
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -45,
+          45
+        ],
+        "size": [
+          0.6,
+          2.2,
+          3.4
+        ],
+        "speed": [
+          1,
+          4
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          0.9,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0.22,
+          0.46,
+          1
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "star",
+        "texture": "star",
+        "start": 0.17,
+        "time": 0.2,
+        "at": [
+          0,
+          0.6,
+          0
+        ],
+        "count": 5,
+        "color": "#ffb334",
+        "light": 0.18,
+        "life": [
+          0.6,
+          1.08
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -39,
+          39
+        ],
+        "size": [
+          0,
+          0.63,
+          0.2
+        ],
+        "speed": [
+          3,
+          6
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          0.15,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ]
+      }
+    ],
+    "view": {
+      "person": false,
+      "distance": 8
+    }
+  }
+}

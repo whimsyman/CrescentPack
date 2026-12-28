@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "duration": 0.645,
+  "loop": false,
+  "samples": [
+    0.0203,
+    0.0735,
+    0.1142,
+    0.158,
+    0.2112,
+    0.2862,
+    0.3895
+  ],
+  "peakParticles": 13,
+  "emitted": 13,
+  "debris": 0,
+  "textures": 5,
+  "whiteFraction": 0,
+  "daylightFraction": 0.0287,
+  "overdraw": 0.0653,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "card",
+      "name": "shock",
+      "start": 0,
+      "end": 0.39
+    },
+    {
+      "kind": "card",
+      "name": "swirl",
+      "start": 0.01,
+      "end": 0.43
+    },
+    {
+      "kind": "card",
+      "name": "ring",
+      "start": 0,
+      "end": 0.42
+    },
+    {
+      "kind": "card",
+      "name": "ring",
+      "start": 0.088,
+      "end": 0.508
+    },
+    {
+      "kind": "trail",
+      "name": "curl",
+      "start": 0.065,
+      "end": 0.645
+    },
+    {
+      "kind": "trail",
+      "name": "curl",
+      "start": 0.065,
+      "end": 0.645
+    },
+    {
+      "kind": "particles",
+      "name": "streak",
+      "start": 0.1,
+      "end": 0.52
+    }
+  ]
+}

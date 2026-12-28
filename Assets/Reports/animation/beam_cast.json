@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 2.7666666507720947,
+  "loop": false,
+  "frames": 84,
+  "peakSpeed": 68.80949401855469,
+  "peakTime": 0.949999988079071,
+  "maxTurn": 50.29059982299805,
+  "turnJoint": "RightUpperArm",
+  "floorPenetration": 0.2355574369430542,
+  "markers": [
+    {
+      "name": "Charge",
+      "value": "",
+      "authored": 0.15000000596046448,
+      "frame": 5,
+      "time": 0.1666666716337204
+    },
+    {
+      "name": "Release",
+      "value": "",
+      "authored": 1.0,
+      "frame": 30,
+      "time": 1.0
+    },
+    {
+      "name": "End",
+      "value": "",
+      "authored": 2.299999952316284,
+      "frame": 69,
+      "time": 2.299999952316284
+    }
+  ],
+  "review": []
+}

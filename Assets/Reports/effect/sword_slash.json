@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "duration": 0.55,
+  "loop": false,
+  "samples": [
+    0.0147,
+    0.0493,
+    0.0814,
+    0.1107,
+    0.1507,
+    0.2201,
+    0.3268
+  ],
+  "peakParticles": 18,
+  "emitted": 18,
+  "debris": 0,
+  "textures": 4,
+  "whiteFraction": 0.0069,
+  "daylightFraction": 0.0494,
+  "overdraw": 0.0511,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "card",
+      "name": "main arc",
+      "start": 0,
+      "end": 0.24
+    },
+    {
+      "kind": "card",
+      "name": "after arc",
+      "start": 0.03,
+      "end": 0.37
+    },
+    {
+      "kind": "card",
+      "name": "thin edge",
+      "start": 0,
+      "end": 0.18
+    },
+    {
+      "kind": "particles",
+      "name": "sparks",
+      "start": 0.05,
+      "end": 0.43
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 0,
+      "end": 0.2
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 0
+    }
+  ]
+}

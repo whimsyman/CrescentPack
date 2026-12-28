@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "duration": 1.365,
+  "loop": false,
+  "samples": [
+    0.0497,
+    0.1953,
+    0.4071,
+    0.5727,
+    0.7713,
+    1.003,
+    1.1354
+  ],
+  "peakParticles": 38,
+  "emitted": 38,
+  "debris": 0,
+  "textures": 5,
+  "whiteFraction": 0,
+  "daylightFraction": 0.0326,
+  "overdraw": 0.078,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "card",
+      "name": "swirl",
+      "start": 0,
+      "end": 1.24
+    },
+    {
+      "kind": "particles",
+      "name": "shard",
+      "start": 0.025,
+      "end": 1.025
+    },
+    {
+      "kind": "card",
+      "name": "glow",
+      "start": 0.4,
+      "end": 1.04
+    },
+    {
+      "kind": "card",
+      "name": "star",
+      "start": 1.02,
+      "end": 1.2
+    },
+    {
+      "kind": "card",
+      "name": "ring",
+      "start": 1.045,
+      "end": 1.365
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 1.02,
+      "end": 1.21
+    }
+  ]
+}

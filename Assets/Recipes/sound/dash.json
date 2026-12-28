@@ -1,0 +1,51 @@
+{
+  "about": "A short pressure front and a trailing vortex. The bass peaks at launch and the filtered noise follows the movement.",
+  "spec": {
+    "variants": 4,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 7072,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.246,
+        "volume": 0.42,
+        "drive": 1.6,
+        "pitch": [
+          230,
+          47
+        ]
+      },
+      {
+        "wave": "noise",
+        "time": 0.334,
+        "volume": 0.89,
+        "high": 240,
+        "low": [
+          4155,
+          573
+        ],
+        "peak": 0.21
+      },
+      {
+        "wave": "wind",
+        "time": 0.385,
+        "volume": 0.51,
+        "low": 3472,
+        "high": 170,
+        "pitch": 673
+      },
+      {
+        "wave": "triangle",
+        "time": 0.196,
+        "volume": 0.117,
+        "pitch": [
+          1141,
+          311
+        ]
+      }
+    ]
+  }
+}

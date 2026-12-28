@@ -1,0 +1,73 @@
+{
+  "about": "A two-foot landing with a body thump, gritty sole contact and a short cloth tail. Increase volume with fall speed.",
+  "spec": {
+    "variants": 4,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.44,
+    "seed": 17867,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.339,
+        "volume": 0.84,
+        "drive": 1.6,
+        "pitch": [
+          141,
+          49
+        ]
+      },
+      {
+        "wave": "struck",
+        "time": 0.281,
+        "volume": 0.69,
+        "material": "stone",
+        "decay": 0.26976,
+        "pitch": 178,
+        "start": 0.024
+      },
+      {
+        "wave": "noise",
+        "time": 0.119,
+        "volume": 0.9,
+        "high": 304,
+        "low": 4216
+      },
+      {
+        "wave": "crackle",
+        "time": 0.318,
+        "volume": 0.38,
+        "high": 892,
+        "low": 5202,
+        "grain": 281,
+        "start": 0.051
+      },
+      {
+        "wave": "flutter",
+        "time": 0.261,
+        "volume": 0.46,
+        "low": 2110,
+        "pitch": 20,
+        "start": 0.062
+      },
+      {
+        "wave": "struck",
+        "time": 0.183,
+        "volume": 0.741,
+        "material": "wood",
+        "decay": 0.17568,
+        "pitch": 472
+      },
+      {
+        "wave": "noise",
+        "time": 0.144,
+        "volume": 0.55,
+        "high": 496,
+        "low": 2682,
+        "attack": 0.009,
+        "start": 0.026
+      }
+    ]
+  }
+}

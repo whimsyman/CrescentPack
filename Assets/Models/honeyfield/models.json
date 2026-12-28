@@ -1,0 +1,171 @@
+{
+  "models": [
+    {
+      "name": "TilledBed",
+      "dims": [
+        5.99,
+        5.99,
+        0.699
+      ],
+      "tris": 220,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Sprouts",
+      "dims": [
+        5.99,
+        5.99,
+        0.851
+      ],
+      "tris": 2164,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "CarrotRow",
+      "dims": [
+        5.99,
+        5.99,
+        1.319
+      ],
+      "tris": 2380,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Pumpkin",
+      "dims": [
+        1.615,
+        1.657,
+        1.487
+      ],
+      "tris": 712,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "SeedPacket",
+      "dims": [
+        1.714,
+        0.627,
+        2.167
+      ],
+      "tris": 220,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "WateringCan",
+      "dims": [
+        3.636,
+        1.82,
+        1.977
+      ],
+      "tris": 706,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Scarecrow",
+      "dims": [
+        5.205,
+        2.743,
+        6.283
+      ],
+      "tris": 968,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "FarmFence",
+      "dims": [
+        5.957,
+        0.687,
+        3.371
+      ],
+      "tris": 584,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "SwingGate",
+      "dims": [
+        5.845,
+        0.706,
+        2.386
+      ],
+      "tris": 644,
+      "collide": "box",
+      "extra": {},
+      "pivots": {
+        "SwingGate_Gate": [
+          2.97,
+          1.193,
+          0.2043
+        ]
+      }
+    },
+    {
+      "name": "TrimHedge",
+      "dims": [
+        6.276,
+        1.862,
+        2.709
+      ],
+      "tris": 644,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "HayCart",
+      "dims": [
+        3.788,
+        6.7,
+        3.242
+      ],
+      "tris": 1340,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {
+        "HayCart_WheelR": [
+          1.654,
+          1.084,
+          1.177
+        ],
+        "HayCart_WheelL": [
+          -1.654,
+          1.084,
+          1.177
+        ]
+      }
+    },
+    {
+      "name": "HarvestMill",
+      "dims": [
+        8.81,
+        5.522,
+        11.423
+      ],
+      "tris": 2144,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {
+        "HarvestMill_Rotor": [
+          0.0,
+          7.0175,
+          -1.9409
+        ]
+      }
+    }
+  ]
+}

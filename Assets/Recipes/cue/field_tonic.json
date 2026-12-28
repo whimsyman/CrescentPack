@@ -1,0 +1,19 @@
+{
+  "about": "The potion gesture starts a quiet spiral of healing particles as the cup tips toward the face.",
+  "spec": {
+    "animation": "potion_drink",
+    "marker": "Drink",
+    "effect": "heal",
+    "sound": "heal",
+    "volume": 0.56,
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "view": {
+      "distance": 14.2,
+      "angle": 38
+    }
+  }
+}

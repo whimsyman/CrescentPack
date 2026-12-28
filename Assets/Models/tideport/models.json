@@ -1,0 +1,183 @@
+{
+  "models": [
+    {
+      "name": "Pier",
+      "dims": [
+        7.983,
+        8.0,
+        3.382
+      ],
+      "tris": 1848,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "DockRailing",
+      "dims": [
+        7.441,
+        0.739,
+        3.154
+      ],
+      "tris": 816,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Ferry",
+      "dims": [
+        5.091,
+        8.514,
+        8.642
+      ],
+      "tris": 1208,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {
+        "Ferry_Sail": [
+          0.0,
+          5.311,
+          -0.271
+        ]
+      }
+    },
+    {
+      "name": "Rowboat",
+      "dims": [
+        4.344,
+        8.514,
+        1.862
+      ],
+      "tris": 924,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {
+        "Rowboat_OarR": [
+          1.093,
+          1.719,
+          -0.274
+        ],
+        "Rowboat_OarL": [
+          -1.093,
+          1.719,
+          -0.274
+        ]
+      }
+    },
+    {
+      "name": "ChannelBuoy",
+      "dims": [
+        2.986,
+        2.855,
+        4.998
+      ],
+      "tris": 664,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Lighthouse",
+      "dims": [
+        8.186,
+        8.252,
+        21.998
+      ],
+      "tris": 3004,
+      "collide": "fit",
+      "extra": {
+        "Lighthouse_Beacon_Glow": {
+          "color": "#ffcd62",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "Lighthouse_Beacon_Glow": [
+          -0.0,
+          18.2225,
+          0.0329
+        ]
+      }
+    },
+    {
+      "name": "Anchor",
+      "dims": [
+        3.727,
+        0.454,
+        4.615
+      ],
+      "tris": 376,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "LifeRing",
+      "dims": [
+        3.196,
+        0.729,
+        3.196
+      ],
+      "tris": 776,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "FishBasket",
+      "dims": [
+        2.514,
+        2.391,
+        2.915
+      ],
+      "tris": 996,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Palm",
+      "dims": [
+        8.715,
+        8.655,
+        10.383
+      ],
+      "tris": 1780,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "TreasureMap",
+      "dims": [
+        3.453,
+        2.586,
+        0.311
+      ],
+      "tris": 712,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "HarbourBell",
+      "dims": [
+        4.937,
+        2.435,
+        4.452
+      ],
+      "tris": 588,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {
+        "HarbourBell_Bell": [
+          0.0,
+          3.837,
+          -0.0
+        ]
+      }
+    }
+  ]
+}

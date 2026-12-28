@@ -1,0 +1,189 @@
+{
+  "models": [
+    {
+      "name": "RollerBelt",
+      "dims": [
+        5.991,
+        5.902,
+        1.141
+      ],
+      "tris": 648,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "ConveyorLift",
+      "dims": [
+        5.982,
+        5.977,
+        3.832
+      ],
+      "tris": 748,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Scanner",
+      "dims": [
+        6.024,
+        5.902,
+        6.167
+      ],
+      "tris": 1492,
+      "collide": "fit",
+      "extra": {
+        "Scanner_Glow": {
+          "color": "#82fff8",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "ScrapDropper",
+      "dims": [
+        6.024,
+        5.902,
+        7.645
+      ],
+      "tris": 1804,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {
+        "ScrapDropper_FanL": [
+          0.0,
+          6.219,
+          -2.528
+        ]
+      }
+    },
+    {
+      "name": "Collector",
+      "dims": [
+        5.982,
+        5.913,
+        4.628
+      ],
+      "tris": 1340,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "HeavyPress",
+      "dims": [
+        6.024,
+        5.902,
+        6.635
+      ],
+      "tris": 1468,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {
+        "HeavyPress_Piston": [
+          0.0,
+          4.396,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "FactorySwitch",
+      "dims": [
+        4.434,
+        4.434,
+        1.17
+      ],
+      "tris": 364,
+      "collide": "box",
+      "extra": {},
+      "pivots": {
+        "FactorySwitch_Button": [
+          0.0,
+          0.803,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "Parcel",
+      "dims": [
+        2.067,
+        1.882,
+        1.835
+      ],
+      "tris": 396,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "BatteryCell",
+      "dims": [
+        2.007,
+        1.933,
+        3.051
+      ],
+      "tris": 704,
+      "collide": "none",
+      "extra": {
+        "BatteryCell_Glow": {
+          "color": "#82fff8",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "SteamPipe",
+      "dims": [
+        1.975,
+        5.998,
+        1.902
+      ],
+      "tris": 536,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "VentBox",
+      "dims": [
+        4.6,
+        2.495,
+        2.535
+      ],
+      "tris": 1180,
+      "collide": "box",
+      "extra": {},
+      "pivots": {
+        "VentBox_FanR": [
+          1.063,
+          1.286,
+          -1.1042
+        ],
+        "VentBox_FanL": [
+          -1.063,
+          1.286,
+          -1.1043
+        ]
+      }
+    },
+    {
+      "name": "StopPedestal",
+      "dims": [
+        2.09,
+        1.871,
+        3.706
+      ],
+      "tris": 408,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    }
+  ]
+}

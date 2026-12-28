@@ -1,0 +1,44 @@
+{
+  "about": "A race marshalling horn with two beating resonances and a rough air-valve onset. Keep countdown logic on the server.",
+  "spec": {
+    "variants": 1,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.23,
+    "punch": 0.19,
+    "seed": 22066,
+    "layers": [
+      {
+        "wave": "noise",
+        "time": 0.092,
+        "volume": 0.58,
+        "high": 150,
+        "low": 3666
+      },
+      {
+        "wave": "square",
+        "time": 0.652,
+        "volume": 0.43,
+        "hold": 0.426,
+        "low": 2400,
+        "pitch": 346
+      },
+      {
+        "wave": "saw",
+        "time": 0.669,
+        "volume": 0.52,
+        "hold": 0.395,
+        "low": 2244,
+        "pitch": 358
+      },
+      {
+        "wave": "struck",
+        "time": 0.158,
+        "volume": 0.36,
+        "material": "metal",
+        "decay": 0.15168,
+        "pitch": 286
+      }
+    ]
+  }
+}

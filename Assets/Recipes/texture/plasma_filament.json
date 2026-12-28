@@ -1,0 +1,9 @@
+{
+  "about": "A horizontally repeating beam strip with an uneven hot center.",
+  "spec": {
+    "shape": "beam",
+    "color": "#dbb1ff",
+    "size": 1024,
+    "seed": 56
+  }
+}

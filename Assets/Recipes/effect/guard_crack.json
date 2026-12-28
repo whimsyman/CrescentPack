@@ -1,0 +1,164 @@
+{
+  "about": "The shield silhouette expands for a beat before breaking into blue shards. Fragments drop as the ring fades.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "shape",
+        "form": "ball",
+        "time": 0.35,
+        "material": "ForceField",
+        "size": [
+          5,
+          5.5,
+          5.9
+        ],
+        "at": [
+          0,
+          2.65,
+          0
+        ],
+        "color": [
+          "#43baf2",
+          "#dcf8ff"
+        ],
+        "fade": [
+          0.78,
+          0.58,
+          1
+        ]
+      },
+      {
+        "kind": "card",
+        "name": "crack",
+        "texture": "crack",
+        "start": 0.1,
+        "time": 0.45,
+        "at": [
+          0,
+          2.65,
+          0
+        ],
+        "size": 6.4,
+        "grow": [
+          0.6,
+          1,
+          1
+        ],
+        "color": "#47b8e8",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.15,
+        "face": "camera"
+      },
+      {
+        "kind": "particles",
+        "name": "shard",
+        "texture": "shard",
+        "start": 0.32,
+        "time": 0.2,
+        "at": [
+          0,
+          2.65,
+          0
+        ],
+        "count": 36,
+        "color": [
+          "#dcf8ff",
+          "#43baf2"
+        ],
+        "light": 0.18,
+        "life": [
+          0.46,
+          1.01
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          1,
+          0.7,
+          0
+        ],
+        "speed": [
+          5,
+          13
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          -22,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "shape": "ball",
+        "area": [
+          5,
+          5,
+          5
+        ],
+        "surface": true
+      },
+      {
+        "kind": "card",
+        "name": "shock",
+        "texture": "shock",
+        "start": 0.35,
+        "time": 0.44,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 10,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#43baf2",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "light",
+        "start": 0.31,
+        "time": 0.35,
+        "at": [
+          0,
+          2.65,
+          0
+        ],
+        "color": "#43baf2",
+        "brightness": 1.4,
+        "range": 11,
+        "fade": [
+          0,
+          0.54,
+          1
+        ]
+      }
+    ],
+    "view": {
+      "person": true
+    }
+  }
+}

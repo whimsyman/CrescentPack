@@ -1,0 +1,15 @@
+{
+  "about": "Sword against sword. Two struck blades a little apart in pitch beat against each other, a scrape of bright noise sells the friction, and the ring is long but quiet so it never piles up in a fight.",
+  "spec": {
+    "variants": 4,
+    "room": 0.2,
+    "punch": 0.2,
+    "layers": [
+      {"wave": "noise", "time": 0.025, "attack": 0.0005, "decay": 0.02, "high": 3000, "volume": 0.7},
+      {"wave": "struck", "material": "blade", "time": 0.9, "pitch": 1240, "decay": 0.6, "volume": 0.8},
+      {"wave": "struck", "material": "metal", "time": 0.7, "pitch": 873, "decay": 0.4, "volume": 0.45, "pan": -0.2},
+      {"wave": "noise", "time": 0.12, "start": 0.01, "attack": 0.01, "decay": 0.1, "low": 9000, "high": 4200, "peak": 0.6, "volume": 0.3, "wide": 0.4},
+      {"wave": "sine", "time": 0.09, "attack": 0.001, "pitch": [260, 110], "decay": 0.08, "volume": 0.5}
+    ]
+  }
+}

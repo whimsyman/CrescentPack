@@ -1,0 +1,10 @@
+{
+  "about": "A dense eight by eight flipbook intended for close fire inspection.",
+  "spec": {
+    "shape": "flame",
+    "color": "#ff721e",
+    "size": 1024,
+    "frames": 64,
+    "seed": 241
+  }
+}

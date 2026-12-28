@@ -1,0 +1,215 @@
+{
+  "about": "An expanding red perimeter holds its size as an inner disc counts down to the strike. Designed for a five stud radius.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0,
+        "time": 1.84,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 11.5,
+        "grow": 1,
+        "color": "#cf243c",
+        "fade": [
+          0.08,
+          0,
+          0,
+          0.12,
+          1
+        ],
+        "light": 0,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "card",
+        "name": "rune",
+        "texture": "rune",
+        "start": 0.05,
+        "time": 1.4,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 11.1,
+        "grow": 1,
+        "color": "#f46147",
+        "fade": [
+          1,
+          0.3,
+          0.3,
+          0.3,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true,
+        "spin": -60
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0,
+        "time": 1.36,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 11.3,
+        "grow": [
+          0.12,
+          0.33,
+          0.56,
+          0.8,
+          1
+        ],
+        "color": "#ffb334",
+        "fade": [
+          0.05,
+          0,
+          0
+        ],
+        "light": 0.2,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "card",
+        "name": "shock",
+        "texture": "shock",
+        "start": 1.36,
+        "time": 0.35,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 12.4,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": [
+          "#dcf8ff",
+          "#f46147"
+        ],
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "chunks",
+        "name": "fragments",
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "start": 1.39,
+        "time": 0.72,
+        "count": 13,
+        "gravity": 49,
+        "speed": [
+          6,
+          13
+        ],
+        "size": [
+          0.2,
+          0.55
+        ],
+        "color": "#966343"
+      },
+      {
+        "kind": "particles",
+        "name": "smoke",
+        "texture": "smoke",
+        "start": 1.41,
+        "time": 0.2,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "count": 12,
+        "color": "#be785a",
+        "light": 0,
+        "life": [
+          0.5,
+          1.1
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -45,
+          45
+        ],
+        "size": [
+          0.6,
+          2.2,
+          3.4
+        ],
+        "speed": [
+          1,
+          4
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          0.9,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0.22,
+          0.46,
+          1
+        ],
+        "area": [
+          7,
+          0.1,
+          7
+        ],
+        "shape": "disc"
+      },
+      {
+        "kind": "light",
+        "start": 1.36,
+        "time": 0.3,
+        "at": [
+          0,
+          2.65,
+          0
+        ],
+        "color": "#f46147",
+        "brightness": 1.4,
+        "range": 11,
+        "fade": [
+          0,
+          0.54,
+          1
+        ]
+      }
+    ],
+    "view": {
+      "person": true,
+      "distance": 14
+    }
+  }
+}

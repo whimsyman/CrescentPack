@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 1.2000000476837158,
+  "loop": false,
+  "frames": 37,
+  "peakSpeed": 68.70306396484375,
+  "peakTime": 0.550000011920929,
+  "maxTurn": 50.15968322753906,
+  "turnJoint": "LeftLowerArm",
+  "floorPenetration": 0.13551491498947144,
+  "markers": [
+    {
+      "name": "Raise",
+      "value": "",
+      "authored": 0.18000000715255737,
+      "frame": 5,
+      "time": 0.1666666716337204
+    },
+    {
+      "name": "Hit",
+      "value": "",
+      "authored": 0.5699999928474426,
+      "frame": 17,
+      "time": 0.5666666626930237
+    }
+  ],
+  "review": []
+}

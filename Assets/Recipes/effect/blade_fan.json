@@ -1,0 +1,291 @@
+{
+  "about": "Three thin slash planes converge on one point. A compact cut leaves the target readable throughout.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "arc",
+        "texture": "arc",
+        "start": 0.035,
+        "time": 0.25,
+        "at": [
+          0,
+          2.5,
+          -2.7
+        ],
+        "size": [
+          7.5,
+          5.5
+        ],
+        "grow": [
+          0.62,
+          1,
+          1.1
+        ],
+        "color": "#381e59",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0,
+        "face": "camera",
+        "spin": 112,
+        "rotation": 48
+      },
+      {
+        "kind": "particles",
+        "name": "shard",
+        "texture": "shard",
+        "start": 0.08,
+        "time": 0.2,
+        "at": [
+          0,
+          2.5,
+          -2.7
+        ],
+        "count": 11,
+        "color": "#8e64d7",
+        "light": 0.18,
+        "life": [
+          0.17,
+          0.35
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.7,
+          0.8,
+          0.2
+        ],
+        "speed": [
+          5,
+          13
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          -22,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "area": [
+          4,
+          1,
+          1
+        ]
+      },
+      {
+        "kind": "card",
+        "name": "arc",
+        "texture": "arc",
+        "start": 0.0,
+        "time": 0.26,
+        "at": [
+          0,
+          2.5,
+          -2.7
+        ],
+        "size": [
+          6,
+          4.3
+        ],
+        "grow": [
+          0.6,
+          1,
+          1.04
+        ],
+        "color": "#8e64d7",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera",
+        "spin": 112,
+        "rotation": -78,
+        "ease": "out"
+      },
+      {
+        "kind": "card",
+        "name": "arc",
+        "texture": "arc",
+        "start": 0.055,
+        "time": 0.26,
+        "at": [
+          0,
+          2.5,
+          -2.7
+        ],
+        "size": [
+          6,
+          4.3
+        ],
+        "grow": [
+          0.6,
+          1,
+          1.04
+        ],
+        "color": "#f46baf",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera",
+        "spin": 112,
+        "rotation": 48,
+        "ease": "out"
+      },
+      {
+        "kind": "card",
+        "name": "arc",
+        "texture": "arc",
+        "start": 0.11,
+        "time": 0.26,
+        "at": [
+          0,
+          2.5,
+          -2.7
+        ],
+        "size": [
+          6,
+          4.3
+        ],
+        "grow": [
+          0.6,
+          1,
+          1.04
+        ],
+        "color": "#ffb334",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera",
+        "spin": 112,
+        "rotation": 150,
+        "ease": "out"
+      },
+      {
+        "kind": "card",
+        "name": "streak",
+        "texture": "streak",
+        "start": 0.14,
+        "time": 0.145,
+        "at": [
+          0,
+          2.5,
+          -2.7
+        ],
+        "size": [
+          1.2,
+          7
+        ],
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#dcf8ff",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera",
+        "rotation": -35
+      },
+      {
+        "kind": "particles",
+        "name": "spark",
+        "texture": "spark",
+        "start": 0.16,
+        "time": 0.2,
+        "at": [
+          0,
+          2.5,
+          -2.7
+        ],
+        "count": 17,
+        "color": [
+          "#dcf8ff",
+          "#f46baf"
+        ],
+        "light": 0.67,
+        "life": [
+          0.38,
+          0.71
+        ],
+        "rotation": 0,
+        "spin": 0,
+        "size": [
+          0.5,
+          0.35,
+          0
+        ],
+        "speed": [
+          5,
+          13
+        ],
+        "spread": 120,
+        "gravity": [
+          0,
+          -7,
+          0
+        ],
+        "drag": 2,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "face": "velocity",
+        "squash": 0.75
+      },
+      {
+        "kind": "light",
+        "start": 0.15,
+        "time": 0.22,
+        "at": [
+          0,
+          2.5,
+          -2.7
+        ],
+        "color": "#f46baf",
+        "brightness": 1.4,
+        "range": 11,
+        "fade": [
+          0,
+          0.54,
+          1
+        ]
+      }
+    ],
+    "view": {
+      "person": false,
+      "distance": 7.45,
+      "look": [
+        0,
+        2.5,
+        -2.7
+      ]
+    }
+  }
+}

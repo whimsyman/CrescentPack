@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "duration": 2.51,
+  "loop": false,
+  "samples": [
+    0.0791,
+    0.3956,
+    0.7121,
+    1.0408,
+    1.3817,
+    1.5886,
+    1.9782
+  ],
+  "peakParticles": 12,
+  "emitted": 12,
+  "debris": 13,
+  "textures": 4,
+  "whiteFraction": 0,
+  "daylightFraction": 0.0673,
+  "overdraw": 0.1701,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "card",
+      "name": "ring",
+      "start": 0,
+      "end": 1.84
+    },
+    {
+      "kind": "card",
+      "name": "rune",
+      "start": 0.05,
+      "end": 1.45
+    },
+    {
+      "kind": "card",
+      "name": "ring",
+      "start": 0,
+      "end": 1.36
+    },
+    {
+      "kind": "card",
+      "name": "shock",
+      "start": 1.36,
+      "end": 1.71
+    },
+    {
+      "kind": "chunks",
+      "name": "fragments",
+      "start": 1.39,
+      "end": 2.11
+    },
+    {
+      "kind": "particles",
+      "name": "smoke",
+      "start": 1.41,
+      "end": 2.51
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 1.36,
+      "end": 1.66
+    }
+  ]
+}

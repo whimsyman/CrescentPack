@@ -1,0 +1,198 @@
+{
+  "about": "A plum ring tightens followed by inward shards and an abrupt dark center. Follow the outlines on bright ground.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "swirl",
+        "texture": "swirl",
+        "start": 0,
+        "time": 1.24,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 11,
+        "grow": [
+          1,
+          0.91,
+          0.62,
+          0.1
+        ],
+        "color": "#8e64d7",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.1,
+        "face": "flat",
+        "flat": true,
+        "spin": -250
+      },
+      {
+        "kind": "particles",
+        "name": "shard",
+        "texture": "shard",
+        "start": 0.025,
+        "time": 0.2,
+        "at": [
+          0,
+          2.65,
+          0
+        ],
+        "count": 38,
+        "color": [
+          "#8e64d7",
+          "#f46baf"
+        ],
+        "light": 0.18,
+        "life": [
+          0.8,
+          1
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.5,
+          0.35,
+          0
+        ],
+        "speed": 5,
+        "spread": 1,
+        "gravity": [
+          0,
+          0,
+          0
+        ],
+        "drag": 0,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "area": [
+          10,
+          8,
+          10
+        ],
+        "shape": "ball",
+        "surface": true,
+        "out": "in"
+      },
+      {
+        "kind": "card",
+        "name": "glow",
+        "texture": "glow",
+        "start": 0.4,
+        "time": 0.64,
+        "at": [
+          0,
+          2.65,
+          0
+        ],
+        "size": 6,
+        "grow": [
+          0.4,
+          1,
+          0.6,
+          0.1
+        ],
+        "color": "#170e36",
+        "fade": [
+          0.3,
+          0.1,
+          0.1,
+          0.15
+        ],
+        "light": 0,
+        "face": "camera"
+      },
+      {
+        "kind": "card",
+        "name": "star",
+        "texture": "star",
+        "start": 1.02,
+        "time": 0.18,
+        "at": [
+          0,
+          2.65,
+          0
+        ],
+        "size": 5,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": [
+          "#dcf8ff",
+          "#f46baf"
+        ],
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera",
+        "spin": 42
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 1.045,
+        "time": 0.32,
+        "at": [
+          0,
+          2.65,
+          0
+        ],
+        "size": 6.25,
+        "grow": [
+          0.24,
+          0.88,
+          1.1
+        ],
+        "color": "#f46baf",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera"
+      },
+      {
+        "kind": "light",
+        "start": 1.02,
+        "time": 0.19,
+        "at": [
+          0,
+          2.65,
+          0
+        ],
+        "color": "#f46baf",
+        "brightness": 1.4,
+        "range": 11,
+        "fade": [
+          0,
+          0.54,
+          1
+        ]
+      }
+    ],
+    "view": {
+      "person": true,
+      "distance": 13
+    }
+  }
+}

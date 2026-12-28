@@ -1,0 +1,16 @@
+{
+  "about": "A level-up in one second: four rising notes of a major chord, each a pluck with a bell on top, then a shimmer that holds. The last note is the longest and the widest.",
+  "spec": {
+    "variants": 1,
+    "room": 0.35,
+    "layers": [
+      {"wave": "pluck", "time": 0.5, "pitch": 523.25, "decay": 0.5, "volume": 0.8, "pan": -0.2},
+      {"wave": "pluck", "time": 0.5, "start": 0.09, "pitch": 659.25, "decay": 0.5, "volume": 0.8, "pan": 0.15},
+      {"wave": "pluck", "time": 0.5, "start": 0.18, "pitch": 783.99, "decay": 0.5, "volume": 0.8, "pan": -0.1},
+      {"wave": "pluck", "time": 1.2, "start": 0.27, "pitch": 1046.5, "decay": 1.2, "volume": 0.9},
+      {"wave": "struck", "material": "bell", "start": 0.27, "time": 1.2, "pitch": 2093, "decay": 0.9, "volume": 0.35},
+      {"wave": "saw", "voices": [5, 14], "start": 0.25, "time": 1.0, "attack": 0.08, "decay": 0.85, "pitch": 523.25, "low": [[0, 900], [0.2, 3800], [1, 700]], "wide": 0.8, "volume": 0.35},
+      {"wave": "noise", "start": 0.27, "time": 0.8, "attack": 0.05, "decay": 0.7, "high": 6500, "wide": 0.9, "volume": 0.12}
+    ]
+  }
+}

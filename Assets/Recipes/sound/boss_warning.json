@@ -1,0 +1,75 @@
+{
+  "about": "A heavy warning swell with audible mid harmonics. Pair it with a visible danger zone so muted players get equal warning.",
+  "spec": {
+    "variants": 1,
+    "mono": true,
+    "peakDb": -5,
+    "room": 0.36,
+    "punch": 0.19,
+    "seed": 21964,
+    "layers": [
+      {
+        "wave": "saw",
+        "time": 1.45,
+        "volume": 0.52,
+        "voices": [
+          5,
+          19
+        ],
+        "low": [
+          423,
+          2198
+        ],
+        "attack": 0.32,
+        "hold": 0.432,
+        "pitch": [
+          83,
+          150
+        ]
+      },
+      {
+        "wave": "motor",
+        "time": 1.24,
+        "volume": 0.53,
+        "attack": 0.25,
+        "hold": 0.44,
+        "pitch": 56
+      },
+      {
+        "wave": "noise",
+        "time": 1.02,
+        "volume": 0.36,
+        "high": 611,
+        "low": [
+          931,
+          3135
+        ],
+        "attack": 0.67
+      },
+      {
+        "wave": "struck",
+        "time": 1.84,
+        "volume": 0.51,
+        "material": "bell",
+        "decay": 1.7664,
+        "pitch": 246
+      },
+      {
+        "wave": "saw",
+        "time": 1.276,
+        "volume": 0.381,
+        "low": 1672,
+        "attack": 0.22,
+        "hold": 0.529,
+        "voices": [
+          3,
+          9
+        ],
+        "pitch": [
+          250,
+          434
+        ]
+      }
+    ]
+  }
+}

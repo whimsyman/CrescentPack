@@ -1,0 +1,56 @@
+{
+  "about": "Two blades glance at a high angle, a spark fractures and the metallic after-ring hangs behind the next move.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.22,
+    "punch": 0.19,
+    "seed": 9486,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 0.729,
+        "volume": 0.91,
+        "material": "blade",
+        "decay": 0.6998399999999999,
+        "pitch": 807
+      },
+      {
+        "wave": "struck",
+        "time": 0.32,
+        "volume": 0.53,
+        "material": "metal",
+        "decay": 0.3072,
+        "pitch": 391,
+        "start": 0.008
+      },
+      {
+        "wave": "noise",
+        "time": 0.064,
+        "volume": 0.88,
+        "high": 1613,
+        "low": 11020
+      },
+      {
+        "wave": "crackle",
+        "time": 0.238,
+        "volume": 0.43,
+        "high": 1103,
+        "low": 7678,
+        "grain": 166,
+        "start": 0.012
+      },
+      {
+        "wave": "sine",
+        "time": 0.123,
+        "volume": 0.29,
+        "drive": 1.6,
+        "pitch": [
+          329,
+          91
+        ]
+      }
+    ]
+  }
+}

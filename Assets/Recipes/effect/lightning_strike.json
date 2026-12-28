@@ -1,0 +1,24 @@
+{
+  "about": "A bolt from the sky. Lightning is fast on, fast off, and it repeats: three bolts at 0, 60 and 130 ms, each a new shape, and the middle one is dim. A faint leader warns for 0.25 s first, so players can dodge it.",
+  "spec": {
+    "length": 1.5,
+    "view": {"look": [0, 7, 0], "distance": 25},
+    "layers": [
+      {"kind": "card", "name": "warning", "texture": "rune", "flat": true, "start": 0, "time": 0.42, "at": [0, 0.1, 0], "size": 12, "grow": [0.5, 1], "spin": 40, "color": ["#9ab8ff", "#ffffff"], "fade": [1, 0.3, 0]},
+      {"kind": "card", "name": "leader", "texture": {"shape": "bolt", "frames": 1, "seed": 4}, "start": 0.1, "time": 0.22, "at": [0, 13, 0], "face": "up", "size": [5, 26], "color": "#6a8cff", "fade": [0.9, 0.6]},
+      {"kind": "card", "name": "bolt 1", "texture": {"shape": "bolt", "frames": 1, "seed": 2}, "start": 0.35, "time": 0.09, "at": [0, 13, 0], "face": "camera", "size": [11, 27], "color": ["#f4f7ff", "#a8bcff"], "fade": [0, 0, 0.6], "brightness": 1.2},
+      {"kind": "card", "name": "bolt 2", "texture": {"shape": "bolt", "frames": 1, "seed": 9}, "start": 0.42, "time": 0.06, "at": [0, 13, 0], "face": "camera", "size": [10, 27], "color": "#7f9cff", "fade": [0.3, 0.7]},
+      {"kind": "card", "name": "bolt 3", "texture": {"shape": "bolt", "frames": 1, "seed": 14}, "start": 0.48, "time": 0.16, "at": [0, 13, 0], "face": "camera", "size": [12, 27], "color": ["#f4f7ff", "#5a78ff"], "fade": [0, 0.1, 1], "brightness": 1.2},
+      {"kind": "card", "name": "flash", "texture": "flash", "start": 0.35, "time": 0.14, "at": [0, 1.5, 0], "face": "camera", "size": 17, "grow": [0.4, 1], "color": ["#ffffff", "#9ab8ff"], "fade": [0, 0.1, 1]},
+      {"kind": "card", "name": "ring", "texture": "shock", "flat": true, "start": 0.36, "time": 0.45, "at": [0, 0.2, 0], "size": 26, "grow": [0.1, 0.85, 1], "color": ["#ffffff", "#5a78ff"], "fade": [0, 0.4, 1]},
+      {"kind": "card", "name": "scorch", "texture": "crack", "flat": true, "start": 0.35, "time": 1.15, "at": [0, 0.08, 0], "size": 13, "color": [[0, "#ffffff"], [0.2, "#7f9cff"], [0.6, "#2a2f5a"], [1, "#15151c"]], "fade": [[0, 0], [0.6, 0.1], [1, 1]]},
+      {"kind": "particles", "name": "ground arcs", "texture": {"shape": "bolt", "frames": 16}, "start": 0.36, "time": 0.5, "rate": 26, "life": [0.08, 0.16], "at": [0, 0.9, 0], "area": [9, 0.8, 9], "shape": "disc", "size": [2.6, 2.2], "rotation": [0, 360], "color": ["#ffffff", "#7f9cff"], "fade": [0, 0.4], "flip": "random"},
+      {"kind": "particles", "name": "sparks", "texture": "streak", "start": 0.35, "time": 0.06, "count": 26, "life": [0.25, 0.6], "at": [0, 0.6, 0], "speed": [26, 54], "direction": "up", "spread": [75, 75], "gravity": [0, -95, 0], "face": "velocity", "size": [1.1, 0], "color": ["#ffffff", "#8fa8ff"], "fade": [0, 0, 1]},
+      {"kind": "particles", "name": "smoke", "texture": "smoke", "start": 0.4, "time": 0.2, "count": 12, "life": [0.6, 1.0], "at": [0, 0.8, 0], "area": [4, 0.4, 4], "speed": [3, 8], "direction": "up", "spread": [40, 40], "drag": 2, "size": [2, 5], "rotation": [0, 360], "color": ["#4a5068", "#23242e"], "fade": [0.4, 0.6, 1], "light": 0},
+      {"kind": "chunks", "name": "rocks", "start": 0.35, "time": 1.1, "count": 9, "size": [0.3, 0.8], "speed": [18, 34], "color": "#5a5a62"},
+      {"kind": "light", "start": 0.35, "time": 0.35, "at": [0, 6, 0], "range": 50, "brightness": 6, "color": "#8fa8ff", "fade": [0, 0.6, 0.2, 1]},
+      {"kind": "screen", "name": "impact frame", "start": 0.35, "time": 0.07, "brightness": 0.2, "contrast": 0.8, "saturation": -0.6, "fade": [0, 0, 1]},
+      {"kind": "shake", "start": 0.35, "time": 0.4, "amount": 1.1}
+    ]
+  }
+}

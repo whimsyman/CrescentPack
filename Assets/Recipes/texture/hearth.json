@@ -1,0 +1,9 @@
+{
+  "about": "A small fluttering fire for a lantern or torch with cool shade at the edge.",
+  "spec": {
+    "shape": "flame",
+    "color": "#ffa132",
+    "size": 1024,
+    "seed": 72
+  }
+}

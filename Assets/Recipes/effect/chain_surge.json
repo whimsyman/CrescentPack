@@ -1,0 +1,493 @@
+{
+  "about": "A sequence of three electric connections jumps between contacts, with a small charge impact at each stop.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.024,
+        "time": 0.23,
+        "at": [
+          -4,
+          2,
+          -2
+        ],
+        "size": 3.56,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#097c93",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.04,
+        "face": "camera"
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.154,
+        "time": 0.23,
+        "at": [
+          2,
+          2.5,
+          -5
+        ],
+        "size": 3.56,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#097c93",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.04,
+        "face": "camera"
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.28400000000000003,
+        "time": 0.23,
+        "at": [
+          4,
+          1,
+          0
+        ],
+        "size": 3.56,
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#097c93",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.04,
+        "face": "camera"
+      },
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0.0,
+        "time": 0.24,
+        "to": [
+          -4,
+          2,
+          -2
+        ],
+        "width": 1.65,
+        "color": [
+          "#dcf8ff",
+          "#22d2d0"
+        ],
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0,
+          0.1,
+          0.16,
+          1
+        ],
+        "light": 0.7,
+        "from": [
+          0,
+          2.65,
+          0
+        ],
+        "reach": 0.08,
+        "curve": [
+          1,
+          -0.68
+        ]
+      },
+      {
+        "kind": "card",
+        "name": "bolt",
+        "texture": "bolt",
+        "start": 0.03,
+        "time": 0.28,
+        "at": [
+          -4,
+          2,
+          -2
+        ],
+        "size": [
+          3.5,
+          5
+        ],
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#43baf2",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera"
+      },
+      {
+        "kind": "particles",
+        "name": "spark",
+        "texture": "spark",
+        "start": 0.06,
+        "time": 0.2,
+        "at": [
+          -4,
+          2,
+          -2
+        ],
+        "count": 9,
+        "color": [
+          "#dcf8ff",
+          "#22d2d0"
+        ],
+        "light": 0.67,
+        "life": [
+          0.38,
+          0.71
+        ],
+        "rotation": 0,
+        "spin": 0,
+        "size": [
+          0.5,
+          0.35,
+          0
+        ],
+        "speed": [
+          5,
+          13
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          -7,
+          0
+        ],
+        "drag": 2,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "face": "velocity",
+        "squash": 0.75
+      },
+      {
+        "kind": "light",
+        "start": 0.06,
+        "time": 0.2,
+        "at": [
+          -4,
+          2,
+          -2
+        ],
+        "color": "#43baf2",
+        "brightness": 1.4,
+        "range": 11,
+        "fade": [
+          0,
+          0.54,
+          1
+        ]
+      },
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0.13,
+        "time": 0.24,
+        "to": [
+          2,
+          2.5,
+          -5
+        ],
+        "width": 1.65,
+        "color": [
+          "#dcf8ff",
+          "#22d2d0"
+        ],
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0,
+          0.1,
+          0.16,
+          1
+        ],
+        "light": 0.7,
+        "from": [
+          -4,
+          2,
+          -2
+        ],
+        "reach": 0.08,
+        "curve": [
+          1,
+          -0.68
+        ]
+      },
+      {
+        "kind": "card",
+        "name": "bolt",
+        "texture": "bolt",
+        "start": 0.16,
+        "time": 0.28,
+        "at": [
+          2,
+          2.5,
+          -5
+        ],
+        "size": [
+          3.5,
+          5
+        ],
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#43baf2",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera"
+      },
+      {
+        "kind": "particles",
+        "name": "spark",
+        "texture": "spark",
+        "start": 0.19,
+        "time": 0.2,
+        "at": [
+          2,
+          2.5,
+          -5
+        ],
+        "count": 9,
+        "color": [
+          "#dcf8ff",
+          "#22d2d0"
+        ],
+        "light": 0.67,
+        "life": [
+          0.38,
+          0.71
+        ],
+        "rotation": 0,
+        "spin": 0,
+        "size": [
+          0.5,
+          0.35,
+          0
+        ],
+        "speed": [
+          5,
+          13
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          -7,
+          0
+        ],
+        "drag": 2,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "face": "velocity",
+        "squash": 0.75
+      },
+      {
+        "kind": "light",
+        "start": 0.19,
+        "time": 0.2,
+        "at": [
+          2,
+          2.5,
+          -5
+        ],
+        "color": "#43baf2",
+        "brightness": 1.4,
+        "range": 11,
+        "fade": [
+          0,
+          0.54,
+          1
+        ]
+      },
+      {
+        "kind": "beam",
+        "name": "arc",
+        "start": 0.26,
+        "time": 0.24,
+        "to": [
+          4,
+          1,
+          0
+        ],
+        "width": 1.65,
+        "color": [
+          "#dcf8ff",
+          "#22d2d0"
+        ],
+        "grow": [
+          0.12,
+          1,
+          0.8,
+          0
+        ],
+        "fade": [
+          0,
+          0.1,
+          0.16,
+          1
+        ],
+        "light": 0.7,
+        "from": [
+          2,
+          2.5,
+          -5
+        ],
+        "reach": 0.08,
+        "curve": [
+          1,
+          -0.68
+        ]
+      },
+      {
+        "kind": "card",
+        "name": "bolt",
+        "texture": "bolt",
+        "start": 0.29000000000000004,
+        "time": 0.28,
+        "at": [
+          4,
+          1,
+          0
+        ],
+        "size": [
+          3.5,
+          5
+        ],
+        "grow": [
+          0.15,
+          1,
+          1.04
+        ],
+        "color": "#43baf2",
+        "fade": [
+          0,
+          0.16,
+          1
+        ],
+        "light": 0.34,
+        "face": "camera"
+      },
+      {
+        "kind": "particles",
+        "name": "spark",
+        "texture": "spark",
+        "start": 0.32,
+        "time": 0.2,
+        "at": [
+          4,
+          1,
+          0
+        ],
+        "count": 9,
+        "color": [
+          "#dcf8ff",
+          "#22d2d0"
+        ],
+        "light": 0.67,
+        "life": [
+          0.38,
+          0.71
+        ],
+        "rotation": 0,
+        "spin": 0,
+        "size": [
+          0.5,
+          0.35,
+          0
+        ],
+        "speed": [
+          5,
+          13
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          -7,
+          0
+        ],
+        "drag": 2,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "face": "velocity",
+        "squash": 0.75
+      },
+      {
+        "kind": "light",
+        "start": 0.32,
+        "time": 0.2,
+        "at": [
+          4,
+          1,
+          0
+        ],
+        "color": "#43baf2",
+        "brightness": 1.4,
+        "range": 11,
+        "fade": [
+          0,
+          0.54,
+          1
+        ]
+      }
+    ],
+    "view": {
+      "person": true,
+      "distance": 10,
+      "look": [
+        0,
+        2,
+        -2
+      ]
+    }
+  }
+}

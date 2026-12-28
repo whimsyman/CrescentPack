@@ -1,0 +1,8 @@
+{
+  "about": "A narrow needle that reads as rain when oriented along velocity.",
+  "spec": {
+    "shape": "streak",
+    "color": "#67aeeb",
+    "size": 1024
+  }
+}

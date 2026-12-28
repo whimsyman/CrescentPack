@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "marker": "Pat",
+  "time": 0.46666666865348816,
+  "events": [
+    {
+      "name": "Pat",
+      "value": "",
+      "authored": 0.47999998927116394,
+      "frame": 14,
+      "time": 0.46666666865348816
+    },
+    {
+      "name": "Pat",
+      "value": "",
+      "authored": 0.7900000214576721,
+      "frame": 24,
+      "time": 0.800000011920929
+    }
+  ],
+  "maxAudioOnsetMs": 0.5442177057266235,
+  "animation": {
+    "schema": 1,
+    "rig": "R15",
+    "fps": 30.0,
+    "duration": 1.3333333730697632,
+    "loop": false,
+    "frames": 41,
+    "peakSpeed": 9.02389430999756,
+    "peakTime": 0.15000000596046448,
+    "maxTurn": 11.797765731811523,
+    "turnJoint": "RightLowerLeg",
+    "floorPenetration": 0.1691722869873047,
+    "markers": [
+      {
+        "name": "Pat",
+        "value": "",
+        "authored": 0.47999998927116394,
+        "frame": 14,
+        "time": 0.46666666865348816
+      },
+      {
+        "name": "Pat",
+        "value": "",
+        "authored": 0.7900000214576721,
+        "frame": 24,
+        "time": 0.800000011920929
+      }
+    ],
+    "review": []
+  },
+  "effect": {
+    "schema": 1,
+    "duration": 0.85,
+    "loop": false,
+    "samples": [
+      0.0433,
+      0.134,
+      0.2123,
+      0.2989,
+      0.4061,
+      0.5297,
+      0.674
+    ],
+    "peakParticles": 7,
+    "emitted": 7,
+    "debris": 0,
+    "textures": 3,
+    "whiteFraction": 0.0001,
+    "daylightFraction": 0.0323,
+    "overdraw": 0.1718,
+    "review": [],
+    "timeline": [
+      {
+        "kind": "card",
+        "name": "heart",
+        "start": 0,
+        "end": 0.85
+      },
+      {
+        "kind": "card",
+        "name": "glow",
+        "start": 0.045,
+        "end": 0.745
+      },
+      {
+        "kind": "card",
+        "name": "heart",
+        "start": 0.115,
+        "end": 0.755
+      },
+      {
+        "kind": "card",
+        "name": "heart",
+        "start": 0.21,
+        "end": 0.85
+      },
+      {
+        "kind": "particles",
+        "name": "spark",
+        "start": 0.11,
+        "end": 0.82
+      },
+      {
+        "kind": "sound",
+        "name": "sound",
+        "start": 0,
+        "end": 0
+      }
+    ]
+  },
+  "sound": {
+    "versions": [
+      {
+        "seconds": 0.44850340136054423,
+        "peakDb": -7.999999988978489,
+        "rmsDb": -16.9569576975939,
+        "monoDb": 1.4079181011677766e-13,
+        "seamRatio": 0.0,
+        "onsetMs": 0.38548752665519714
+      },
+      {
+        "seconds": 0.4479365079365079,
+        "peakDb": -7.999999988978489,
+        "rmsDb": -17.29662489579499,
+        "monoDb": 5.882397545975011e-14,
+        "seamRatio": 0.0,
+        "onsetMs": 0.362811803817749
+      },
+      {
+        "seconds": 0.44603174603174606,
+        "peakDb": -7.999999988978489,
+        "rmsDb": -17.17612721624021,
+        "monoDb": 1.3886315518367112e-13,
+        "seamRatio": 0.0,
+        "onsetMs": 0.5442177057266235
+      },
+      {
+        "seconds": 0.4426077097505669,
+        "peakDb": -7.999999988978489,
+        "rmsDb": -17.164611668020797,
+        "monoDb": 7.425321492460246e-14,
+        "seamRatio": 0.0,
+        "onsetMs": 0.4535147249698639
+      },
+      {
+        "seconds": 0.4410204081632653,
+        "peakDb": -7.999999988978489,
+        "rmsDb": -17.21644812914742,
+        "monoDb": 9.643274665532765e-14,
+        "seamRatio": 0.0,
+        "onsetMs": 0.43083900213241577
+      },
+      {
+        "seconds": 0.4441496598639456,
+        "peakDb": -7.999999988978489,
+        "rmsDb": -17.290091805159456,
+        "monoDb": 4.4359063461450975e-14,
+        "seamRatio": 0.0,
+        "onsetMs": 0.3401360511779785
+      }
+    ],
+    "sampleRate": 44100,
+    "channels": "mono",
+    "loop": false,
+    "bandsPercent": [
+      0.05372350662946701,
+      94.20881652832033,
+      5.73745584487915
+    ]
+  },
+  "review": [
+    "The preview shows the first event. Each matching marker triggers a fresh cue in Studio."
+  ]
+}

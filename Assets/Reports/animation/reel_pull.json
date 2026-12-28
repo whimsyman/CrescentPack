@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 0.800000011920929,
+  "loop": true,
+  "frames": 25,
+  "peakSpeed": 20.47420883178711,
+  "peakTime": 0.21666666865348816,
+  "maxTurn": 10.947823524475098,
+  "turnJoint": "LeftLowerArm",
+  "floorPenetration": 0.12183094024658203,
+  "markers": [
+    {
+      "name": "Pull",
+      "value": "",
+      "authored": 0.25999999046325684,
+      "frame": 8,
+      "time": 0.2666666805744171
+    },
+    {
+      "name": "Reel",
+      "value": "",
+      "authored": 0.5899999737739563,
+      "frame": 18,
+      "time": 0.6000000238418579
+    }
+  ],
+  "review": []
+}

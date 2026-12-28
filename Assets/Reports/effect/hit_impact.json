@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "duration": 0.4,
+  "loop": false,
+  "samples": [
+    0.0087,
+    0.034,
+    0.0572,
+    0.0844,
+    0.1135,
+    0.1639,
+    0.2629
+  ],
+  "peakParticles": 20,
+  "emitted": 20,
+  "debris": 0,
+  "textures": 5,
+  "whiteFraction": 0.0017,
+  "daylightFraction": 0.0292,
+  "overdraw": 0.11,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "card",
+      "name": "star",
+      "start": 0,
+      "end": 0.1
+    },
+    {
+      "kind": "card",
+      "name": "ring",
+      "start": 0.02,
+      "end": 0.22
+    },
+    {
+      "kind": "card",
+      "name": "dark burst",
+      "start": 0,
+      "end": 0.2
+    },
+    {
+      "kind": "particles",
+      "name": "streaks",
+      "start": 0,
+      "end": 0.24
+    },
+    {
+      "kind": "particles",
+      "name": "bits",
+      "start": 0,
+      "end": 0.38
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 0,
+      "end": 0.12
+    },
+    {
+      "kind": "shake",
+      "name": "shake",
+      "start": 0,
+      "end": 0.12
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 0
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "about": "A conveyor motor, loose chain noise and steam. Put machines on separate emitters when laying out a tycoon.",
+  "spec": {
+    "variants": 1,
+    "mono": false,
+    "peakDb": -9,
+    "room": 0,
+    "punch": 0.02,
+    "seed": 23817,
+    "layers": [
+      {
+        "wave": "motor",
+        "time": 6.54,
+        "volume": 0.42,
+        "low": 878,
+        "wide": 0.72,
+        "pitch": 72,
+        "attack": 0.006,
+        "hold": 6.5280000000000005,
+        "decay": 0.006
+      },
+      {
+        "wave": "scrape",
+        "time": 6.54,
+        "volume": 0.154,
+        "grain": 92,
+        "wide": 0.66,
+        "pitch": 712,
+        "attack": 0.006,
+        "hold": 6.5280000000000005,
+        "decay": 0.006
+      },
+      {
+        "wave": "noise",
+        "time": 6.54,
+        "volume": 0.23,
+        "high": 1203,
+        "low": 3965,
+        "tremolo": [
+          1.36,
+          0.76
+        ],
+        "wide": 0.99,
+        "attack": 0.006,
+        "hold": 6.5280000000000005,
+        "decay": 0.006
+      },
+      {
+        "wave": "motor",
+        "time": 6.54,
+        "volume": 0.113,
+        "low": 1220,
+        "tremolo": [
+          1.35,
+          0.41
+        ],
+        "pitch": 147,
+        "attack": 0.006,
+        "hold": 6.5280000000000005,
+        "decay": 0.006
+      },
+      {
+        "wave": "motor",
+        "time": 6.54,
+        "volume": 0.233,
+        "hold": 6.54,
+        "low": 1571,
+        "tremolo": [
+          7.07,
+          0.381
+        ],
+        "pitch": 293
+      }
+    ],
+    "loop": true,
+    "highpass": 35
+  }
+}

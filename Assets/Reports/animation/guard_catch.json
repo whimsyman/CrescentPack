@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 0.7333333492279053,
+  "loop": false,
+  "frames": 23,
+  "peakSpeed": 29.098968505859375,
+  "peakTime": 0.18333333730697632,
+  "maxTurn": 44.04739761352539,
+  "turnJoint": "LeftUpperArm",
+  "floorPenetration": 0.12531763315200806,
+  "markers": [
+    {
+      "name": "Parry",
+      "value": "",
+      "authored": 0.20000000298023224,
+      "frame": 6,
+      "time": 0.20000000298023224
+    },
+    {
+      "name": "Recover",
+      "value": "",
+      "authored": 0.47999998927116394,
+      "frame": 14,
+      "time": 0.46666666865348816
+    }
+  ],
+  "review": []
+}

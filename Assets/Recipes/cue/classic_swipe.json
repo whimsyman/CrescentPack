@@ -1,0 +1,20 @@
+{
+  "about": "A compact R6 swipe with a broad crescent marking the direction of the hit.",
+  "spec": {
+    "animation": "r6_swipe",
+    "marker": "Hit",
+    "effect": "sword_slash",
+    "sound": "sword_whoosh",
+    "volume": 0.56,
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "view": {
+      "distance": 14.9,
+      "look": [0, 2.5, -1.7],
+      "angle": 38
+    }
+  }
+}

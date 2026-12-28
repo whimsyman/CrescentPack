@@ -1,0 +1,78 @@
+{
+  "about": "Close footfall with soft grass folding. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "spec": {
+    "variants": 5,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0.028,
+    "punch": 0.055,
+    "seed": 25891,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.111,
+        "volume": 0.24,
+        "drive": 0.4,
+        "pitch": [
+          245,
+          96
+        ],
+        "attack": 0.009,
+        "curve": 1.6
+      },
+      {
+        "wave": "struck",
+        "time": 0.1365,
+        "volume": 0.224,
+        "material": "wood",
+        "decay": 0.13104000000000002,
+        "pitch": 155,
+        "attack": 0.004
+      },
+      {
+        "wave": "noise",
+        "time": 0.1071,
+        "volume": 0.68,
+        "high": 780,
+        "low": [
+          2827.2,
+          4960
+        ],
+        "attack": 0.009,
+        "curve": 1.35
+      },
+      {
+        "wave": "flutter",
+        "time": 0.181,
+        "volume": 0.44880000000000003,
+        "low": 3110,
+        "pitch": 28,
+        "start": 0.017,
+        "attack": 0.017
+      },
+      {
+        "wave": "noise",
+        "time": 0.1092,
+        "volume": 0.57,
+        "high": 507.0,
+        "low": 3224.0,
+        "attack": 0.018,
+        "start": 0.089,
+        "curve": 1.9
+      },
+      {
+        "wave": "scrape",
+        "time": 0.122,
+        "volume": 0.144,
+        "attack": 0.032,
+        "low": 1482,
+        "grain": 240,
+        "pitch": [
+          326,
+          576
+        ],
+        "start": 0.078
+      }
+    ]
+  }
+}

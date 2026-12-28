@@ -1,0 +1,9 @@
+{
+  "about": "A wind curl for a short double jump or an updraft over a fan.",
+  "spec": {
+    "shape": "swirl",
+    "color": "#a6fff3",
+    "size": 1024,
+    "points": 4
+  }
+}

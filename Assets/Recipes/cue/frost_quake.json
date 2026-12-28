@@ -1,0 +1,19 @@
+{
+  "about": "Cracked ice and a rim of frost catch up with an overhead slam. Keep the damage radius server-owned.",
+  "spec": {
+    "animation": "ground_slam",
+    "marker": "Hit",
+    "effect": "glacier_break",
+    "sound": "ice_burst",
+    "volume": 0.56,
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "view": {
+      "distance": 14.2,
+      "angle": 38
+    }
+  }
+}

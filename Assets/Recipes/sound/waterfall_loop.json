@@ -1,0 +1,48 @@
+{
+  "about": "Churning water with an airy crest and bright sprays. Use a close emitter and a quieter distant mix.",
+  "spec": {
+    "variants": 1,
+    "mono": false,
+    "peakDb": -9,
+    "room": 0,
+    "punch": 0.02,
+    "seed": 25483,
+    "layers": [
+      {
+        "wave": "noise",
+        "time": 6.36,
+        "volume": 0.68,
+        "high": 206,
+        "low": 6388,
+        "wide": 1,
+        "attack": 0.006,
+        "hold": 6.348000000000001,
+        "decay": 0.006
+      },
+      {
+        "wave": "rumble",
+        "time": 6.36,
+        "volume": 0.48,
+        "low": 1143,
+        "high": 82,
+        "wide": 0.41,
+        "attack": 0.006,
+        "hold": 6.348000000000001,
+        "decay": 0.006
+      },
+      {
+        "wave": "droplets",
+        "time": 6.36,
+        "volume": 0.107,
+        "wide": 0.87,
+        "grain": 408,
+        "pitch": 1490,
+        "attack": 0.006,
+        "hold": 6.348000000000001,
+        "decay": 0.006
+      }
+    ],
+    "loop": true,
+    "highpass": 35
+  }
+}

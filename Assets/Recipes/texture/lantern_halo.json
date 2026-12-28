@@ -1,0 +1,8 @@
+{
+  "about": "A feathered halo for a lamp behind glass. Scale this with distance and keep one card per light.",
+  "spec": {
+    "shape": "glow",
+    "color": "#ffca69",
+    "size": 1024
+  }
+}

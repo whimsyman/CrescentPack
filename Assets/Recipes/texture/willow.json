@@ -1,0 +1,8 @@
+{
+  "about": "A leaf silhouette that can spin down from the edge of a tree canopy.",
+  "spec": {
+    "shape": "petal",
+    "color": "#7edc81",
+    "size": 1024
+  }
+}

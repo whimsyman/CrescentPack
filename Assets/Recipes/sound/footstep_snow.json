@@ -1,0 +1,79 @@
+{
+  "about": "Close footfall with crystalline snow crunch. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "spec": {
+    "variants": 5,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0.028,
+    "punch": 0.055,
+    "seed": 24378,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.111,
+        "volume": 0.24,
+        "drive": 0.4,
+        "pitch": [
+          245,
+          96
+        ],
+        "attack": 0.009,
+        "curve": 1.6
+      },
+      {
+        "wave": "struck",
+        "time": 0.22749999999999998,
+        "volume": 0.224,
+        "material": "glass",
+        "decay": 0.21839999999999998,
+        "pitch": 307,
+        "attack": 0.004
+      },
+      {
+        "wave": "noise",
+        "time": 0.1785,
+        "volume": 0.68,
+        "high": 822,
+        "low": [
+          2981.1,
+          5230
+        ],
+        "attack": 0.009,
+        "curve": 1.35
+      },
+      {
+        "wave": "crackle",
+        "time": 0.237,
+        "volume": 0.4576,
+        "high": 1330,
+        "low": 6920,
+        "grain": 948,
+        "start": 0.023,
+        "attack": 0.017
+      },
+      {
+        "wave": "noise",
+        "time": 0.182,
+        "volume": 0.57,
+        "high": 534.3000000000001,
+        "low": 3399.5,
+        "attack": 0.018,
+        "start": 0.089,
+        "curve": 1.9
+      },
+      {
+        "wave": "scrape",
+        "time": 0.122,
+        "volume": 0.144,
+        "attack": 0.032,
+        "low": 1482,
+        "grain": 240,
+        "pitch": [
+          326,
+          576
+        ],
+        "start": 0.078
+      }
+    ]
+  }
+}

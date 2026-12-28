@@ -1,0 +1,37 @@
+{
+  "about": "An extremely short plastic tick and a narrow resonant release. Use for frequent toggles and settings.",
+  "spec": {
+    "variants": 4,
+    "mono": true,
+    "peakDb": -10,
+    "room": 0,
+    "punch": 0.19,
+    "seed": 23715,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 0.045,
+        "volume": 0.63,
+        "material": "wood",
+        "decay": 0.043199999999999995,
+        "pitch": 944
+      },
+      {
+        "wave": "struck",
+        "time": 0.042,
+        "volume": 0.24,
+        "material": "glass",
+        "decay": 0.04032,
+        "pitch": 1836,
+        "start": 0.017
+      },
+      {
+        "wave": "noise",
+        "time": 0.026,
+        "volume": 0.46,
+        "high": 637,
+        "low": 7482
+      }
+    ]
+  }
+}

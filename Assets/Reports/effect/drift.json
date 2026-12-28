@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "duration": 1.49,
+  "loop": false,
+  "samples": [
+    0.0397,
+    0.1409,
+    0.271,
+    0.4444,
+    0.6323,
+    0.8419,
+    1.1309
+  ],
+  "peakParticles": 23,
+  "emitted": 52,
+  "debris": 0,
+  "textures": 2,
+  "whiteFraction": 0,
+  "daylightFraction": 0.02,
+  "overdraw": 0.1387,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "particles",
+      "name": "smoke",
+      "start": 0,
+      "end": 1.49
+    },
+    {
+      "kind": "particles",
+      "name": "smoke",
+      "start": 0,
+      "end": 1.49
+    },
+    {
+      "kind": "particles",
+      "name": "spark",
+      "start": 0.078,
+      "end": 1.118
+    },
+    {
+      "kind": "particles",
+      "name": "spark",
+      "start": 0.078,
+      "end": 1.118
+    }
+  ]
+}

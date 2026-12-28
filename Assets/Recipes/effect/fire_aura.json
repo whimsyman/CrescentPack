@@ -1,0 +1,15 @@
+{
+  "about": "A burning power-up around a character that loops. Flames rise in a hollow ring so the character stays visible in the middle; dark smoke above them (light 0) keeps the shape readable by day. Pass the character to Effects.play and it follows.",
+  "spec": {
+    "length": 2,
+    "loop": true,
+    "layers": [
+      {"kind": "particles", "name": "flames", "texture": {"shape": "flame", "frames": 16}, "start": 0, "time": 2, "rate": 30, "life": [0.5, 0.9], "at": [0, 0.6, 0], "area": [4, 0.4, 4], "shape": "disc", "surface": true, "speed": [6, 10], "direction": "up", "spread": 6, "size": [[0, 1.4], [0.3, 3], [1, 0.8]], "color": ["#fff3b0", "#ff9a2e", "#d42a10"], "fade": [[0, 1], [0.15, 0.2], [0.7, 0.4], [1, 1]], "follow": true},
+      {"kind": "particles", "name": "hot core", "texture": {"shape": "flame", "frames": 16}, "start": 0, "time": 2, "rate": 14, "life": [0.35, 0.6], "at": [0, 0.4, 0], "area": [2.4, 0.3, 2.4], "shape": "disc", "speed": [7, 11], "direction": "up", "size": [[0, 1], [0.3, 2], [1, 0.4]], "color": ["#ffffff", "#ffe07a"], "fade": [[0, 1], [0.2, 0.35], [1, 1]], "follow": true},
+      {"kind": "particles", "name": "dark smoke", "texture": "smoke", "start": 0, "time": 2, "rate": 7, "life": [0.7, 1.1], "at": [0, 4.6, 0], "area": [3, 0.5, 3], "speed": [4, 7], "direction": "up", "size": [[0, 1.2], [1, 3.4]], "color": ["#5a1c10", "#1c1214"], "fade": [[0, 1], [0.25, 0.55], [1, 1]], "light": 0, "rotation": [0, 360], "spin": [-30, 30], "follow": true},
+      {"kind": "particles", "name": "embers", "texture": "glow", "start": 0, "time": 2, "rate": 20, "life": [0.7, 1.3], "at": [0, 1, 0], "area": [4, 1, 4], "speed": [4, 9], "direction": "up", "spread": 25, "size": [0.32, 0], "color": ["#ffe08a", "#ff5a1e"], "fade": [0, 0, 1]},
+      {"kind": "card", "name": "ground glow", "texture": "glow", "flat": true, "start": 0, "time": 2, "at": [0, 0.1, 0], "size": 11, "color": "#ff6a1e", "fade": [0.45, 0.3, 0.45]},
+      {"kind": "light", "start": 0, "time": 2, "at": [0, 3, 0], "range": 16, "brightness": 2, "color": "#ff8a2e", "fade": [0, 0.25, 0.05, 0.3, 0]}
+    ]
+  }
+}

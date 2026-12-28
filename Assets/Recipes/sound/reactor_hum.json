@@ -1,0 +1,58 @@
+{
+  "about": "Stable power with gentle beating and filtered air movement. Link the gain to the current reactor state.",
+  "spec": {
+    "variants": 1,
+    "mono": true,
+    "peakDb": -8,
+    "room": 0,
+    "punch": 0.02,
+    "seed": 20009,
+    "layers": [
+      {
+        "wave": "saw",
+        "time": 4.29,
+        "volume": 0.336,
+        "low": 800,
+        "voices": [
+          3,
+          11
+        ],
+        "wide": 0.54,
+        "pitch": 71,
+        "attack": 0.006,
+        "hold": 4.2780000000000005,
+        "decay": 0.006
+      },
+      {
+        "wave": "sine",
+        "time": 4.29,
+        "volume": 0.169,
+        "tremolo": [
+          3,
+          0.32
+        ],
+        "fm": [
+          2.35,
+          0.383
+        ],
+        "pitch": 143,
+        "attack": 0.006,
+        "hold": 4.2780000000000005,
+        "decay": 0.006
+      },
+      {
+        "wave": "noise",
+        "time": 4.29,
+        "volume": 0.229,
+        "high": 532,
+        "low": 2324,
+        "wide": 0.87,
+        "attack": 0.006,
+        "hold": 4.2780000000000005,
+        "decay": 0.006
+      }
+    ],
+    "loop": true,
+    "highpass": 35
+  }
+}

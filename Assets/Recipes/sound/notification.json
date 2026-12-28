@@ -1,0 +1,39 @@
+{
+  "about": "A restrained glass notification with a warm body and a tiny rebound. Reduce volume under dialogue.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -9,
+    "room": 0.114,
+    "punch": 0.19,
+    "seed": 21879,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 0.35,
+        "volume": 0.52,
+        "material": "glass",
+        "decay": 0.33599999999999997,
+        "pitch": 911
+      },
+      {
+        "wave": "sine",
+        "time": 0.226,
+        "volume": 0.26,
+        "attack": 0.006,
+        "pitch": [
+          533,
+          831
+        ]
+      },
+      {
+        "wave": "struck",
+        "time": 0.081,
+        "volume": 0.239,
+        "material": "wood",
+        "decay": 0.07776,
+        "pitch": 715
+      }
+    ]
+  }
+}

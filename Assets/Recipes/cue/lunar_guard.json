@@ -1,0 +1,19 @@
+{
+  "about": "The metal catch, guard sparks and arm deflection use a single Parry marker. A fast defensive reaction for duels.",
+  "spec": {
+    "animation": "guard_catch",
+    "marker": "Parry",
+    "effect": "perfect_parry",
+    "sound": "parry",
+    "volume": 0.56,
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "view": {
+      "distance": 10.4,
+      "angle": 38
+    }
+  }
+}

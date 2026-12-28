@@ -1,0 +1,234 @@
+{
+  "about": "Warm fireflies drift across a small patch of meadow. A slower orange layer stays close to the grass.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "particles",
+        "name": "glow",
+        "texture": "glow",
+        "start": 0,
+        "time": 2.2,
+        "at": [
+          0,
+          0.55,
+          0
+        ],
+        "count": 0,
+        "color": "#ffb334",
+        "light": 0.4,
+        "life": [
+          1.12,
+          2.13
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.47,
+          0.84,
+          0.65,
+          0.42
+        ],
+        "speed": [
+          0.36,
+          0.84
+        ],
+        "spread": 57,
+        "gravity": [
+          0.29,
+          0.12,
+          0.25
+        ],
+        "drag": 1,
+        "fade": [
+          1,
+          0,
+          0.12,
+          1
+        ],
+        "rate": 7,
+        "area": [
+          7,
+          1.4,
+          7
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "glow",
+        "texture": "glow",
+        "start": 0,
+        "time": 2.2,
+        "at": [
+          0,
+          2.15,
+          0
+        ],
+        "count": 0,
+        "color": "#d9f682",
+        "light": 0.4,
+        "life": [
+          1.12,
+          2.13
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.47,
+          0.84,
+          0.65,
+          0.42
+        ],
+        "speed": [
+          0.36,
+          0.84
+        ],
+        "spread": 57,
+        "gravity": [
+          0.29,
+          0.12,
+          0.25
+        ],
+        "drag": 1,
+        "fade": [
+          1,
+          0,
+          0.12,
+          1
+        ],
+        "rate": 9,
+        "area": [
+          7,
+          1.4,
+          7
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "spark",
+        "texture": "spark",
+        "start": 0,
+        "time": 2.2,
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "count": 0,
+        "color": "#ffe294",
+        "light": 0.18,
+        "life": [
+          0.65,
+          1.37
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0,
+          0.39,
+          0
+        ],
+        "speed": [
+          0.2,
+          0.91
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          0,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "rate": 4,
+        "area": [
+          6,
+          1.5,
+          6
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "petal",
+        "texture": "petal",
+        "start": 0,
+        "time": 2.2,
+        "at": [
+          0,
+          0.8,
+          0
+        ],
+        "count": 0,
+        "color": "#b08452",
+        "light": 0.18,
+        "life": [
+          1.08,
+          2.02
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -45,
+          45
+        ],
+        "size": [
+          0.13,
+          0.49,
+          0.32,
+          0
+        ],
+        "speed": [
+          0.16,
+          0.43
+        ],
+        "spread": 67,
+        "gravity": [
+          1,
+          0.15,
+          0.35
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "rate": 5,
+        "area": [
+          6,
+          0.65,
+          5
+        ]
+      }
+    ],
+    "length": 2.2,
+    "loop": true,
+    "view": {
+      "person": false,
+      "distance": 8
+    }
+  }
+}

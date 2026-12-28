@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "duration": 2,
+  "loop": true,
+  "samples": [
+    0.02,
+    0.3333,
+    0.6467,
+    0.96,
+    1.2733,
+    1.5867,
+    1.9
+  ],
+  "peakParticles": 19,
+  "emitted": 48,
+  "debris": 0,
+  "textures": 3,
+  "whiteFraction": 0,
+  "daylightFraction": 0.05,
+  "overdraw": 0.2173,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "particles",
+      "name": "flame",
+      "start": 0,
+      "end": 2.86
+    },
+    {
+      "kind": "particles",
+      "name": "spark",
+      "start": 0,
+      "end": 3.25
+    },
+    {
+      "kind": "card",
+      "name": "glow",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 0,
+      "end": 2
+    }
+  ]
+}

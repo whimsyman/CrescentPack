@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "duration": 0.85,
+  "loop": false,
+  "samples": [
+    0.0433,
+    0.134,
+    0.2123,
+    0.2989,
+    0.4061,
+    0.5297,
+    0.674
+  ],
+  "peakParticles": 7,
+  "emitted": 7,
+  "debris": 0,
+  "textures": 3,
+  "whiteFraction": 0.0001,
+  "daylightFraction": 0.0323,
+  "overdraw": 0.1718,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "card",
+      "name": "heart",
+      "start": 0,
+      "end": 0.85
+    },
+    {
+      "kind": "card",
+      "name": "glow",
+      "start": 0.045,
+      "end": 0.745
+    },
+    {
+      "kind": "card",
+      "name": "heart",
+      "start": 0.115,
+      "end": 0.755
+    },
+    {
+      "kind": "card",
+      "name": "heart",
+      "start": 0.21,
+      "end": 0.85
+    },
+    {
+      "kind": "particles",
+      "name": "spark",
+      "start": 0.11,
+      "end": 0.82
+    }
+  ]
+}

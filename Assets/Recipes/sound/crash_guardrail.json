@@ -1,0 +1,60 @@
+{
+  "about": "Front corner collision with a hollow bumper, bent steel and scattered debris. Logically separate from vehicle damage.",
+  "spec": {
+    "variants": 4,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.57,
+    "seed": 26843,
+    "layers": [
+      {
+        "wave": "sine",
+        "time": 0.36,
+        "volume": 0.75,
+        "drive": 1.6,
+        "pitch": [
+          151,
+          39
+        ]
+      },
+      {
+        "wave": "struck",
+        "time": 0.737,
+        "volume": 0.74,
+        "material": "metal",
+        "decay": 0.7075199999999999,
+        "pitch": 183
+      },
+      {
+        "wave": "scrape",
+        "time": 0.583,
+        "volume": 0.62,
+        "grain": 900,
+        "pitch": [
+          664,
+          227
+        ],
+        "start": 0.03
+      },
+      {
+        "wave": "crackle",
+        "time": 0.634,
+        "volume": 0.719,
+        "high": 866,
+        "low": 7522,
+        "grain": 164,
+        "start": 0.067
+      },
+      {
+        "wave": "struck",
+        "time": 0.361,
+        "volume": 0.48,
+        "material": "glass",
+        "decay": 0.34656,
+        "pitch": 1256,
+        "start": 0.117
+      }
+    ]
+  }
+}

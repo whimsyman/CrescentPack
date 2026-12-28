@@ -1,0 +1,15 @@
+{
+  "about": "A long, flooded inlet between pine-covered ridges. Start on the near bank and cross by boat to the snow line.",
+  "spec": {
+    "biome": "fjord",
+    "style": "low-poly",
+    "seed": 22,
+    "size": 512,
+    "height": 157,
+    "water": 0.29,
+    "spawn": 27,
+    "roughness": 0.73,
+    "dressing": 0.85,
+    "resolution": 62
+  }
+}

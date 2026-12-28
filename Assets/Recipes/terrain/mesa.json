@@ -1,0 +1,15 @@
+{
+  "about": "Wind-cut sandstone towers, stone pinnacles and a terraced desert shelf above a flat racing floor.",
+  "spec": {
+    "biome": "mesa",
+    "style": "low-poly",
+    "seed": 717,
+    "size": 512,
+    "height": 132,
+    "water": 0.03,
+    "spawn": 38,
+    "roughness": 0.52,
+    "dressing": 0.65,
+    "resolution": 68
+  }
+}

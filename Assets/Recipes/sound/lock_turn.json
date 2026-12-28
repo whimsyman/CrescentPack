@@ -1,0 +1,50 @@
+{
+  "about": "A key enters, pins set individually, then the cylinder turns. Use on a confirmed gate unlock.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 16609,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 0.119,
+        "volume": 0.54,
+        "material": "metal",
+        "decay": 0.11424,
+        "pitch": 581
+      },
+      {
+        "wave": "crackle",
+        "time": 0.242,
+        "volume": 0.63,
+        "high": 647,
+        "low": 4455,
+        "grain": 128,
+        "start": 0.037
+      },
+      {
+        "wave": "struck",
+        "time": 0.163,
+        "volume": 0.68,
+        "material": "metal",
+        "decay": 0.15648,
+        "pitch": 354,
+        "start": 0.212
+      },
+      {
+        "wave": "sine",
+        "time": 0.098,
+        "volume": 0.36,
+        "drive": 1.6,
+        "pitch": [
+          309,
+          109
+        ],
+        "start": 0.214
+      }
+    ]
+  }
+}

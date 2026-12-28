@@ -1,0 +1,234 @@
+{
+  "about": "A green sigil turns under the target as curling vines wind upward, ending in a spray of leaves.",
+  "spec": {
+    "layers": [
+      {
+        "kind": "card",
+        "name": "rune",
+        "texture": "rune",
+        "start": 0,
+        "time": 1.7,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 8,
+        "grow": [
+          0.65,
+          1,
+          1,
+          1,
+          1
+        ],
+        "color": "#54af64",
+        "fade": [
+          1,
+          0.13,
+          0.16,
+          0.25,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true,
+        "spin": 60
+      },
+      {
+        "kind": "card",
+        "name": "ring",
+        "texture": "ring",
+        "start": 0.055,
+        "time": 1.496,
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": 7.04,
+        "grow": [
+          0.7,
+          1,
+          1
+        ],
+        "color": [
+          "#dcf8ff",
+          "#54af64"
+        ],
+        "fade": [
+          0.36,
+          0.44,
+          1
+        ],
+        "light": 0.34,
+        "face": "flat",
+        "flat": true
+      },
+      {
+        "kind": "trail",
+        "texture": "trail",
+        "name": "curl",
+        "start": 0.12,
+        "time": 0.94,
+        "at": [
+          0,
+          0.12,
+          0
+        ],
+        "orbit": [
+          2.1,
+          0.91,
+          3.9,
+          0
+        ],
+        "life": 0.58,
+        "width": 0.95,
+        "size": [
+          1,
+          0.7,
+          0
+        ],
+        "ease": "linear",
+        "fade": [
+          0.08,
+          1
+        ],
+        "light": 0.5,
+        "color": [
+          "#3cb785",
+          "#256454"
+        ]
+      },
+      {
+        "kind": "trail",
+        "texture": "trail",
+        "name": "curl",
+        "start": 0.12,
+        "time": 0.94,
+        "at": [
+          0,
+          0.12,
+          0
+        ],
+        "orbit": [
+          2.1,
+          0.91,
+          3.9,
+          120
+        ],
+        "life": 0.58,
+        "width": 0.95,
+        "size": [
+          1,
+          0.7,
+          0
+        ],
+        "ease": "linear",
+        "fade": [
+          0.08,
+          1
+        ],
+        "light": 0.5,
+        "color": [
+          "#3cb785",
+          "#256454"
+        ]
+      },
+      {
+        "kind": "trail",
+        "texture": "trail",
+        "name": "curl",
+        "start": 0.12,
+        "time": 0.94,
+        "at": [
+          0,
+          0.12,
+          0
+        ],
+        "orbit": [
+          2.1,
+          0.91,
+          3.9,
+          240
+        ],
+        "life": 0.58,
+        "width": 0.95,
+        "size": [
+          1,
+          0.7,
+          0
+        ],
+        "ease": "linear",
+        "fade": [
+          0.08,
+          1
+        ],
+        "light": 0.5,
+        "color": [
+          "#3cb785",
+          "#256454"
+        ]
+      },
+      {
+        "kind": "particles",
+        "name": "petal",
+        "texture": "petal",
+        "start": 0.7,
+        "time": 0.2,
+        "at": [
+          0,
+          2,
+          0
+        ],
+        "count": 24,
+        "color": [
+          "#ccdf6d",
+          "#3cb785"
+        ],
+        "light": 0.18,
+        "life": [
+          0.55,
+          1.28
+        ],
+        "rotation": [
+          -180,
+          180
+        ],
+        "spin": [
+          -220,
+          220
+        ],
+        "size": [
+          0.5,
+          0.35,
+          0
+        ],
+        "speed": [
+          2,
+          6
+        ],
+        "spread": 67,
+        "gravity": [
+          0,
+          -5,
+          0
+        ],
+        "drag": 1,
+        "fade": [
+          0,
+          0.08,
+          1
+        ],
+        "area": [
+          4,
+          3.2,
+          4
+        ]
+      }
+    ],
+    "view": {
+      "person": true,
+      "distance": 11
+    }
+  }
+}

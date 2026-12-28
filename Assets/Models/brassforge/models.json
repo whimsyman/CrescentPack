@@ -1,0 +1,228 @@
+{
+  "models": [
+    {
+      "name": "RiverSword",
+      "dims": [
+        2.295,
+        0.691,
+        5.47
+      ],
+      "tris": 868,
+      "collide": "none",
+      "extra": {},
+      "pivots": {
+        "RiverSword_Handle": [
+          -0.0,
+          0.92,
+          0.0861
+        ]
+      }
+    },
+    {
+      "name": "GuardShield",
+      "dims": [
+        3.114,
+        1.424,
+        3.709
+      ],
+      "tris": 712,
+      "collide": "none",
+      "extra": {},
+      "pivots": {
+        "GuardShield_Handle": [
+          -0.0,
+          1.8314,
+          0.5922
+        ]
+      }
+    },
+    {
+      "name": "OreHammer",
+      "dims": [
+        2.781,
+        1.372,
+        4.42
+      ],
+      "tris": 1116,
+      "collide": "none",
+      "extra": {
+        "OreHammer_Handle_Glow": {
+          "color": "#ff9a2e",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "OreHammer_Handle": [
+          -0.0,
+          0.92,
+          0.0445
+        ],
+        "OreHammer_Handle_Glow": [
+          -0.0,
+          0.92,
+          0.0445
+        ]
+      }
+    },
+    {
+      "name": "EmberAxe",
+      "dims": [
+        3.082,
+        0.643,
+        4.894
+      ],
+      "tris": 1072,
+      "collide": "none",
+      "extra": {
+        "EmberAxe_Handle_Glow": {
+          "color": "#ff9a2e",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "EmberAxe_Handle": [
+          -0.0,
+          0.92,
+          0.0621
+        ],
+        "EmberAxe_Handle_Glow": [
+          -0.0,
+          0.92,
+          0.0621
+        ]
+      }
+    },
+    {
+      "name": "StarStaff",
+      "dims": [
+        2.126,
+        1.01,
+        7.3
+      ],
+      "tris": 1344,
+      "collide": "none",
+      "extra": {},
+      "pivots": {
+        "StarStaff_Handle": [
+          0.0,
+          1.186,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "ScoutBow",
+      "dims": [
+        1.218,
+        0.519,
+        5.906
+      ],
+      "tris": 756,
+      "collide": "none",
+      "extra": {},
+      "pivots": {
+        "ScoutBow_Handle": [
+          -0.0258,
+          2.953,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "Fletching",
+      "dims": [
+        0.456,
+        0.434,
+        3.899
+      ],
+      "tris": 164,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "ForgeAnvil",
+      "dims": [
+        3.796,
+        2.511,
+        3.692
+      ],
+      "tris": 852,
+      "collide": "hull",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Smelter",
+      "dims": [
+        4.528,
+        4.671,
+        5.218
+      ],
+      "tris": 1572,
+      "collide": "hull",
+      "extra": {
+        "Smelter_Glow": {
+          "color": "#ff9a2e",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "OreCrate",
+      "dims": [
+        3.121,
+        2.556,
+        2.182
+      ],
+      "tris": 1126,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "WeaponRack",
+      "dims": [
+        5.882,
+        2.034,
+        6.604
+      ],
+      "tris": 1224,
+      "collide": "box",
+      "extra": {},
+      "pivots": {
+        "WeaponRack_Blade1": [
+          1.65,
+          2.875,
+          0.287
+        ],
+        "WeaponRack_Blade2": [
+          -0.0,
+          2.875,
+          0.287
+        ],
+        "WeaponRack_Blade3": [
+          -1.65,
+          2.875,
+          0.287
+        ]
+      }
+    },
+    {
+      "name": "ForgeHelm",
+      "dims": [
+        4.0,
+        2.503,
+        2.674
+      ],
+      "tris": 536,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    }
+  ]
+}

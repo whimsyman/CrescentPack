@@ -1,0 +1,336 @@
+{
+  "models": [
+    {
+      "name": "Cargo",
+      "dims": [
+        4.436,
+        3.845,
+        3.63
+      ],
+      "tris": 572,
+      "collide": "box",
+      "extra": {
+        "Cargo_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "FuelCell",
+      "dims": [
+        2.082,
+        2.082,
+        3.395
+      ],
+      "tris": 552,
+      "collide": "hull",
+      "extra": {
+        "FuelCell_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "Reactor",
+      "dims": [
+        5.975,
+        5.706,
+        6.81
+      ],
+      "tris": 1424,
+      "collide": "hull",
+      "extra": {
+        "Reactor_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "Terminal",
+      "dims": [
+        3.53,
+        2.432,
+        5.757
+      ],
+      "tris": 880,
+      "collide": "hull",
+      "extra": {
+        "Terminal_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "SupplyDrone",
+      "dims": [
+        4.861,
+        3.986,
+        1.709
+      ],
+      "tris": 2008,
+      "collide": "none",
+      "extra": {
+        "SupplyDrone_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "SupplyDrone_FrontR_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "SupplyDrone_RearR_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "SupplyDrone_FrontL_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "SupplyDrone_RearL_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "SupplyDrone_FrontR": [
+          1.68,
+          1.1325,
+          -1.27
+        ],
+        "SupplyDrone_FrontR_Glow": [
+          1.68,
+          1.1325,
+          -1.27
+        ],
+        "SupplyDrone_RearR": [
+          1.68,
+          1.1325,
+          1.27
+        ],
+        "SupplyDrone_RearR_Glow": [
+          1.68,
+          1.1325,
+          1.27
+        ],
+        "SupplyDrone_FrontL": [
+          -1.68,
+          1.1325,
+          -1.27
+        ],
+        "SupplyDrone_FrontL_Glow": [
+          -1.68,
+          1.1325,
+          -1.27
+        ],
+        "SupplyDrone_RearL": [
+          -1.68,
+          1.1325,
+          1.27
+        ],
+        "SupplyDrone_RearL_Glow": [
+          -1.68,
+          1.1325,
+          1.27
+        ]
+      }
+    },
+    {
+      "name": "Belt",
+      "dims": [
+        5.919,
+        8.0,
+        1.685
+      ],
+      "tris": 736,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "Dropper",
+      "dims": [
+        8.16,
+        3.422,
+        8.86
+      ],
+      "tris": 980,
+      "collide": "fit",
+      "extra": {
+        "Dropper_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "ShieldPost",
+      "dims": [
+        1.969,
+        1.969,
+        5.76
+      ],
+      "tris": 396,
+      "collide": "box",
+      "extra": {
+        "ShieldPost_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "JumpPad",
+      "dims": [
+        6.795,
+        6.486,
+        1.04
+      ],
+      "tris": 728,
+      "collide": "box",
+      "extra": {
+        "JumpPad_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "Beacon",
+      "dims": [
+        3.329,
+        3.329,
+        6.535
+      ],
+      "tris": 824,
+      "collide": "hull",
+      "extra": {
+        "Beacon_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "MedKit",
+      "dims": [
+        3.14,
+        1.655,
+        2.745
+      ],
+      "tris": 220,
+      "collide": "box",
+      "extra": {
+        "MedKit_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "RailCart",
+      "dims": [
+        4.95,
+        6.217,
+        2.648
+      ],
+      "tris": 1580,
+      "collide": "hull",
+      "extra": {
+        "RailCart_FrontR_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "RailCart_RearR_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "RailCart_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "RailCart_FrontL_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "RailCart_RearL_Glow": {
+          "color": "#69fbf2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "RailCart_FrontR": [
+          2.19,
+          0.7676,
+          -1.81
+        ],
+        "RailCart_FrontR_Glow": [
+          2.19,
+          0.7676,
+          -1.81
+        ],
+        "RailCart_RearR": [
+          2.19,
+          0.7676,
+          1.81
+        ],
+        "RailCart_RearR_Glow": [
+          2.19,
+          0.7676,
+          1.81
+        ],
+        "RailCart_FrontL": [
+          -2.19,
+          0.7676,
+          -1.81
+        ],
+        "RailCart_FrontL_Glow": [
+          -2.19,
+          0.7676,
+          -1.81
+        ],
+        "RailCart_RearL": [
+          -2.19,
+          0.7676,
+          1.81
+        ],
+        "RailCart_RearL_Glow": [
+          -2.19,
+          0.7676,
+          1.81
+        ]
+      }
+    }
+  ]
+}

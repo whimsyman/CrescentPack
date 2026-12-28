@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "marker": "Cheer",
+  "time": 0.4000000059604645,
+  "events": [
+    {
+      "name": "Cheer",
+      "value": "",
+      "authored": 0.38999998569488525,
+      "frame": 12,
+      "time": 0.4000000059604645
+    }
+  ],
+  "maxAudioOnsetMs": 0.1587301641702652,
+  "animation": {
+    "schema": 1,
+    "rig": "R15",
+    "fps": 30.0,
+    "duration": 1.7333333492279053,
+    "loop": false,
+    "frames": 53,
+    "peakSpeed": 42.75901794433594,
+    "peakTime": 0.25,
+    "maxTurn": 63.020023345947266,
+    "turnJoint": "RightUpperArm",
+    "floorPenetration": 0.12577968835830688,
+    "markers": [
+      {
+        "name": "Cheer",
+        "value": "",
+        "authored": 0.38999998569488525,
+        "frame": 12,
+        "time": 0.4000000059604645
+      }
+    ],
+    "review": []
+  },
+  "effect": {
+    "schema": 1,
+    "duration": 1.82,
+    "loop": false,
+    "samples": [
+      0.0662,
+      0.1721,
+      0.331,
+      0.5252,
+      0.7635,
+      1.046,
+      1.3903
+    ],
+    "peakParticles": 78,
+    "emitted": 78,
+    "debris": 0,
+    "textures": 3,
+    "whiteFraction": 0,
+    "daylightFraction": 0.0667,
+    "overdraw": 0.1253,
+    "review": [],
+    "timeline": [
+      {
+        "kind": "particles",
+        "name": "square",
+        "start": 0,
+        "end": 1.73
+      },
+      {
+        "kind": "particles",
+        "name": "square",
+        "start": 0,
+        "end": 1.73
+      },
+      {
+        "kind": "particles",
+        "name": "square",
+        "start": 0.045,
+        "end": 1.775
+      },
+      {
+        "kind": "particles",
+        "name": "square",
+        "start": 0.045,
+        "end": 1.775
+      },
+      {
+        "kind": "particles",
+        "name": "square",
+        "start": 0.09,
+        "end": 1.82
+      },
+      {
+        "kind": "particles",
+        "name": "square",
+        "start": 0.09,
+        "end": 1.82
+      },
+      {
+        "kind": "card",
+        "name": "star",
+        "start": 0.09,
+        "end": 0.78
+      },
+      {
+        "kind": "card",
+        "name": "star",
+        "start": 0.09,
+        "end": 0.78
+      },
+      {
+        "kind": "card",
+        "name": "shock",
+        "start": 0.085,
+        "end": 0.555
+      },
+      {
+        "kind": "sound",
+        "name": "sound",
+        "start": 0,
+        "end": 0
+      }
+    ]
+  },
+  "sound": {
+    "versions": [
+      {
+        "seconds": 1.2180725623582769,
+        "peakDb": -1.6999997119851575,
+        "rmsDb": -21.5242306408296,
+        "monoDb": -0.46552138254403735,
+        "seamRatio": 0.0,
+        "onsetMs": 0.1587301641702652
+      }
+    ],
+    "sampleRate": 44100,
+    "channels": "stereo",
+    "loop": false,
+    "bandsPercent": [
+      0.697020947933197,
+      86.32942199707031,
+      12.973570823669434
+    ]
+  },
+  "review": []
+}

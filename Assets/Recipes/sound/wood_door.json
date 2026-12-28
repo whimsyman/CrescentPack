@@ -1,0 +1,55 @@
+{
+  "about": "A wooden door unlatches, creaks with changing friction and settles against the stop. Fit the swing tween to the creak.",
+  "spec": {
+    "variants": 2,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.08,
+    "punch": 0.19,
+    "seed": 16524,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 0.141,
+        "volume": 0.5,
+        "material": "metal",
+        "decay": 0.13535999999999998,
+        "pitch": 569
+      },
+      {
+        "wave": "struck",
+        "time": 0.231,
+        "volume": 0.48,
+        "material": "wood",
+        "decay": 0.22176,
+        "pitch": 162,
+        "start": 0.052
+      },
+      {
+        "wave": "scrape",
+        "time": 0.682,
+        "volume": 0.51,
+        "grain": 226,
+        "vibrato": [
+          12,
+          0.052
+        ],
+        "pitch": [
+          276,
+          584,
+          337
+        ],
+        "start": 0.084
+      },
+      {
+        "wave": "struck",
+        "time": 0.256,
+        "volume": 0.702,
+        "material": "wood",
+        "decay": 0.24576,
+        "pitch": 126,
+        "start": 0.746
+      }
+    ]
+  }
+}

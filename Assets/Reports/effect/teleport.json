@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "duration": 1.05,
+  "loop": false,
+  "samples": [
+    0.0382,
+    0.1146,
+    0.2215,
+    0.3387,
+    0.4252,
+    0.5627,
+    0.7715
+  ],
+  "peakParticles": 56,
+  "emitted": 57,
+  "debris": 0,
+  "textures": 5,
+  "whiteFraction": 0.0003,
+  "daylightFraction": 0.2353,
+  "overdraw": 0.225,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "shape",
+      "name": "column",
+      "start": 0,
+      "end": 0.34
+    },
+    {
+      "kind": "card",
+      "name": "ground ring",
+      "start": 0,
+      "end": 0.4
+    },
+    {
+      "kind": "card",
+      "name": "release ring",
+      "start": 0.32,
+      "end": 0.72
+    },
+    {
+      "kind": "particles",
+      "name": "slices",
+      "start": 0.02,
+      "end": 0.78
+    },
+    {
+      "kind": "particles",
+      "name": "dark wisps",
+      "start": 0.05,
+      "end": 1.05
+    },
+    {
+      "kind": "particles",
+      "name": "left behind",
+      "start": 0.32,
+      "end": 0.97
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 0,
+      "end": 0.5
+    }
+  ]
+}

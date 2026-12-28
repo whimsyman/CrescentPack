@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 1.5666667222976685,
+  "loop": false,
+  "frames": 48,
+  "peakSpeed": 26.566545486450195,
+  "peakTime": 0.9166666865348816,
+  "maxTurn": 36.37004852294922,
+  "turnJoint": "RightUpperArm",
+  "floorPenetration": 0.10256028175354004,
+  "markers": [
+    {
+      "name": "Draw",
+      "value": "",
+      "authored": 0.550000011920929,
+      "frame": 17,
+      "time": 0.5666666626930237
+    },
+    {
+      "name": "Release",
+      "value": "",
+      "authored": 0.9300000071525574,
+      "frame": 28,
+      "time": 0.9333333373069763
+    }
+  ],
+  "review": []
+}

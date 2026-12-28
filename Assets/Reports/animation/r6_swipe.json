@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "rig": "R6",
+  "fps": 30.0,
+  "duration": 0.7333333492279053,
+  "loop": false,
+  "frames": 23,
+  "peakSpeed": 39.20322036743164,
+  "peakTime": 0.28333333134651184,
+  "maxTurn": 33.39601135253906,
+  "turnJoint": "Right Arm",
+  "floorPenetration": 0.11180680990219116,
+  "markers": [
+    {
+      "name": "Hit",
+      "value": "",
+      "authored": 0.3199999928474426,
+      "frame": 10,
+      "time": 0.3333333432674408
+    }
+  ],
+  "review": []
+}

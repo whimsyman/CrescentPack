@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "duration": 2,
+  "loop": true,
+  "samples": [
+    0.02,
+    0.3333,
+    0.6467,
+    0.96,
+    1.2733,
+    1.5867,
+    1.9
+  ],
+  "peakParticles": 24,
+  "emitted": 44,
+  "debris": 0,
+  "textures": 5,
+  "whiteFraction": 0.0007,
+  "daylightFraction": 0.3021,
+  "overdraw": 1.1325,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "shape",
+      "name": "bubble",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "kind": "card",
+      "name": "rim",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "kind": "card",
+      "name": "ground ring",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "kind": "card",
+      "name": "rune ring",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "kind": "particles",
+      "name": "flecks",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "kind": "particles",
+      "name": "motes",
+      "start": 0,
+      "end": 3.4
+    },
+    {
+      "kind": "light",
+      "name": "light",
+      "start": 0,
+      "end": 2
+    }
+  ]
+}

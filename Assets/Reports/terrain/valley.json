@@ -1,0 +1,52 @@
+{
+  "spec": {
+    "biome": "valley",
+    "seed": 810,
+    "style": "realistic",
+    "size": 384,
+    "water": 0.17,
+    "height": 102,
+    "spawn": 21
+  },
+  "size": [
+    384.0,
+    102.0,
+    384.0
+  ],
+  "seaLevel": 17.34000015258789,
+  "centerHeight": 39.779998779296875,
+  "spawnRadius": 21.0,
+  "seed": 810,
+  "grid": 96,
+  "walkable": 4797,
+  "dry": 8681,
+  "connected": 2663,
+  "regions": 82,
+  "suggestedSpawn": {
+    "ground": [
+      1.9999923706054688,
+      39.779998779296875,
+      1.9999923706054688
+    ],
+    "sample": [
+      48,
+      48
+    ],
+    "connected": 2663,
+    "width": 28
+  },
+  "materials": {
+    "Grass": 480,
+    "LeafyGrass": 3529,
+    "Rock": 1585,
+    "Sand": 719,
+    "Slate": 769,
+    "Snow": 2134
+  },
+  "notes": [
+    "valley · 384 studs square · 102.0 studs high · 18424 land triangles · 1264 water triangles.",
+    "Native map estimate: 94% dry, 55% at or below 35° on dry land, 28% of the total map reachable by slope from center. Green is walkable, rust is steep, blue is underwater.",
+    "Use valley.glb at one stud per unit for the mesh. Anchor Land, use precise collision for paths and disable collision on Water. For editable native terrain, import height.png and materials.png together in Terrain Editor at 384 × 102 × 384 studs. Fill native water separately up to 17.3 studs above the bottom.",
+    "Yellow cross on traversal.png marks a possible start. Ground at (2.0, 39.8, 2.0) relative to the map base center, 28 studs across and 28% connected by slope. Check headroom, props and collision in Studio."
+  ]
+}

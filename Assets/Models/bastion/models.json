@@ -1,0 +1,231 @@
+{
+  "models": [
+    {
+      "name": "HarborCannon",
+      "dims": [
+        3.696,
+        4.285,
+        3.115
+      ],
+      "tris": 2268,
+      "collide": "none",
+      "extra": {
+        "HarborCannon_Aim_Glow": {
+          "color": "#64f6fb",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "HarborCannon_Turn": [
+          0.0,
+          1.04,
+          -0.0
+        ],
+        "HarborCannon_Aim": [
+          0.0,
+          2.21,
+          -0.0
+        ],
+        "HarborCannon_Aim_Glow": [
+          0.0,
+          2.21,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "TwinFlare",
+      "dims": [
+        3.696,
+        4.258,
+        3.019
+      ],
+      "tris": 2912,
+      "collide": "none",
+      "extra": {
+        "TwinFlare_Aim_Glow": {
+          "color": "#64f6fb",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "TwinFlare_Turn": [
+          0.0,
+          1.04,
+          -0.0
+        ],
+        "TwinFlare_Aim": [
+          0.0,
+          2.21,
+          -0.0
+        ],
+        "TwinFlare_Aim_Glow": [
+          0.0,
+          2.21,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "Lobber",
+      "dims": [
+        3.696,
+        3.772,
+        4.189
+      ],
+      "tris": 2228,
+      "collide": "none",
+      "extra": {},
+      "pivots": {
+        "Lobber_Turn": [
+          0.0,
+          1.04,
+          -0.0
+        ],
+        "Lobber_Aim": [
+          0.0,
+          2.21,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "FrostNeedle",
+      "dims": [
+        3.696,
+        3.696,
+        4.535
+      ],
+      "tris": 1380,
+      "collide": "none",
+      "extra": {
+        "FrostNeedle_Turn_Glow": {
+          "color": "#64f6fb",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {
+        "FrostNeedle_Turn": [
+          0.0,
+          1.04,
+          -0.0
+        ],
+        "FrostNeedle_Turn_Glow": [
+          0.0,
+          1.04,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "SkyRadar",
+      "dims": [
+        3.696,
+        4.157,
+        4.383
+      ],
+      "tris": 1840,
+      "collide": "none",
+      "extra": {},
+      "pivots": {
+        "SkyRadar_Turn": [
+          0.0,
+          1.04,
+          -0.0
+        ],
+        "SkyRadar_Aim": [
+          0.0,
+          2.21,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "StormCoil",
+      "dims": [
+        3.696,
+        3.696,
+        4.905
+      ],
+      "tris": 1856,
+      "collide": "none",
+      "extra": {
+        "StormCoil_Glow": {
+          "color": "#64f6fb",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "SignalMine",
+      "dims": [
+        2.858,
+        2.858,
+        0.953
+      ],
+      "tris": 544,
+      "collide": "none",
+      "extra": {
+        "SignalMine_Glow": {
+          "color": "#ff963c",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "RepairRelay",
+      "dims": [
+        3.696,
+        3.696,
+        4.365
+      ],
+      "tris": 1132,
+      "collide": "none",
+      "extra": {
+        "RepairRelay_Glow": {
+          "color": "#64f6fb",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "LaneWall",
+      "dims": [
+        5.42,
+        1.614,
+        2.418
+      ],
+      "tris": 580,
+      "collide": "box",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "PowerCore",
+      "dims": [
+        3.696,
+        3.696,
+        5.518
+      ],
+      "tris": 1236,
+      "collide": "fit",
+      "extra": {
+        "PowerCore_Glow": {
+          "color": "#64f6fb",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "about": "A sixteen frame branching arc for a charged fence or a brief electric hit.",
+  "spec": {
+    "shape": "bolt",
+    "color": "#8effef",
+    "size": 1024,
+    "seed": 899
+  }
+}

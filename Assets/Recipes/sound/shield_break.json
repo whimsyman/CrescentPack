@@ -1,0 +1,55 @@
+{
+  "about": "The crystalline outer shell fractures before a hollow, detuned resonance falls through the mix.",
+  "spec": {
+    "variants": 3,
+    "mono": true,
+    "peakDb": -4,
+    "room": 0.31,
+    "punch": 0.19,
+    "seed": 21165,
+    "layers": [
+      {
+        "wave": "struck",
+        "time": 0.64,
+        "volume": 0.83,
+        "material": "glass",
+        "decay": 0.6144,
+        "pitch": 654
+      },
+      {
+        "wave": "struck",
+        "time": 0.33,
+        "volume": 0.616,
+        "material": "drum",
+        "decay": 0.3168,
+        "pitch": 173
+      },
+      {
+        "wave": "crackle",
+        "time": 0.39,
+        "volume": 0.79,
+        "high": 2011,
+        "low": 10673,
+        "grain": 268,
+        "start": 0.017
+      },
+      {
+        "wave": "sine",
+        "time": 0.61,
+        "volume": 0.44,
+        "voices": [
+          4,
+          22
+        ],
+        "fm": [
+          1.2,
+          1.33
+        ],
+        "pitch": [
+          713,
+          94
+        ]
+      }
+    ]
+  }
+}

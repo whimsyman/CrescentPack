@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "rig": "R15",
+  "fps": 30.0,
+  "duration": 1.4666666984558105,
+  "loop": false,
+  "frames": 45,
+  "peakSpeed": 16.602392196655273,
+  "peakTime": 0.38333332538604736,
+  "maxTurn": 18.74854850769043,
+  "turnJoint": "RightUpperArm",
+  "floorPenetration": 0.12614232301712036,
+  "markers": [
+    {
+      "name": "Greet",
+      "value": "",
+      "authored": 0.3799999952316284,
+      "frame": 11,
+      "time": 0.36666667461395264
+    }
+  ],
+  "review": []
+}

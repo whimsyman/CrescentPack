@@ -1,0 +1,15 @@
+{
+  "about": "Overlapping scales for armour or a boss. Dark at the root, bright at the tip, and a lower roughness than skin so highlights run over them as the body moves.",
+  "spec": {
+    "pattern": "scales",
+    "colors": ["#123a2c", "#1f6a48", "#46a86a"],
+    "gapColor": "#06140f",
+    "rows": 10,
+    "wear": 0.3,
+    "dirt": 0.5,
+    "rough": [0.25, 0.55],
+    "bump": 1.8,
+    "studs": 6,
+    "seed": 4
+  }
+}

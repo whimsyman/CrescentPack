@@ -1,0 +1,19 @@
+{
+  "about": "Time a mining strike to a burst of ore and a short stone ring. Put the ore roughly three studs in front.",
+  "spec": {
+    "animation": "mine_ore",
+    "marker": "Hit",
+    "effect": "ore_break",
+    "sound": "pickaxe_ore",
+    "volume": 0.56,
+    "offset": [
+      0,
+      0,
+      -2.9
+    ],
+    "view": {
+      "distance": 10.4,
+      "angle": 53
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "about": "A six-armed flake for drifting snow or a visible frost status.",
+  "spec": {
+    "shape": "flake",
+    "color": "#96d8ed",
+    "size": 1024
+  }
+}
