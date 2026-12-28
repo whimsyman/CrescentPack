@@ -21,6 +21,6 @@ A broken ground decal. Tint dark near the player and fade after an impact.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/slate_fracture.json`.
+Source recipe in the pack is `Assets/Recipes/texture/slate_fracture.json`. The matching measurements are in `Assets/Reports/texture/slate_fracture.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

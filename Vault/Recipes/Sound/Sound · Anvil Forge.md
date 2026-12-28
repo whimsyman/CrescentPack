@@ -8,6 +8,10 @@ A ringing anvil hit with a close hammer tap and a distant metallic answer. Use f
 
 **Duration** 0.93 s · **Takes** 3 · **Peak** -4.0 dBFS · **Format** Mono WAV
 
+## Linked actions
+
+[[Cue · Iron Bloom]]
+
 ## Rendered takes
 
 | Take | Time (s) | Peak (dBFS) | RMS (dBFS) | Mono change (dB) | Onset (ms) | Seam ratio |

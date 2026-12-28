@@ -1,0 +1,13 @@
+{
+  "about": "An open-front sheet of water. Stagger two views with different yaw and offset the second by a few frames.",
+  "spec": {
+    "shape": "crown",
+    "size": 1024,
+    "frames": 16,
+    "points": 11,
+    "width": 0.463,
+    "rough": 0.74,
+    "seed": 386,
+    "color": "#72daff"
+  }
+}

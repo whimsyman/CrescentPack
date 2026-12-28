@@ -7,130 +7,257 @@
       "name": "Place",
       "value": "",
       "authored": 0.6000000238418579,
-      "frame": 18,
+      "frame": 36,
       "time": 0.6000000238418579
     }
   ],
-  "maxAudioOnsetMs": 0.22675736248493195,
+  "previewEvents": 1,
+  "previewFps": 30,
+  "previewFrames": 49,
+  "maxAudioOnsetMs": 0.27210885286331177,
   "animation": {
     "schema": 1,
     "rig": "R15",
-    "fps": 30.0,
-    "duration": 1.2000000476837158,
+    "fps": 60.0,
+    "duration": 1.2333333492279053,
     "loop": false,
-    "frames": 37,
-    "peakSpeed": 18.333730697631836,
-    "peakTime": 0.5833333134651184,
-    "maxTurn": 14.212072372436523,
-    "turnJoint": "LeftLowerLeg",
-    "floorPenetration": 0.13114219903945923,
+    "frames": 75,
+    "peakSpeed": 13.948308944702148,
+    "peakTime": 0.49166667461395264,
+    "maxTurn": 12.861621856689451,
+    "turnJoint": "RightLowerArm",
+    "floorPenetration": 0.0049964189529418945,
+    "lowestBodyPart": "RightLowerLeg",
+    "lowestAt": 0.06666667014360428,
     "markers": [
       {
         "name": "Place",
         "value": "",
         "authored": 0.6000000238418579,
-        "frame": 18,
+        "frame": 36,
         "time": 0.6000000238418579
       }
     ],
-    "review": []
+    "review": [],
+    "previewFps": 30,
+    "previewFrames": 48,
+    "equipment": null,
+    "contacts": [
+      {
+        "name": "Place",
+        "time": 0.6000000238418579,
+        "tip": [
+          0.959437370300293,
+          0.7286615967750549,
+          -1.9588650465011597
+        ],
+        "right": [
+          0.959437370300293,
+          0.7286615967750549,
+          -1.9588650465011597
+        ],
+        "left": [
+          -0.959437370300293,
+          0.7286615967750549,
+          -1.9588650465011597
+        ]
+      }
+    ],
+    "wristBend": [
+      0.0,
+      0.0
+    ],
+    "maxGripError": 0.0,
+    "maxSupportError": 0.0,
+    "shaftClearance": null,
+    "lowestTip": 0.7286615967750549,
+    "lowestTipFrame": 36
   },
   "effect": {
+    "lightningBeams": 0,
+    "lightningBeamsReduced": 0,
+    "previewQuality": 1,
+    "phonePreview": false,
+    "facetBeams": 0,
+    "facetBeamsReduced": 0,
+    "sweepBeams": 24,
+    "sweepBeamsReduced": 18,
     "schema": 1,
-    "duration": 1.125,
+    "duration": 0.824,
     "loop": false,
     "samples": [
-      0.0409,
-      0.1119,
-      0.1992,
-      0.3192,
-      0.4611,
-      0.6193,
-      0.8103
+      0.037,
+      0.103,
+      0.176,
+      0.249,
+      0.331,
+      0.458,
+      0.614
     ],
-    "peakParticles": 18,
-    "emitted": 18,
-    "debris": 6,
-    "textures": 3,
+    "peakParticles": 48,
+    "emitted": 48,
+    "debris": 5,
+    "textures": 4,
+    "edgeContact": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "previewFps": 30,
+    "previewFrames": 36,
+    "reviewProps": 1,
     "whiteFraction": 0,
-    "daylightFraction": 0.0279,
-    "overdraw": 0.0749,
+    "daylightFraction": 0.0468,
+    "overdraw": 0.1371,
     "review": [],
     "timeline": [
       {
         "kind": "card",
-        "name": "shock",
+        "name": "Pressure mark",
         "start": 0,
-        "end": 0.42
+        "end": 0.649,
+        "minQuality": 0
       },
       {
         "kind": "particles",
-        "name": "smoke",
-        "start": 0.025,
-        "end": 1.125
+        "name": "Contact",
+        "start": 0.003,
+        "end": 0.476,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Secondary roll",
+        "start": 0.056,
+        "end": 0.648,
+        "minQuality": 0.448
+      },
+      {
+        "kind": "particles",
+        "name": "Powder",
+        "start": 0.087,
+        "end": 0.824,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Little chips",
+        "start": 0.024,
+        "end": 0.495,
+        "minQuality": 0
       },
       {
         "kind": "chunks",
-        "name": "fragments",
-        "start": 0.04,
-        "end": 0.76
+        "name": "Stones",
+        "start": 0.031,
+        "end": 0.711,
+        "minQuality": 0.54
       },
       {
-        "kind": "particles",
-        "name": "dust",
-        "start": 0.1,
-        "end": 0.96
+        "kind": "sweep",
+        "name": "Left gust",
+        "start": 0.039,
+        "end": 0.331,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Right gust",
+        "start": 0.023,
+        "end": 0.315,
+        "minQuality": 0
       },
       {
         "kind": "sound",
         "name": "sound",
         "start": 0,
-        "end": 0
+        "end": 0,
+        "minQuality": 0
       }
     ]
   },
   "sound": {
     "versions": [
       {
-        "seconds": 0.32276643990929704,
-        "peakDb": -3.9999997170243584,
-        "rmsDb": -19.708881755469932,
-        "monoDb": -1.2970204425141906e-13,
+        "seconds": 0.39122448979591834,
+        "peakDb": -6.599999442323936,
+        "rmsDb": -22.52487051271214,
+        "monoDb": 1.5429239464852318e-13,
+        "bandLimitedMonoDb": -4.001882168065502,
+        "crestDb": 15.924871070388203,
+        "peakMs": 12.108843803405762,
+        "clippedFrames": 0,
+        "dc": [
+          -0.00010693733346143764,
+          -0.00010693733346143764
+        ],
         "seamRatio": 0.0,
-        "onsetMs": 0.22675736248493197
+        "seamLevelDb": 5.196665552921732,
+        "onsetMs": 0.27210885286331177
       },
       {
-        "seconds": 0.3305442176870748,
-        "peakDb": -3.9999997170243584,
-        "rmsDb": -19.788098640005916,
-        "monoDb": -5.5930993060091024e-14,
+        "seconds": 0.40825396825396826,
+        "peakDb": -6.599999442323936,
+        "rmsDb": -22.145521250522982,
+        "monoDb": 3.3751461329364925e-14,
+        "bandLimitedMonoDb": -2.519941379601282,
+        "crestDb": 15.545521808199046,
+        "peakMs": 2.358276605606079,
+        "clippedFrames": 0,
+        "dc": [
+          0.00007505010289921558,
+          0.00007505010289921558
+        ],
         "seamRatio": 0.0,
-        "onsetMs": 0.06802721321582794
+        "seamLevelDb": 4.814871729288893,
+        "onsetMs": 0.13605442643165588
       },
       {
-        "seconds": 0.32922902494331063,
-        "peakDb": -3.9999997170243584,
-        "rmsDb": -20.306465698662365,
-        "monoDb": -7.232455999149659e-15,
+        "seconds": 0.4061904761904762,
+        "peakDb": -6.599999442323936,
+        "rmsDb": -22.401785386025196,
+        "monoDb": 7.714619732426227e-14,
+        "bandLimitedMonoDb": -4.468341641813811,
+        "crestDb": 15.80178594370126,
+        "peakMs": 10.476190567016602,
+        "clippedFrames": 0,
+        "dc": [
+          0.00015924496794932576,
+          0.00015924496794932576
+        ],
         "seamRatio": 0.0,
-        "onsetMs": 0.20408163964748385
+        "seamLevelDb": 4.94373177032829,
+        "onsetMs": 0.11337868124246596
       },
       {
-        "seconds": 0.33476190476190476,
-        "peakDb": -3.9999997170243584,
-        "rmsDb": -19.11339330804828,
-        "monoDb": -6.364561279251741e-14,
+        "seconds": 0.35435374149659865,
+        "peakDb": -6.599999442323936,
+        "rmsDb": -22.683585542669135,
+        "monoDb": -5.6413156793367664e-14,
+        "bandLimitedMonoDb": -4.167159166964483,
+        "crestDb": 16.0835861003452,
+        "peakMs": 10.544218063354492,
+        "clippedFrames": 0,
+        "dc": [
+          -0.0002439810062082682,
+          -0.0002439810062082682
+        ],
         "seamRatio": 0.0,
-        "onsetMs": 0.22675736248493197
+        "seamLevelDb": 4.790373977000374,
+        "onsetMs": 0.2494331002235413
       }
     ],
     "sampleRate": 44100,
     "channels": "mono",
     "loop": false,
     "bandsPercent": [
-      47.49163436889648,
-      41.81859588623047,
-      10.689777374267578
+      71.3370132446289,
+      26.47498893737793,
+      2.1880078315734863
     ]
   },
   "review": []

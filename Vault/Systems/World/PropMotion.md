@@ -41,4 +41,4 @@ assert(not M.sample("Foo", 0.24, 2) and not M.sample("Lid", 0 / 0, 2))
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[DayNight]] · [[DungeonKeys]] · [[Expedition]] · [[InterestGrid]] · [[Maze]] · [[Mechanism]]
+[[Server modules]] · [[Testing game logic]] · [[DayNight]] · [[DungeonKeys]] · [[Expedition]] · [[HeldProp]] · [[InterestGrid]] · [[Maze]]

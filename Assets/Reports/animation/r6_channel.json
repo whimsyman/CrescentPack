@@ -5,11 +5,13 @@
   "duration": 1.9333332777023315,
   "loop": true,
   "frames": 59,
-  "peakSpeed": 2.5058834552764893,
-  "peakTime": 0.28333333134651184,
+  "peakSpeed": 2.422844886779785,
+  "peakTime": 0.25,
   "maxTurn": 3.3064188957214355,
   "turnJoint": "Right Arm",
-  "floorPenetration": 0.07131564617156982,
+  "floorPenetration": 1.1920928955078125e-7,
+  "lowestBodyPart": "Left Leg",
+  "lowestAt": 0.13333334028720856,
   "markers": [
     {
       "name": "Pulse",
@@ -19,5 +21,38 @@
       "time": 0.5
     }
   ],
-  "review": []
+  "review": [],
+  "previewFps": 30,
+  "previewFrames": 57,
+  "equipment": null,
+  "contacts": [
+    {
+      "name": "Pulse",
+      "time": 0.5,
+      "tip": [
+        2.050602912902832,
+        3.765990972518921,
+        -0.9816345572471619
+      ],
+      "right": [
+        2.050602912902832,
+        3.765990972518921,
+        -0.9816345572471619
+      ],
+      "left": [
+        -1.8044114112854004,
+        3.7479653358459473,
+        -1.392269492149353
+      ]
+    }
+  ],
+  "wristBend": [
+    0.0,
+    0.0
+  ],
+  "maxGripError": 0.0,
+  "maxSupportError": 0.0,
+  "shaftClearance": null,
+  "lowestTip": 3.106551170349121,
+  "lowestTipFrame": 45
 }

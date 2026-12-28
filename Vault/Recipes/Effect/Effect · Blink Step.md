@@ -1,27 +1,39 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "Open a violet portal around the ankles, drag two tight strands forward and leave an expanding wisp at the exit."
+summary: "An eight-stud dash. Hide the avatar at 0.083 seconds, show it again at 0.24. Two strokes cross the gap and the second gate bursts open. Place at the starting feet and face along the dash."
 ---
 # Effect · Blink Step
 
-Open a violet portal around the ankles, drag two tight strands forward and leave an expanding wisp at the exit.
+An eight-stud dash. Hide the avatar at 0.083 seconds, show it again at 0.24. Two strokes cross the gap and the second gate bursts open. Place at the starting feet and face along the dash.
 
-**Lifetime** 1.33 s · **Peak particles** 28 · **Layers** 8 · **Textures** 6
+**Lifetime** 0.69 s · **Peak particles** 55 · **Layers** 20 · **Textures** 6
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| shock | card | 0.026 | 0.466 |
-| swirl | card | 0.16 | 0.54 |
-| swirl | card | 0 | 0.36 |
-| arc | beam | 0.045 | 0.425 |
-| arc | beam | 0.045 | 0.425 |
-| square | particles | 0.04 | 0.75 |
-| ring | card | 0.19 | 0.49 |
-| smoke | particles | 0.23 | 1.33 |
+| Threshold In | card | 0 | 0.519 |
+| Pinch In | sweep | 0 | 0.346 |
+| Slip In | card | 0 | 0.382 |
+| Snap In | card | 0.062 | 0.302 |
+| Pulse In | light | 0 | 0.493 |
+| Threshold Out | card | 0.174 | 0.693 |
+| Pinch Out | sweep | 0.174 | 0.52 |
+| Slip Out | card | 0.174 | 0.556 |
+| Snap Out | card | 0.236 | 0.476 |
+| Pulse Out | light | 0.174 | 0.667 |
+| Edge -1 | beam | 0.049 | 0.368 |
+| Fold -1 | beam | 0.049 | 0.368 |
+| Flick -1 | beam | 0.049 | 0.368 |
+| Echo -1 | particles | 0.083 | 0.442 |
+| Edge 1 | beam | 0.069 | 0.388 |
+| Fold 1 | beam | 0.069 | 0.388 |
+| Flick 1 | beam | 0.069 | 0.388 |
+| Echo 1 | particles | 0.114 | 0.473 |
+| Unfold | particles | 0.235 | 0.674 |
+| Rush | screen | 0.048 | 0.272 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 28 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.25% in the preview. The renderer counted 57 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

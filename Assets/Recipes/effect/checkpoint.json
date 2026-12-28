@@ -1,220 +1,45 @@
 {
-  "about": "A grounded cyan seal expands on contact, followed by ascending square motes and a single star.",
+  "about": "A cyan checkpoint catches beneath the feet. Two arcs light the pad. A folded mark rises above the head and the corners shed square fragments. Play at the saved position.",
   "spec": {
-    "layers": [
-      {
-        "kind": "card",
-        "name": "rune",
-        "texture": "rune",
-        "start": 0,
-        "time": 1.2,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 7,
-        "grow": [
-          0.65,
-          1,
-          1,
-          1,
-          1
-        ],
-        "color": "#22d2d0",
-        "fade": [
-          1,
-          0.13,
-          0.16,
-          0.25,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true,
-        "spin": 60
-      },
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0.055,
-        "time": 1.056,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 6.16,
-        "grow": [
-          0.7,
-          1,
-          1
-        ],
-        "color": [
-          "#dcf8ff",
-          "#22d2d0"
-        ],
-        "fade": [
-          0.36,
-          0.44,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true
-      },
-      {
-        "kind": "particles",
-        "name": "square",
-        "texture": "square",
-        "start": 0.06,
-        "time": 0.2,
-        "at": [
-          0,
-          0.4,
-          0
-        ],
-        "count": 24,
-        "color": [
-          "#22d2d0",
-          "#dcf8ff"
-        ],
-        "light": 0.18,
-        "life": [
-          0.53,
-          1.15
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -92,
-          92
-        ],
-        "size": [
-          0.5,
-          0.35,
-          0
-        ],
-        "speed": [
-          3,
-          7
-        ],
-        "spread": 12,
-        "gravity": [
-          0,
-          3,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "area": [
-          4,
-          0.15,
-          4
-        ],
-        "shape": "disc"
-      },
-      {
-        "kind": "card",
-        "name": "star",
-        "texture": "star",
-        "start": 0.31,
-        "time": 0.85,
-        "at": [
-          0,
-          4.5,
-          0
-        ],
-        "size": 1.8,
-        "grow": [
-          0.1,
-          1.14,
-          0.96,
-          0.98,
-          0.78
-        ],
-        "color": "#ffb334",
-        "fade": [
-          0,
-          0,
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.12,
-        "face": "camera",
-        "move": [
-          0,
-          1.6,
-          0
-        ],
-        "ease": "out"
-      },
-      {
-        "kind": "card",
-        "name": "glow",
-        "texture": "glow",
-        "start": 0.355,
-        "time": 0.7,
-        "at": [
-          0,
-          4.5,
-          0
-        ],
-        "size": 3.7,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#ffb334",
-        "fade": [
-          0.39,
-          0.62,
-          1
-        ],
-        "light": 0.34,
-        "face": "camera",
-        "move": [
-          0,
-          1.6,
-          0
-        ]
-      },
-      {
-        "kind": "light",
-        "start": 0.16,
-        "time": 0.66,
-        "at": [
-          0,
-          2.65,
-          0
-        ],
-        "color": "#22d2d0",
-        "brightness": 1.4,
-        "range": 11,
-        "fade": [
-          0,
-          0.54,
-          1
-        ]
-      }
-    ],
     "view": {
-      "person": true,
-      "distance": 12,
       "look": [
         0,
-        3,
+        3.571,
         0
-      ]
-    }
+      ],
+      "distance": 10.132,
+      "angle": 164,
+      "rise": 15,
+      "samples": [
+        0.033,
+        0.114,
+        0.274,
+        0.37,
+        0.539,
+        0.716,
+        1.042
+      ],
+      "person": true,
+      "pose": "idle_breathing",
+      "backAngle": 24,
+      "backRise": 34,
+      "backDistance": 10.218
+    },
+    "layers": [
+      {"kind":"card","name":"Seal","start":0,"time":1.231,"at":[0,0.064,0],"flat":true,"texture":{"shape":"dial","points":4,"width":0.46},"size":7.065,"color":["#2262b6","#48d9ff","#b5f9ff","#27b7ea"],"rotation":45,"grow":[[0,0.217],[0.136,1.074],[0.253,0.974],[0.731,0.976],[1,0.814]],"fade":[0.537,0.069,0.054,0.152,0.162,1],"light":0.127},
+      {"kind":"sweep","name":"Release","start":0.017,"time":0.574,"at":[0,0.146,0],"pattern":"ring","radius":3.917,"width":0.219,"color":["#a8f8ff","#1ee7ed","#159eda"],"grow":[[0,0.08],[0.23,0.76],[0.5,0.941],[1,1]],"size":[0.31,1,0.377,0.036],"fade":[0.06,0.13,0.42,1],"edge":"#d8ffff","light":0.349},
+      {"kind":"sweep","name":"Lock -1","start":0.069,"time":0.676,"at":[0,0.231,0],"pattern":"wind","radius":2.433,"width":0.487,"color":["#49d8f1","#7aebff","#1b9bda"],"arc":174,"edge":"#efffff","ink":"#135eb6","bank":65,"twist":-31,"rotation":11,"spin":71,"reach":0.219,"release":0.368,"rise":1.917,"grow":[0.643,0.997,1,1.103],"size":[0.093,0.743,1,0.243],"fade":[0.371,0.113,0.159,0.287,1]},
+      {"kind":"particles","name":"Blocks -1","start":0.134,"time":0.324,"at":[-1.914,0.257,0],"texture":"square","count":11,"life":[0.421,0.839],"speed":[4.293,13.494],"size":[0.103,0.284,0.17,0.093,0.036],"color":["#d0ffff","#50e9ff","#2360cf"],"area":[0.957,0.18,2.345],"spread":9,"rotation":[-3,31],"spin":[-45,63],"drag":1.574,"gravity":[0,-3.81,0],"light":0.447,"rate":9},
+      {"kind":"card","name":"Chime -1","start":0.387,"time":0.443,"at":[-1.019,6.807,0.071],"face":"camera","texture":"gleam","size":0.986,"color":"#d5ffff","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":-7,"spin":11,"fade":[0,0.011,0.32,1],"move":[-0.319,0.297,0]},
+      {"kind":"sweep","name":"Lock 1","start":0.069,"time":0.676,"at":[0,0.231,0],"pattern":"wind","radius":2.433,"width":0.487,"color":["#49d8f1","#7aebff","#1b9bda"],"arc":174,"edge":"#efffff","ink":"#135eb6","bank":65,"twist":-31,"rotation":191,"spin":71,"reach":0.219,"release":0.368,"rise":1.917,"grow":[0.643,0.997,1,1.103],"size":[0.093,0.743,1,0.243],"fade":[0.371,0.113,0.159,0.287,1]},
+      {"kind":"particles","name":"Blocks 1","start":0.134,"time":0.324,"at":[1.914,0.257,0],"texture":"square","count":11,"life":[0.421,0.839],"speed":[4.293,13.494],"size":[0.103,0.284,0.17,0.093,0.036],"color":["#d0ffff","#50e9ff","#2360cf"],"area":[0.957,0.18,2.345],"spread":9,"rotation":[-3,31],"spin":[-45,63],"drag":1.574,"gravity":[0,-3.81,0],"light":0.447,"rate":9},
+      {"kind":"card","name":"Chime 1","start":0.444,"time":0.443,"at":[1.019,6.137,0.071],"face":"camera","texture":"gleam","size":0.986,"color":"#d5ffff","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":7,"spin":11,"fade":[0,0.011,0.32,1],"move":[0.319,0.297,0]},
+      {"kind":"card","name":"Saved rim","start":0.252,"time":0.988,"at":[0,5.163,0],"face":"camera","texture":"chevron","size":2.01608,"color":"#0f4d97","rotation":0,"spin":0,"move":[0,1.573,0],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"ease":"out","z":-0.023},
+      {"kind":"card","name":"Saved shade","start":0.252,"time":0.988,"at":[0,5.163,0],"face":"camera","texture":"chevron","size":1.85242,"color":"#3fceff","rotation":0,"spin":0,"move":[0,1.573,0],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"ease":"out","z":0.002},
+      {"kind":"card","name":"Saved face","start":0.252,"time":0.988,"at":[0,5.163,0],"face":"camera","texture":"chevron","size":1.58431,"color":"#3fceff","rotation":0,"spin":0,"move":[0,1.573,0],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"ease":"out","z":0.013,"brightness":1.36},
+      {"kind":"card","name":"Tip","start":0.341,"time":0.687,"at":[0,6.867,0],"face":"camera","texture":"gleam","size":1.673,"color":"#ffffed","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":0,"spin":0,"fade":[0,0.011,0.32,1],"move":[0,0.673,0],"ease":"out"},
+      {"kind":"card","name":"Aura","start":0.297,"time":0.841,"at":[0,6.249,0.016],"face":"camera","texture":"glow","size":3.73,"color":"#1aa7ff","brightness":1.62,"fade":[0.613,0.442,0.728,1],"grow":[0.174,1,1.18,1.28],"move":[0,0.32,0]},
+      {"kind":"light","name":"Halo","start":0.077,"time":0.917,"at":[0,2.577,0],"color":"#2cc9fa","brightness":4.917,"range":6.427,"fade":[0.47,0.137,0.491,1]}
+    ]
   }
 }

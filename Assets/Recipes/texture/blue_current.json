@@ -1,0 +1,12 @@
+{
+  "about": "A continuous water ribbon with a shaded belly, a broken white reflection and a detached thread along the lower edge. Use on a curved beam.",
+  "spec": {
+    "shape": "stream",
+    "size": 512,
+    "width": 0.62,
+    "rough": 0.843,
+    "points": 5,
+    "seed": 271,
+    "color": "#5fe2ff"
+  }
+}

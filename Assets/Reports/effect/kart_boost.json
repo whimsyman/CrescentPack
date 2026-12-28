@@ -1,84 +1,149 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 0,
+  "sweepBeamsReduced": 0,
   "schema": 1,
-  "duration": 0.993,
+  "duration": 0.92,
   "loop": false,
   "samples": [
-    0.0409,
-    0.1084,
-    0.1806,
-    0.2914,
-    0.4166,
-    0.5611,
-    0.7344
+    0.037,
+    0.097,
+    0.193,
+    0.373,
+    0.62,
+    0.751,
+    0.907
   ],
-  "peakParticles": 26,
-  "emitted": 44,
+  "peakParticles": 24,
+  "emitted": 42,
   "debris": 0,
-  "textures": 4,
-  "whiteFraction": 0.0056,
-  "daylightFraction": 0.0255,
-  "overdraw": 0.1097,
+  "textures": 6,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 39,
+  "reviewProps": 1,
+  "whiteFraction": 0.0026,
+  "daylightFraction": 0.1768,
+  "overdraw": 0.1304,
   "review": [],
   "timeline": [
     {
       "kind": "beam",
-      "name": "arc",
-      "start": 0.012,
-      "end": 0.862
+      "name": "Cold sheath -1",
+      "start": 0,
+      "end": 0.871,
+      "minQuality": 0
     },
     {
       "kind": "beam",
-      "name": "arc",
-      "start": 0.012,
-      "end": 0.862
+      "name": "Jet -1",
+      "start": 0.011,
+      "end": 0.871,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Hot centre -1",
+      "start": 0.027,
+      "end": 0.871,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Slip lines -1",
+      "start": 0.057,
+      "end": 0.871,
+      "minQuality": 0.56
+    },
+    {
+      "kind": "card",
+      "name": "Lip -1",
+      "start": 0.013,
+      "end": 0.884,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "flame",
-      "start": 0.033,
-      "end": 0.993
-    },
-    {
-      "kind": "particles",
-      "name": "flame",
-      "start": 0.033,
-      "end": 0.993
-    },
-    {
-      "kind": "particles",
-      "name": "spark",
-      "start": 0.067,
-      "end": 0.777
+      "name": "Speed -1",
+      "start": 0.046,
+      "end": 0.92,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
-      "start": 0.04,
-      "end": 0.74
+      "name": "Reflected light -1",
+      "start": 0.02,
+      "end": 0.912,
+      "minQuality": 0
     },
     {
       "kind": "beam",
-      "name": "arc",
-      "start": 0.024,
-      "end": 0.894
+      "name": "Cold sheath 1",
+      "start": 0,
+      "end": 0.871,
+      "minQuality": 0
     },
     {
       "kind": "beam",
-      "name": "arc",
-      "start": 0.024,
-      "end": 0.894
+      "name": "Jet 1",
+      "start": 0.011,
+      "end": 0.871,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Hot centre 1",
+      "start": 0.027,
+      "end": 0.871,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Slip lines 1",
+      "start": 0.078,
+      "end": 0.871,
+      "minQuality": 0.56
     },
     {
       "kind": "card",
-      "name": "ring",
-      "start": 0.05,
-      "end": 0.51
+      "name": "Lip 1",
+      "start": 0.013,
+      "end": 0.884,
+      "minQuality": 0
     },
     {
-      "kind": "card",
-      "name": "ring",
-      "start": 0.05,
-      "end": 0.51
+      "kind": "particles",
+      "name": "Speed 1",
+      "start": 0.046,
+      "end": 0.92,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Reflected light 1",
+      "start": 0.02,
+      "end": 0.912,
+      "minQuality": 0
+    },
+    {
+      "kind": "screen",
+      "name": "Wider lens",
+      "start": 0,
+      "end": 0.809,
+      "minQuality": 0.63
     }
   ]
 }

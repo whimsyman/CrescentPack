@@ -1,26 +1,35 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "Two stalks of drifting green curl around a young plant before a circle of pink petals falls."
+summary: "Wildflowers open from the middle bud down to two smaller buds. Green stems curl around the plant. A loose petal falls after the yellow pollen drifts away."
 ---
 # Effect · Garden Bloom
 
-Two stalks of drifting green curl around a young plant before a circle of pink petals falls.
+Wildflowers open from the middle bud down to two smaller buds. Green stems curl around the plant. A loose petal falls after the yellow pollen drifts away.
 
-**Lifetime** 2.47 s · **Peak particles** 16 · **Layers** 7 · **Textures** 3
+**Lifetime** 1.63 s · **Peak particles** 53 · **Layers** 16 · **Textures** 4
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| rune | card | 0 | 1.6 |
-| curl | trail | 0.14 | 1.18 |
-| curl | trail | 0.14 | 1.18 |
-| petal | particles | 0.62 | 2.47 |
-| light | light | 0.55 | 1.23 |
-| petal | card | 0.54 | 1.34 |
-| petal | card | 0.54 | 1.34 |
+| Light through leaves | card | 0.041 | 1.235 |
+| Leaf ribbon -1 | sweep | 0.042 | 0.748 |
+| Leaf ribbon 1 | sweep | 0.129 | 0.835 |
+| Opening leaves | particles | 0.128 | 0.949 |
+| Flower 0 | card | 0.322 | 1.348 |
+| Centre 0 | card | 0.376 | 1.318 |
+| Seeds 0 | card | 0.405 | 1.312 |
+| Flower 1 | card | 0.413 | 1.308 |
+| Centre 1 | card | 0.467 | 1.278 |
+| Seeds 1 | card | 0.496 | 1.272 |
+| Flower 2 | card | 0.493 | 1.257 |
+| Centre 2 | card | 0.547 | 1.227 |
+| Seeds 2 | card | 0.576 | 1.221 |
+| Loose petals | particles | 0.494 | 1.631 |
+| Pollen | particles | 0.418 | 1.39 |
+| Sun | light | 0.223 | 1.366 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 16 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.01% in the preview. The renderer counted 53 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

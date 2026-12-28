@@ -1,57 +1,27 @@
 {
-  "about": "Small glass shards scatter over a cold sustained resonance. Use on freeze confirmation.",
+  "about": "An ice field cracking open. The first impact carries in the middle register. Fragments bounce separately while the last little crests split off.",
   "spec": {
-    "variants": 3,
     "mono": true,
-    "peakDb": -4,
-    "room": 0.452,
-    "punch": 0.19,
+    "variants": 3,
+    "punch": 0.24,
+    "highpass": 52,
+    "peakDb": -4.5,
+    "room": 0.291,
     "seed": 16320,
     "layers": [
-      {
-        "wave": "struck",
-        "time": 0.646,
-        "volume": 0.69,
-        "material": "glass",
-        "decay": 0.62016,
-        "pitch": 1011
-      },
-      {
-        "wave": "struck",
-        "time": 0.504,
-        "volume": 0.45,
-        "material": "glass",
-        "decay": 0.48384,
-        "pitch": 669,
-        "start": 0.021
-      },
-      {
-        "wave": "scrape",
-        "time": 0.288,
-        "volume": 0.447,
-        "low": 7732,
-        "grain": 1500,
-        "pitch": [
-          1800,
-          3202
-        ]
-      },
-      {
-        "wave": "crackle",
-        "time": 0.512,
-        "volume": 0.532,
-        "high": 2208,
-        "low": 9980,
-        "grain": 363,
-        "start": 0.062
-      },
-      {
-        "wave": "noise",
-        "time": 0.31,
-        "volume": 0.553,
-        "high": 660,
-        "low": 4575
-      }
+      {"wave":"struck","start":0,"time":0.241,"volume":0.68,"material":"stone","pitch":251,"decay":0.231842,"low":2114,"drive":0.53,"attack":0.001},
+      {"wave":"rumble","start":0,"time":0.642,"volume":0.718,"low":[644,222,103],"high":53,"drive":0.646,"curve":4.46},
+      {"wave":"noise","start":0.002,"time":0.117,"volume":0.784,"high":622,"low":7621,"peak":0.211,"attack":0.0006,"curve":5.12},
+      {"wave":"fracture","start":0.004,"time":0.296,"volume":0.719,"material":"ice","pitch":[684,1167],"grain":116,"ringTime":0.091,"bounces":0,"low":8514,"high":531,"drive":0.48},
+      {"wave":"struck","start":0.017,"time":0.729,"volume":0.311,"material":"ceramic","pitch":496,"decay":0.701298,"high":638,"low":5342},
+      {"wave":"rumble","start":0.042,"time":0.572,"volume":0.512,"low":[1702,491,155],"high":169,"drive":0.4,"attack":0.038,"curve":3.45},
+      {"wave":"fracture","start":0.059,"time":0.372,"volume":0.619,"material":"ice","pitch":1427,"grain":185,"ringTime":0.136,"attack":0.039,"scatter":1.35,"bounces":1,"high":1123,"low":9810,"curve":1.78},
+      {"wave":"rustle","start":0.096,"time":0.816,"volume":0.444,"pitch":[2541,1747,756],"grain":201,"attack":0.103,"curve":1.35,"ringTime":0.114,"low":[3405,1264],"high":327},
+      {"wave":"fracture","start":0.176,"time":0.677,"volume":0.274,"material":"glass","pitch":2032,"grain":31,"ringTime":0.238,"scatter":0.83,"bounces":3,"high":1245,"low":8101,"curve":2.77},
+      {"wave":"struck","start":0.189,"time":0.457,"volume":0.196,"material":"ice","pitch":1375,"decay":0.439634,"low":7577},
+      {"wave":"fracture","start":0.496,"time":0.314,"volume":0.299,"material":"ice","pitch":1174,"grain":18,"ringTime":0.115,"bounces":3,"high":749},
+      {"wave":"fracture","start":0.874,"time":0.564,"volume":0.476,"material":"ice","pitch":1949,"grain":55,"ringTime":0.092,"bounces":3,"high":1221,"low":[9175,4700],"attack":0.014},
+      {"wave":"rustle","start":0.883,"time":0.425,"volume":0.211,"pitch":[2159,791],"grain":159,"attack":0.003,"curve":1.35,"high":400,"low":3778}
     ]
   }
 }

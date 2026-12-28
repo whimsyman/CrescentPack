@@ -3,11 +3,11 @@
     {
       "name": "JamDonut",
       "dims": [
-        2.094,
-        2.094,
-        0.888
+        1.996,
+        1.996,
+        0.954
       ],
-      "tris": 1524,
+      "tris": 2440,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -15,11 +15,11 @@
     {
       "name": "Pancakes",
       "dims": [
-        2.094,
-        2.094,
-        1.053
+        1.996,
+        1.996,
+        1.276
       ],
-      "tris": 1080,
+      "tris": 2302,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -27,11 +27,11 @@
     {
       "name": "Shortcake",
       "dims": [
-        2.094,
-        2.094,
-        1.635
+        1.996,
+        1.996,
+        1.644
       ],
-      "tris": 1410,
+      "tris": 3470,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -39,11 +39,11 @@
     {
       "name": "Sundae",
       "dims": [
-        1.578,
-        1.51,
-        2.585
+        1.384,
+        1.337,
+        2.386
       ],
-      "tris": 1182,
+      "tris": 1560,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -51,11 +51,11 @@
     {
       "name": "MarketBurger",
       "dims": [
-        2.094,
-        2.094,
-        1.529
+        1.996,
+        1.996,
+        1.914
       ],
-      "tris": 1060,
+      "tris": 3712,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -63,11 +63,11 @@
     {
       "name": "SodaCup",
       "dims": [
-        1.414,
-        1.434,
-        1.986
+        1.444,
+        1.408,
+        2.692
       ],
-      "tris": 584,
+      "tris": 1602,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -75,11 +75,11 @@
     {
       "name": "CocoaMug",
       "dims": [
-        2.094,
-        2.094,
-        1.3
+        2.056,
+        1.996,
+        1.193
       ],
-      "tris": 950,
+      "tris": 1882,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -87,62 +87,157 @@
     {
       "name": "TreatBox",
       "dims": [
-        2.709,
-        2.081,
-        1.899
+        2.01,
+        1.61,
+        1.442
       ],
-      "tris": 324,
-      "collide": "box",
+      "tris": 1136,
+      "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "TreatBox_Lid": "none"
+      },
+      "motions": [
+        {
+          "name": "Lid",
+          "parts": [
+            "TreatBox_Lid"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            0.9999999,
+            0.0
+          ],
+          "min": 0,
+          "max": 1.709
+        }
+      ],
+      "pivots": {
+        "TreatBox_Lid": [
+          0.0,
+          1.061,
+          -0.0
+        ]
+      }
     },
     {
       "name": "BistroStool",
       "dims": [
-        2.296,
-        2.296,
-        2.655
+        2.032,
+        2.032,
+        2.37
       ],
-      "tris": 848,
-      "collide": "box",
+      "tris": 1320,
+      "collide": "hull",
       "extra": {},
       "pivots": {}
     },
     {
       "name": "CafeTable",
       "dims": [
-        4.476,
-        4.476,
-        3.326
+        4.558,
+        4.558,
+        3.327
       ],
-      "tris": 536,
-      "collide": "box",
+      "tris": 1792,
+      "collide": "fit",
       "extra": {},
       "pivots": {}
     },
     {
       "name": "CoffeeStation",
       "dims": [
-        3.579,
-        2.327,
-        3.967
+        5.055,
+        3.028,
+        3.923
       ],
-      "tris": 1596,
-      "collide": "box",
+      "tris": 6052,
+      "collide": "fit",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "CoffeeStation_Press": "none"
+      },
+      "motions": [
+        {
+          "name": "Press",
+          "parts": [
+            "CoffeeStation_Press"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 67
+        }
+      ],
+      "pivots": {
+        "CoffeeStation_Press": [
+          -2.0332,
+          2.6955,
+          0.0644
+        ]
+      }
     },
     {
       "name": "BakeryBoard",
       "dims": [
-        2.831,
-        2.87,
-        3.774
+        3.136,
+        2.164,
+        4.244
       ],
-      "tris": 736,
+      "tris": 3812,
       "collide": "hull",
       "extra": {},
       "pivots": {}
+    },
+    {
+      "name": "CoffeeBar",
+      "dims": [
+        14.986,
+        10.119,
+        10.191
+      ],
+      "tris": 7064,
+      "collide": "fit",
+      "extra": {},
+      "collision": {
+        "CoffeeBar_Counter": "box",
+        "CoffeeBar_Wall": "box",
+        "CoffeeBar_Support0": "none",
+        "CoffeeBar_Support1": "none",
+        "CoffeeBar_Roof": "box"
+      },
+      "pivots": {
+        "CoffeeBar_Counter": [
+          0.0,
+          1.75,
+          -2.3352
+        ],
+        "CoffeeBar_Wall": [
+          -0.0,
+          4.916,
+          4.0265
+        ],
+        "CoffeeBar_Support0": [
+          6.614,
+          5.0164,
+          -0.118
+        ],
+        "CoffeeBar_Support1": [
+          -6.614,
+          5.0164,
+          -0.118
+        ],
+        "CoffeeBar_Roof": [
+          -0.0,
+          9.1718,
+          0.011
+        ]
+      }
     }
   ]
 }

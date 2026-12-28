@@ -6,11 +6,15 @@ summary: "Charge at the hip, then thrust both palms forward and hold. The charge
 
 Charge at the hip, then thrust both palms forward and hold. The charge pose leans away from the target for 0.8 s; the thrust takes 0.1 s and overshoots; then small shakes while the beam runs. Fits the energy_beam example: Charge at 0.15 s, Release at 1.0 s.
 
-**Rig** R15 · **Duration** 2.77 s · **Sample rate** 30 fps · **Loop** No
+**Rig** R15 · **Duration** 2.75 s · **Sample rate** 60 fps · **Loop** No
+
+## Linked actions
+
+[[Cue · Channel]]
 
 ## Pose review
 
-Inspect RightUpperArm at the fastest turn. The largest sampled change is 50.3°. Peak speed occurs near 0.950 s. The preview rig reports 0.236 studs of floor penetration. Check contact again on the target avatar.
+Inspect RightLowerArm at the fastest turn. The largest sampled change is 37.6°. Peak speed occurs near 0.958 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 
@@ -20,9 +24,9 @@ Inspect RightUpperArm at the fastest turn. The largest sampled change is 50.3°.
 
 | Marker | Authored (s) | Frame | Rendered (s) |
 | --- | --- | --- | --- |
-| Charge | 0.15 | 5 | 0.167 |
-| Release | 1 | 30 | 1 |
-| End | 2.3 | 69 | 2.3 |
+| Charge | 0.167 | 10 | 0.167 |
+| Release | 1 | 60 | 1 |
+| End | 2.3 | 138 | 2.3 |
 
 ## Files
 

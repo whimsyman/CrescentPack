@@ -1,114 +1,226 @@
 {
+  "lightningBeams": 133,
+  "lightningBeamsReduced": 70,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 24,
+  "sweepBeamsReduced": 24,
   "schema": 1,
-  "duration": 1.5,
+  "duration": 1.613,
   "loop": false,
   "samples": [
-    0.1491,
-    0.3819,
-    0.462,
-    0.5784,
-    0.7675,
-    0.993,
-    1.2477
+    0.114,
+    0.397,
+    0.467,
+    0.519,
+    0.601,
+    0.739,
+    1.053
   ],
-  "peakParticles": 41,
-  "emitted": 51,
-  "debris": 9,
-  "textures": 11,
-  "whiteFraction": 0.0149,
-  "daylightFraction": 0.4246,
-  "overdraw": 0.1851,
+  "peakParticles": 110,
+  "emitted": 127,
+  "debris": 7,
+  "textures": 10,
+  "edgeContact": [
+    0,
+    0.0047,
+    0.0406,
+    0.0594,
+    0.0516,
+    0.0063,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 59,
+  "reviewProps": 0,
+  "whiteFraction": 0.0129,
+  "daylightFraction": 0.116,
+  "overdraw": 0.2418,
   "review": [],
   "timeline": [
     {
       "kind": "card",
-      "name": "warning",
+      "name": "Shadow of charge",
       "start": 0,
-      "end": 0.42
+      "end": 0.51,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "leader",
-      "start": 0.1,
-      "end": 0.32
+      "name": "Strike area",
+      "start": 0,
+      "end": 0.598,
+      "minQuality": 0
     },
     {
-      "kind": "card",
-      "name": "bolt 1",
-      "start": 0.35,
-      "end": 0.44
+      "kind": "sweep",
+      "name": "Fixed perimeter",
+      "start": 0,
+      "end": 0.584,
+      "minQuality": 0
     },
     {
-      "kind": "card",
-      "name": "bolt 2",
-      "start": 0.42,
-      "end": 0.48
-    },
-    {
-      "kind": "card",
-      "name": "bolt 3",
-      "start": 0.48,
-      "end": 0.64
-    },
-    {
-      "kind": "card",
-      "name": "flash",
-      "start": 0.35,
-      "end": 0.49
-    },
-    {
-      "kind": "card",
-      "name": "ring",
-      "start": 0.36,
-      "end": 0.81
-    },
-    {
-      "kind": "card",
-      "name": "scorch",
-      "start": 0.35,
-      "end": 1.5
+      "kind": "sweep",
+      "name": "Charge runs inward",
+      "start": 0.041,
+      "end": 0.422,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "ground arcs",
-      "start": 0.36,
-      "end": 1.02
-    },
-    {
-      "kind": "particles",
-      "name": "sparks",
-      "start": 0.35,
-      "end": 0.95
-    },
-    {
-      "kind": "particles",
-      "name": "smoke",
-      "start": 0.4,
-      "end": 1.4
-    },
-    {
-      "kind": "chunks",
-      "name": "rocks",
-      "start": 0.35,
-      "end": 1.45
+      "name": "Static lift",
+      "start": 0,
+      "end": 0.814,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
-      "start": 0.35,
-      "end": 0.7
+      "name": "Charging cloud",
+      "start": 0.036,
+      "end": 0.456,
+      "minQuality": 0
     },
     {
-      "kind": "screen",
-      "name": "impact frame",
-      "start": 0.35,
-      "end": 0.42
+      "kind": "lightning",
+      "name": "Feeler",
+      "start": 0.287,
+      "end": 0.505,
+      "minQuality": 0
+    },
+    {
+      "kind": "lightning",
+      "name": "Direct strike",
+      "start": 0.435,
+      "end": 0.804,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Scorch",
+      "start": 0.473,
+      "end": 1.552,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Flash paths",
+      "start": 0.468,
+      "end": 1.364,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Spreading current",
+      "start": 0.475,
+      "end": 0.814,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Pressure",
+      "start": 0.476,
+      "end": 0.844,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Air ionizes",
+      "start": 0.454,
+      "end": 0.693,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Stone tears",
+      "start": 0.478,
+      "end": 0.624,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Contact",
+      "start": 0.465,
+      "end": 0.708,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Charged dust",
+      "start": 0.51,
+      "end": 1.228,
+      "minQuality": 0.65
+    },
+    {
+      "kind": "particles",
+      "name": "Arcing sparks",
+      "start": 0.478,
+      "end": 0.998,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Blackened stone",
+      "start": 0.493,
+      "end": 1.18,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Last static",
+      "start": 0.512,
+      "end": 1.493,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Strike spill",
+      "start": 0.462,
+      "end": 0.898,
+      "minQuality": 0
     },
     {
       "kind": "shake",
-      "name": "shake",
-      "start": 0.35,
-      "end": 0.75
+      "name": "Thunderclap",
+      "start": 0.478,
+      "end": 0.707,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.31,
+      "end": 0.31,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.483,
+      "end": 0.483,
+      "minQuality": 0
+    },
+    {
+      "kind": "chunks",
+      "name": "Stone chips",
+      "start": 0.499,
+      "end": 1.138,
+      "minQuality": 0.61
+    },
+    {
+      "kind": "lightning",
+      "name": "Ground current",
+      "start": 0.504,
+      "end": 0.703,
+      "minQuality": 0.66
+    },
+    {
+      "kind": "lightning",
+      "name": "Ground fork",
+      "start": 0.554,
+      "end": 0.77,
+      "minQuality": 0.66
     }
   ]
 }

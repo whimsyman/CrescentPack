@@ -20,6 +20,6 @@ A six-armed flake for drifting snow or a visible frost status.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/sleet.json`.
+Source recipe in the pack is `Assets/Recipes/texture/sleet.json`. The matching measurements are in `Assets/Reports/texture/sleet.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

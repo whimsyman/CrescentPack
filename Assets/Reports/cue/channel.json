@@ -1,0 +1,432 @@
+{
+  "schema": 1,
+  "marker": "Charge",
+  "time": 0.1666666716337204,
+  "events": [
+    {
+      "name": "Charge",
+      "value": "",
+      "authored": 0.16666999459266665,
+      "frame": 10,
+      "time": 0.1666666716337204
+    }
+  ],
+  "previewEvents": 1,
+  "previewFps": 30,
+  "previewFrames": 94,
+  "maxAudioOnsetMs": 0.9523809552192688,
+  "animation": {
+    "schema": 1,
+    "rig": "R15",
+    "fps": 60.0,
+    "duration": 2.75,
+    "loop": false,
+    "frames": 166,
+    "peakSpeed": 75.20732879638672,
+    "peakTime": 0.9583333134651184,
+    "maxTurn": 37.56407165527344,
+    "turnJoint": "RightLowerArm",
+    "floorPenetration": 0.004996180534362793,
+    "lowestBodyPart": "LeftLowerLeg",
+    "lowestAt": 0.8666666746139526,
+    "markers": [
+      {
+        "name": "Charge",
+        "value": "",
+        "authored": 0.16666999459266665,
+        "frame": 10,
+        "time": 0.1666666716337204
+      },
+      {
+        "name": "Release",
+        "value": "",
+        "authored": 1.0,
+        "frame": 60,
+        "time": 1.0
+      },
+      {
+        "name": "End",
+        "value": "",
+        "authored": 2.299999952316284,
+        "frame": 138,
+        "time": 2.299999952316284
+      }
+    ],
+    "review": [],
+    "previewFps": 30,
+    "previewFrames": 94,
+    "equipment": null,
+    "contacts": [
+      {
+        "name": "Charge",
+        "time": 0.1666666716337204,
+        "tip": [
+          1.7546111345291138,
+          2.402512311935425,
+          1.4114738702774048
+        ],
+        "right": [
+          1.7546111345291138,
+          2.402512311935425,
+          1.4114738702774048
+        ],
+        "left": [
+          1.6665802001953125,
+          2.6224493980407715,
+          -0.22719398140907288
+        ]
+      },
+      {
+        "name": "Release",
+        "time": 1.0,
+        "tip": [
+          0.7210975885391235,
+          2.562142133712769,
+          -2.421434164047241
+        ],
+        "right": [
+          0.7210975885391235,
+          2.562142133712769,
+          -2.421434164047241
+        ],
+        "left": [
+          -0.006755523383617401,
+          2.4869918823242188,
+          -2.5618717670440674
+        ]
+      },
+      {
+        "name": "End",
+        "time": 2.299999952316284,
+        "tip": [
+          0.35817480087280273,
+          2.777526378631592,
+          -2.328513860702514
+        ],
+        "right": [
+          0.35817480087280273,
+          2.777526378631592,
+          -2.328513860702514
+        ],
+        "left": [
+          -0.19574859738349917,
+          2.773646354675293,
+          -2.3659605979919434
+        ]
+      }
+    ],
+    "wristBend": [
+      0.0,
+      0.0
+    ],
+    "maxGripError": 0.0,
+    "maxSupportError": 0.0,
+    "shaftClearance": null,
+    "lowestTip": 2.0803709030151367,
+    "lowestTipFrame": 55
+  },
+  "effect": {
+    "lightningBeams": 71,
+    "lightningBeamsReduced": 39,
+    "previewQuality": 1,
+    "phonePreview": false,
+    "facetBeams": 0,
+    "facetBeamsReduced": 0,
+    "sweepBeams": 16,
+    "sweepBeamsReduced": 8,
+    "schema": 1,
+    "duration": 2.754,
+    "loop": false,
+    "samples": [
+      0.126,
+      0.676,
+      0.871,
+      1.042,
+      1.413,
+      1.792,
+      2.201
+    ],
+    "peakParticles": 47,
+    "emitted": 218,
+    "debris": 0,
+    "textures": 9,
+    "edgeContact": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "previewFps": 30,
+    "previewFrames": 94,
+    "reviewProps": 0,
+    "whiteFraction": 0.0118,
+    "daylightFraction": 0.1279,
+    "overdraw": 0.238,
+    "review": [],
+    "timeline": [
+      {
+        "kind": "shape",
+        "name": "Seed",
+        "start": 0,
+        "end": 0.884,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Glass in the hands",
+        "start": 0,
+        "end": 0.938,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Seed iris",
+        "start": 0.018,
+        "end": 0.826,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Reflected charge",
+        "start": 0,
+        "end": 0.869,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Draw in",
+        "start": 0.035,
+        "end": 0.983,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Hand glint",
+        "start": 0.569,
+        "end": 0.811,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Air breaks",
+        "start": 0.818,
+        "end": 1.048,
+        "minQuality": 0
+      },
+      {
+        "kind": "beam",
+        "name": "Wake furrow",
+        "start": 0.837,
+        "end": 2.09,
+        "minQuality": 0.634
+      },
+      {
+        "kind": "beam",
+        "name": "Rebounding current",
+        "start": 0.837,
+        "end": 2.09,
+        "minQuality": 0.634
+      },
+      {
+        "kind": "beam",
+        "name": "Cobalt mantle",
+        "start": 0.837,
+        "end": 2.09,
+        "minQuality": 0
+      },
+      {
+        "kind": "beam",
+        "name": "Current",
+        "start": 0.845,
+        "end": 2.072,
+        "minQuality": 0
+      },
+      {
+        "kind": "beam",
+        "name": "Hot core",
+        "start": 0.849,
+        "end": 2.03,
+        "minQuality": 0
+      },
+      {
+        "kind": "lightning",
+        "name": "Live edge",
+        "start": 0.846,
+        "end": 2.076,
+        "minQuality": 0
+      },
+      {
+        "kind": "lightning",
+        "name": "Splitting current",
+        "start": 0.885,
+        "end": 1.861,
+        "minQuality": 0.63
+      },
+      {
+        "kind": "card",
+        "name": "Palm light",
+        "start": 0.811,
+        "end": 2.115,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Key on caster",
+        "start": 0.821,
+        "end": 2.053,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Launch ring",
+        "start": 0.859,
+        "end": 1.3,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Second pulse",
+        "start": 1.324,
+        "end": 1.942,
+        "minQuality": 0.64
+      },
+      {
+        "kind": "card",
+        "name": "Struck",
+        "start": 0.946,
+        "end": 1.252,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Steam",
+        "start": 0.968,
+        "end": 2.331,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Impact eye",
+        "start": 0.959,
+        "end": 2.179,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Skipping current",
+        "start": 0.963,
+        "end": 2.493,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Debris",
+        "start": 1.031,
+        "end": 2.491,
+        "minQuality": 0.61
+      },
+      {
+        "kind": "light",
+        "name": "Key on receiving surface",
+        "start": 0.944,
+        "end": 2.302,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "After smoke",
+        "start": 1.947,
+        "end": 2.709,
+        "minQuality": 0.61
+      },
+      {
+        "kind": "shake",
+        "name": "Release",
+        "start": 0.847,
+        "end": 1.011,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Tightening iris",
+        "start": 0.263,
+        "end": 0.84,
+        "minQuality": 0.639
+      },
+      {
+        "kind": "sound",
+        "name": "sound",
+        "start": 0,
+        "end": 0,
+        "minQuality": 0
+      }
+    ]
+  },
+  "sound": {
+    "versions": [
+      {
+        "seconds": 2.515510204081633,
+        "peakDb": -5.099999813314317,
+        "rmsDb": -17.722014015959534,
+        "monoDb": 1.5622104958162972e-13,
+        "bandLimitedMonoDb": -1.2177939843124443,
+        "crestDb": 12.622014202645218,
+        "peakMs": 840.4988403320312,
+        "clippedFrames": 0,
+        "dc": [
+          -3.690842144776849e-6,
+          -3.690842144776849e-6
+        ],
+        "seamRatio": 0.0,
+        "seamLevelDb": -17.049621637975157,
+        "onsetMs": 0.6575963497161865
+      },
+      {
+        "seconds": 2.505056689342404,
+        "peakDb": -5.099999813314317,
+        "rmsDb": -17.37542555022745,
+        "monoDb": 2.719403455680185e-13,
+        "bandLimitedMonoDb": -1.2958608918299404,
+        "crestDb": 12.275425736913135,
+        "peakMs": 837.5056762695312,
+        "clippedFrames": 0,
+        "dc": [
+          0.00009092677238081616,
+          0.00009092677238081616
+        ],
+        "seamRatio": 0.0,
+        "seamLevelDb": -18.02982596968291,
+        "onsetMs": 0.8163265585899353
+      },
+      {
+        "seconds": 2.523401360544218,
+        "peakDb": -5.099999813314317,
+        "rmsDb": -17.36859664482171,
+        "monoDb": 2.931555498321894e-13,
+        "bandLimitedMonoDb": -1.2562177832494892,
+        "crestDb": 12.268596831507397,
+        "peakMs": 844.3991088867188,
+        "clippedFrames": 0,
+        "dc": [
+          0.000012784979220991163,
+          0.000012784979220991163
+        ],
+        "seamRatio": 0.0,
+        "seamLevelDb": -16.631992732661818,
+        "onsetMs": 0.9523809552192688
+      }
+    ],
+    "sampleRate": 44100,
+    "channels": "mono",
+    "loop": false,
+    "bandsPercent": [
+      19.336854934692383,
+      65.29667663574219,
+      15.366451263427734
+    ]
+  },
+  "review": []
+}

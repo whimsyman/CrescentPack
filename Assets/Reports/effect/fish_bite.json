@@ -1,48 +1,121 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 36,
+  "sweepBeamsReduced": 33,
   "schema": 1,
-  "duration": 0.95,
+  "duration": 1.377,
   "loop": false,
   "samples": [
-    0.0346,
-    0.1175,
-    0.2235,
-    0.3156,
-    0.3939,
-    0.5368,
-    0.7119
+    0.046,
+    0.249,
+    0.378,
+    0.48,
+    0.641,
+    0.781,
+    0.923
   ],
-  "peakParticles": 8,
-  "emitted": 8,
+  "peakParticles": 25,
+  "emitted": 28,
   "debris": 0,
-  "textures": 3,
-  "whiteFraction": 0,
-  "daylightFraction": 0.0956,
-  "overdraw": 0.1396,
+  "textures": 4,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.0141
+  ],
+  "previewFps": 30,
+  "previewFrames": 52,
+  "reviewProps": 1,
+  "whiteFraction": 0.0004,
+  "daylightFraction": 0.1662,
+  "overdraw": 0.4154,
   "review": [],
   "timeline": [
     {
       "kind": "card",
-      "name": "ring",
+      "name": "Surface",
       "start": 0,
-      "end": 0.3
+      "end": 1.377,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Quiet pull",
+      "start": 0,
+      "end": 0.36,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Wobble",
+      "start": 0.107,
+      "end": 0.435,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "ring",
-      "start": 0.075,
-      "end": 0.345
-    },
-    {
-      "kind": "card",
-      "name": "shock",
-      "start": 0.27,
-      "end": 0.77
+      "name": "Waterline",
+      "start": 0.319,
+      "end": 0.648,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "bubble",
-      "start": 0.25,
-      "end": 0.95
+      "name": "First flick",
+      "start": 0.333,
+      "end": 0.664,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Ring from line",
+      "start": 0.327,
+      "end": 1.009,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Float returns",
+      "start": 0.557,
+      "end": 1.228,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Pulling foam",
+      "start": 0.544,
+      "end": 1.012,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Pearls",
+      "start": 0.448,
+      "end": 1.051,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Flick",
+      "start": 0.573,
+      "end": 1.056,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Catchlight",
+      "start": 0.61,
+      "end": 0.878,
+      "minQuality": 0
     }
   ]
 }

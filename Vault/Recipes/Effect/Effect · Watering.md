@@ -1,24 +1,35 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "An arched stream slopes down to a bed, followed by ripples, droplets and deep green leaves."
+summary: "A narrow continuous stream with a bright glancing edge. The lip stops pouring at 0.77 s and the last water reaches the soil at 0.98 s. Place the bed at the origin."
 ---
 # Effect · Watering
 
-An arched stream slopes down to a bed, followed by ripples, droplets and deep green leaves.
+A narrow continuous stream with a bright glancing edge. The lip stops pouring at 0.77 s and the last water reaches the soil at 0.98 s. Place the bed at the origin.
 
-**Lifetime** 1.49 s · **Peak particles** 12 · **Layers** 4 · **Textures** 4
+**Lifetime** 1.66 s · **Peak particles** 30 · **Layers** 16 · **Textures** 8
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| arc | beam | 0 | 0.73 |
-| bubble | particles | 0.12 | 1.07 |
-| ring | card | 0.17 | 0.67 |
-| ring | card | 0.49 | 0.99 |
-| petal | particles | 0.71 | 1.49 |
+| Blue edge | beam | 0 | 0.976 |
+| Water | beam | 0.013 | 0.989 |
+| Skylight | beam | 0.003 | 0.979 |
+| Outer pour -1 | beam | 0.013 | 0.989 |
+| Outer pour 1 | beam | 0.052 | 1.028 |
+| Froth | particles | 0.189 | 1.314 |
+| Wetted soil | card | 0.199 | 1.461 |
+| Patter 1 | card | 0.209 | 0.599 |
+| Patter 2 | card | 0.47 | 0.86 |
+| Patter 3 | card | 0.731 | 1.121 |
+| Spread | card | 0.3 | 1.02 |
+| Drops | particles | 0.209 | 1.413 |
+| Sun flicker | card | 0.44 | 0.819 |
+| Dew | card | 0.896 | 1.213 |
+| Fresh leaves | particles | 0.897 | 1.66 |
+| Green bounce | light | 0.467 | 1.326 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 22 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.01% in the preview. The renderer counted 69 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

@@ -11,7 +11,10 @@
       "time": 0.6666666865348816
     }
   ],
-  "maxAudioOnsetMs": 0.13605442643165588,
+  "previewEvents": 1,
+  "previewFps": 30,
+  "previewFrames": 79,
+  "maxAudioOnsetMs": 0.20408163964748383,
   "animation": {
     "schema": 1,
     "rig": "R15",
@@ -21,9 +24,11 @@
     "frames": 46,
     "peakSpeed": 129.33763122558594,
     "peakTime": 0.6166666746139526,
-    "maxTurn": 53.52824783325195,
-    "turnJoint": "RightUpperArm",
-    "floorPenetration": 0.19164079427719116,
+    "maxTurn": 58.161746978759766,
+    "turnJoint": "LeftUpperLeg",
+    "floorPenetration": 0.004995942115783691,
+    "lowestBodyPart": "LeftLowerLeg",
+    "lowestAt": 0.699999988079071,
     "markers": [
       {
         "name": "Hit",
@@ -33,114 +38,384 @@
         "time": 0.6666666865348816
       }
     ],
-    "review": []
+    "review": [],
+    "previewFps": 30,
+    "previewFrames": 57,
+    "equipment": null,
+    "contacts": [
+      {
+        "name": "Hit",
+        "time": 0.6666666865348816,
+        "tip": [
+          0.4107857346534729,
+          0.7850278615951538,
+          -2.342505931854248
+        ],
+        "right": [
+          0.4107857346534729,
+          0.7850278615951538,
+          -2.342505931854248
+        ],
+        "left": [
+          -0.4107857346534729,
+          0.7850278615951538,
+          -2.342505931854248
+        ]
+      }
+    ],
+    "wristBend": [
+      0.0,
+      0.0
+    ],
+    "maxGripError": 0.0,
+    "maxSupportError": 0.0,
+    "shaftClearance": null,
+    "lowestTip": 0.7029452919960022,
+    "lowestTipFrame": 32
   },
   "effect": {
+    "lightningBeams": 0,
+    "lightningBeamsReduced": 0,
+    "previewQuality": 1,
+    "phonePreview": false,
+    "facetBeams": 104,
+    "facetBeamsReduced": 48,
+    "sweepBeams": 16,
+    "sweepBeamsReduced": 16,
     "schema": 1,
-    "duration": 2.07,
+    "duration": 1.76,
     "loop": false,
     "samples": [
-      0.0753,
-      0.2259,
-      0.3664,
-      0.5672,
-      0.7981,
-      1.0692,
-      1.4808
+      0.052,
+      0.124,
+      0.209,
+      0.344,
+      0.56,
+      0.938,
+      1.136
     ],
-    "peakParticles": 43,
-    "emitted": 43,
-    "debris": 13,
-    "textures": 5,
-    "whiteFraction": 0,
-    "daylightFraction": 0.0932,
-    "overdraw": 0.0613,
+    "peakParticles": 88,
+    "emitted": 121,
+    "debris": 0,
+    "textures": 9,
+    "edgeContact": [
+      0,
+      0,
+      0,
+      0.0141,
+      0,
+      0,
+      0
+    ],
+    "previewFps": 30,
+    "previewFrames": 64,
+    "reviewProps": 0,
+    "whiteFraction": 0.0118,
+    "daylightFraction": 0.2225,
+    "overdraw": 0.838,
     "review": [],
     "timeline": [
       {
         "kind": "card",
-        "name": "crack",
-        "start": 0,
-        "end": 1.27
+        "name": "Split bed",
+        "start": 0.01,
+        "end": 1.49,
+        "minQuality": 0
       },
       {
         "kind": "card",
-        "name": "shock",
-        "start": 0.07,
-        "end": 0.63
+        "name": "Frost bed",
+        "start": 0.01,
+        "end": 1.62,
+        "minQuality": 0
       },
       {
-        "kind": "chunks",
-        "name": "chunks",
+        "kind": "card",
+        "name": "Veins",
+        "start": 0.023,
+        "end": 1.505,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Rolling frost",
+        "start": 0.017,
+        "end": 0.527,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Break line",
+        "start": 0.013,
+        "end": 0.403,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Returning echo",
+        "start": 0.104,
+        "end": 0.519,
+        "minQuality": 0.55
+      },
+      {
+        "kind": "card",
+        "name": "Impact flare",
+        "start": 0,
+        "end": 0.185,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Flash",
+        "start": 0,
+        "end": 0.18,
+        "minQuality": 0
+      },
+      {
+        "kind": "facet",
+        "name": "Keystone",
+        "start": 0.062,
+        "end": 1.2151,
+        "minQuality": 0
+      },
+      {
+        "kind": "facet",
+        "name": "North tooth",
         "start": 0.12,
-        "end": 1.27
+        "end": 1.2406,
+        "minQuality": 0
+      },
+      {
+        "kind": "facet",
+        "name": "Long knife",
+        "start": 0.145,
+        "end": 1.2516,
+        "minQuality": 0
+      },
+      {
+        "kind": "facet",
+        "name": "Broken right",
+        "start": 0.205,
+        "end": 1.278,
+        "minQuality": 0.44
+      },
+      {
+        "kind": "facet",
+        "name": "Skate",
+        "start": 0.183,
+        "end": 1.2683,
+        "minQuality": 0.44
+      },
+      {
+        "kind": "facet",
+        "name": "Blue ice",
+        "start": 0.254,
+        "end": 1.2996,
+        "minQuality": 0.74
+      },
+      {
+        "kind": "facet",
+        "name": "Sliver",
+        "start": 0.233,
+        "end": 1.2903,
+        "minQuality": 0.74
+      },
+      {
+        "kind": "facet",
+        "name": "Glancing hit",
+        "start": 0.276,
+        "end": 1.3092,
+        "minQuality": 0.74
+      },
+      {
+        "kind": "facet",
+        "name": "Spur",
+        "start": 0.311,
+        "end": 1.3246,
+        "minQuality": 0.74
       },
       {
         "kind": "particles",
-        "name": "shard",
-        "start": 0.14,
-        "end": 0.85
+        "name": "Flying chips",
+        "start": 0.126,
+        "end": 0.919,
+        "minQuality": 0
       },
       {
         "kind": "particles",
-        "name": "smoke",
-        "start": 0.18,
-        "end": 1.28
+        "name": "Grinding frost",
+        "start": 0.181,
+        "end": 0.791,
+        "minQuality": 0
       },
       {
         "kind": "particles",
-        "name": "flake",
-        "start": 0.22,
-        "end": 2.07
+        "name": "Kicked powder",
+        "start": 0.11,
+        "end": 1.07,
+        "minQuality": 0
       },
       {
         "kind": "light",
-        "name": "light",
-        "start": 0.12,
-        "end": 0.62
+        "name": "Core",
+        "start": 0,
+        "end": 0.545,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Face light",
+        "start": 0.166,
+        "end": 1.254,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Top glint",
+        "start": 0.213,
+        "end": 0.552,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Foot glint",
+        "start": 0.37,
+        "end": 0.695,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Right glint",
+        "start": 0.552,
+        "end": 0.816,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Drifting frost",
+        "start": 0.316,
+        "end": 1.263,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Breaking facets",
+        "start": 0.916,
+        "end": 1.595,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Vapour",
+        "start": 0.87,
+        "end": 1.76,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Ground scatter",
+        "start": 0.043,
+        "end": 1.317,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Pressure front",
+        "start": 0.032,
+        "end": 0.511,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Frost along the ground",
+        "start": 0.393,
+        "end": 1.231,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Below the ice",
+        "start": 0.197,
+        "end": 1.133,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Heart light",
+        "start": 0.171,
+        "end": 1.291,
+        "minQuality": 0
       },
       {
         "kind": "sound",
         "name": "sound",
         "start": 0,
-        "end": 0
+        "end": 0,
+        "minQuality": 0
       }
     ]
   },
   "sound": {
     "versions": [
       {
-        "seconds": 0.6519954648526077,
-        "peakDb": -3.9999997170243584,
-        "rmsDb": -20.00383976343642,
-        "monoDb": 4.4359063461450975e-14,
+        "seconds": 1.4426303854875284,
+        "peakDb": -4.499999517630128,
+        "rmsDb": -19.43057568467999,
+        "monoDb": 2.468678314376345e-13,
+        "bandLimitedMonoDb": -2.6617013967893133,
+        "crestDb": 14.930576167049862,
+        "peakMs": 8.979591369628906,
+        "clippedFrames": 0,
+        "dc": [
+          0.0001876485357119693,
+          0.0001876485357119693
+        ],
         "seamRatio": 0.0,
-        "onsetMs": 0.13605442643165588
+        "seamLevelDb": 5.804135588189002,
+        "onsetMs": 0.20408163964748385
       },
       {
-        "seconds": 0.6298412698412699,
-        "peakDb": -3.9999997170243584,
-        "rmsDb": -20.08861950619213,
-        "monoDb": -1.4898859358248542e-13,
+        "seconds": 1.4568253968253968,
+        "peakDb": -4.499999517630128,
+        "rmsDb": -18.83513591537052,
+        "monoDb": -1.094511674537995e-13,
+        "bandLimitedMonoDb": -2.7392606428205672,
+        "crestDb": 14.335136397740394,
+        "peakMs": 9.455781936645508,
+        "clippedFrames": 0,
+        "dc": [
+          0.00023875904143277435,
+          0.00023875904143277435
+        ],
         "seamRatio": 0.0,
-        "onsetMs": 0.09070295095443726
+        "seamLevelDb": 6.109537879289176,
+        "onsetMs": 0.1587301641702652
       },
       {
-        "seconds": 0.6940816326530612,
-        "peakDb": -3.9999997170243584,
-        "rmsDb": -20.17252629800202,
-        "monoDb": -2.2517046344019838e-13,
+        "seconds": 1.406530612244898,
+        "peakDb": -4.499999517630128,
+        "rmsDb": -21.7308079273969,
+        "monoDb": 2.169736799744842e-13,
+        "bandLimitedMonoDb": -2.8627620864842274,
+        "crestDb": 17.230808409766773,
+        "peakMs": 4.240362644195557,
+        "clippedFrames": 0,
+        "dc": [
+          0.000035302054677991113,
+          0.000035302054677991113
+        ],
         "seamRatio": 0.0,
-        "onsetMs": 0.11337868124246596
+        "seamLevelDb": 6.878657479713606,
+        "onsetMs": 0.1814059019088745
       }
     ],
     "sampleRate": 44100,
     "channels": "mono",
     "loop": false,
     "bandsPercent": [
-      0.04497082903981209,
-      59.26667022705078,
-      40.6883659362793
+      42.15216064453125,
+      49.62131118774414,
+      8.226524353027344
     ]
   },
   "review": []

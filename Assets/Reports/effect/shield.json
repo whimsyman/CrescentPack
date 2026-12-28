@@ -1,66 +1,128 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 37,
+  "sweepBeamsReduced": 26,
   "schema": 1,
-  "duration": 2,
+  "duration": 2.6,
   "loop": true,
   "samples": [
-    0.02,
-    0.3333,
-    0.6467,
-    0.96,
-    1.2733,
-    1.5867,
-    1.9
+    0.093,
+    0.471,
+    0.874,
+    1.237,
+    1.65,
+    2.081,
+    2.53
   ],
-  "peakParticles": 24,
-  "emitted": 44,
+  "peakParticles": 12,
+  "emitted": 33,
   "debris": 0,
-  "textures": 5,
-  "whiteFraction": 0.0007,
-  "daylightFraction": 0.3021,
-  "overdraw": 1.1325,
+  "textures": 4,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 78,
+  "reviewProps": 0,
+  "whiteFraction": 0.0008,
+  "daylightFraction": 0.0885,
+  "overdraw": 0.4684,
   "review": [],
   "timeline": [
     {
       "kind": "shape",
-      "name": "bubble",
+      "name": "Ice glass",
       "start": 0,
-      "end": 2
+      "end": 2.6,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "rim",
+      "name": "Plated shell",
       "start": 0,
-      "end": 2
+      "end": 2.6,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "ground ring",
+      "name": "Edge",
       "start": 0,
-      "end": 2
+      "end": 2.6,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Frosted rim",
+      "start": 0,
+      "end": 2.6,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Counterweight",
+      "start": 0,
+      "end": 2.6,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Fine ward",
+      "start": 0,
+      "end": 2.6,
+      "minQuality": 0.63
+    },
+    {
+      "kind": "sweep",
+      "name": "Seal edge",
+      "start": 0,
+      "end": 2.6,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "rune ring",
+      "name": "Compass seal",
       "start": 0,
-      "end": 2
+      "end": 2.6,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "North flare",
+      "start": 0.13,
+      "end": 1,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Low flare",
+      "start": 1.289,
+      "end": 2.232,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "flecks",
+      "name": "Suspended ice",
       "start": 0,
-      "end": 3
-    },
-    {
-      "kind": "particles",
-      "name": "motes",
-      "start": 0,
-      "end": 3.4
+      "end": 3.511,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
+      "name": "Floor wash",
       "start": 0,
-      "end": 2
+      "end": 2.6,
+      "minQuality": 0
     }
   ]
 }

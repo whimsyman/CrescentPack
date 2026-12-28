@@ -1,80 +1,31 @@
 {
-  "about": "Rock breaks under pressure with one clear hit, a lower aftershock and falling fragments. Keep the crack above the rumble.",
+  "about": "Heavy stone lifting under a ground strike. A close initial fracture opens into larger falling blocks, with a receding wash of grit.",
   "spec": {
-    "variants": 3,
     "mono": true,
-    "peakDb": -4,
-    "room": 0.262,
-    "punch": 0.39,
-    "seed": 24106,
+    "variants": 3,
+    "punch": 0.318,
+    "highpass": 52,
+    "peakDb": -4.2,
+    "room": 0.353,
+    "seed": 53247,
     "layers": [
-      {
-        "wave": "struck",
-        "time": 0.33,
-        "volume": 0.79,
-        "material": "stone",
-        "decay": 0.3168,
-        "pitch": 174
-      },
-      {
-        "wave": "sine",
-        "time": 0.51,
-        "volume": 0.53,
-        "drive": 1.6,
-        "pitch": [
-          175,
-          39
-        ]
-      },
-      {
-        "wave": "noise",
-        "time": 0.209,
-        "volume": 0.831,
-        "high": 380,
-        "low": 4342
-      },
-      {
-        "wave": "rumble",
-        "time": 1.32,
-        "volume": 0.4,
-        "low": 602,
-        "high": 46
-      },
-      {
-        "wave": "crackle",
-        "time": 0.823,
-        "volume": 0.733,
-        "high": 185,
-        "low": 3981,
-        "grain": 186,
-        "start": 0.054
-      },
-      {
-        "wave": "struck",
-        "time": 0.359,
-        "volume": 0.41,
-        "material": "stone",
-        "decay": 0.34463999999999995,
-        "pitch": 316,
-        "start": 0.336
-      },
-      {
-        "wave": "struck",
-        "time": 0.183,
-        "volume": 0.741,
-        "material": "wood",
-        "decay": 0.17568,
-        "pitch": 472
-      },
-      {
-        "wave": "noise",
-        "time": 0.144,
-        "volume": 0.55,
-        "high": 496,
-        "low": 2682,
-        "attack": 0.009,
-        "start": 0.026
-      }
+      {"wave":"rumble","start":0,"time":0.691,"volume":0.689,"low":[639,258,94],"high":48,"drive":0.893,"curve":4.603,"attack":0.003},
+      {"wave":"sine","start":0.003,"time":0.281,"volume":0.481,"pitch":[101,54,39],"attack":0.003,"low":173,"drive":1.641,"curve":5.4},
+      {"wave":"rustle","start":0.009,"time":0.237,"volume":0.602,"pitch":[1452,723],"grain":214,"attack":0.008,"curve":1.35,"ringTime":0.048,"high":287,"low":3764},
+      {"wave":"rush","start":0.017,"time":0.537,"volume":0.558,"pitch":[641,1712,437],"attack":0.052,"hold":0.022,"curve":1.28,"closest":0.218,"high":254,"low":2789,"jitter":0.009},
+      {"wave":"struck","start":0,"time":0.415,"volume":0.83,"material":"stone","pitch":438,"decay":0.39923,"attack":0.0007,"low":3759,"drive":0.749},
+      {"wave":"struck","start":0.002,"time":0.327,"volume":0.511,"material":"stone","pitch":783,"decay":0.314574,"attack":0.0012,"low":4376,"high":584},
+      {"wave":"rumble","start":0.001,"time":0.281,"volume":0.541,"low":[584,211,127],"high":73,"drive":0.6,"attack":0.001,"curve":4.1},
+      {"wave":"noise","start":0.002,"time":0.087,"volume":0.513,"high":1147,"low":9618,"attack":0.0007,"curve":5.193},
+      {"wave":"fracture","start":0.008,"time":0.284,"volume":0.876,"material":"stone","pitch":1072,"grain":79,"ringTime":0.228,"jitter":0.003,"scatter":1.03,"high":516,"low":7532,"bounces":2},
+      {"wave":"rustle","start":0.042,"time":0.274,"volume":0.418,"pitch":[2334,907],"grain":189,"attack":0.016,"curve":2.147,"jitter":0.004,"ringTime":0.044,"low":5123,"high":964},
+      {"wave":"rumble","start":0.066,"time":1.62,"volume":0.742,"low":[1638,596,211,116],"high":63,"drive":0.71,"attack":0.086,"curve":2.31},
+      {"wave":"fracture","start":0.087,"time":0.81,"volume":0.718,"material":"stone","pitch":[692,413],"grain":89,"ringTime":0.389,"scatter":1.69,"bounces":3,"high":241,"low":4711,"curve":2.172,"attack":0.024,"jitter":0.015},
+      {"wave":"fracture","start":0.138,"time":0.417,"volume":0.519,"material":"wood","pitch":338,"grain":67,"ringTime":0.335,"jitter":0.029,"scatter":1.14,"drive":0.351,"low":3571},
+      {"wave":"struck","start":0.264,"time":0.516,"volume":0.679,"material":"stone","pitch":183,"decay":0.496392,"attack":0.0022,"low":1914,"drive":0.633,"jitter":0.033},
+      {"wave":"rumble","start":0.271,"time":0.579,"volume":0.547,"low":[1647,137],"high":67,"drive":0.4,"jitter":0.032,"attack":0.006},
+      {"wave":"fracture","start":0.391,"time":0.937,"volume":0.482,"material":"stone","pitch":[1354,811],"grain":57,"ringTime":0.266,"high":489,"low":6859,"curve":1.756,"bounces":3,"jitter":0.041},
+      {"wave":"rustle","start":0.239,"time":1.03,"volume":0.611,"pitch":[3523,1265,644],"grain":189,"attack":0.174,"curve":1.35,"ringTime":0.104,"high":799,"low":5249,"jitter":0.031}
     ]
   }
 }

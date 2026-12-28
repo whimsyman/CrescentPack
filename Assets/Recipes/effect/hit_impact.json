@@ -1,17 +1,39 @@
 {
-  "about": "A small hit spark for normal attacks, over in 0.3 s because it plays constantly. One star, one ring and a few streaks, each a different size and speed. If it hides the character it is too big.",
+  "about": "A fast shoulder-height impact. Four dark wedges, an orange silhouette and a thin white core resolve before the fragments slow. Use the target’s ground point minus the forward offset.",
   "spec": {
-    "length": 0.4,
-    "view": {"look": [0, 3.2, -3], "distance": 13},
+    "length": 0.589,
+    "view": {
+      "look": [
+        0,
+        2.915,
+        -2.32
+      ],
+      "distance": 7.57,
+      "angle": 12,
+      "rise": 11,
+      "samples": [
+        0.016,
+        0.043,
+        0.077,
+        0.105,
+        0.161,
+        0.22,
+        0.316
+      ],
+      "person": false
+    },
     "layers": [
-      {"kind": "card", "name": "star", "texture": {"shape": "star", "points": 6}, "start": 0, "time": 0.1, "at": [0, 3.2, -3], "face": "camera", "size": 6.5, "grow": [0.5, 1.1], "rotation": 18, "spin": 20, "color": ["#ffffff", "#ffe08a"], "fade": [0, 0, 1]},
-      {"kind": "card", "name": "ring", "texture": "ring", "start": 0.02, "time": 0.2, "at": [0, 3.2, -3], "face": "camera", "size": 7, "grow": [0.2, 0.9, 1], "color": ["#ffffff", "#ff9a2e"], "fade": [0, 0.3, 1]},
-      {"kind": "card", "name": "dark burst", "texture": {"shape": "lines", "points": 14}, "start": 0, "time": 0.2, "at": [0, 3.2, -3], "face": "camera", "size": 11, "grow": [0.6, 1.1], "color": "#3a1608", "fade": [0.05, 0.25, 1]},
-      {"kind": "particles", "name": "streaks", "texture": "streak", "start": 0, "time": 0.03, "count": 12, "life": [0.12, 0.24], "at": [0, 3.2, -3], "shape": "ball", "area": [0.6, 0.6, 0.6], "speed": [24, 46], "drag": 5, "face": "velocity", "size": [1.2, 0.1], "color": ["#ffffff", "#ffb03a"], "fade": [0, 1]},
-      {"kind": "particles", "name": "bits", "texture": "glow", "start": 0, "time": 0.03, "count": 8, "life": [0.2, 0.38], "at": [0, 3.2, -3], "speed": [8, 18], "spread": [80, 80], "direction": "up", "gravity": [0, -50, 0], "size": [0.4, 0], "color": ["#fff2c0", "#ff7a1e"], "fade": [0, 1]},
-      {"kind": "light", "start": 0, "time": 0.12, "at": [0, 3.2, -3.5], "range": 9, "brightness": 3, "color": "#ffc46a", "fade": [0, 1]},
-      {"kind": "shake", "start": 0, "time": 0.12, "amount": 0.22},
-      {"kind": "sound", "sound": "HeavyHit", "start": 0, "volume": 0.6}
+      {"kind":"card","name":"Brush outline","start":0,"time":0.112,"at":[0,2.917,-2.34],"face":"camera","texture":{"shape":"impact","seed":147,"points":13,"width":0.31,"rough":0.87},"size":[7.26,4.59],"color":"#210f1b","rotation":-31,"grow":[[0,0.196],[0.147,0.83],[0.404,1],[1,1.127]],"fade":[0.14,0,0.14,1],"spin":4,"light":0},
+      {"kind":"card","name":"Hot paint","start":0.001,"time":0.124,"at":[0,2.917,-2.34],"face":"camera","texture":{"shape":"impact","seed":147,"points":13,"width":0.31,"rough":0.87},"size":[6.51,3.978],"color":["#fff7bc","#ffb13d","#ff5628","#8a281d"],"rotation":-31,"grow":[[0,0.196],[0.147,0.83],[0.404,1],[1,1.127]],"fade":[0.14,0,0.14,1],"spin":4,"brightness":1.819},
+      {"kind":"card","name":"Pinhole","start":0.004,"time":0.092,"at":[0,2.917,-2.34],"face":"camera","texture":"glow","size":3.52,"color":"#fff3b6","brightness":2.283,"grow":[0.491,1,0.621],"fade":[0.036,0,0.51,1]},
+      {"kind":"card","name":"Strike line","start":0.004,"time":0.138,"at":[0,2.917,-2.34],"face":"camera","texture":"gleam","size":[6.123,3.069],"color":"#fffdf3","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":-29,"spin":11,"fade":[0,0.011,0.32,1]},
+      {"kind":"particles","name":"Raking left","start":0.008,"at":[0,2.917,-2.34],"texture":"quill","count":12,"life":[0.147,0.393],"speed":[16,39],"size":[1.54,0.651,0.18,0],"color":["#fffada","#ffbf48","#f98024","#a33615"],"spread":[29,31],"drag":3.42,"gravity":[0,-30,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1],"direction":"left"},
+      {"kind":"particles","name":"Backsplash","start":0.011,"at":[0,2.917,-2.34],"texture":"quill","count":6,"life":[0.147,0.393],"speed":[14,32],"size":[0.971,0.562,0.116,0],"color":["#fffde4","#ffdf82","#f6a340","#d5631f"],"spread":[56,59],"drag":3.42,"gravity":[0,-28,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1],"direction":"right"},
+      {"kind":"particles","name":"Falling wedges","start":0.023,"at":[0,2.917,-2.34],"texture":"shard","count":12,"life":[0.17,0.37],"speed":[7,22],"size":[0.674,0.593,0.21,0],"color":["#651f17","#311519","#160f18"],"rotation":[0,180],"spin":[-283,392],"gravity":[0,-28,0],"spread":[73,76],"drag":2.09,"fade":[0,0.019,0.189,1],"light":0.121,"direction":"left"},
+      {"kind":"particles","name":"Cinders","start":0.032,"at":[0,2.917,-2.34],"texture":"spark","count":15,"life":[0.249,0.55],"speed":[3,19],"size":[0.488,0.294,0.18,0],"color":["#fffada","#ffbf48","#f98024","#a33615"],"spread":[78,75],"drag":2.093,"gravity":[0,-16,0],"brightness":1.87,"fade":[0,0.083,0.21,1],"direction":"left","minQuality":0.61},
+      {"kind":"light","name":"Soft contact","start":0,"time":0.132,"at":[0,2.917,-2.34],"color":"#ff8a35","brightness":4.41,"range":6.718,"fade":[0,0.07,0.58,1]},
+      {"kind":"shake","name":"Short knock","start":0,"time":0.092,"at":[0,2.917,-2.34],"amount":0.114,"range":26},
+      {"kind":"sound","sound":"HeavyHit","start":0,"volume":0.51,"pitch":1}
     ]
   }
 }

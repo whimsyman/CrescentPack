@@ -6,7 +6,7 @@ summary: "A compact R6 swipe with a broad crescent marking the direction of the 
 
 A compact R6 swipe with a broad crescent marking the direction of the hit.
 
-**Motion** R6 Swipe · **Marker** Hit · 0.33 s · **Visual** Sword Slash · **Sound** Sword Whoosh
+**Motion** R6 Swipe · **Marker** CutStart · 0.23 s · **Visual** Sword Slash · **Sound** Sword Whoosh
 
 ## Linked actions
 
@@ -16,16 +16,16 @@ A compact R6 swipe with a broad crescent marking the direction of the hit.
 
 | Event | Frame | Time (s) |
 | --- | --- | --- |
-| Hit | 10 | 0.333 |
+| CutStart | 7 | 0.233 |
 
-The slowest measured audio onset is 6.01 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
+The slowest measured audio onset is 7.37 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
 
 ## Authored settings
 
 ```json
 {
   "animation": "r6_swipe",
-  "marker": "Hit",
+  "marker": "CutStart",
   "effect": "sword_slash",
   "sound": "sword_whoosh",
   "volume": 0.56,
@@ -35,13 +35,14 @@ The slowest measured audio onset is 6.01 ms after the cue. Compare that take aga
     0
   ],
   "view": {
-    "distance": 14.9,
     "look": [
       0,
-      2.5,
-      -1.7
+      2.516,
+      -0.54
     ],
-    "angle": 38
+    "angle": 26,
+    "distance": 10.57,
+    "rise": 24
   }
 }
 ```

@@ -1,12 +1,12 @@
 ---
 tags: ["assets", "recipe", "animation"]
-summary: "A side-on chop with the lead shoulder turning through the trunk. Trigger chips on Hit, then let the wrists rebound."
+summary: "The long bit sweeps in from the right. Both wrists stay on the ash handle through the bite, rebound and recovery. Put the stump 3.47 studs ahead."
 ---
 # Motion · Woodcut
 
-A side-on chop with the lead shoulder turning through the trunk. Trigger chips on Hit, then let the wrists rebound.
+The long bit sweeps in from the right. Both wrists stay on the ash handle through the bite, rebound and recovery. Put the stump 3.47 studs ahead.
 
-**Rig** R15 · **Duration** 1.10 s · **Sample rate** 30 fps · **Loop** No
+**Rig** R15 · **Duration** 1.13 s · **Sample rate** 60 fps · **Loop** No
 
 ## Linked actions
 
@@ -14,17 +14,19 @@ A side-on chop with the lead shoulder turning through the trunk. Trigger chips o
 
 ## Pose review
 
-Inspect RightLowerArm at the fastest turn. The largest sampled change is 26.8°. Peak speed occurs near 0.450 s. The preview rig reports 0.154 studs of floor penetration. Check contact again on the target avatar.
+Inspect RightLowerArm at the fastest turn. The largest sampled change is 20.5°. Peak speed occurs near 0.392 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 
-0 · 0.29 · 0.36 · 0.44 · 0.493 · 0.56 · 0.71 · 1.1
+0 · 0.15 · 0.283 · 0.35 · 0.4 · 0.467 · 0.5 · 0.567 · 0.65 · 0.867 · 1.133
 
 ## Sampled markers
 
 | Marker | Authored (s) | Frame | Rendered (s) |
 | --- | --- | --- | --- |
-| Hit | 0.493 | 15 | 0.5 |
+| Lift | 0.2 | 12 | 0.2 |
+| Hit | 0.5 | 30 | 0.5 |
+| Pull | 0.667 | 40 | 0.667 |
 
 ## Files
 

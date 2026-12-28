@@ -1,12 +1,12 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "Green leaves lift in an arc above a warm soil puff. A small gold star marks the harvested crop."
+summary: "A squash lifts with a little earth stuck to its roots. Loose soil falls back into the bed, green leaves sweep outward and the reward catches a warm glint. Pick up the crop on the server."
 ---
 # Effect · Harvest
 
-Green leaves lift in an arc above a warm soil puff. A small gold star marks the harvested crop.
+A squash lifts with a little earth stuck to its roots. Loose soil falls back into the bed, green leaves sweep outward and the reward catches a warm glint. Pick up the crop on the server.
 
-**Lifetime** 1.10 s · **Peak particles** 20 · **Layers** 5 · **Textures** 5
+**Lifetime** 0.96 s · **Peak particles** 58 · **Layers** 11 · **Textures** 5
 
 ## Linked actions
 
@@ -16,13 +16,19 @@ Green leaves lift in an arc above a warm soil puff. A small gold star marks the 
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| smoke | particles | 0 | 1.1 |
-| petal | particles | 0.035 | 0.745 |
-| star | card | 0.15 | 1 |
-| glow | card | 0.195 | 0.895 |
-| ring | card | 0.035 | 0.385 |
+| Root hole | card | 0.04 | 0.821 |
+| Soil puff | particles | 0.073 | 0.6 |
+| Dirt | particles | 0.063 | 0.581 |
+| Outside leaves | particles | 0.113 | 0.76 |
+| Rustle -1 | sweep | 0.087 | 0.51 |
+| Rustle 1 | sweep | 0.15 | 0.573 |
+| Lift | card | 0.146 | 0.665 |
+| Picked | card | 0.261 | 0.717 |
+| Heel | card | 0.367 | 0.586 |
+| Warm motes | particles | 0.191 | 0.963 |
+| Warm reflection | light | 0.104 | 0.694 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 20 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.11% in the preview. The renderer counted 58 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

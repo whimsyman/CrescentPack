@@ -1,0 +1,37 @@
+{
+  "about": "Catching flecks of ice, the snap of a throw at 0.85 seconds and the impact at 1.37. The first crack carries the hit. Higher fragments bounce independently as the ice settles. Pair with ice_lance at the Gather marker.",
+  "spec": {
+    "mono": true,
+    "variants": 3,
+    "punch": 0.214,
+    "highpass": 52,
+    "peakDb": -4.2,
+    "room": 0.264,
+    "seed": 22743,
+    "layers": [
+      {"wave":"fracture","start":0,"time":0.316,"volume":0.311,"material":"ice","pitch":1313,"grain":25,"ringTime":0.117,"high":795},
+      {"wave":"rustle","start":0.013,"time":0.676,"volume":0.426,"pitch":[673,2381],"grain":215,"attack":0.381,"curve":1.35,"ringTime":0.072,"high":[301,1746],"low":[1858,5894],"hold":0.095},
+      {"wave":"fracture","start":0.048,"time":0.667,"volume":0.446,"material":"ice","pitch":[812,2244],"grain":61,"ringTime":0.198,"attack":0.45,"hold":0.05,"scatter":0.571,"low":7541,"high":1038},
+      {"wave":"rush","start":0.052,"time":0.738,"volume":0.67,"pitch":[379,783,1004],"attack":0.466,"hold":0.027,"curve":1.28,"closest":0.528,"low":2840,"high":241},
+      {"wave":"struck","start":0.336,"time":0.355,"volume":0.182,"material":"ice","pitch":1312,"decay":0.34151,"reverse":true,"low":5847},
+      {"wave":"rush","start":0.646,"time":0.483,"volume":0.934,"pitch":[993,2584,1522],"attack":0.175,"hold":0.072,"curve":1.28,"closest":0.41,"low":[1315,6640,2330],"high":[367,1344,638]},
+      {"wave":"rumble","start":0.766,"time":0.212,"volume":0.741,"low":[205,512,201],"high":87,"drive":0.4,"attack":0.058,"curve":4.3},
+      {"wave":"fracture","start":0.845,"time":0.135,"volume":0.284,"material":"glass","pitch":1227,"grain":42,"ringTime":0.132,"high":749,"bounces":0,"attack":0.0008},
+      {"wave":"rush","start":0.889,"time":0.477,"volume":0.532,"pitch":[2636,1947,576],"attack":0.133083,"hold":0.11925,"curve":1.28,"closest":0.337,"low":3284,"high":605},
+      {"wave":"fracture","start":0.947,"time":0.367,"volume":0.217,"material":"ice","pitch":2151,"grain":31,"ringTime":0.109,"attack":0.043,"high":1394,"low":7789},
+      {"wave":"struck","start":1.37,"time":0.241,"volume":0.68,"material":"stone","pitch":251,"decay":0.231842,"low":2114,"drive":0.53,"attack":0.001},
+      {"wave":"rumble","start":1.37,"time":0.642,"volume":0.718,"low":[644,222,103],"high":53,"drive":0.646,"curve":4.46},
+      {"wave":"noise","start":1.372,"time":0.117,"volume":0.784,"high":622,"low":7621,"peak":0.211,"attack":0.0006,"curve":5.12},
+      {"wave":"fracture","start":1.374,"time":0.296,"volume":0.719,"material":"ice","pitch":[684,1167],"grain":116,"ringTime":0.091,"bounces":0,"low":8514,"high":531,"drive":0.48},
+      {"wave":"struck","start":1.387,"time":0.729,"volume":0.311,"material":"ceramic","pitch":496,"decay":0.701298,"high":638,"low":5342},
+      {"wave":"rumble","start":1.412,"time":0.572,"volume":0.512,"low":[1702,491,155],"high":169,"drive":0.4,"attack":0.038,"curve":3.45},
+      {"wave":"fracture","start":1.429,"time":0.372,"volume":0.619,"material":"ice","pitch":1427,"grain":185,"ringTime":0.136,"attack":0.039,"scatter":1.35,"bounces":1,"high":1123,"low":9810,"curve":1.78},
+      {"wave":"rustle","start":1.466,"time":0.816,"volume":0.444,"pitch":[2541,1747,756],"grain":201,"attack":0.103,"curve":1.35,"ringTime":0.114,"low":[3405,1264],"high":327},
+      {"wave":"fracture","start":1.546,"time":0.677,"volume":0.274,"material":"glass","pitch":2032,"grain":31,"ringTime":0.238,"scatter":0.83,"bounces":3,"high":1245,"low":8101,"curve":2.77},
+      {"wave":"struck","start":1.559,"time":0.457,"volume":0.196,"material":"ice","pitch":1375,"decay":0.439634,"low":7577},
+      {"wave":"fracture","start":1.866,"time":0.314,"volume":0.299,"material":"ice","pitch":1174,"grain":18,"ringTime":0.115,"bounces":3,"high":749},
+      {"wave":"fracture","start":2.244,"time":0.564,"volume":0.476,"material":"ice","pitch":1949,"grain":55,"ringTime":0.092,"bounces":3,"high":1221,"low":[9175,4700],"attack":0.014},
+      {"wave":"rustle","start":2.253,"time":0.425,"volume":0.211,"pitch":[2159,791],"grain":159,"attack":0.003,"curve":1.35,"high":400,"low":3778}
+    ]
+  }
+}

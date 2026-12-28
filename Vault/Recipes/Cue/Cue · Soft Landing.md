@@ -18,7 +18,7 @@ A grounded dust burst with impact audio. Trigger the landing animation once on a
 | --- | --- | --- |
 | Land | 1 | 0.033 |
 
-The slowest measured audio onset is 0.27 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
+The slowest measured audio onset is 0.14 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
 
 ## Authored settings
 

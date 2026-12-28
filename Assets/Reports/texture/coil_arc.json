@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "pixelSize": 1024,
+  "cellSize": 256,
+  "frames": 16,
+  "shape": "bolt",
+  "meanOpacity": 0.048886775970458984,
+  "interiorBlanks": 0,
+  "edgeFraction": 0.0,
+  "horizontalWrap": null,
+  "meanFrameDelta": 0.07164157927036285,
+  "peakFrameDelta": 0.08434058725833893,
+  "lastToFirst": 0.06568456441164017,
+  "cells": [
+    {
+      "frame": 0,
+      "alphaMean": 0.04894375428557396,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.06568456441164017
+    },
+    {
+      "frame": 1,
+      "alphaMean": 0.04899817705154419,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.0698155015707016
+    },
+    {
+      "frame": 2,
+      "alphaMean": 0.04908624291419983,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.07145573198795319
+    },
+    {
+      "frame": 3,
+      "alphaMean": 0.04858212172985077,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.06756014376878738
+    },
+    {
+      "frame": 4,
+      "alphaMean": 0.04885201156139374,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.06465069204568863
+    },
+    {
+      "frame": 5,
+      "alphaMean": 0.04896962642669678,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.07336529344320297
+    },
+    {
+      "frame": 6,
+      "alphaMean": 0.048523787409067154,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.07778812199831009
+    },
+    {
+      "frame": 7,
+      "alphaMean": 0.04907232150435448,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.07376512885093689
+    },
+    {
+      "frame": 8,
+      "alphaMean": 0.048970241099596024,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.07421699166297913
+    },
+    {
+      "frame": 9,
+      "alphaMean": 0.04866435378789902,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.0717003121972084
+    },
+    {
+      "frame": 10,
+      "alphaMean": 0.048861391842365265,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.05946573242545128
+    },
+    {
+      "frame": 11,
+      "alphaMean": 0.048859577625989914,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.0785798653960228
+    },
+    {
+      "frame": 12,
+      "alphaMean": 0.04894794523715973,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.06496161222457886
+    },
+    {
+      "frame": 13,
+      "alphaMean": 0.049025245010852814,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.07033000141382217
+    },
+    {
+      "frame": 14,
+      "alphaMean": 0.04903864488005638,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.08434058725833893
+    },
+    {
+      "frame": 15,
+      "alphaMean": 0.04879293963313103,
+      "alphaPeak": 1.0,
+      "clearPixels": 7,
+      "edgeFraction": 0.0,
+      "delta": 0.07262802869081497
+    }
+  ],
+  "review": []
+}

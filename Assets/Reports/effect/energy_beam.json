@@ -1,144 +1,240 @@
 {
+  "lightningBeams": 71,
+  "lightningBeamsReduced": 39,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 16,
+  "sweepBeamsReduced": 8,
   "schema": 1,
-  "duration": 3.35,
+  "duration": 2.754,
   "loop": false,
   "samples": [
-    0.1219,
-    0.5605,
-    1.0317,
-    1.2592,
-    1.6004,
-    1.9578,
-    2.3965
+    0.126,
+    0.676,
+    0.871,
+    1.042,
+    1.413,
+    1.792,
+    2.201
   ],
-  "peakParticles": 34,
-  "emitted": 130,
+  "peakParticles": 47,
+  "emitted": 218,
   "debris": 0,
-  "textures": 7,
-  "whiteFraction": 0.0364,
-  "daylightFraction": 0.4613,
-  "overdraw": 0.4546,
+  "textures": 9,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 94,
+  "reviewProps": 0,
+  "whiteFraction": 0.0118,
+  "daylightFraction": 0.1279,
+  "overdraw": 0.238,
   "review": [],
   "timeline": [
     {
-      "kind": "particles",
-      "name": "gather",
-      "start": 0,
-      "end": 1.15
-    },
-    {
       "kind": "shape",
-      "name": "ball",
-      "start": 0.05,
-      "end": 1
+      "name": "Seed",
+      "start": 0,
+      "end": 0.884,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "ball glow",
-      "start": 0.05,
-      "end": 1
+      "name": "Glass in the hands",
+      "start": 0,
+      "end": 0.938,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "charge ring",
-      "start": 0.1,
-      "end": 0.4
-    },
-    {
-      "kind": "card",
-      "name": "charge ring",
-      "start": 0.36,
-      "end": 0.66
-    },
-    {
-      "kind": "card",
-      "name": "charge ring",
-      "start": 0.62,
-      "end": 0.92
-    },
-    {
-      "kind": "beam",
-      "name": "dark edge",
-      "start": 1,
-      "end": 2.35
-    },
-    {
-      "kind": "beam",
-      "name": "colour",
-      "start": 1,
-      "end": 2.35
-    },
-    {
-      "kind": "beam",
-      "name": "core",
-      "start": 1,
-      "end": 2.3
-    },
-    {
-      "kind": "card",
-      "name": "muzzle",
-      "start": 1,
-      "end": 2.3
-    },
-    {
-      "kind": "particles",
-      "name": "rings along it",
-      "start": 1.05,
-      "end": 2.55
-    },
-    {
-      "kind": "particles",
-      "name": "hit burst",
-      "start": 1.12,
-      "end": 2.82
-    },
-    {
-      "kind": "particles",
-      "name": "hit smoke",
-      "start": 1.15,
-      "end": 3.35
+      "name": "Seed iris",
+      "start": 0.018,
+      "end": 0.826,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
-      "start": 0.1,
-      "end": 1
+      "name": "Reflected charge",
+      "start": 0,
+      "end": 0.869,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Draw in",
+      "start": 0.035,
+      "end": 0.983,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Hand glint",
+      "start": 0.569,
+      "end": 0.811,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Air breaks",
+      "start": 0.818,
+      "end": 1.048,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Wake furrow",
+      "start": 0.837,
+      "end": 2.09,
+      "minQuality": 0.634
+    },
+    {
+      "kind": "beam",
+      "name": "Rebounding current",
+      "start": 0.837,
+      "end": 2.09,
+      "minQuality": 0.634
+    },
+    {
+      "kind": "beam",
+      "name": "Cobalt mantle",
+      "start": 0.837,
+      "end": 2.09,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Current",
+      "start": 0.845,
+      "end": 2.072,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Hot core",
+      "start": 0.849,
+      "end": 2.03,
+      "minQuality": 0
+    },
+    {
+      "kind": "lightning",
+      "name": "Live edge",
+      "start": 0.846,
+      "end": 2.076,
+      "minQuality": 0
+    },
+    {
+      "kind": "lightning",
+      "name": "Splitting current",
+      "start": 0.885,
+      "end": 1.861,
+      "minQuality": 0.63
+    },
+    {
+      "kind": "card",
+      "name": "Palm light",
+      "start": 0.811,
+      "end": 2.115,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
-      "start": 1,
-      "end": 2.3
+      "name": "Key on caster",
+      "start": 0.821,
+      "end": 2.053,
+      "minQuality": 0
     },
     {
-      "kind": "screen",
-      "name": "release frame",
-      "start": 1,
-      "end": 1.09
+      "kind": "sweep",
+      "name": "Launch ring",
+      "start": 0.859,
+      "end": 1.3,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Second pulse",
+      "start": 1.324,
+      "end": 1.942,
+      "minQuality": 0.64
+    },
+    {
+      "kind": "card",
+      "name": "Struck",
+      "start": 0.946,
+      "end": 1.252,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Steam",
+      "start": 0.968,
+      "end": 2.331,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Impact eye",
+      "start": 0.959,
+      "end": 2.179,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Skipping current",
+      "start": 0.963,
+      "end": 2.493,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Debris",
+      "start": 1.031,
+      "end": 2.491,
+      "minQuality": 0.61
+    },
+    {
+      "kind": "light",
+      "name": "Key on receiving surface",
+      "start": 0.944,
+      "end": 2.302,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "After smoke",
+      "start": 1.947,
+      "end": 2.709,
+      "minQuality": 0.61
     },
     {
       "kind": "shake",
-      "name": "shake",
-      "start": 0.3,
-      "end": 0.95
+      "name": "Release",
+      "start": 0.847,
+      "end": 1.011,
+      "minQuality": 0
     },
     {
-      "kind": "shake",
-      "name": "shake",
-      "start": 1,
-      "end": 2.2
+      "kind": "card",
+      "name": "Tightening iris",
+      "start": 0.263,
+      "end": 0.84,
+      "minQuality": 0.639
     },
     {
       "kind": "sound",
       "name": "sound",
       "start": 0,
-      "end": 0
-    },
-    {
-      "kind": "sound",
-      "name": "sound",
-      "start": 1,
-      "end": 1
+      "end": 0,
+      "minQuality": 0
     }
   ]
 }

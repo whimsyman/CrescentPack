@@ -1,27 +1,27 @@
 ---
 tags: ["assets", "recipe", "animation"]
-summary: "Lift the rod with the right elbow, pause at the top and release during a short forward snap. Simulate the line separately."
+summary: "Load the rod behind the shoulder, pause and send the tip through a clean forward arc. The Release marker is the moment to free the line. The last pose matches Reel Pull."
 ---
 # Motion · Rod Cast
 
-Lift the rod with the right elbow, pause at the top and release during a short forward snap. Simulate the line separately.
+Load the rod behind the shoulder, pause and send the tip through a clean forward arc. The Release marker is the moment to free the line. The last pose matches Reel Pull.
 
-**Rig** R15 · **Duration** 1.17 s · **Sample rate** 30 fps · **Loop** No
+**Rig** R15 · **Duration** 1.20 s · **Sample rate** 60 fps · **Loop** No
 
 ## Pose review
 
-Inspect RightLowerArm at the fastest turn. The largest sampled change is 21.2°. Peak speed occurs near 0.483 s. The preview rig reports 0.126 studs of floor penetration. Check contact again on the target avatar.
+Inspect RightHand at the fastest turn. The largest sampled change is 34.6°. Peak speed occurs near 0.492 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 
-0 · 0.24 · 0.4 · 0.5 · 0.59 · 0.71 · 1.15
+0 · 0.117 · 0.233 · 0.383 · 0.45 · 0.5 · 0.567 · 0.65 · 0.817 · 1.2
 
 ## Sampled markers
 
 | Marker | Authored (s) | Frame | Rendered (s) |
 | --- | --- | --- | --- |
-| Load | 0.37 | 11 | 0.367 |
-| Release | 0.59 | 18 | 0.6 |
+| Load | 0.383 | 23 | 0.383 |
+| Release | 0.583 | 35 | 0.583 |
 
 ## Files
 

@@ -3,11 +3,11 @@
     {
       "name": "WindPine",
       "dims": [
-        13.133,
-        12.812,
-        27.268
+        12.434,
+        12.813,
+        26.82
       ],
-      "tris": 678,
+      "tris": 1702,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -15,11 +15,11 @@
     {
       "name": "CragPine",
       "dims": [
-        11.026,
-        9.045,
-        17.187
+        11.32,
+        11.792,
+        16.905
       ],
-      "tris": 612,
+      "tris": 1478,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -27,11 +27,11 @@
     {
       "name": "TarnSpruce",
       "dims": [
-        12.185,
-        11.316,
-        32.302
+        11.685,
+        11.132,
+        31.772
       ],
-      "tris": 776,
+      "tris": 1918,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -41,9 +41,9 @@
       "dims": [
         9.095,
         5.254,
-        5.924
+        5.989
       ],
-      "tris": 122,
+      "tris": 406,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -53,9 +53,9 @@
       "dims": [
         10.421,
         7.207,
-        2.281
+        2.346
       ],
-      "tris": 102,
+      "tris": 386,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -67,43 +67,188 @@
         25.789,
         19.979
       ],
-      "tris": 4080,
-      "collide": "box",
+      "tris": 8356,
+      "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "TarnCabin_Foundation": "box",
+        "TarnCabin_Back": "box",
+        "TarnCabin_West": "box",
+        "TarnCabin_FrontA": "box",
+        "TarnCabin_East": "box",
+        "TarnCabin_FrontB": "box",
+        "TarnCabin_Lintel": "box",
+        "TarnCabin_Door": "hull",
+        "TarnCabin_RailA": "fit",
+        "TarnCabin_RailB": "fit",
+        "TarnCabin_Deck": "box",
+        "TarnCabin_Step1": "box",
+        "TarnCabin_Step2": "box",
+        "TarnCabin_Step3": "box",
+        "TarnCabin_Stove": "hull",
+        "TarnCabin_WindowSeat": "box",
+        "TarnCabin_PorchWood": "hull",
+        "TarnCabin_StoveWood": "hull"
+      },
+      "motions": [
+        {
+          "name": "Door",
+          "parts": [
+            "TarnCabin_Door"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -110,
+          "max": 0
+        }
+      ],
+      "pivots": {
+        "TarnCabin_Foundation": [
+          0.0,
+          0.8292,
+          -0.0
+        ],
+        "TarnCabin_Back": [
+          -0.0,
+          5.522,
+          7.782
+        ],
+        "TarnCabin_West": [
+          7.796,
+          5.598,
+          0.0
+        ],
+        "TarnCabin_FrontA": [
+          5.0415,
+          5.5385,
+          -7.773
+        ],
+        "TarnCabin_East": [
+          -7.796,
+          5.598,
+          -0.0
+        ],
+        "TarnCabin_FrontB": [
+          -5.0415,
+          5.5385,
+          -7.773
+        ],
+        "TarnCabin_Lintel": [
+          0.0,
+          9.104,
+          -7.768
+        ],
+        "TarnCabin_Door": [
+          -2.356,
+          1.763,
+          -7.573
+        ],
+        "TarnCabin_RailA": [
+          4.7428,
+          4.127,
+          -10.6017
+        ],
+        "TarnCabin_RailB": [
+          -4.7427,
+          4.127,
+          -10.6018
+        ],
+        "TarnCabin_Deck": [
+          0.0,
+          1.391,
+          -10.721
+        ],
+        "TarnCabin_Step1": [
+          0.0,
+          0.274,
+          -15.493
+        ],
+        "TarnCabin_Step2": [
+          0.0,
+          0.536,
+          -14.703
+        ],
+        "TarnCabin_Step3": [
+          0.0,
+          0.798,
+          -13.913
+        ],
+        "TarnCabin_Stove": [
+          -4.691,
+          5.7162,
+          3.315
+        ],
+        "TarnCabin_WindowSeat": [
+          6.473,
+          2.602,
+          3.639
+        ],
+        "TarnCabin_PorchWood": [
+          4.4838,
+          2.393,
+          -9.4126
+        ],
+        "TarnCabin_StoveWood": [
+          -2.5312,
+          2.417,
+          2.9274
+        ]
+      }
     },
     {
       "name": "LogSaw",
       "dims": [
-        3.157,
-        2.426,
-        4.437
+        3.952,
+        3.339,
+        5.273
       ],
-      "tris": 300,
+      "tris": 928,
       "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "LogSaw_Axe": "none"
+      },
+      "pivots": {
+        "LogSaw_Axe": [
+          0.7294,
+          2.811,
+          0.0
+        ]
+      }
     },
     {
       "name": "DriftPier",
       "dims": [
-        6.18,
-        16.65,
-        6.897
+        6.565,
+        16.652,
+        6.96
       ],
-      "tris": 1248,
-      "collide": "fit",
+      "tris": 3210,
+      "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "DriftPier_Deck": "box"
+      },
+      "pivots": {
+        "DriftPier_Deck": [
+          0.005,
+          1.8139,
+          -7.8909
+        ]
+      }
     },
     {
       "name": "SplitRail",
       "dims": [
-        9.577,
-        0.682,
-        3.932
+        9.884,
+        1.533,
+        4.129
       ],
-      "tris": 60,
+      "tris": 1052,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -111,11 +256,11 @@
     {
       "name": "DrySedge",
       "dims": [
-        2.919,
-        1.944,
-        1.701
+        3.237,
+        2.505,
+        2.544
       ],
-      "tris": 96,
+      "tris": 560,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -123,23 +268,38 @@
     {
       "name": "AshSkiff",
       "dims": [
-        4.054,
-        13.303,
-        1.999
+        4.088,
+        13.437,
+        2.468
       ],
-      "tris": 240,
+      "tris": 1240,
       "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "AshSkiff_OarR": "none",
+        "AshSkiff_OarL": "none"
+      },
+      "pivots": {
+        "AshSkiff_OarR": [
+          0.472,
+          0.943,
+          0.0
+        ],
+        "AshSkiff_OarL": [
+          -0.472,
+          0.943,
+          -0.0
+        ]
+      }
     },
     {
       "name": "RidgeBirch",
       "dims": [
-        9.346,
-        6.996,
-        19.274
+        9.139,
+        8.454,
+        18.808
       ],
-      "tris": 578,
+      "tris": 2390,
       "collide": "none",
       "extra": {},
       "pivots": {}

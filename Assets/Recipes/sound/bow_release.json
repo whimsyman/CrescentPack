@@ -1,47 +1,23 @@
 {
-  "about": "Taut fiber release followed by the body of the bow and a fast air tail. Play at release, not impact.",
+  "about": "A bowstring recoiling from full draw. A quick pitch drop follows the snap. The wood flexes against the grip and fletching brushes past it.",
   "spec": {
-    "variants": 4,
     "mono": true,
-    "peakDb": -4,
-    "room": 0.08,
-    "punch": 0.19,
-    "seed": 19720,
+    "variants": 4,
+    "punch": 0.194,
+    "highpass": 52,
+    "peakDb": -4.5,
+    "room": 0.138,
+    "seed": 4811,
     "layers": [
-      {
-        "wave": "pluck",
-        "time": 0.237,
-        "volume": 0.79,
-        "pitch": 146
-      },
-      {
-        "wave": "struck",
-        "time": 0.22,
-        "volume": 0.6,
-        "material": "wood",
-        "decay": 0.2112,
-        "pitch": 257
-      },
-      {
-        "wave": "noise",
-        "time": 0.221,
-        "volume": 0.74,
-        "high": 717,
-        "low": [
-          4205,
-          1607
-        ],
-        "start": 0.008
-      },
-      {
-        "wave": "sine",
-        "time": 0.213,
-        "volume": 0.17,
-        "pitch": [
-          783,
-          221
-        ]
-      }
+      {"wave":"cord","start":0,"time":0.341,"volume":0.519,"pitch":[[0,429],[0.081,286],[0.341,243],[1,201]],"low":[3716,1741,1391],"attack":0.00054,"decay":0.436,"curve":1.28,"high":137},
+      {"wave":"cord","start":0.009,"time":0.226,"volume":0.341,"pitch":[[0,812],[0.102,651],[0.371,489],[1,427]],"attack":0.0006,"high":311,"low":4962,"decay":0.327,"curve":1.28},
+      {"wave":"rustle","start":0.001,"time":0.057,"volume":0.567,"pitch":2793,"grain":326,"attack":0.001,"curve":1.35,"high":745,"low":6331,"ringTime":0.019},
+      {"wave":"struck","start":0.002,"time":0.224,"volume":0.419,"material":"wood","pitch":296,"decay":0.21548799999999999,"attack":0.0017,"low":3147,"drive":0.22},
+      {"wave":"rumble","start":0,"time":0.132,"volume":0.196,"low":[521,214],"high":122,"drive":0.4,"curve":3.76},
+      {"wave":"rush","start":0.011,"time":0.238,"volume":0.313,"pitch":[1424,3112,1179],"attack":0.026,"hold":0.011,"curve":1.28,"closest":0.176,"low":5564,"high":609},
+      {"wave":"rustle","start":0.025,"time":0.168,"volume":0.397,"pitch":[1945,4847,1321],"grain":229,"attack":0.012,"curve":1.35,"ringTime":0.016,"jitter":0.006,"high":1723,"low":8213},
+      {"wave":"struck","start":0.069,"time":0.18,"volume":0.122,"material":"wood","pitch":397,"decay":0.17315999999999998,"high":421,"low":1532,"jitter":0.011},
+      {"wave":"pluck","start":0.007,"time":0.197,"volume":0.219,"pitch":312,"low":4873,"high":316,"attack":0.0012,"decay":0.187}
     ]
   }
 }

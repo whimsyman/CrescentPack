@@ -1,27 +1,38 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "A projectile in flight. A white-hot ball in a coloured shell, a flame trail that lives 0.35 s and dark smoke behind that. Everything uses follow or a trail, so in a game you attach it to the moving part; the preview moves it with move."
+summary: "A thrown coal with a licking twin wake. It curves outward before diving toward the contact. Anchor at the launcher's feet, facing the target. The landing flash is cosmetic."
 ---
 # Effect · Fireball
 
-A projectile in flight. A white-hot ball in a coloured shell, a flame trail that lives 0.35 s and dark smoke behind that. Everything uses follow or a trail, so in a game you attach it to the moving part; the preview moves it with move.
+A thrown coal with a licking twin wake. It curves outward before diving toward the contact. Anchor at the launcher's feet, facing the target. The landing flash is cosmetic.
 
-**Lifetime** 1.90 s · **Peak particles** 59 · **Layers** 8 · **Textures** 6
+**Lifetime** 1.81 s · **Peak particles** 110 · **Layers** 19 · **Textures** 10
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| core | shape | 0 | 1 |
-| shell | card | 0 | 1 |
-| halo | card | 0 | 1 |
-| hot trail | trail | 0 | 1.28 |
-| flames | particles | 0 | 1.45 |
-| smoke | particles | 0.04 | 1.9 |
-| sparks | particles | 0 | 1.6 |
-| light | light | 0 | 1 |
+| White ember | shape | 0 | 0.753 |
+| Surface tongue | card | 0 | 0.753 |
+| Rolling edge | card | 0 | 0.753 |
+| Heat | card | 0 | 0.753 |
+| Glancing edge | card | 0 | 0.753 |
+| Cloak | trail | 0 | 1.015 |
+| Heart | trail | 0 | 0.936 |
+| Jet | particles | 0 | 1.127 |
+| Receding soot | particles | 0 | 1.314 |
+| Spitting | particles | 0 | 1.224 |
+| Rebound | light | 0 | 0.753 |
+| Hot slap | card | 0.753 | 0.976 |
+| Sizzle | sweep | 0.753 | 1.164 |
+| Mark | card | 0.753 | 1.807 |
+| Soot flowers | particles | 0.753 | 1.454 |
+| Scatter | particles | 0.753 | 1.484 |
+| Sparks | particles | 0.753 | 1.373 |
+| Fire bloom | light | 0.753 | 1.235 |
+| Light hit | shake | 0.753 | 0.889 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.04% in the preview. The renderer counted 124 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.59% in the preview. The renderer counted 180 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

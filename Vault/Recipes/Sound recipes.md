@@ -1,10 +1,10 @@
 ---
 tags: ["assets", "directory", "sound"]
-summary: "Choose from 75 original designs. Each entry points to the editable settings in the pack."
+summary: "Choose from 78 original designs. Each entry points to the editable settings in the pack."
 ---
 # Sound recipes
 
-Choose from 75 original designs. Each entry points to the editable settings in the pack.
+Choose from 78 original designs. Each entry points to the editable settings in the pack.
 
 - [[Sound · Anvil Forge]]
 - [[Sound · Arrow Pass]]
@@ -17,10 +17,12 @@ Choose from 75 original designs. Each entry points to the editable settings in t
 - [[Sound · Button Cancel]]
 - [[Sound · Button Confirm]]
 - [[Sound · Campfire Loop]]
+- [[Sound · Channel Surge]]
 - [[Sound · Chest Open]]
 - [[Sound · Coin]]
 - [[Sound · Collect Crop]]
 - [[Sound · Crash Guardrail]]
+- [[Sound · Crossing Blades]]
 - [[Sound · Dash]]
 - [[Sound · Deep Cavern]]
 - [[Sound · Double Jump]]
@@ -42,6 +44,7 @@ Choose from 75 original designs. Each entry points to the editable settings in t
 - [[Sound · Footstep Shallow Water]]
 - [[Sound · Footstep Snow]]
 - [[Sound · Footstep Stone]]
+- [[Sound · Frost Flight]]
 - [[Sound · Gear Shift]]
 - [[Sound · Hammer Build]]
 - [[Sound · Heal]]

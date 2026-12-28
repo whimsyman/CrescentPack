@@ -3,11 +3,11 @@
     {
       "name": "Pier",
       "dims": [
-        7.983,
-        8.0,
-        3.382
+        7.947,
+        7.982,
+        3.516
       ],
-      "tris": 1848,
+      "tris": 3864,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -15,11 +15,11 @@
     {
       "name": "DockRailing",
       "dims": [
-        7.441,
-        0.739,
-        3.154
+        8.005,
+        0.875,
+        3.414
       ],
-      "tris": 816,
+      "tris": 2700,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -27,88 +27,163 @@
     {
       "name": "Ferry",
       "dims": [
-        5.091,
-        8.514,
-        8.642
+        11.418,
+        23.11,
+        17.548
       ],
-      "tris": 1208,
-      "collide": "hull",
+      "tris": 6766,
+      "collide": "fit",
       "extra": {},
+      "collision": {
+        "Ferry_Deck": "hull",
+        "Ferry_Sail": "none",
+        "Ferry_Wheel": "none"
+      },
       "pivots": {
+        "Ferry_Deck": [
+          -0.0,
+          2.6811,
+          0.9945
+        ],
         "Ferry_Sail": [
           0.0,
-          5.311,
-          -0.271
+          12.7958,
+          -1.1385
+        ],
+        "Ferry_Wheel": [
+          -0.0,
+          5.1618,
+          7.1195
         ]
       }
     },
     {
       "name": "Rowboat",
       "dims": [
-        4.344,
-        8.514,
-        1.862
+        5.269,
+        11.144,
+        2.768
       ],
-      "tris": 924,
-      "collide": "hull",
+      "tris": 4104,
+      "collide": "fit",
       "extra": {},
+      "collision": {
+        "Rowboat_Seat0": "box",
+        "Rowboat_Seat1": "box",
+        "Rowboat_Seat2": "box",
+        "Rowboat_OarR": "none",
+        "Rowboat_OarL": "none"
+      },
       "pivots": {
+        "Rowboat_Seat0": [
+          0.0,
+          1.5439,
+          -2.1874
+        ],
+        "Rowboat_Seat1": [
+          0.0,
+          1.5439,
+          0.3666
+        ],
+        "Rowboat_Seat2": [
+          -0.0,
+          1.5439,
+          2.9916
+        ],
         "Rowboat_OarR": [
-          1.093,
-          1.719,
-          -0.274
+          0.886,
+          1.7949,
+          0.0846
         ],
         "Rowboat_OarL": [
-          -1.093,
-          1.719,
-          -0.274
+          -0.886,
+          1.7949,
+          0.0846
         ]
       }
     },
     {
       "name": "ChannelBuoy",
       "dims": [
-        2.986,
-        2.855,
-        4.998
+        3.06,
+        3.06,
+        5.967
       ],
-      "tris": 664,
+      "tris": 1328,
       "collide": "hull",
-      "extra": {},
+      "extra": {
+        "ChannelBuoy_Glow": {
+          "color": "#ffdb87",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
       "pivots": {}
     },
     {
       "name": "Lighthouse",
       "dims": [
-        8.186,
-        8.252,
-        21.998
+        13.596,
+        14.388,
+        30.895
       ],
-      "tris": 3004,
+      "tris": 9812,
       "collide": "fit",
       "extra": {
         "Lighthouse_Beacon_Glow": {
-          "color": "#ffcd62",
+          "color": "#ffdb87",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "collision": {
+        "Lighthouse_Gallery": "hull",
+        "Lighthouse_Beacon": "none",
+        "Lighthouse_Beacon_Glow": "none"
+      },
+      "motions": [
+        {
+          "name": "Beacon",
+          "parts": [
+            "Lighthouse_Beacon",
+            "Lighthouse_Beacon_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 360
+        }
+      ],
       "pivots": {
+        "Lighthouse_Gallery": [
+          0.0,
+          21.851,
+          0.221
+        ],
+        "Lighthouse_Beacon": [
+          -0.0,
+          25.0,
+          0.221
+        ],
         "Lighthouse_Beacon_Glow": [
           -0.0,
-          18.2225,
-          0.0329
+          25.0,
+          0.221
         ]
       }
     },
     {
       "name": "Anchor",
       "dims": [
-        3.727,
-        0.454,
-        4.615
+        4.604,
+        0.671,
+        5.162
       ],
-      "tris": 376,
+      "tris": 1008,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -116,11 +191,11 @@
     {
       "name": "LifeRing",
       "dims": [
-        3.196,
-        0.729,
-        3.196
+        3.571,
+        0.684,
+        3.571
       ],
-      "tris": 776,
+      "tris": 856,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -128,11 +203,11 @@
     {
       "name": "FishBasket",
       "dims": [
-        2.514,
-        2.391,
-        2.915
+        2.532,
+        2.506,
+        3.208
       ],
-      "tris": 996,
+      "tris": 2508,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -140,23 +215,32 @@
     {
       "name": "Palm",
       "dims": [
-        8.715,
-        8.655,
-        10.383
+        11.55,
+        9.33,
+        12.689
       ],
-      "tris": 1780,
-      "collide": "hull",
+      "tris": 2512,
+      "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "Palm_Trunk": "hull"
+      },
+      "pivots": {
+        "Palm_Trunk": [
+          1.5093,
+          5.0581,
+          0.3448
+        ]
+      }
     },
     {
       "name": "TreasureMap",
       "dims": [
-        3.453,
-        2.586,
-        0.311
+        5.072,
+        3.382,
+        0.769
       ],
-      "tris": 712,
+      "tris": 2056,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -164,20 +248,51 @@
     {
       "name": "HarbourBell",
       "dims": [
-        4.937,
-        2.435,
-        4.452
+        5.194,
+        2.977,
+        6.633
       ],
-      "tris": 588,
-      "collide": "hull",
+      "tris": 2868,
+      "collide": "fit",
       "extra": {},
+      "collision": {
+        "HarbourBell_Bell": "none"
+      },
+      "motions": [
+        {
+          "name": "Bell",
+          "parts": [
+            "HarbourBell_Bell"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -43,
+          "max": 43
+        }
+      ],
       "pivots": {
         "HarbourBell_Bell": [
           0.0,
-          3.837,
+          4.263,
           -0.0
         ]
       }
+    },
+    {
+      "name": "BeaconReef",
+      "dims": [
+        25.565,
+        21.007,
+        3.344
+      ],
+      "tris": 1398,
+      "collide": "fit",
+      "extra": {},
+      "pivots": {}
     }
   ]
 }

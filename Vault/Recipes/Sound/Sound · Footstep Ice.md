@@ -1,35 +1,39 @@
 ---
 tags: ["assets", "recipe", "sound"]
-summary: "Close footfall with a hard sole slipping. Trigger on the planted-foot marker and rotate takes without immediate repeats."
+summary: "A sole grips a frozen sheet, breaking the thin top layer. A bright snap travels through the ice under a short skid."
 ---
 # Sound · Footstep Ice
 
-Close footfall with a hard sole slipping. Trigger on the planted-foot marker and rotate takes without immediate repeats.
+A sole grips a frozen sheet, breaking the thin top layer. A bright snap travels through the ice under a short skid.
 
-**Duration** 0.28 s · **Takes** 5 · **Peak** -8.0 dBFS · **Format** Mono WAV
+**Duration** 0.36 s · **Takes** 5 · **Peak** -8.0 dBFS · **Format** Mono WAV
 
 ## Rendered takes
 
 | Take | Time (s) | Peak (dBFS) | RMS (dBFS) | Mono change (dB) | Onset (ms) | Seam ratio |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 0.279 | -8 | -19.993 | 0 | 0.34 | 0 |
-| 2 | 0.279 | -8 | -21.704 | 0 | 0.499 | 0 |
-| 3 | 0.279 | -8 | -21.067 | 0 | 0.431 | 0 |
-| 4 | 0.279 | -8 | -21.787 | 0 | 0.658 | 0 |
-| 5 | 0.279 | -8 | -21.329 | 0 | 0.385 | 0 |
+| 1 | 0.36 | -8 | -23.207 | 0 | 0.975 | 0 |
+| 2 | 0.364 | -8 | -23.998 | -0 | 0.703 | 0 |
+| 3 | 0.372 | -8 | -23.19 | 0 | 0.726 | 0 |
+| 4 | 0.356 | -8 | -24.549 | -0 | 1.043 | 0 |
+| 5 | 0.366 | -8 | -24.937 | -0 | 0.862 | 0 |
 
 ## Layer timing
 
 | Source | Material | Start (s) | Duration (s) | Gain |
 | --- | --- | --- | --- | --- |
-| sine |  | 0 | 0.111 | 0.24 |
-| struck | glass | 0 | 0.176 | 0.224 |
-| noise |  | 0 | 0.138 | 0.68 |
-| scrape |  | 0.039 | 0.132 | 0.334 |
-| noise |  | 0.089 | 0.14 | 0.57 |
-| scrape |  | 0.078 | 0.122 | 0.144 |
+| rumble |  | 0 | 0.104 | 0.347 |
+| struck | drum | 0.003 | 0.13 | 0.269 |
+| struck | wood | 0.001 | 0.088 | 0.152 |
+| rustle |  | 0.002 | 0.128 | 0.232 |
+| rumble |  | 0.052 | 0.085 | 0.319 |
+| rustle |  | 0.041 | 0.11 | 0.29 |
+| struck | ice | 0.003 | 0.213 | 0.359 |
+| fracture | ice | 0.007 | 0.159 | 0.476 |
+| rustle |  | 0.066 | 0.173 | 0.228 |
+| fracture | ice | 0.089 | 0.161 | 0.312 |
 
-The latest measured onset is 0.66 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
+The latest measured onset is 1.04 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
 
 ## Files
 

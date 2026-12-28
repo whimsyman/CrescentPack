@@ -23,6 +23,6 @@ A clean long sweep that follows a blade on its cutting plane.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/saber_sweep.json`.
+Source recipe in the pack is `Assets/Recipes/texture/saber_sweep.json`. The matching measurements are in `Assets/Reports/texture/saber_sweep.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

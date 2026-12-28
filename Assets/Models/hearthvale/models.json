@@ -3,101 +3,419 @@
     {
       "name": "WillowCottage",
       "dims": [
-        15.565,
-        14.515,
-        13.391
+        16.584,
+        14.883,
+        15.541
       ],
-      "tris": 2820,
-      "collide": "box",
-      "extra": {
-        "WillowCottage_Glass": {
-          "color": "#e6bf81",
-          "material": "Glass",
-          "transparency": 0.55
-        }
+      "tris": 10032,
+      "collide": "none",
+      "extra": {},
+      "collision": {
+        "WillowCottage_Floor": "box",
+        "WillowCottage_Step": "box",
+        "WillowCottage_Rear": "box",
+        "WillowCottage_Transom": "box",
+        "WillowCottage_FrontA": "box",
+        "WillowCottage_WallA": "box",
+        "WillowCottage_FrontB": "box",
+        "WillowCottage_WallB": "box",
+        "WillowCottage_Door": "hull",
+        "WillowCottage_Bed": "box"
       },
-      "pivots": {}
+      "motions": [
+        {
+          "name": "Door",
+          "parts": [
+            "WillowCottage_Door"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 107
+        }
+      ],
+      "pivots": {
+        "WillowCottage_Floor": [
+          0.0,
+          0.3435,
+          0.2762
+        ],
+        "WillowCottage_Step": [
+          0.0,
+          0.2025,
+          -6.4948
+        ],
+        "WillowCottage_Rear": [
+          -0.0,
+          4.6475,
+          6.0503
+        ],
+        "WillowCottage_Transom": [
+          0.0,
+          8.029,
+          -5.4868
+        ],
+        "WillowCottage_FrontA": [
+          4.875,
+          4.6475,
+          -5.4978
+        ],
+        "WillowCottage_WallA": [
+          7.084,
+          4.6475,
+          0.2763
+        ],
+        "WillowCottage_FrontB": [
+          -4.875,
+          4.6475,
+          -5.4978
+        ],
+        "WillowCottage_WallB": [
+          -7.084,
+          4.6475,
+          0.2762
+        ],
+        "WillowCottage_Door": [
+          2.246,
+          0.8195,
+          -5.2628
+        ],
+        "WillowCottage_Bed": [
+          5.213,
+          1.0365,
+          1.8893
+        ]
+      }
     },
     {
       "name": "CopperInn",
       "dims": [
-        17.773,
-        17.624,
-        20.716
+        19.224,
+        21.9,
+        22.954
       ],
-      "tris": 3872,
-      "collide": "box",
-      "extra": {
-        "CopperInn_Glass": {
-          "color": "#e6bf81",
-          "material": "Glass",
-          "transparency": 0.55
-        }
+      "tris": 16912,
+      "collide": "none",
+      "extra": {},
+      "collision": {
+        "CopperInn_Floor": "box",
+        "CopperInn_Step": "box",
+        "CopperInn_Rear": "box",
+        "CopperInn_Transom": "box",
+        "CopperInn_FrontA": "box",
+        "CopperInn_WallA": "box",
+        "CopperInn_FrontB": "box",
+        "CopperInn_WallB": "box",
+        "CopperInn_Door": "hull",
+        "CopperInn_Tread00": "box",
+        "CopperInn_Tread01": "box",
+        "CopperInn_Tread02": "box",
+        "CopperInn_Tread03": "box",
+        "CopperInn_Tread04": "box",
+        "CopperInn_Tread05": "box",
+        "CopperInn_Tread06": "box",
+        "CopperInn_Tread07": "box",
+        "CopperInn_Tread08": "box",
+        "CopperInn_Tread09": "box",
+        "CopperInn_Tread10": "box",
+        "CopperInn_Tread11": "box",
+        "CopperInn_Tread12": "box",
+        "CopperInn_Landing": "box",
+        "CopperInn_Loft": "box",
+        "CopperInn_Bar": "box"
       },
-      "pivots": {}
+      "motions": [
+        {
+          "name": "Door",
+          "parts": [
+            "CopperInn_Door"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 107
+        }
+      ],
+      "pivots": {
+        "CopperInn_Floor": [
+          0.0,
+          0.3435,
+          1.465
+        ],
+        "CopperInn_Step": [
+          0.0,
+          0.2025,
+          -7.626
+        ],
+        "CopperInn_Rear": [
+          -0.0,
+          8.1625,
+          9.559
+        ],
+        "CopperInn_Transom": [
+          0.0,
+          11.544,
+          -6.618
+        ],
+        "CopperInn_FrontA": [
+          5.535,
+          8.1625,
+          -6.629
+        ],
+        "CopperInn_WallA": [
+          8.404,
+          8.1625,
+          1.465
+        ],
+        "CopperInn_FrontB": [
+          -5.535,
+          8.1625,
+          -6.629
+        ],
+        "CopperInn_WallB": [
+          -8.404,
+          8.1625,
+          1.465
+        ],
+        "CopperInn_Door": [
+          2.246,
+          0.8195,
+          -6.394
+        ],
+        "CopperInn_Tread00": [
+          -5.611,
+          0.9998,
+          -5.118
+        ],
+        "CopperInn_Tread01": [
+          -5.611,
+          1.2931,
+          -4.339
+        ],
+        "CopperInn_Tread02": [
+          -5.611,
+          1.5864,
+          -3.56
+        ],
+        "CopperInn_Tread03": [
+          -5.611,
+          1.8797,
+          -2.781
+        ],
+        "CopperInn_Tread04": [
+          -5.611,
+          2.173,
+          -2.002
+        ],
+        "CopperInn_Tread05": [
+          -5.611,
+          2.4663,
+          -1.223
+        ],
+        "CopperInn_Tread06": [
+          -5.611,
+          2.7597,
+          -0.444
+        ],
+        "CopperInn_Tread07": [
+          -5.611,
+          3.053,
+          0.335
+        ],
+        "CopperInn_Tread08": [
+          -5.611,
+          3.3463,
+          1.114
+        ],
+        "CopperInn_Tread09": [
+          -5.611,
+          3.6396,
+          1.893
+        ],
+        "CopperInn_Tread10": [
+          -5.611,
+          3.9329,
+          2.672
+        ],
+        "CopperInn_Tread11": [
+          -5.611,
+          4.2262,
+          3.451
+        ],
+        "CopperInn_Tread12": [
+          -5.611,
+          4.5195,
+          4.23
+        ],
+        "CopperInn_Landing": [
+          -0.03,
+          8.1075,
+          7.043
+        ],
+        "CopperInn_Loft": [
+          2.317,
+          8.1295,
+          2.194
+        ],
+        "CopperInn_Bar": [
+          1.607,
+          2.0765,
+          3.508
+        ]
+      }
     },
     {
       "name": "VillageBakery",
       "dims": [
-        16.356,
-        15.234,
-        14.568
+        17.234,
+        17.708,
+        15.799
       ],
-      "tris": 3544,
-      "collide": "box",
-      "extra": {
-        "VillageBakery_Glass": {
-          "color": "#e6bf81",
-          "material": "Glass",
-          "transparency": 0.55
-        }
+      "tris": 13304,
+      "collide": "none",
+      "extra": {},
+      "collision": {
+        "VillageBakery_Floor": "box",
+        "VillageBakery_Step": "box",
+        "VillageBakery_Rear": "box",
+        "VillageBakery_Transom": "box",
+        "VillageBakery_FrontA": "box",
+        "VillageBakery_WallA": "box",
+        "VillageBakery_FrontB": "box",
+        "VillageBakery_WallB": "box",
+        "VillageBakery_Door": "hull",
+        "VillageBakery_Oven": "box",
+        "VillageBakery_Bench": "box"
       },
-      "pivots": {}
+      "motions": [
+        {
+          "name": "Door",
+          "parts": [
+            "VillageBakery_Door"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 107
+        }
+      ],
+      "pivots": {
+        "VillageBakery_Floor": [
+          -0.0,
+          0.3435,
+          1.1292
+        ],
+        "VillageBakery_Step": [
+          0.0,
+          0.2025,
+          -6.2018
+        ],
+        "VillageBakery_Rear": [
+          -0.0,
+          4.9525,
+          7.4632
+        ],
+        "VillageBakery_Transom": [
+          0.0,
+          8.334,
+          -5.1938
+        ],
+        "VillageBakery_FrontA": [
+          5.0375,
+          4.9525,
+          -5.2048
+        ],
+        "VillageBakery_WallA": [
+          7.409,
+          4.9525,
+          1.1292
+        ],
+        "VillageBakery_FrontB": [
+          -5.0375,
+          4.9525,
+          -5.2048
+        ],
+        "VillageBakery_WallB": [
+          -7.409,
+          4.9525,
+          1.1292
+        ],
+        "VillageBakery_Door": [
+          2.246,
+          0.8195,
+          -4.9698
+        ],
+        "VillageBakery_Oven": [
+          -4.462,
+          2.0615,
+          5.4472
+        ],
+        "VillageBakery_Bench": [
+          4.451,
+          1.9035,
+          5.5652
+        ]
+      }
     },
     {
       "name": "TownWell",
       "dims": [
-        6.579,
-        6.24,
-        8.617
+        7.014,
+        5.175,
+        9.114
       ],
-      "tris": 1668,
+      "tris": 4884,
       "collide": "hull",
-      "extra": {
-        "TownWell_Glass": {
-          "color": "#e6bf81",
-          "material": "Glass",
-          "transparency": 0.55
-        }
+      "extra": {},
+      "collision": {
+        "TownWell_Winch": "none",
+        "TownWell_Bucket": "none"
       },
-      "pivots": {}
+      "pivots": {
+        "TownWell_Winch": [
+          0.0,
+          4.9845,
+          -0.0
+        ],
+        "TownWell_Bucket": [
+          0.0,
+          3.1505,
+          -0.171
+        ]
+      }
     },
     {
       "name": "WindowWall",
       "dims": [
-        8.172,
-        1.341,
-        8.019
+        7.993,
+        1.287,
+        7.998
       ],
-      "tris": 556,
+      "tris": 536,
       "collide": "box",
-      "extra": {
-        "WindowWall_Glass": {
-          "color": "#e6bf81",
-          "material": "Glass",
-          "transparency": 0.55
-        }
-      },
+      "extra": {},
       "pivots": {}
     },
     {
       "name": "DoorFrame",
       "dims": [
-        8.0,
-        0.84,
-        8.019
+        7.994,
+        1.142,
+        8.01
       ],
-      "tris": 440,
+      "tris": 652,
       "collide": "fit",
       "extra": {},
       "pivots": {}
@@ -105,29 +423,29 @@
     {
       "name": "TimberDoor",
       "dims": [
-        3.94,
-        0.637,
-        6.647
+        4.588,
+        0.953,
+        6.64
       ],
-      "tris": 616,
+      "tris": 1248,
       "collide": "box",
       "extra": {},
       "pivots": {
         "TimberDoor_Hinge": [
-          1.8714,
-          3.3235,
-          0.1593
+          2.246,
+          0.096,
+          0.461
         ]
       }
     },
     {
       "name": "FlowerBox",
       "dims": [
-        4.716,
-        1.8,
-        2.314
+        4.967,
+        1.512,
+        1.532
       ],
-      "tris": 648,
+      "tris": 1212,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -135,11 +453,11 @@
     {
       "name": "BannerPost",
       "dims": [
-        4.337,
-        1.053,
-        8.557
+        4.299,
+        0.862,
+        9.334
       ],
-      "tris": 300,
+      "tris": 872,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -147,11 +465,11 @@
     {
       "name": "PitchedRoof",
       "dims": [
-        9.371,
-        8.939,
-        3.593
+        9.509,
+        9.502,
+        4.533
       ],
-      "tris": 220,
+      "tris": 1180,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -159,11 +477,11 @@
     {
       "name": "Paving",
       "dims": [
-        7.996,
-        7.996,
-        0.444
+        7.987,
+        7.989,
+        0.256
       ],
-      "tris": 748,
+      "tris": 980,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -171,23 +489,27 @@
     {
       "name": "Handcart",
       "dims": [
-        3.903,
-        8.075,
-        3.001
+        4.523,
+        8.641,
+        3.527
       ],
-      "tris": 1844,
+      "tris": 2568,
       "collide": "hull",
       "extra": {},
+      "collision": {
+        "Handcart_WheelR": "hull",
+        "Handcart_WheelL": "hull"
+      },
       "pivots": {
         "Handcart_WheelR": [
-          1.691,
-          1.342,
-          1.6258
+          1.914,
+          1.531,
+          1.8974
         ],
         "Handcart_WheelL": [
-          -1.691,
-          1.342,
-          1.6257
+          -1.914,
+          1.531,
+          1.8974
         ]
       }
     }

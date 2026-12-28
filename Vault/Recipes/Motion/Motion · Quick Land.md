@@ -14,7 +14,7 @@ A short recovery when a character hits the ground. The hit marker fires near the
 
 ## Pose review
 
-Inspect RightLowerLeg at the fastest turn. The largest sampled change is 42.8°. Peak speed occurs near 0.017 s. The preview rig reports 0.135 studs of floor penetration. Check contact again on the target avatar.
+Inspect LeftLowerLeg at the fastest turn. The largest sampled change is 38.0°. Peak speed occurs near 0.017 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 

@@ -10,7 +10,7 @@ A calm idle that loops over 3.2 s. Two breaths, but the weight shifts only once,
 
 ## Pose review
 
-Inspect RightLowerLeg at the fastest turn. The largest sampled change is 0.6°. Peak speed occurs near 1.250 s. The preview rig reports 0.003 studs of floor penetration. Check contact again on the target avatar.
+Inspect RightLowerLeg at the fastest turn. The largest sampled change is 0.6°. Peak speed occurs near 1.250 s. The preview rig reports 0.002 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 

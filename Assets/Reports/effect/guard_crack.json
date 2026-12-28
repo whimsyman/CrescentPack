@@ -1,54 +1,149 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 8,
+  "sweepBeamsReduced": 8,
   "schema": 1,
-  "duration": 1.33,
+  "duration": 0.827,
   "loop": false,
   "samples": [
-    0.0742,
-    0.1967,
-    0.3516,
-    0.429,
-    0.5644,
-    0.745,
-    1.0224
+    0.024,
+    0.068,
+    0.122,
+    0.163,
+    0.238,
+    0.318,
+    0.49
   ],
-  "peakParticles": 36,
-  "emitted": 36,
+  "peakParticles": 89,
+  "emitted": 89,
   "debris": 0,
-  "textures": 3,
-  "whiteFraction": 0.0003,
-  "daylightFraction": 0.179,
-  "overdraw": 0.2603,
+  "textures": 8,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 36,
+  "reviewProps": 0,
+  "whiteFraction": 0.0045,
+  "daylightFraction": 0.095,
+  "overdraw": 0.4152,
   "review": [],
   "timeline": [
     {
       "kind": "shape",
-      "name": "shape",
+      "name": "Collapsing shell",
       "start": 0,
-      "end": 0.35
+      "end": 0.241,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "crack",
-      "start": 0.1,
-      "end": 0.55
+      "name": "Hex cells",
+      "start": 0,
+      "end": 0.172,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Split from the wrist",
+      "start": 0.015,
+      "end": 0.242,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Red warning",
+      "start": 0.031,
+      "end": 0.271,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "First crack",
+      "start": 0.008,
+      "end": 0.161,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Open break",
+      "start": 0.093,
+      "end": 0.24,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "shard",
-      "start": 0.32,
-      "end": 1.33
+      "name": "Falling plates",
+      "start": 0.097,
+      "end": 0.794,
+      "minQuality": 0
     },
     {
-      "kind": "card",
-      "name": "shock",
-      "start": 0.35,
-      "end": 0.79
+      "kind": "particles",
+      "name": "Broken facets",
+      "start": 0.105,
+      "end": 0.475,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Stress sparks",
+      "start": 0.089,
+      "end": 0.482,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Cooling seams",
+      "start": 0.118,
+      "end": 0.668,
+      "minQuality": 0.61
+    },
+    {
+      "kind": "sweep",
+      "name": "Dead seal",
+      "start": 0,
+      "end": 0.474,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
-      "start": 0.31,
-      "end": 0.66
+      "name": "Shell wash",
+      "start": 0,
+      "end": 0.184,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Hit on guard",
+      "start": 0.081,
+      "end": 0.304,
+      "minQuality": 0
+    },
+    {
+      "kind": "shake",
+      "name": "Stagger",
+      "start": 0.078,
+      "end": 0.226,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.014,
+      "end": 0.014,
+      "minQuality": 0
     }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "about": "A beveled rank stripe with contrasting sides. The broad upper fold stays readable on a small display.",
+  "spec": {
+    "shape": "chevron",
+    "size": 512,
+    "width": 0.542,
+    "color": "#ffdb7c"
+  }
+}

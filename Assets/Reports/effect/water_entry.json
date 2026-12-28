@@ -1,48 +1,170 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 40,
+  "sweepBeamsReduced": 34,
   "schema": 1,
-  "duration": 0.95,
+  "duration": 1.328,
   "loop": false,
   "samples": [
-    0.0253,
-    0.0898,
-    0.1636,
-    0.2465,
-    0.3755,
-    0.5276,
-    0.7165
+    0.055,
+    0.13,
+    0.19,
+    0.265,
+    0.39,
+    0.565,
+    0.831
   ],
-  "peakParticles": 28,
-  "emitted": 28,
+  "peakParticles": 88,
+  "emitted": 88,
   "debris": 0,
-  "textures": 3,
-  "whiteFraction": 0.0001,
-  "daylightFraction": 0.0454,
-  "overdraw": 0.1175,
+  "textures": 10,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.0109
+  ],
+  "previewFps": 30,
+  "previewFrames": 51,
+  "reviewProps": 0,
+  "whiteFraction": 0.0005,
+  "daylightFraction": 0.1142,
+  "overdraw": 0.4558,
   "review": [],
   "timeline": [
     {
       "kind": "card",
-      "name": "ring",
+      "name": "Surface",
       "start": 0,
-      "end": 0.83
+      "end": 1.306,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Fast ripple",
+      "start": 0.016,
+      "end": 1.143,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Return",
+      "start": 0.282,
+      "end": 1.328,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "ring",
-      "start": 0.13,
-      "end": 0.95
+      "name": "White water",
+      "start": 0.011,
+      "end": 0.774,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Dark cavity",
+      "start": 0,
+      "end": 0.529,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Curl",
+      "start": 0.016,
+      "end": 0.528,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Falling rim",
+      "start": 0.074,
+      "end": 0.512,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Right curl",
+      "start": 0.019,
+      "end": 0.467,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Left curl",
+      "start": 0.052,
+      "end": 0.5,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "bubble",
-      "start": 0.02,
-      "end": 0.5
+      "name": "Broken foam",
+      "start": 0.056,
+      "end": 0.577,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "streak",
-      "start": 0.01,
-      "end": 0.33
+      "name": "Jet",
+      "start": 0.019,
+      "end": 0.678,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Mist",
+      "start": 0.063,
+      "end": 0.666,
+      "minQuality": 0.451
+    },
+    {
+      "kind": "card",
+      "name": "Drips 1",
+      "start": 0.33,
+      "end": 0.801,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Drips 2",
+      "start": 0.431,
+      "end": 0.902,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Drips 3",
+      "start": 0.473,
+      "end": 0.944,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Blue shoulder 1",
+      "start": 0.039,
+      "end": 0.412,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Blue shoulder 2",
+      "start": 0.083,
+      "end": 0.456,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Spray",
+      "start": 0.153,
+      "end": 0.723,
+      "minQuality": 0
     }
   ]
 }

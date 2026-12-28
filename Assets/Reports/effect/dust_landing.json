@@ -1,48 +1,100 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 24,
+  "sweepBeamsReduced": 18,
   "schema": 1,
-  "duration": 1.125,
+  "duration": 0.824,
   "loop": false,
   "samples": [
-    0.0409,
-    0.1119,
-    0.1992,
-    0.3192,
-    0.4611,
-    0.6193,
-    0.8103
+    0.037,
+    0.103,
+    0.176,
+    0.249,
+    0.331,
+    0.458,
+    0.614
   ],
-  "peakParticles": 18,
-  "emitted": 18,
-  "debris": 6,
-  "textures": 3,
+  "peakParticles": 48,
+  "emitted": 48,
+  "debris": 5,
+  "textures": 4,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 36,
+  "reviewProps": 0,
   "whiteFraction": 0,
-  "daylightFraction": 0.0279,
-  "overdraw": 0.0749,
+  "daylightFraction": 0.0508,
+  "overdraw": 0.1374,
   "review": [],
   "timeline": [
     {
       "kind": "card",
-      "name": "shock",
+      "name": "Pressure mark",
       "start": 0,
-      "end": 0.42
+      "end": 0.649,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "smoke",
-      "start": 0.025,
-      "end": 1.125
+      "name": "Contact",
+      "start": 0.003,
+      "end": 0.476,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Secondary roll",
+      "start": 0.056,
+      "end": 0.648,
+      "minQuality": 0.448
+    },
+    {
+      "kind": "particles",
+      "name": "Powder",
+      "start": 0.087,
+      "end": 0.824,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Little chips",
+      "start": 0.024,
+      "end": 0.495,
+      "minQuality": 0
     },
     {
       "kind": "chunks",
-      "name": "fragments",
-      "start": 0.04,
-      "end": 0.76
+      "name": "Stones",
+      "start": 0.031,
+      "end": 0.711,
+      "minQuality": 0.54
     },
     {
-      "kind": "particles",
-      "name": "dust",
-      "start": 0.1,
-      "end": 0.96
+      "kind": "sweep",
+      "name": "Left gust",
+      "start": 0.039,
+      "end": 0.331,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Right gust",
+      "start": 0.023,
+      "end": 0.315,
+      "minQuality": 0
     }
   ]
 }

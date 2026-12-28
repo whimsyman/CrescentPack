@@ -1,84 +1,156 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 25,
+  "sweepBeamsReduced": 17,
   "schema": 1,
-  "duration": 0.84,
+  "duration": 0.729,
   "loop": false,
   "samples": [
-    0.0428,
-    0.108,
-    0.1568,
-    0.2017,
-    0.275,
-    0.4054,
-    0.6091
+    0.023,
+    0.052,
+    0.087,
+    0.126,
+    0.184,
+    0.251,
+    0.428
   ],
-  "peakParticles": 31,
-  "emitted": 31,
+  "peakParticles": 60,
+  "emitted": 60,
   "debris": 0,
   "textures": 6,
-  "whiteFraction": 0.0002,
-  "daylightFraction": 0.1074,
-  "overdraw": 0.3729,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 33,
+  "reviewProps": 0,
+  "whiteFraction": 0.0222,
+  "daylightFraction": 0.1079,
+  "overdraw": 0.2441,
   "review": [],
   "timeline": [
     {
       "kind": "card",
-      "name": "shock",
-      "start": 0.06,
-      "end": 0.38
-    },
-    {
-      "kind": "card",
-      "name": "arc",
-      "start": 0.04,
-      "end": 0.3
-    },
-    {
-      "kind": "card",
-      "name": "ring",
+      "name": "Negative space",
       "start": 0,
-      "end": 0.155
+      "end": 0.104,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "arc",
-      "start": 0.075,
-      "end": 0.335
+      "name": "Guard hit",
+      "start": 0.005,
+      "end": 0.123,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "arc",
-      "start": 0.09,
-      "end": 0.35
+      "name": "Warm steel",
+      "start": 0,
+      "end": 0.167,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Pressure circle",
+      "start": 0.012,
+      "end": 0.407,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Opening sweep",
+      "start": 0.029,
+      "end": 0.383,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Glancing edge",
+      "start": 0.068,
+      "end": 0.347,
+      "minQuality": 0.61
     },
     {
       "kind": "card",
-      "name": "star",
-      "start": 0.11,
-      "end": 0.29
+      "name": "Guard line",
+      "start": 0.006,
+      "end": 0.222,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "ring",
-      "start": 0.135,
-      "end": 0.455
+      "name": "Counter spark",
+      "start": 0.048,
+      "end": 0.297,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Guard glint",
+      "start": 0.121,
+      "end": 0.327,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Skimming sparks",
+      "start": 0.008,
+      "end": 0.401,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Glance off",
+      "start": 0.021,
+      "end": 0.414,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Fine metal",
+      "start": 0.069,
+      "end": 0.619,
+      "minQuality": 0.66
+    },
+    {
+      "kind": "particles",
+      "name": "Guard flakes",
+      "start": 0.034,
+      "end": 0.404,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
-      "start": 0.11,
-      "end": 0.3
+      "name": "Reflected on sleeve",
+      "start": 0,
+      "end": 0.251,
+      "minQuality": 0
     },
     {
-      "kind": "particles",
-      "name": "spark",
-      "start": 0.112,
-      "end": 0.822
+      "kind": "shake",
+      "name": "Block",
+      "start": 0,
+      "end": 0.129,
+      "minQuality": 0
     },
     {
-      "kind": "particles",
-      "name": "shard",
-      "start": 0.13,
-      "end": 0.84
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 0,
+      "minQuality": 0
     }
   ]
 }

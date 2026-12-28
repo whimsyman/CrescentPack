@@ -6,7 +6,7 @@ summary: "Lean down to a small companion. Two gentle pats share the same marker,
 
 Lean down to a small companion. Two gentle pats share the same marker, with a wrist lift in between.
 
-**Rig** R15 · **Duration** 1.33 s · **Sample rate** 30 fps · **Loop** No
+**Rig** R15 · **Duration** 1.32 s · **Sample rate** 60 fps · **Loop** No
 
 ## Linked actions
 
@@ -14,7 +14,7 @@ Lean down to a small companion. Two gentle pats share the same marker, with a wr
 
 ## Pose review
 
-Inspect RightLowerLeg at the fastest turn. The largest sampled change is 11.8°. Peak speed occurs near 0.150 s. The preview rig reports 0.169 studs of floor penetration. Check contact again on the target avatar.
+Inspect RightLowerArm at the fastest turn. The largest sampled change is 8.8°. Peak speed occurs near 0.142 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 
@@ -24,8 +24,8 @@ Inspect RightLowerLeg at the fastest turn. The largest sampled change is 11.8°.
 
 | Marker | Authored (s) | Frame | Rendered (s) |
 | --- | --- | --- | --- |
-| Pat | 0.48 | 14 | 0.467 |
-| Pat | 0.79 | 24 | 0.8 |
+| Pat | 0.48 | 29 | 0.483 |
+| Pat | 0.79 | 47 | 0.783 |
 
 ## Files
 

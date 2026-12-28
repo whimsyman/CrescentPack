@@ -1,35 +1,39 @@
 ---
 tags: ["assets", "recipe", "sound"]
-summary: "Close footfall with dry sand shifting. Trigger on the planted-foot marker and rotate takes without immediate repeats."
+summary: "A heel pressing loose beach sand into a shallow hollow. Fine grains hiss as they spill around the toe."
 ---
 # Sound · Footstep Sand
 
-Close footfall with dry sand shifting. Trigger on the planted-foot marker and rotate takes without immediate repeats.
+A heel pressing loose beach sand into a shallow hollow. Fine grains hiss as they spill around the toe.
 
-**Duration** 0.30 s · **Takes** 5 · **Peak** -8.0 dBFS · **Format** Mono WAV
+**Duration** 0.32 s · **Takes** 5 · **Peak** -8.0 dBFS · **Format** Mono WAV
 
 ## Rendered takes
 
 | Take | Time (s) | Peak (dBFS) | RMS (dBFS) | Mono change (dB) | Onset (ms) | Seam ratio |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 0.299 | -8 | -20.128 | 0 | 0.907 | 0 |
-| 2 | 0.299 | -8 | -20.683 | 0 | 0.658 | 0 |
-| 3 | 0.297 | -8 | -20.493 | 0 | 0.476 | 0 |
-| 4 | 0.299 | -8 | -21.408 | 0 | 1.043 | 0 |
-| 5 | 0.299 | -8 | -20.853 | 0 | 0.567 | 0 |
+| 1 | 0.318 | -8 | -20.794 | 0 | 1.859 | 0 |
+| 2 | 0.323 | -8 | -20.963 | 0 | 1.814 | 0 |
+| 3 | 0.321 | -8 | -22.13 | 0 | 1.179 | 0 |
+| 4 | 0.328 | -8 | -20.634 | 0 | 1.882 | 0 |
+| 5 | 0.327 | -8 | -22.189 | 0 | 1.565 | 0 |
 
 ## Layer timing
 
 | Source | Material | Start (s) | Duration (s) | Gain |
 | --- | --- | --- | --- | --- |
-| sine |  | 0 | 0.111 | 0.24 |
-| struck | stone | 0 | 0.202 | 0.224 |
-| noise |  | 0 | 0.158 | 0.68 |
-| scrape |  | 0.025 | 0.193 | 0.387 |
-| noise |  | 0.089 | 0.161 | 0.57 |
-| scrape |  | 0.078 | 0.122 | 0.144 |
+| rumble |  | 0 | 0.169 | 0.418 |
+| struck | drum | 0.003 | 0.21 | 0.159 |
+| struck | wood | 0.001 | 0.143 | 0.051 |
+| rustle |  | 0.002 | 0.206 | 0.232 |
+| rumble |  | 0.082 | 0.137 | 0.288 |
+| rustle |  | 0.071 | 0.177 | 0.29 |
+| rustle |  | 0.005 | 0.178 | 0.541 |
+| rustle |  | 0.051 | 0.203 | 0.278 |
+| crackle |  | 0.041 | 0.216 | 0.143 |
+| fracture | stone | 0.073 | 0.136 | 0.261 |
 
-The latest measured onset is 1.04 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
+The latest measured onset is 1.88 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
 
 ## Files
 

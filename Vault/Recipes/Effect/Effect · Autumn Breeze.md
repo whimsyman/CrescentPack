@@ -1,23 +1,28 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "A narrow passing gust pulls red and yellow leaves down a trail. Restart on a randomized cooldown."
+summary: "A west wind lifts copper and ochre leaves over a stump. Three prominent leaves tumble on different paths. Sandy streaks and smaller dark leaves pass underneath them. Place it along a sheltered track."
 ---
 # Effect · Autumn Breeze
 
-A narrow passing gust pulls red and yellow leaves down a trail. Restart on a randomized cooldown.
+A west wind lifts copper and ochre leaves over a stump. Three prominent leaves tumble on different paths. Sandy streaks and smaller dark leaves pass underneath them. Place it along a sheltered track.
 
-**Lifetime** 1.93 s · **Peak particles** 22 · **Layers** 4 · **Textures** 2
+**Lifetime** 3.90 s · **Peak particles** 70 · **Layers** 9 · **Textures** 6
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| petal | particles | 0 | 1.76 |
-| petal | particles | 0.17 | 1.93 |
-| arc | beam | 0.32 | 0.95 |
-| arc | beam | 0.49 | 1.12 |
+| Gold drift | particles | 0 | 6.814 |
+| Falling bronze | particles | 0 | 6.814 |
+| Pale seeds | particles | 0 | 7.141 |
+| Copper | card | 0.033 | 2.693 |
+| Ochre | card | 1.083 | 4.03 |
+| Russet | card | 2.264 | 4.805 |
+| Leaf curl 0 | sweep | 0.231 | 1.823 |
+| Leaf curl 1 | sweep | 2.179 | 4 |
+| Autumn fill | light | 0 | 3.9 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 22 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 113 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

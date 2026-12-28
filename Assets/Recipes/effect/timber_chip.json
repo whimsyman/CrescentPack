@@ -1,315 +1,43 @@
 {
-  "about": "Wood chips spray out of the cut. A few loose leaves tumble down after the swing.",
+  "about": "A cut across a hardwood stump. Pale heartwood spins clear of dark bark, then the sawdust drops out. Foliage drifts a few beats later.",
   "spec": {
-    "layers": [
-      {
-        "kind": "card",
-        "name": "arc",
-        "texture": "arc",
-        "start": 0,
-        "time": 0.26,
-        "at": [
-          0,
-          1.3,
-          0
-        ],
-        "size": [
-          6,
-          4.3
-        ],
-        "grow": [
-          0.6,
-          1,
-          1.04
-        ],
-        "color": "#e3cf8e",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "camera",
-        "spin": 112,
-        "rotation": -65,
-        "ease": "out"
-      },
-      {
-        "kind": "chunks",
-        "name": "fragments",
-        "at": [
-          0,
-          1,
-          0
-        ],
-        "start": 0.06,
-        "time": 0.72,
-        "count": 6,
-        "gravity": 49,
-        "speed": [
-          6,
-          13
-        ],
-        "size": [
-          0.2,
-          0.55
-        ],
-        "color": "#966343"
-      },
-      {
-        "kind": "particles",
-        "name": "shard",
-        "texture": "shard",
-        "start": 0.065,
-        "time": 0.2,
-        "at": [
-          0,
-          1.1,
-          0
-        ],
-        "count": 12,
-        "color": [
-          "#ffda94",
-          "#966343"
-        ],
-        "light": 0.18,
-        "life": [
-          0.38,
-          0.71
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          0.5,
-          0.35,
-          0
-        ],
-        "speed": [
-          5,
-          13
-        ],
-        "spread": 40,
-        "gravity": [
-          0,
-          -24,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "direction": "right"
-      },
-      {
-        "kind": "particles",
-        "name": "smoke",
-        "texture": "smoke",
-        "start": 0.08,
-        "time": 0.2,
-        "at": [
-          0,
-          1,
-          0
-        ],
-        "count": 3,
-        "color": "#b89968",
-        "light": 0,
-        "life": [
-          0.5,
-          1.1
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -45,
-          45
-        ],
-        "size": [
-          0.6,
-          2.2,
-          3.4
-        ],
-        "speed": [
-          1,
-          4
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          0.9,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0.22,
-          0.46,
-          1
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "petal",
-        "texture": "petal",
-        "start": 0.15,
-        "time": 0.2,
-        "at": [
-          0,
-          4.6,
-          0
-        ],
-        "count": 5,
-        "color": "#3cb785",
-        "light": 0.18,
-        "life": [
-          0.8,
-          1.85
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -80,
-          85
-        ],
-        "size": [
-          0.18,
-          0.55,
-          0.39,
-          0.19
-        ],
-        "speed": [
-          1,
-          3
-        ],
-        "spread": 67,
-        "gravity": [
-          1,
-          -9,
-          0.6
-        ],
-        "drag": 0.7,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "area": [
-          6,
-          0.25,
-          6
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "shard",
-        "texture": "shard",
-        "start": 0.061,
-        "time": 0.2,
-        "at": [
-          0,
-          1.1,
-          0
-        ],
-        "count": 8,
-        "color": "#966343",
-        "light": 0.18,
-        "life": [
-          0.38,
-          0.71
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          0.56,
-          0.78,
-          0.37
-        ],
-        "speed": [
-          2,
-          7
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          -15,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "smoke",
-        "texture": "smoke",
-        "start": 0.057,
-        "time": 0.2,
-        "at": [
-          0,
-          1,
-          0
-        ],
-        "count": 4,
-        "color": "#bb8951",
-        "light": 0,
-        "life": [
-          0.5,
-          1.1
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -45,
-          45
-        ],
-        "size": [
-          0.36,
-          1.46,
-          1.75
-        ],
-        "speed": [
-          1,
-          3
-        ],
-        "spread": 60,
-        "gravity": [
-          0,
-          0.9,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0.22,
-          0.46,
-          1
-        ]
-      }
-    ],
     "view": {
+      "look": [
+        0,
+        1.683,
+        0
+      ],
+      "distance": 4.991,
+      "angle": 33,
+      "rise": 23,
+      "samples": [
+        0.021,
+        0.078,
+        0.161,
+        0.274,
+        0.428,
+        0.583,
+        0.852
+      ],
       "person": false,
-      "distance": 9
-    }
+      "stage": "stump",
+      "backRise": 31,
+      "backDistance": 5.173
+    },
+    "layers": [
+      {"kind":"card","name":"Cut","start":0,"time":0.161,"at":[0,1.317,0],"face":"camera","texture":"gleam","size":[4.839,1.147],"color":"#ffdd92","brightness":1.579,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":11,"spin":17,"fade":[0,0.011,0.32,1]},
+      {"kind":"shape","name":"Peel 1","start":0.009,"time":0.442,"at":[0,1.317,0],"form":"block","size":[[0.060818000000000004,0.04988000000000001,0.715863],[0.124224,0.107242,0.715863],[0.120342,0.09352500000000001,0.715863],[0.040114000000000004,0.023693000000000002,0.057399]],"color":["#efb36b","#cb864c","#b17138"],"turn":[13,31,17],"move":[-1.771,-0.709,0.756],"control":[[-0.43567,1.656,0.28728],[-1.34419,1.5,0.57456]],"material":"Wood","spin":[93,121,237],"ease":"linear","fade":[0.083,0.014,0,0.246,1]},
+      {"kind":"shape","name":"Peel 2","start":0.032,"time":0.515,"at":[0,1.317,0],"form":"block","size":[[0.060818000000000004,0.04988000000000001,0.5837370000000001],[0.124224,0.107242,0.5837370000000001],[0.120342,0.09352500000000001,0.5837370000000001],[0.040114000000000004,0.023693000000000002,0.057399]],"color":["#efb36b","#cb864c","#b17138"],"turn":[13,-47,17],"move":[1.053,-1.154,-0.672],"control":[[0.25904,1.211,-0.25536],[0.79923,1.055,-0.51072]],"material":"Wood","spin":[-141,121,237],"ease":"linear","fade":[0.083,0.014,0,0.246,1]},
+      {"kind":"shape","name":"Peel 3","start":0.055,"time":0.588,"at":[0,1.317,0],"form":"block","size":[[0.060818000000000004,0.04988000000000001,0.428868],[0.124224,0.107242,0.428868],[0.120342,0.09352500000000001,0.428868],[0.040114000000000004,0.023693000000000002,0.057399]],"color":["#efb36b","#cb864c","#b17138"],"turn":[13,72,17],"move":[0.714,-0.915,0.664],"control":[[0.17564,1.45,0.25232],[0.54193,1.294,0.50464]],"material":"Wood","spin":[216,121,237],"ease":"linear","fade":[0.083,0.014,0,0.246,1]},
+      {"kind":"shape","name":"Peel 4","start":0.078,"time":0.661,"at":[0,1.317,0],"form":"block","size":[[0.060818000000000004,0.04988000000000001,0.6075630000000001],[0.124224,0.107242,0.6075630000000001],[0.120342,0.09352500000000001,0.6075630000000001],[0.040114000000000004,0.023693000000000002,0.057399]],"color":["#efb36b","#cb864c","#b17138"],"turn":[13,-39,17],"move":[-0.997,-0.68,-1.093],"control":[[-0.24526,1.685,-0.41534],[-0.75672,1.529,-0.83068]],"material":"Wood","spin":[-117,121,237],"ease":"linear","fade":[0.083,0.014,0,0.246,1]},
+      {"kind":"shape","name":"Peel 5","start":0.101,"time":0.734,"at":[0,1.317,0],"form":"block","size":[[0.060818000000000004,0.04988000000000001,0.532836],[0.124224,0.107242,0.532836],[0.120342,0.09352500000000001,0.532836],[0.040114000000000004,0.023693000000000002,0.057399]],"color":["#efb36b","#cb864c","#b17138"],"turn":[13,38,17],"move":[1.173,-0.477,0.968],"control":[[0.28856,1.888,0.36784],[0.89031,1.732,0.73568]],"material":"Wood","spin":[114,121,237],"ease":"linear","fade":[0.083,0.014,0,0.246,1]},
+      {"kind":"particles","name":"Bark curls","start":0.009,"at":[0,1.317,0],"texture":"shard","count":18,"life":[0.269,0.521],"speed":[3.226,10.716],"size":[0.187,0.432,0.261,0.031],"color":["#512318","#693c22","#593027"],"rotation":[0,180],"spin":[-321,669],"gravity":[0,-31.241,0],"spread":[72,56],"drag":1.31,"fade":[0,0.023,0.13,1],"light":0.024,"squash":0.481},
+      {"kind":"chunks","name":"Bark","start":0.039,"time":0.877,"at":[0,1.317,0],"pattern":"burst","count":6,"size":[0.083,0.219],"speed":[4.391,9.172],"gravity":53.312,"color":"#7e4b2f","form":"wedge","material":"Wood"},
+      {"kind":"particles","name":"Splinters","start":0.017,"at":[0,1.317,0],"texture":"shard","count":24,"life":[0.178,0.456],"speed":[4.21,13.373],"size":[0.236,0.513,0.341,0.074],"color":["#f2c682","#d89b5a","#a86836"],"rotation":[0,180],"spin":[-693,813],"gravity":[0,-44,0],"spread":[76,41],"drag":1.31,"fade":[0,0.023,0.13,1],"light":0.051,"squash":0.233},
+      {"kind":"particles","name":"Sawdust","start":0.019,"at":[0,1.317,0],"texture":"shard","count":32,"life":[0.324,0.703],"speed":[2.144,8.918],"size":[0.115,0.083,0.051,0.017],"color":["#f3d08c","#deb475","#936335"],"rotation":[0,180],"spin":[-693,813],"gravity":[1.728,-21.173,0],"spread":71,"drag":3.514,"fade":[0,0.023,0.13,1],"light":0.051,"minQuality":0.452},
+      {"kind":"particles","name":"Pale dust","start":0.043,"at":[0,1.317,0],"texture":"smoke","count":9,"life":[0.239,0.622],"speed":[2.461,4.917],"size":[0.324,1.113,1.624],"color":["#e0b075","#c79766","#99684f"],"spread":67,"rotation":[0,360],"spin":[-44,49],"drag":4.419,"light":0,"fade":[0.87,0.463,0.697,1],"gravity":[1.417,-8.327,0]},
+      {"kind":"particles","name":"Dropping leaves","start":0.173,"at":[0,3.417,0],"texture":"leaf","count":5,"life":[0.716,1.183],"speed":[0.616,1.948],"size":[0.151,0.421,0.394,0.164],"color":["#acc478","#7d9e51","#5e773a"],"direction":"down","spread":33,"area":[2.182,0.427,2.438],"spin":[-189,148],"rotation":[0,360],"gravity":[1.818,-7.643,1.061],"drag":1.411,"light":0.077,"fade":[0.833,0.023,0.031,0.013,1]},
+      {"kind":"light","name":"Warm catch","start":0,"time":0.201,"at":[0,1.317,0],"color":"#ffc66f","brightness":1.873,"range":4.477,"fade":[0,0.67,1]}
+    ]
   }
 }

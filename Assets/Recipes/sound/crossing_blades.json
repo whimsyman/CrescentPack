@@ -1,0 +1,30 @@
+{
+  "about": "The first blade passes low, then turns upward. The second pass starts 185 ms later and is slightly higher. Use on CutStart of crosscut.",
+  "spec": {
+    "mono": true,
+    "variants": 4,
+    "punch": 0.24,
+    "highpass": 52,
+    "peakDb": -5.7,
+    "room": 0.18,
+    "seed": 15273,
+    "layers": [
+      {"wave":"rustle","start":0,"time":0.141,"volume":0.209,"pitch":[1178,2974,543],"grain":284,"attack":0.016,"curve":2.1,"high":326,"low":5463,"ringTime":0.021},
+      {"wave":"rush","start":0,"time":0.181,"volume":0.7269,"pitch":[1742,3613,1752,823],"attack":0.042,"hold":0.029,"curve":1.28,"closest":0.336,"low":[2417,7561,3215],"high":439,"peak":0.284},
+      {"wave":"rush","start":0.007,"time":0.26,"volume":0.5117,"pitch":[483,1377,432],"attack":0.031,"hold":0.022,"curve":1.28,"closest":0.267,"low":3089,"high":193},
+      {"wave":"rumble","start":0.008,"time":0.162,"volume":0.2572,"low":[339,729,94],"high":118,"drive":0.559,"attack":0.028,"curve":4.61},
+      {"wave":"noise","start":0.016,"time":0.115,"volume":0.3045,"high":[871,2671,774],"low":[3889,9214,4118],"attack":0.031,"curve":3.3,"peak":0.313},
+      {"wave":"struck","start":0.036,"time":0.249,"volume":0.217,"material":"blade","pitch":[1174,968],"decay":0.463,"attack":0.012,"high":1175,"low":3987},
+      {"wave":"rustle","start":0.056,"time":0.211,"volume":0.2474,"pitch":[2642,1136,842],"grain":161,"attack":0.016,"curve":2.946,"jitter":0.006,"ringTime":0.037,"high":312,"low":3612},
+      {"wave":"rush","start":0.068,"time":0.271,"volume":0.3224,"pitch":[1216,444],"attack":0.014,"hold":0.011,"curve":1.28,"closest":0.129,"low":2476,"high":611,"jitter":0.006},
+      {"wave":"rustle","start":0.185,"time":0.18048,"volume":0.234,"pitch":[1390.04,3509.32,640.74],"grain":284,"attack":0.02496,"curve":2.1,"high":326,"low":5463,"ringTime":0.021},
+      {"wave":"rush","start":0.185,"time":0.23168,"volume":0.814,"pitch":[2055.56,4263.34,2067.36,971.14],"attack":0.06552,"hold":0.03741,"curve":1.28,"closest":0.336,"low":[2417,7561,3215],"high":439,"peak":0.284},
+      {"wave":"rush","start":0.19368,"time":0.3328,"volume":0.573,"pitch":[569.94,1624.86,509.76],"attack":0.04836,"hold":0.02838,"curve":1.28,"closest":0.267,"low":3089,"high":193},
+      {"wave":"rumble","start":0.19492,"time":0.20736,"volume":0.288,"low":[339,729,94],"high":118,"drive":0.559,"attack":0.04368,"curve":4.61},
+      {"wave":"noise","start":0.20484,"time":0.1472,"volume":0.341,"high":[871,2671,774],"low":[3889,9214,4118],"attack":0.04836,"curve":3.3,"peak":0.313},
+      {"wave":"struck","start":0.22964,"time":0.31872,"volume":0.243,"material":"blade","pitch":[1385.32,1142.24],"decay":0.463,"attack":0.01872,"high":1175,"low":3987},
+      {"wave":"rustle","start":0.25444,"time":0.27008,"volume":0.277,"pitch":[3117.56,1340.48,993.56],"grain":161,"attack":0.02496,"curve":2.946,"jitter":0.006,"ringTime":0.037,"high":312,"low":3612},
+      {"wave":"rush","start":0.26932,"time":0.34688,"volume":0.361,"pitch":[1434.88,523.92],"attack":0.02184,"hold":0.01419,"curve":1.28,"closest":0.129,"low":2476,"high":611,"jitter":0.006}
+    ]
+  }
+}

@@ -20,6 +20,6 @@ A health symbol with a clean outline at small world sizes.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/medic.json`.
+Source recipe in the pack is `Assets/Recipes/texture/medic.json`. The matching measurements are in `Assets/Reports/texture/medic.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

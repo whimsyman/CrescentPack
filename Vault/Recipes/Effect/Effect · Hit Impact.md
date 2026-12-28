@@ -1,27 +1,30 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "A small hit spark for normal attacks, over in 0.3 s because it plays constantly. One star, one ring and a few streaks, each a different size and speed. If it hides the character it is too big."
+summary: "A fast shoulder-height impact. Four dark wedges, an orange silhouette and a thin white core resolve before the fragments slow. Use the target’s ground point minus the forward offset."
 ---
 # Effect · Hit Impact
 
-A small hit spark for normal attacks, over in 0.3 s because it plays constantly. One star, one ring and a few streaks, each a different size and speed. If it hides the character it is too big.
+A fast shoulder-height impact. Four dark wedges, an orange silhouette and a thin white core resolve before the fragments slow. Use the target’s ground point minus the forward offset.
 
-**Lifetime** 0.40 s · **Peak particles** 20 · **Layers** 8 · **Textures** 5
+**Lifetime** 0.59 s · **Peak particles** 45 · **Layers** 11 · **Textures** 6
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| star | card | 0 | 0.1 |
-| ring | card | 0.02 | 0.22 |
-| dark burst | card | 0 | 0.2 |
-| streaks | particles | 0 | 0.24 |
-| bits | particles | 0 | 0.38 |
-| light | light | 0 | 0.12 |
-| shake | shake | 0 | 0.12 |
+| Brush outline | card | 0 | 0.112 |
+| Hot paint | card | 0.001 | 0.125 |
+| Pinhole | card | 0.004 | 0.096 |
+| Strike line | card | 0.004 | 0.142 |
+| Raking left | particles | 0.008 | 0.401 |
+| Backsplash | particles | 0.011 | 0.404 |
+| Falling wedges | particles | 0.023 | 0.393 |
+| Cinders | particles | 0.032 | 0.582 |
+| Soft contact | light | 0 | 0.132 |
+| Short knock | shake | 0 | 0.092 |
 | sound | sound | 0 | 0 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.17% in the preview. The renderer counted 20 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 1.17% in the preview. The renderer counted 45 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

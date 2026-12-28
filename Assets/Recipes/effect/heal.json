@@ -1,16 +1,52 @@
 {
-  "about": "A calm heal. Everything rises slowly, nothing flashes, and motion eases in as well as out. A rune turns on the ground, two ribbons climb around the body and plus signs drift up. Green is deep, not neon, so it reads on grass.",
+  "about": "A gentle heal. Bright shoots curve up through a green rosette and three crosses rise past the shoulders. Keep the motion attached to the player while health is restored.",
   "spec": {
-    "length": 2.0,
+    "view": {
+      "look": [
+        0,
+        3.23,
+        0
+      ],
+      "distance": 8.723,
+      "angle": 163,
+      "rise": 12,
+      "samples": [
+        0.138,
+        0.264,
+        0.417,
+        0.67,
+        0.935,
+        1.231,
+        1.534
+      ],
+      "person": true,
+      "pose": "idle_breathing",
+      "backAngle": 37,
+      "backRise": 31,
+      "backDistance": 8.741
+    },
     "layers": [
-      {"kind": "card", "name": "rune", "texture": "rune", "flat": true, "start": 0, "time": 1.8, "at": [0, 0.1, 0], "size": 10, "grow": [[0, 0.4], [0.2, 1], [1, 1]], "spin": 70, "ease": "linear", "color": ["#d6ffd0", "#3fc46a"], "fade": [[0, 1], [0.15, 0.1], [0.7, 0.2], [1, 1]]},
-      {"kind": "card", "name": "ground light", "texture": "glow", "flat": true, "start": 0, "time": 1.8, "at": [0, 0.14, 0], "size": 13, "color": "#2fae5a", "fade": [[0, 1], [0.2, 0.45], [0.7, 0.55], [1, 1]]},
-      {"kind": "trail", "name": "ribbon A", "texture": "trail", "start": 0.1, "time": 1.3, "ease": "inout", "at": [0, 0.4, 0], "orbit": [2.3, 1.6, 5.4, 0], "life": 0.42, "width": 0.9, "size": [1, 0], "color": ["#f2fff0", "#4fd67c"], "fade": [0, 1], "brightness": 1.4},
-      {"kind": "trail", "name": "ribbon B", "texture": "trail", "start": 0.1, "time": 1.3, "ease": "inout", "at": [0, 0.4, 0], "orbit": [2.3, 1.6, 5.4, 180], "life": 0.42, "width": 0.9, "size": [1, 0], "color": ["#f2fff0", "#4fd67c"], "fade": [0, 1], "brightness": 1.4},
-      {"kind": "particles", "name": "plus signs", "texture": "plus", "start": 0.15, "time": 1.0, "rate": 11, "life": [0.7, 1.0], "at": [0, 1.2, 0], "area": [4, 2.4, 4], "shape": "cylinder", "speed": [0, 0.2], "gravity": [0, 5, 0], "size": [[0, 0], [0.2, 1.0], [1, 0.5]], "color": ["#eaffea", "#3fd06e"], "fade": [[0, 0], [0.6, 0.1], [1, 1]], "light": 0.35},
-      {"kind": "particles", "name": "motes", "texture": "glow", "start": 0, "time": 1.5, "rate": 26, "life": [0.6, 1.2], "at": [0, 0.4, 0], "area": [6, 0.4, 6], "shape": "disc", "speed": [3, 7], "direction": "up", "size": [0.4, 0], "color": ["#ffffff", "#5fe08a"], "fade": [0.1, 0.1, 1]},
-      {"kind": "light", "start": 0, "time": 1.8, "at": [0, 3, 0], "range": 14, "brightness": 2.4, "color": "#5fe08a", "fade": [[0, 1], [0.25, 0], [0.6, 0.2], [1, 1]]},
-      {"kind": "sound", "sound": "Heal", "start": 0, "volume": 0.6}
+      {"kind":"card","name":"Gold lining","start":0,"time":1.779,"at":[0,0.072,0],"flat":true,"texture":{"shape":"bloom","points":7,"width":0.473,"seed":39},"size":6.953,"color":["#529135","#b1ec66","#629537"],"grow":[[0,0.188],[0.17,1.063],[0.39,1],[0.674,0.977],[1,0.649]],"spin":-40,"light":0.09,"fade":[0.632,0.281,0.363,0.443,0.638,1]},
+      {"kind":"sweep","name":"Dew","start":0.101,"time":1.362,"at":[0,0.114,0],"pattern":"ring","radius":2.133,"width":0.063,"color":"#baffb8","grow":[0.477,1.032,0.971,0.837],"size":[0.237,0.913,1,0.289],"fade":[0.671,0.311,0.246,0.401,1],"light":0.147},
+      {"kind":"card","name":"Rosette","start":0,"time":1.779,"at":[0,0.081,0],"flat":true,"texture":{"shape":"bloom","points":7,"width":0.481,"seed":39},"size":6.558,"color":["#16834e","#4fce82","#a0efa1","#50b97e"],"grow":[[0,0.188],[0.17,1.063],[0.39,1],[0.674,0.977],[1,0.649]],"spin":-40,"light":0.157,"fade":[0.483,0.031,0.049,0.16,0.543,1]},
+      {"kind":"card","name":"Soil","start":0,"time":1.771,"at":[0,0.059,0],"flat":true,"texture":"glow","size":7.144,"color":"#052c26","light":0,"fade":[0.02,0.019,0.11,0.46,1],"grow":[[0,0.25],[0.13,1],[0.8,0.96],[1,0.61]]},
+      {"kind":"sweep","name":"Stem -1","start":0.047,"time":1.324,"at":[0,0.119,0],"pattern":"wind","radius":2.316,"width":0.614,"color":["#16834e","#4fce82","#a0efa1","#50b97e"],"arc":337,"rotation":-17,"edge":"#d1ff98","ink":"#167359","spin":104,"bank":68,"twist":-49,"rise":4.771,"grow":[0.713,0.973,1,0.948,0.837],"size":[0.153,0.779,1.026,0.795,0.372],"reach":0.721,"release":0.564,"fade":[0.59,0.281,0.187,0.241,0.47,1],"light":0.137},
+      {"kind":"particles","name":"Leaves -1","start":0.163,"time":0.683,"at":[-1.739,0.44,0],"texture":"leaf","count":6,"life":[0.582,0.974],"speed":[3.612,7.731],"size":[0.082,0.429,0.331,0.07],"color":["#b8ed81","#5ec871","#319d64"],"spread":16,"spin":[-97,116],"rotation":[0,360],"gravity":[-0.628,1.692,0.257],"drag":1.938,"light":0.103,"fade":[0.173,0.041,0.03,0.352,1],"rate":8,"area":[0.926,0.337,2.414]},
+      {"kind":"particles","name":"Light -1","start":0.197,"time":0.81,"at":[-1.82,1.877,0.124],"texture":"gleam","count":5,"life":[0.531,0.867],"speed":[1.817,6.532],"size":[0.033,0.41,0.211,0.037],"color":"#e8fcaf","spread":27,"rotation":[-38,34],"spin":[-41,53],"drag":2.157,"gravity":[0,0.723,0],"brightness":1.437,"fade":[0.338,0.017,0.23,1],"rate":8,"area":[1.823,2.521,2.913]},
+      {"kind":"sweep","name":"Stem 1","start":0.214,"time":1.324,"at":[0,0.119,0],"pattern":"wind","radius":2.316,"width":0.614,"color":["#16834e","#4fce82","#a0efa1","#50b97e"],"arc":337,"rotation":163,"edge":"#d1ff98","ink":"#167359","spin":104,"bank":68,"twist":-49,"rise":4.771,"grow":[0.713,0.973,1,0.948,0.837],"size":[0.153,0.779,1.026,0.795,0.372],"reach":0.721,"release":0.564,"fade":[0.59,0.281,0.187,0.241,0.47,1],"light":0.137},
+      {"kind":"particles","name":"Leaves 1","start":0.296,"time":0.683,"at":[1.739,0.44,0],"texture":"leaf","count":6,"life":[0.582,0.974],"speed":[3.612,7.731],"size":[0.082,0.429,0.331,0.07],"color":["#b8ed81","#5ec871","#319d64"],"spread":16,"spin":[-97,116],"rotation":[0,360],"gravity":[0.628,1.692,0.257],"drag":1.938,"light":0.103,"fade":[0.173,0.041,0.03,0.352,1],"rate":8,"area":[0.926,0.337,2.414]},
+      {"kind":"particles","name":"Light 1","start":0.333,"time":0.81,"at":[1.82,1.877,0.124],"texture":"gleam","count":5,"life":[0.531,0.867],"speed":[1.817,6.532],"size":[0.033,0.41,0.211,0.037],"color":"#e8fcaf","spread":27,"rotation":[-38,34],"spin":[-41,53],"drag":2.157,"gravity":[0,0.723,0],"brightness":1.437,"fade":[0.338,0.017,0.23,1],"rate":8,"area":[1.823,2.521,2.913]},
+      {"kind":"card","name":"Restore 0 rim","start":0.231,"time":1.138,"at":[-2.539,1.317,0.312],"face":"camera","texture":"plus","size":1.26917,"color":"#095143","rotation":-9,"spin":13,"move":[-0.213,2.286,0],"light":0.081,"fade":[[0,0.28],[0.247,0.031],[0.673,0.071],[1,1]],"grow":[[0,0.094],[0.31,0.987],[0.49,0.92],[0.767,0.949],[1,0.29]],"ease":"inout","z":-0.023},
+      {"kind":"card","name":"Restore 0 shade","start":0.231,"time":1.138,"at":[-2.539,1.317,0.312],"face":"camera","texture":"plus","size":1.16614,"color":"#5de093","rotation":-9,"spin":13,"move":[-0.213,2.286,0],"light":0.081,"fade":[[0,0.28],[0.247,0.031],[0.673,0.071],[1,1]],"grow":[[0,0.094],[0.31,0.987],[0.49,0.92],[0.767,0.949],[1,0.29]],"ease":"inout","z":0.002},
+      {"kind":"card","name":"Restore 0 face","start":0.231,"time":1.138,"at":[-2.539,1.317,0.312],"face":"camera","texture":"plus","size":0.99736,"color":"#5de093","rotation":-9,"spin":13,"move":[-0.213,2.286,0],"light":0.081,"fade":[[0,0.28],[0.247,0.031],[0.673,0.071],[1,1]],"grow":[[0,0.094],[0.31,0.987],[0.49,0.92],[0.767,0.949],[1,0.29]],"ease":"inout","z":0.013,"brightness":1.36},
+      {"kind":"card","name":"Restore 1 rim","start":0.488,"time":1.138,"at":[2.291,2.418,-0.527],"face":"camera","texture":"plus","size":1.38149,"color":"#095143","rotation":9,"spin":-13,"move":[0.213,2.286,0],"light":0.081,"fade":[[0,0.28],[0.247,0.031],[0.673,0.071],[1,1]],"grow":[[0,0.094],[0.31,0.987],[0.49,0.92],[0.767,0.949],[1,0.29]],"ease":"inout","z":-0.023},
+      {"kind":"card","name":"Restore 1 shade","start":0.488,"time":1.138,"at":[2.291,2.418,-0.527],"face":"camera","texture":"plus","size":1.26935,"color":"#5de093","rotation":9,"spin":-13,"move":[0.213,2.286,0],"light":0.081,"fade":[[0,0.28],[0.247,0.031],[0.673,0.071],[1,1]],"grow":[[0,0.094],[0.31,0.987],[0.49,0.92],[0.767,0.949],[1,0.29]],"ease":"inout","z":0.002},
+      {"kind":"card","name":"Restore 1 face","start":0.488,"time":1.138,"at":[2.291,2.418,-0.527],"face":"camera","texture":"plus","size":1.08563,"color":"#5de093","rotation":9,"spin":-13,"move":[0.213,2.286,0],"light":0.081,"fade":[[0,0.28],[0.247,0.031],[0.673,0.071],[1,1]],"grow":[[0,0.094],[0.31,0.987],[0.49,0.92],[0.767,0.949],[1,0.29]],"ease":"inout","z":0.013,"brightness":1.36},
+      {"kind":"card","name":"Restore 2 rim","start":0.745,"time":1.138,"at":[-2.013,3.886,-0.712],"face":"camera","texture":"plus","size":1.17769,"color":"#095143","rotation":-9,"spin":13,"move":[-0.213,2.286,0],"light":0.081,"fade":[[0,0.28],[0.247,0.031],[0.673,0.071],[1,1]],"grow":[[0,0.094],[0.31,0.987],[0.49,0.92],[0.767,0.949],[1,0.29]],"ease":"inout","z":-0.023},
+      {"kind":"card","name":"Restore 2 shade","start":0.745,"time":1.138,"at":[-2.013,3.886,-0.712],"face":"camera","texture":"plus","size":1.08209,"color":"#5de093","rotation":-9,"spin":13,"move":[-0.213,2.286,0],"light":0.081,"fade":[[0,0.28],[0.247,0.031],[0.673,0.071],[1,1]],"grow":[[0,0.094],[0.31,0.987],[0.49,0.92],[0.767,0.949],[1,0.29]],"ease":"inout","z":0.002},
+      {"kind":"card","name":"Restore 2 face","start":0.745,"time":1.138,"at":[-2.013,3.886,-0.712],"face":"camera","texture":"plus","size":0.92547,"color":"#5de093","rotation":-9,"spin":13,"move":[-0.213,2.286,0],"light":0.081,"fade":[[0,0.28],[0.247,0.031],[0.673,0.071],[1,1]],"grow":[[0,0.094],[0.31,0.987],[0.49,0.92],[0.767,0.949],[1,0.29]],"ease":"inout","z":0.013,"brightness":1.36},
+      {"kind":"light","name":"Leaf light","start":0.172,"time":1.647,"at":[0,1.371,0],"color":"#54df89","brightness":3.381,"range":6.212,"fade":[0.964,0.261,0.157,0.38,1],"move":[0,1.773,0]},
+      {"kind":"sound","sound":"Heal","start":0,"volume":0.6,"pitch":1}
     ]
   }
 }

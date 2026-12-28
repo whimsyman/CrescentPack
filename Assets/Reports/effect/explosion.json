@@ -1,102 +1,240 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 8,
+  "sweepBeamsReduced": 8,
   "schema": 1,
-  "duration": 2.2,
+  "duration": 1.981,
   "loop": false,
   "samples": [
-    0.048,
-    0.1654,
-    0.3895,
-    0.6562,
-    0.955,
-    1.2751,
-    1.6272
+    0.033,
+    0.081,
+    0.139,
+    0.253,
+    0.388,
+    0.63,
+    0.977
   ],
-  "peakParticles": 112,
-  "emitted": 112,
-  "debris": 12,
-  "textures": 7,
-  "whiteFraction": 0.0118,
-  "daylightFraction": 0.4853,
-  "overdraw": 0.8033,
+  "peakParticles": 235,
+  "emitted": 253,
+  "debris": 8,
+  "textures": 13,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 70,
+  "reviewProps": 0,
+  "whiteFraction": 0.0134,
+  "daylightFraction": 0.1702,
+  "overdraw": 0.4943,
   "review": [],
   "timeline": [
     {
+      "kind": "card",
+      "name": "Scald",
+      "start": 0,
+      "end": 1.912,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Fracture",
+      "start": 0.023,
+      "end": 1.751,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Air striking ground",
+      "start": 0.016,
+      "end": 0.478,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Shock pressure",
+      "start": 0.01,
+      "end": 0.492,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Pre-flash",
+      "start": 0,
+      "end": 0.113,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Broken silhouette",
+      "start": 0,
+      "end": 0.279,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Flash",
+      "start": 0,
+      "end": 0.176,
+      "minQuality": 0
+    },
+    {
       "kind": "screen",
-      "name": "impact frame",
-      "start": 0,
-      "end": 0.08
+      "name": "Short grade",
+      "start": 0.004,
+      "end": 0.086,
+      "minQuality": 0.7
     },
     {
       "kind": "card",
-      "name": "flash",
-      "start": 0,
-      "end": 0.11
+      "name": "Boil 1",
+      "start": 0.024,
+      "end": 1.07,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "ring",
-      "start": 0.02,
-      "end": 0.42
+      "name": "Boil 2",
+      "start": 0.061,
+      "end": 1.372,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "ground ring",
-      "start": 0.03,
-      "end": 0.53
+      "name": "Boil 3",
+      "start": 0.038,
+      "end": 1.301,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Boil 4",
+      "start": 0.134,
+      "end": 1.453,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Boil 5",
+      "start": 0.106,
+      "end": 1.01,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Live centre 1",
+      "start": 0.01,
+      "end": 0.4734,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Live centre 2",
+      "start": 0.047,
+      "end": 0.6278,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Live centre 3",
+      "start": 0.024,
+      "end": 0.5835,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Live centre 4",
+      "start": 0.12,
+      "end": 0.7043,
+      "minQuality": 0
+    },
+    {
+      "kind": "shape",
+      "name": "Expanding heart",
+      "start": 0.013,
+      "end": 0.144,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "fire",
-      "start": 0,
-      "end": 0.75
+      "name": "Dust across the ground",
+      "start": 0.039,
+      "end": 0.792,
+      "minQuality": 0.5
     },
     {
       "kind": "particles",
-      "name": "smoke",
-      "start": 0.06,
-      "end": 1.96
+      "name": "Hot dots",
+      "start": 0.231,
+      "end": 1.298,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "streaks",
-      "start": 0,
-      "end": 0.6
+      "name": "Fire in cracks",
+      "start": 0.071,
+      "end": 0.992,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "embers",
-      "start": 0.05,
-      "end": 1.85
+      "name": "Ejected trails",
+      "start": 0.003,
+      "end": 0.55,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Cooling embers",
+      "start": 0.071,
+      "end": 1.232,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Soot in the air",
+      "start": 0.209,
+      "end": 1.981,
+      "minQuality": 0.65
     },
     {
       "kind": "chunks",
-      "name": "debris",
-      "start": 0,
-      "end": 1.6
-    },
-    {
-      "kind": "card",
-      "name": "scorch",
-      "start": 0.05,
-      "end": 2.15
+      "name": "Masonry",
+      "start": 0.039,
+      "end": 1.125,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
+      "name": "Flare",
       "start": 0,
-      "end": 0.7
+      "end": 0.914,
+      "minQuality": 0
     },
     {
       "kind": "shake",
-      "name": "shake",
-      "start": 0,
-      "end": 0.6
+      "name": "Kick",
+      "start": 0.031,
+      "end": 0.344,
+      "minQuality": 0
     },
     {
       "kind": "sound",
       "name": "sound",
       "start": 0,
-      "end": 0
+      "end": 0,
+      "minQuality": 0
     }
   ]
 }

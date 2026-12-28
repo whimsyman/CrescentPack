@@ -1,81 +1,24 @@
 {
-  "about": "Close footfall with a hard sole slipping. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "about": "A sole grips a frozen sheet, breaking the thin top layer. A bright snap travels through the ice under a short skid.",
   "spec": {
-    "variants": 5,
     "mono": true,
+    "variants": 5,
+    "punch": 0.086,
+    "highpass": 65,
     "peakDb": -8,
-    "room": 0.028,
-    "punch": 0.055,
-    "seed": 21828,
+    "room": 0.071,
+    "seed": 10233,
     "layers": [
-      {
-        "wave": "sine",
-        "time": 0.111,
-        "volume": 0.24,
-        "drive": 0.4,
-        "pitch": [
-          245,
-          96
-        ],
-        "attack": 0.009,
-        "curve": 1.6
-      },
-      {
-        "wave": "struck",
-        "time": 0.17550000000000002,
-        "volume": 0.224,
-        "material": "glass",
-        "decay": 0.16848000000000002,
-        "pitch": 456,
-        "attack": 0.004
-      },
-      {
-        "wave": "noise",
-        "time": 0.13770000000000002,
-        "volume": 0.68,
-        "high": 972,
-        "low": [
-          4075.4999999999995,
-          7150
-        ],
-        "attack": 0.009,
-        "curve": 1.35
-      },
-      {
-        "wave": "scrape",
-        "time": 0.132,
-        "volume": 0.33440000000000003,
-        "grain": 279,
-        "pitch": [
-          1250,
-          2214
-        ],
-        "start": 0.039,
-        "attack": 0.017
-      },
-      {
-        "wave": "noise",
-        "time": 0.14040000000000002,
-        "volume": 0.57,
-        "high": 631.8000000000001,
-        "low": 4647.5,
-        "attack": 0.018,
-        "start": 0.089,
-        "curve": 1.9
-      },
-      {
-        "wave": "scrape",
-        "time": 0.122,
-        "volume": 0.144,
-        "attack": 0.032,
-        "low": 1482,
-        "grain": 240,
-        "pitch": [
-          326,
-          576
-        ],
-        "start": 0.078
-      }
+      {"wave":"rumble","start":0,"time":0.10439,"volume":0.347,"low":[465,271,152],"high":69,"drive":0.358,"attack":0.00252,"curve":3.69},
+      {"wave":"struck","start":0.003,"time":0.12994,"volume":0.269,"material":"drum","pitch":141,"decay":0.13651,"low":1736,"attack":0.00229,"curve":0.742},
+      {"wave":"struck","start":0.001,"time":0.08833,"volume":0.152,"material":"wood","pitch":356.73,"decay":0.08497,"attack":0.0012,"high":222,"low":1863,"curve":1.14},
+      {"wave":"rustle","start":0.002,"time":0.12775,"volume":0.232,"pitch":[1319.36,711.76],"grain":237,"attack":0.00252,"curve":2.24,"ringTime":0.019,"low":1736,"high":341},
+      {"wave":"rumble","start":0.052,"time":0.08468,"volume":0.319,"low":[634,227,95],"high":95,"drive":0.192,"attack":0.0028,"curve":4.33,"jitter":0.007},
+      {"wave":"rustle","start":0.041,"time":0.1095,"volume":0.29,"pitch":[2343.6,1354.08],"grain":174,"attack":0.013,"curve":2.714,"ringTime":0.024,"low":2048.48,"high":438,"jitter":0.008},
+      {"wave":"struck","start":0.003,"time":0.213,"volume":0.359,"material":"ice","pitch":665,"decay":0.276,"low":4974,"high":400},
+      {"wave":"fracture","start":0.007,"time":0.159,"volume":0.476,"material":"ice","pitch":1815,"grain":82,"ringTime":0.153,"low":7812,"high":1458,"bounces":1,"scatter":1.37,"curve":3.18},
+      {"wave":"rustle","start":0.066,"time":0.173,"volume":0.228,"pitch":[3224,1723,896],"grain":334,"attack":0.017,"curve":1.35,"high":[1136,486],"low":5597,"ringTime":0.036,"peak":0.31,"jitter":0.011},
+      {"wave":"fracture","start":0.089,"time":0.161,"volume":0.312,"material":"ice","pitch":2469,"grain":23,"ringTime":0.104,"high":977,"low":7906,"bounces":2,"jitter":0.019}
     ]
   }
 }

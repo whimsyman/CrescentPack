@@ -6,7 +6,7 @@ summary: "The potion gesture starts a quiet spiral of healing particles as the c
 
 The potion gesture starts a quiet spiral of healing particles as the cup tips toward the face.
 
-**Motion** Potion Drink · **Marker** Drink · 0.70 s · **Visual** Heal · **Sound** Heal
+**Motion** Potion Drink · **Marker** Drink · 0.73 s · **Visual** Heal · **Sound** Heal
 
 ## Linked actions
 
@@ -16,7 +16,7 @@ The potion gesture starts a quiet spiral of healing particles as the cup tips to
 
 | Event | Frame | Time (s) |
 | --- | --- | --- |
-| Drink | 21 | 0.7 |
+| Drink | 44 | 0.733 |
 
 The slowest measured audio onset is 16.58 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
 
@@ -35,8 +35,14 @@ The slowest measured audio onset is 16.58 ms after the cue. Compare that take ag
     0
   ],
   "view": {
-    "distance": 14.2,
-    "angle": 38
+    "look": [
+      0,
+      3.071,
+      -0.12
+    ],
+    "distance": 8.317,
+    "angle": -42,
+    "rise": 11
   }
 }
 ```

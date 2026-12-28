@@ -1,15 +1,28 @@
 {
-  "about": "A big explosion in 2 seconds: crack, boom, body, debris. The crack is over before the boom peaks. Debris is crackle that thins out, starting late, so the ear believes something broke.",
+  "about": "Short pressure crack and a broad rolling blast. Stone and metal scatter in two distinct groups as the pressure dissipates.",
   "spec": {
+    "mono": true,
     "variants": 3,
-    "room": 0.45,
-    "punch": 0.75,
+    "punch": 0.322,
+    "highpass": 37,
+    "peakDb": -4.5,
+    "room": 0.384,
+    "seed": 17239,
     "layers": [
-      {"wave": "noise", "time": 0.06, "attack": 0.0005, "decay": 0.05, "high": 900, "volume": 1.0},
-      {"wave": "sine", "time": 0.9, "attack": 0.002, "pitch": [[0, 150], [0.15, 62], [1, 30]], "decay": 0.8, "drive": 3, "volume": 0.6},
-      {"wave": "noise", "time": 1.4, "attack": 0.004, "decay": 1.2, "curve": 4, "low": [[0, 6500], [0.2, 1500], [1, 220]], "drive": 4, "wide": 0.6, "volume": 0.9},
-      {"wave": "rumble", "time": 2.0, "attack": 0.03, "decay": 1.8, "low": 240, "wide": 0.7, "volume": 0.7},
-      {"wave": "crackle", "time": 1.3, "start": 0.18, "decay": 1.1, "grain": 130, "low": 4200, "high": 450, "wide": 0.9, "volume": 0.8}
+      {"wave":"rumble","start":0,"time":0.691,"volume":0.689,"low":[639,258,94],"high":48,"drive":0.893,"curve":4.603,"attack":0.003},
+      {"wave":"sine","start":0.003,"time":0.281,"volume":0.481,"pitch":[101,54,39],"attack":0.003,"low":173,"drive":1.641,"curve":5.4},
+      {"wave":"rustle","start":0.009,"time":0.237,"volume":0.602,"pitch":[1452,723],"grain":214,"attack":0.008,"curve":1.35,"ringTime":0.048,"high":287,"low":3764},
+      {"wave":"rush","start":0.017,"time":0.537,"volume":0.558,"pitch":[641,1712,437],"attack":0.052,"hold":0.022,"curve":1.28,"closest":0.218,"high":254,"low":2789,"jitter":0.009},
+      {"wave":"noise","start":0,"time":0.159,"volume":0.886,"high":722,"low":[11534,2716,1176],"attack":0.0006,"drive":0.816,"curve":5.79},
+      {"wave":"rumble","start":0.004,"time":1.27,"volume":0.976,"low":[1821,667,155,73],"high":51,"drive":1.347,"attack":0.006,"curve":3.36},
+      {"wave":"rumble","start":0.031,"time":1.842,"volume":0.717,"low":[987,345,593,121],"high":74,"drive":0.979,"attack":0.102,"curve":2.63},
+      {"wave":"noise","start":0.019,"time":0.771,"volume":0.786,"high":352,"low":[6939,3732,1663,737],"attack":0.042,"curve":3.13,"drive":0.518},
+      {"wave":"fracture","start":0.083,"time":0.774,"volume":0.872,"material":"stone","pitch":1149,"grain":126,"ringTime":0.314,"jitter":0.011,"low":7843,"high":471,"scatter":1.34,"curve":2.18,"attack":0.029,"bounces":2},
+      {"wave":"fracture","start":0.163,"time":0.629,"volume":0.342,"material":"metal","pitch":815,"grain":31,"ringTime":0.106,"jitter":0.018,"high":584,"low":4568,"bounces":2},
+      {"wave":"struck","start":0.382,"time":0.327,"volume":0.459,"material":"stone","pitch":194,"decay":0.314574,"attack":0.0018,"low":2154,"jitter":0.057},
+      {"wave":"rush","start":0.297,"time":1.472,"volume":0.738,"pitch":[831,2177,571],"attack":0.106,"hold":0.081,"curve":1.28,"closest":0.149,"jitter":0.042,"low":3531,"high":249},
+      {"wave":"crackle","start":0.313,"time":1.435,"volume":0.577,"jitter":0.039,"grain":834,"high":2165,"low":[7281,3644],"curve":2.11},
+      {"wave":"fracture","start":0.513,"time":1.146,"volume":0.429,"material":"stone","pitch":1418,"grain":32,"ringTime":0.229,"jitter":0.096,"high":571,"low":5814,"bounces":3,"scatter":1.54,"curve":1.72}
     ]
   }
 }

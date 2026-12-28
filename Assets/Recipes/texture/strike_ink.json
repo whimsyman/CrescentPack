@@ -1,0 +1,13 @@
+{
+  "about": "A hard uneven contact burst with sparse separated needles. Rotate the silhouette to face the attack.",
+  "spec": {
+    "shape": "impact",
+    "size": 1024,
+    "frames": 1,
+    "points": 13,
+    "width": 0.342,
+    "rough": 0.81,
+    "seed": 123,
+    "color": "#ffc768"
+  }
+}

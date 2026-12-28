@@ -1,0 +1,361 @@
+{
+  "schema": 1,
+  "marker": "Hit",
+  "time": 0.4333333373069763,
+  "events": [
+    {
+      "name": "Hit",
+      "value": "",
+      "authored": 0.4333299994468689,
+      "frame": 26,
+      "time": 0.4333333373069763
+    }
+  ],
+  "previewEvents": 1,
+  "previewFps": 30,
+  "previewFrames": 46,
+  "maxAudioOnsetMs": 0.1814059019088745,
+  "animation": {
+    "schema": 1,
+    "rig": "R15",
+    "fps": 60.0,
+    "duration": 0.9666666388511658,
+    "loop": false,
+    "frames": 59,
+    "peakSpeed": 94.09132385253906,
+    "peakTime": 0.3583333194255829,
+    "maxTurn": 50.3206901550293,
+    "turnJoint": "RightUpperArm",
+    "floorPenetration": 0.004995822906494141,
+    "lowestBodyPart": "RightLowerLeg",
+    "lowestAt": 0.5833333134651184,
+    "markers": [
+      {
+        "name": "Hit",
+        "value": "",
+        "authored": 0.4333299994468689,
+        "frame": 26,
+        "time": 0.4333333373069763
+      }
+    ],
+    "review": [],
+    "previewFps": 30,
+    "previewFrames": 41,
+    "equipment": {
+      "item": "hammer",
+      "length": 1.5779999494552612,
+      "contact": [
+        0.0,
+        -0.5329999923706055,
+        -1.861999988555908
+      ],
+      "driven": true,
+      "prop": {
+        "set": "daywork",
+        "model": "MasonsHammer",
+        "rotation": [
+          [
+            -4.3711388286737935e-8,
+            0.0,
+            1.0
+          ],
+          [
+            -1.0,
+            -4.3711388286737935e-8,
+            -4.3711388286737935e-8
+          ],
+          [
+            4.3711388286737935e-8,
+            -1.0,
+            1.910685465164705e-15
+          ]
+        ],
+        "contact": [
+          0.5329999327659607,
+          1.861999988555908,
+          2.3298166951235544e-8
+        ]
+      },
+      "mount": [
+        -92.58590698242188,
+        -13.29897689819336,
+        9.829684257507324
+      ],
+      "supportMount": null,
+      "handOffset": [
+        0.0,
+        -0.15,
+        0.0
+      ],
+      "mountRotation": [
+        [
+          0.9588961601257324,
+          -0.16614177823066711,
+          -0.23003235459327695
+        ],
+        [
+          0.2187221646308899,
+          -0.08368600159883499,
+          0.9721920490264891
+        ],
+        [
+          -0.18077221512794495,
+          -0.982544481754303,
+          -0.04390731453895569
+        ]
+      ],
+      "support": null,
+      "supportMountRotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "contacts": [
+      {
+        "name": "Hit",
+        "time": 0.4333333373069763,
+        "tip": [
+          0.000013947486877441406,
+          1.2120437622070312,
+          -3.081014633178711
+        ],
+        "right": [
+          0.774345338344574,
+          2.26701021194458,
+          -1.6532217264175415
+        ],
+        "left": [
+          -1.3713493347167969,
+          1.9059302806854248,
+          -1.7000610828399658
+        ],
+        "target": [
+          0.0,
+          1.212000012397766,
+          -3.0810000896453857
+        ],
+        "miss": 0.00004816733780899085
+      }
+    ],
+    "wristBend": [
+      56.13663482666016,
+      0.0
+    ],
+    "maxGripError": 0.0019463070202618835,
+    "maxSupportError": 0.0,
+    "shaftClearance": [
+      {
+        "part": "UpperTorso",
+        "clearance": 0.013894997537136078,
+        "frame": 26,
+        "time": 0.4333333373069763
+      },
+      {
+        "part": "Head",
+        "clearance": 0.24587637186050415,
+        "frame": 20,
+        "time": 0.3333333432674408
+      }
+    ],
+    "lowestTip": 1.2120437622070312,
+    "lowestTipFrame": 26
+  },
+  "effect": {
+    "lightningBeams": 0,
+    "lightningBeamsReduced": 0,
+    "previewQuality": 1,
+    "phonePreview": false,
+    "facetBeams": 0,
+    "facetBeamsReduced": 0,
+    "sweepBeams": 0,
+    "sweepBeamsReduced": 0,
+    "schema": 1,
+    "duration": 0.898,
+    "loop": false,
+    "samples": [
+      0.02,
+      0.056,
+      0.114,
+      0.189,
+      0.286,
+      0.454,
+      0.612
+    ],
+    "peakParticles": 97,
+    "emitted": 97,
+    "debris": 5,
+    "textures": 6,
+    "edgeContact": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "previewFps": 30,
+    "previewFrames": 38,
+    "reviewProps": 1,
+    "whiteFraction": 0.005,
+    "daylightFraction": 0.0888,
+    "overdraw": 0.1175,
+    "review": [],
+    "timeline": [
+      {
+        "kind": "card",
+        "name": "Contact",
+        "start": 0,
+        "end": 0.174,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Warm flash",
+        "start": 0,
+        "end": 0.355,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Hard metal",
+        "start": 0.013,
+        "end": 0.154,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Shear -1",
+        "start": 0.003,
+        "end": 0.279,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Shear 1",
+        "start": 0.003,
+        "end": 0.484,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Crown",
+        "start": 0.019,
+        "end": 0.412,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Hot filings",
+        "start": 0.082,
+        "end": 0.699,
+        "minQuality": 0
+      },
+      {
+        "kind": "chunks",
+        "name": "Iron flakes",
+        "start": 0.041,
+        "end": 0.753,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Scale vapor",
+        "start": 0.103,
+        "end": 0.898,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Light on tool",
+        "start": 0,
+        "end": 0.318,
+        "minQuality": 0
+      },
+      {
+        "kind": "sound",
+        "name": "sound",
+        "start": 0,
+        "end": 0,
+        "minQuality": 0
+      }
+    ]
+  },
+  "sound": {
+    "versions": [
+      {
+        "seconds": 0.9333560090702948,
+        "peakDb": -3.9999997170243584,
+        "rmsDb": -20.378075951078195,
+        "monoDb": 8.871812692290152e-14,
+        "bandLimitedMonoDb": -0.7864763888613304,
+        "crestDb": 16.378076234053836,
+        "peakMs": 3.492063522338867,
+        "clippedFrames": 0,
+        "dc": [
+          0.00014980845430087112,
+          0.00014980845430087112
+        ],
+        "seamRatio": 0.0,
+        "seamLevelDb": 6.49285174846564,
+        "onsetMs": 0.1587301641702652
+      },
+      {
+        "seconds": 0.9372335600907028,
+        "peakDb": -3.9999997170243584,
+        "rmsDb": -20.610788754187706,
+        "monoDb": 1.9286549331065313e-13,
+        "bandLimitedMonoDb": -0.771168995822279,
+        "crestDb": 16.610789037163347,
+        "peakMs": 17.50566864013672,
+        "clippedFrames": 0,
+        "dc": [
+          -0.00010930923230724112,
+          -0.00010930923230724112
+        ],
+        "seamRatio": 0.0,
+        "seamLevelDb": 6.686783210740559,
+        "onsetMs": 0.1814059019088745
+      },
+      {
+        "seconds": 0.930748299319728,
+        "peakDb": -3.9999997170243584,
+        "rmsDb": -19.44447319574128,
+        "monoDb": 5.4966665593537026e-14,
+        "bandLimitedMonoDb": -0.8134422893811827,
+        "crestDb": 15.44447347871692,
+        "peakMs": 6.349206447601318,
+        "clippedFrames": 0,
+        "dc": [
+          1.742150617704928e-6,
+          1.742150617704928e-6
+        ],
+        "seamRatio": 0.0,
+        "seamLevelDb": 6.415898359083577,
+        "onsetMs": 0.13605442643165588
+      }
+    ],
+    "sampleRate": 44100,
+    "channels": "mono",
+    "loop": false,
+    "bandsPercent": [
+      6.6232523918151855,
+      72.49320983886719,
+      20.883544921875
+    ]
+  },
+  "review": []
+}

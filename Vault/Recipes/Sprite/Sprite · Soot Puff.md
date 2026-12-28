@@ -22,6 +22,6 @@ A looping sheet of soft billows for a train exhaust or fading footprint.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/soot_puff.json`.
+Source recipe in the pack is `Assets/Recipes/texture/soot_puff.json`. The matching measurements are in `Assets/Reports/texture/soot_puff.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

@@ -1,0 +1,13 @@
+{
+  "about": "An orchard bloom with five broad petals, a ring and an opening for the center.",
+  "spec": {
+    "shape": "bloom",
+    "size": 1024,
+    "frames": 1,
+    "points": 5,
+    "width": 0.334,
+    "rough": 0.423,
+    "seed": 829,
+    "color": "#ffa0a9"
+  }
+}

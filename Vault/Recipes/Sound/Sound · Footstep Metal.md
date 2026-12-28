@@ -1,35 +1,41 @@
 ---
 tags: ["assets", "recipe", "sound"]
-summary: "Close footfall with short metal resonance. Trigger on the planted-foot marker and rotate takes without immediate repeats."
+summary: "Reinforced steel walkway. A muted sole over a hollow panel, followed by the short chatter of a loose fastener."
 ---
 # Sound · Footstep Metal
 
-Close footfall with short metal resonance. Trigger on the planted-foot marker and rotate takes without immediate repeats.
+Reinforced steel walkway. A muted sole over a hollow panel, followed by the short chatter of a loose fastener.
 
-**Duration** 0.34 s · **Takes** 5 · **Peak** -8.0 dBFS · **Format** Mono WAV
+**Duration** 0.37 s · **Takes** 5 · **Peak** -8.0 dBFS · **Format** Mono WAV
 
 ## Rendered takes
 
 | Take | Time (s) | Peak (dBFS) | RMS (dBFS) | Mono change (dB) | Onset (ms) | Seam ratio |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 0.341 | -8 | -21.444 | 0 | 0.567 | 0 |
-| 2 | 0.343 | -8 | -20.809 | 0 | 0.499 | 0 |
-| 3 | 0.344 | -8 | -21.068 | 0 | 0.454 | 0 |
-| 4 | 0.33 | -8 | -20.926 | 0 | 0.59 | 0 |
-| 5 | 0.351 | -8 | -21.794 | 0 | 0.522 | 0 |
+| 1 | 0.371 | -8 | -23.799 | -0 | 0.227 | 0 |
+| 2 | 0.383 | -8 | -24.623 | -0 | 0.159 | 0 |
+| 3 | 0.379 | -8 | -25.163 | -0 | 0.34 | 0 |
+| 4 | 0.376 | -8 | -25.042 | -0 | 0.431 | 0 |
+| 5 | 0.368 | -8 | -25.46 | -0 | 0.454 | 0 |
 
 ## Layer timing
 
 | Source | Material | Start (s) | Duration (s) | Gain |
 | --- | --- | --- | --- | --- |
-| sine |  | 0 | 0.111 | 0.24 |
-| struck | metal | 0 | 0.208 | 0.224 |
-| noise |  | 0 | 0.163 | 0.68 |
-| struck | metal | 0.031 | 0.34 | 0.185 |
-| noise |  | 0.089 | 0.166 | 0.57 |
-| scrape |  | 0.078 | 0.122 | 0.144 |
+| rumble |  | 0 | 0.104 | 0.551 |
+| struck | drum | 0.003 | 0.13 | 0.177 |
+| struck | wood | 0.001 | 0.088 | 0.19 |
+| rustle |  | 0.002 | 0.128 | 0.481 |
+| rumble |  | 0.046 | 0.085 | 0.319 |
+| rustle |  | 0.035 | 0.11 | 0.29 |
+| struck | metal | 0 | 0.346 | 0.281 |
+| struck | blade | 0.003 | 0.184 | 0.341 |
+| rustle |  | 0.006 | 0.097 | 0.518 |
+| struck | metal | 0.051 | 0.25 | 0.158 |
+| fracture | metal | 0.066 | 0.193 | 0.221 |
+| rumble |  | 0.002 | 0.143 | 0.393 |
 
-The latest measured onset is 0.59 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
+The latest measured onset is 0.45 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
 
 ## Files
 

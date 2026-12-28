@@ -1,157 +1,37 @@
 {
-  "about": "A small brass outline snaps shut above the pickup while a bright glint and tiny squares lift away.",
+  "about": "A struck gold coin flips once, exposing the thin edge, and rises out of a small bronze shadow. Anchor to the pickup. Keep decorative glints off the gameplay reticle.",
   "spec": {
-    "layers": [
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0,
-        "time": 0.32,
-        "at": [
-          0,
-          1,
-          0
-        ],
-        "size": 2.2,
-        "grow": [
-          1.12,
-          1,
-          0.22
-        ],
-        "color": "#bd7620",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.04,
-        "face": "camera"
-      },
-      {
-        "kind": "card",
-        "name": "star",
-        "texture": "star",
-        "start": 0.09,
-        "time": 0.85,
-        "at": [
-          0,
-          0.97,
-          0
-        ],
-        "size": 1.8,
-        "grow": [
-          0.1,
-          1.14,
-          0.96,
-          0.98,
-          0.78
-        ],
-        "color": "#ffb334",
-        "fade": [
-          0,
-          0,
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.12,
-        "face": "camera",
-        "move": [
-          0,
-          1.6,
-          0
-        ],
-        "ease": "out"
-      },
-      {
-        "kind": "card",
-        "name": "glow",
-        "texture": "glow",
-        "start": 0.135,
-        "time": 0.7,
-        "at": [
-          0,
-          0.97,
-          0
-        ],
-        "size": 3.7,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#ffb334",
-        "fade": [
-          0.39,
-          0.62,
-          1
-        ],
-        "light": 0.34,
-        "face": "camera",
-        "move": [
-          0,
-          1.6,
-          0
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "square",
-        "texture": "square",
-        "start": 0.12,
-        "time": 0.2,
-        "at": [
-          0,
-          1,
-          0
-        ],
-        "count": 10,
-        "color": "#ffb334",
-        "light": 0.18,
-        "life": [
-          0.24,
-          0.54
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          0.2,
-          0.33,
-          0.12
-        ],
-        "speed": [
-          3,
-          7
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          -8,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ]
-      }
-    ],
     "view": {
-      "person": false,
-      "distance": 4.55,
       "look": [
         0,
-        1.64,
+        1.261,
         0
-      ]
-    }
+      ],
+      "distance": 3.831,
+      "angle": 21,
+      "rise": 11,
+      "samples": [
+        0.032,
+        0.081,
+        0.177,
+        0.25,
+        0.303,
+        0.387,
+        0.489
+      ],
+      "person": false,
+      "backDistance": 4.024,
+      "backRise": 16
+    },
+    "layers": [
+      {"kind":"card","name":"Contact","start":0,"time":0.539,"at":[0,0.023,0],"flat":true,"texture":"glow","size":2.816,"color":"#37231f","light":0,"fade":[0.02,0.019,0.11,0.46,1],"grow":[[0,0.25],[0.13,1],[0.8,0.96],[1,0.61]]},
+      {"kind":"facet","name":"Struck rim","start":0,"time":0.572,"at":[0,0.773,0],"form":"coin","radius":0.592,"height":0.146,"color":["#d07719","#f0971d","#f89922","#fab61f"],"turn":[-79,-29,7],"spin":[6,41,397],"move":[0,1.213,0],"ease":"out","size":[[0,0.419],[0.192,1.071],[0.278,0.949],[0.536,1],[0.807,0.817],[1,0.043]],"fade":[0.12,0,0,0.017,0,0.056,1],"light":0,"sides":10,"ink":"#9b3d18","edge":"#fff798"},
+      {"kind":"facet","name":"Inlay","start":0,"time":0.572,"at":[0,0.773,0],"form":"gem","radius":0.413,"height":0.236,"color":"#eb8e11","turn":[-79,-29,7],"spin":[6,41,397],"move":[0,1.213,0],"ease":"out","size":[[0,0.419],[0.192,1.071],[0.278,0.949],[0.536,1],[0.807,0.817],[1,0.043]],"fade":[0.12,0,0,0.017,0,0.056,1],"light":0,"sides":4,"shoulder":0.5,"rim":0,"ink":"#fffda8","edge":"#fffad1","minQuality":0.631},
+      {"kind":"card","name":"Amber","start":0.031,"time":0.476,"at":[0,0.876,0],"face":"camera","texture":"glow","size":2.677,"color":"#ffad27","brightness":1.62,"fade":[0.892,0.813,0.593,1],"grow":[0.174,1,1.18,1.28],"move":[0,1.086,0],"z":-0.771},
+      {"kind":"card","name":"Spark","start":0.173,"time":0.337,"at":[0.432,1.733,-0.189],"face":"camera","texture":"gleam","size":1.44,"color":"#fff6aa","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":18,"spin":11,"fade":[0,0.011,0.32,1],"move":[-0.127,0.478,0]},
+      {"kind":"particles","name":"Loose gleams","start":0.057,"at":[0,0.649,0],"texture":"gleam","count":10,"life":[0.236,0.581],"speed":[1.237,5.472],"size":[0.037,0.313,0.236,0.011],"color":["#fffde4","#ffdf82","#f6a340","#d5631f"],"spread":[69,72],"rotation":[-38,34],"spin":[-41,53],"drag":2.157,"gravity":[0,-7.629,0],"brightness":1.437,"fade":[0.338,0.017,0.23,1]},
+      {"kind":"particles","name":"Specks","start":0.087,"at":[0,0.371,0],"texture":"square","count":11,"life":[0.296,0.587],"speed":[2.219,6.284],"size":[0.022,0.153,0.088,0.016],"color":["#fff79d","#feb939","#de7723"],"spin":[-241,271],"spread":38,"drag":2.817,"gravity":[0,-8.298,0],"light":0.29,"fade":[0.212,0.071,0.136,1]},
+      {"kind":"light","name":"Lift","start":0,"time":0.471,"at":[0,0.773,0],"color":"#ffb62a","brightness":2.386,"range":3.637,"fade":[0.491,0.154,0.318,1],"move":[0,0.741,0]}
+    ]
   }
 }

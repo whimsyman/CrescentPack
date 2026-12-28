@@ -1,198 +1,48 @@
 {
-  "about": "A plum ring tightens followed by inward shards and an abrupt dark center. Follow the outlines on bright ground.",
+  "about": "A tilted dark core bends three magenta streams around its rim and drags shards inward. The surrounding matter collapses at 1.02 seconds. Keep the force and damage on the server.",
   "spec": {
-    "layers": [
-      {
-        "kind": "card",
-        "name": "swirl",
-        "texture": "swirl",
-        "start": 0,
-        "time": 1.24,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 11,
-        "grow": [
-          1,
-          0.91,
-          0.62,
-          0.1
-        ],
-        "color": "#8e64d7",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.1,
-        "face": "flat",
-        "flat": true,
-        "spin": -250
-      },
-      {
-        "kind": "particles",
-        "name": "shard",
-        "texture": "shard",
-        "start": 0.025,
-        "time": 0.2,
-        "at": [
-          0,
-          2.65,
-          0
-        ],
-        "count": 38,
-        "color": [
-          "#8e64d7",
-          "#f46baf"
-        ],
-        "light": 0.18,
-        "life": [
-          0.8,
-          1
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          0.5,
-          0.35,
-          0
-        ],
-        "speed": 5,
-        "spread": 1,
-        "gravity": [
-          0,
-          0,
-          0
-        ],
-        "drag": 0,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "area": [
-          10,
-          8,
-          10
-        ],
-        "shape": "ball",
-        "surface": true,
-        "out": "in"
-      },
-      {
-        "kind": "card",
-        "name": "glow",
-        "texture": "glow",
-        "start": 0.4,
-        "time": 0.64,
-        "at": [
-          0,
-          2.65,
-          0
-        ],
-        "size": 6,
-        "grow": [
-          0.4,
-          1,
-          0.6,
-          0.1
-        ],
-        "color": "#170e36",
-        "fade": [
-          0.3,
-          0.1,
-          0.1,
-          0.15
-        ],
-        "light": 0,
-        "face": "camera"
-      },
-      {
-        "kind": "card",
-        "name": "star",
-        "texture": "star",
-        "start": 1.02,
-        "time": 0.18,
-        "at": [
-          0,
-          2.65,
-          0
-        ],
-        "size": 5,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": [
-          "#dcf8ff",
-          "#f46baf"
-        ],
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "camera",
-        "spin": 42
-      },
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 1.045,
-        "time": 0.32,
-        "at": [
-          0,
-          2.65,
-          0
-        ],
-        "size": 6.25,
-        "grow": [
-          0.24,
-          0.88,
-          1.1
-        ],
-        "color": "#f46baf",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "camera"
-      },
-      {
-        "kind": "light",
-        "start": 1.02,
-        "time": 0.19,
-        "at": [
-          0,
-          2.65,
-          0
-        ],
-        "color": "#f46baf",
-        "brightness": 1.4,
-        "range": 11,
-        "fade": [
-          0,
-          0.54,
-          1
-        ]
-      }
-    ],
     "view": {
-      "person": true,
-      "distance": 13
-    }
+      "look": [
+        0,
+        2.561,
+        0
+      ],
+      "distance": 11.97,
+      "angle": 37,
+      "rise": 13,
+      "samples": [
+        0.114,
+        0.249,
+        0.441,
+        0.688,
+        0.914,
+        1.046,
+        1.185
+      ],
+      "person": false,
+      "backRise": 27,
+      "backAngle": 165,
+      "backDistance": 12.812
+    },
+    "layers": [
+      {"kind":"card","name":"Mass","start":0,"time":1.457,"at":[0,0.087,0],"flat":true,"texture":"glow","size":12.91,"color":"#130c20","light":0,"fade":[0.02,0.019,0.11,0.46,1],"grow":[[0,0.25],[0.13,1],[0.8,0.96],[1,0.61]]},
+      {"kind":"card","name":"Eddy","start":0.093,"time":1.043,"at":[0,0.091,0],"flat":true,"texture":{"shape":"swirl","points":4,"seed":74,"width":0.46},"size":13.813,"color":["#291134","#8e458f","#461c74"],"light":0.113,"grow":[1.089,1,0.949,0.731,0.127],"spin":147,"fade":[0.819,0.23,0.257,0.29,0.171,1]},
+      {"kind":"sweep","name":"Pull","start":0.084,"time":0.932,"at":[0,0.132,0],"pattern":"ring","radius":5.61,"width":0.142,"color":["#7729aa","#ff89f9","#983bb3"],"grow":[1.013,0.966,0.811,0.437,0.076],"size":[0.716,0.994,0.921,0.119],"fade":[0.831,0.326,0.294,0.173,1],"edge":"#ff9af1","light":0.18},
+      {"kind":"card","name":"Accretion","start":0.013,"time":1.147,"at":[0,2.614,0],"face":"camera","texture":"glow","size":12.223,"color":"#7c39e0","brightness":1.62,"fade":[0.73,0.436,0.313,0.192,0.213,1],"grow":[[0,0.07],[0.236,0.837],[0.524,0.94],[0.812,1.087],[0.918,0.914],[1,0.018]]},
+      {"kind":"card","name":"Corona","start":0.013,"time":1.018,"at":[0,2.614,0],"face":"camera","texture":{"shape":"ring","width":0.097},"size":4.343,"color":["#9239e1","#ff7dca","#fbcec9"],"brightness":1.572,"grow":[[0,0.07],[0.236,0.837],[0.524,0.94],[0.812,1.087],[0.918,0.914],[1,0.018]],"z":0.027,"fade":[0.062,0,0.01,0.01,0.026]},
+      {"kind":"shape","name":"Event horizon","start":0.013,"time":1.018,"at":[0,2.614,0],"form":"ball","size":[[0,0.23415],[0.236,2.79976],[0.524,3.1443],[0.812,3.63601],[0.918,3.05733],[1,0.06021]],"color":"#0a0615","light":0,"fade":0,"ease":"linear"},
+      {"kind":"sweep","name":"Disk -1","start":0.037,"time":0.972,"at":[0,2.614,0],"pattern":"wind","radius":3.646,"width":1.119,"color":["#742587","#cd4dce","#a867f5","#6832b2"],"rotation":-41,"spin":294,"arc":203,"turn":[22,8,17],"bank":27,"twist":-47,"rise":0.416,"ink":"#180f26","edge":"#f5beff","grow":[1.333,1.016,0.821,0.749,0.09],"size":[0.104,0.828,1.043,0.917,0.321],"reach":0.394,"release":0.517,"light":0.273,"fade":[0.281,0.047,0.067,0.029,0.417]},
+      {"kind":"sweep","name":"Photons -1","start":0.113,"time":0.912,"at":[0,2.614,0],"pattern":"strand","radius":3.416,"width":0.096,"color":["#a663ff","#ffd5fa","#ff9fd7"],"rotation":41,"turn":[22,8,17],"spin":318,"arc":168,"grow":[1.571,1.164,1.044,0.84,0.087],"size":[0.387,1,0.691,0.078],"reach":0.218,"release":0.611,"light":0.297,"fade":[0.586,0.164,0.073,0.416,1]},
+      {"kind":"sweep","name":"Lens -1","start":0.097,"time":0.917,"at":[0,2.614,0],"pattern":"wind","radius":2.631,"width":0.416,"color":["#7728ae","#ff7ae8","#d788ff"],"rotation":147,"turn":[77,5,31],"spin":215,"arc":185,"bank":28,"twist":64,"grow":[1.167,0.863,0.944,0.991,0.163],"size":[0.373,0.789,0.918,0.089],"reach":0.296,"release":0.693,"light":0.241,"ink":"#2e0b68","edge":"#f5beff","fade":[0.721,0.19,0.183,0.14,0.729],"minQuality":0.573},
+      {"kind":"sweep","name":"Disk 1","start":0.08,"time":0.929,"at":[0,2.614,0],"pattern":"wind","radius":3.646,"width":1.119,"color":["#742587","#cd4dce","#a867f5","#6832b2"],"rotation":139,"spin":294,"arc":203,"turn":[22,8,17],"bank":27,"twist":-47,"rise":0.416,"ink":"#180f26","edge":"#f5beff","grow":[1.333,1.016,0.821,0.749,0.09],"size":[0.104,0.828,1.043,0.917,0.321],"reach":0.394,"release":0.517,"light":0.273,"fade":[0.281,0.047,0.067,0.029,0.417]},
+      {"kind":"sweep","name":"Photons 1","start":0.15,"time":0.875,"at":[0,2.614,0],"pattern":"strand","radius":3.416,"width":0.096,"color":["#a663ff","#ffd5fa","#ff9fd7"],"rotation":221,"turn":[22,8,17],"spin":318,"arc":168,"grow":[1.571,1.164,1.044,0.84,0.087],"size":[0.387,1,0.691,0.078],"reach":0.218,"release":0.611,"light":0.297,"fade":[0.586,0.164,0.073,0.416,1]},
+      {"kind":"sweep","name":"Lens 1","start":0.143,"time":0.871,"at":[0,2.614,0],"pattern":"wind","radius":2.631,"width":0.416,"color":["#7728ae","#ff7ae8","#d788ff"],"rotation":327,"turn":[77,5,31],"spin":215,"arc":185,"bank":28,"twist":64,"grow":[1.167,0.863,0.944,0.991,0.163],"size":[0.373,0.789,0.918,0.089],"reach":0.296,"release":0.693,"light":0.241,"ink":"#2e0b68","edge":"#f5beff","fade":[0.721,0.19,0.183,0.14,0.729],"minQuality":0.573},
+      {"kind":"particles","name":"Debris","start":0.062,"time":0.497,"at":[0,2.614,0],"texture":"shard","count":38,"life":[0.33,0.561],"speed":[9.719,13.092],"size":[0.143,0.434,0.363,0.031],"color":["#442a56","#b656d9","#e9abff"],"rotation":[0,180],"spin":[-348,391],"gravity":[0,0,0],"spread":2,"drag":0,"fade":[0.981,0.019,0.117,0.084,1],"light":0.137,"rate":97,"out":"in","shape":"ball","surface":true,"area":[11.542,11.542,11.542]},
+      {"kind":"light","name":"Reflected","start":0.134,"time":0.971,"at":[0,2.614,0],"color":"#a24bff","brightness":3.912,"range":8.614,"fade":[0.827,0.353,0.347,0.084,1]},
+      {"kind":"card","name":"Snap","start":0.951,"time":0.238,"at":[0,2.614,0],"face":"camera","texture":"gleam","size":10.817,"color":"#ffdcfb","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":18,"spin":0,"fade":[0,0.011,0.32,1]},
+      {"kind":"sweep","name":"Recoil","start":1.02,"time":0.349,"at":[0,2.614,0],"pattern":"ring","radius":5.34,"width":0.197,"color":["#ffbaff","#b73add","#ad7bff"],"grow":[[0,0.143],[0.347,0.807],[1,1]],"size":[1,0.72,0.29,0.032],"fade":[0.013,0.095,0.46,1],"turn":[22,8,17],"edge":"#ffe3ff","light":0.317},
+      {"kind":"particles","name":"Dust","start":1.023,"at":[0,2.614,0],"texture":"quill","count":23,"life":[0.174,0.453],"speed":[4.264,18.627],"size":[0.541,0.344,0.173,0.017],"color":["#ffeff7","#ed89e6","#833bda"],"spread":153,"drag":3.42,"gravity":[0,-5.8,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1]},
+      {"kind":"shake","name":"Pinch","start":1.014,"time":0.18,"at":[0,2.614,0],"amount":0.144,"range":45}
+    ]
   }
 }

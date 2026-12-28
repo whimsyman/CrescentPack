@@ -1,220 +1,120 @@
 {
-  "about": "A chest opens with a golden column of light. It falls away quickly to give the loot a clean silhouette.",
+  "about": "A brass lock catches, the lid springs back, and slivers of warm light throw a sea-green prize into view. Use the opening marker to begin. Bind the real award separately on the server.",
   "spec": {
-    "layers": [
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0.05,
-        "time": 0.41,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 6.8,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#ffb334",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true
-      },
-      {
-        "kind": "beam",
-        "name": "arc",
-        "start": 0.02,
-        "time": 0.65,
-        "to": [
-          0,
-          4.7,
-          0
-        ],
-        "width": [
-          0.65,
-          2.2
-        ],
-        "color": [
-          "#fff6a4",
-          "#ffb334"
-        ],
-        "grow": [
-          0.12,
-          1,
-          0.8,
-          0
-        ],
-        "fade": [
-          0.39,
-          0.58,
-          0.71,
-          1
-        ],
-        "light": 0.42,
-        "from": [
-          0,
-          0.55,
-          0
-        ]
-      },
-      {
-        "kind": "beam",
-        "name": "arc",
-        "start": 0.065,
-        "time": 0.65,
-        "to": [
-          -1.1,
-          4.7,
-          0
-        ],
-        "width": [
-          0.65,
-          2.2
-        ],
-        "color": [
-          "#fff6a4",
-          "#ffb334"
-        ],
-        "grow": [
-          0.12,
-          1,
-          0.8,
-          0
-        ],
-        "fade": [
-          0.39,
-          0.58,
-          0.71,
-          1
-        ],
-        "light": 0.42,
-        "from": [
-          0,
-          0.55,
-          0
-        ]
-      },
-      {
-        "kind": "beam",
-        "name": "arc",
-        "start": 0.11,
-        "time": 0.65,
-        "to": [
-          1.1,
-          4.7,
-          0
-        ],
-        "width": [
-          0.65,
-          2.2
-        ],
-        "color": [
-          "#fff6a4",
-          "#ffb334"
-        ],
-        "grow": [
-          0.12,
-          1,
-          0.8,
-          0
-        ],
-        "fade": [
-          0.39,
-          0.58,
-          0.71,
-          1
-        ],
-        "light": 0.42,
-        "from": [
-          0,
-          0.55,
-          0
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "star",
-        "texture": "star",
-        "start": 0.12,
-        "time": 0.2,
-        "at": [
-          0,
-          1,
-          0
-        ],
-        "count": 14,
-        "color": "#ffb334",
-        "light": 0.18,
-        "life": [
-          0.62,
-          1.12
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -88,
-          88
-        ],
-        "size": [
-          0.34,
-          0.75,
-          0
-        ],
-        "speed": [
-          3,
-          9
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          -6,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ]
-      },
-      {
-        "kind": "light",
-        "start": 0.09,
-        "time": 0.73,
-        "at": [
-          0,
-          1,
-          0
-        ],
-        "color": "#ffb334",
-        "brightness": 1.4,
-        "range": 11,
-        "fade": [
-          0,
-          0.54,
-          1
-        ]
-      }
-    ],
     "view": {
-      "person": false,
-      "distance": 8.5,
       "look": [
         0,
-        2,
+        1.711,
         0
+      ],
+      "distance": 5.649,
+      "angle": 31,
+      "rise": 19,
+      "samples": [
+        0.105,
+        0.276,
+        0.364,
+        0.479,
+        0.646,
+        0.923,
+        1.249
+      ],
+      "person": false,
+      "stage": {
+        "prop": "crate",
+        "turn": [
+          0,
+          -8,
+          0
+        ],
+        "keys": [
+          {
+            "t": 0.073,
+            "open": 0
+          },
+          {
+            "t": 0.131,
+            "open": 9
+          },
+          {
+            "t": 0.191,
+            "open": 4
+          },
+          {
+            "t": 0.381,
+            "open": 108
+          },
+          {
+            "t": 0.497,
+            "open": 97
+          },
+          {
+            "t": 0.658,
+            "open": 103
+          }
+        ]
+      },
+      "backAngle": -51,
+      "backDistance": 5.743,
+      "backRise": 21,
+      "camera": [
+        {
+          "t": 0,
+          "distance": 4.553,
+          "angle": 29,
+          "rise": 16,
+          "look": [
+            0,
+            1.126,
+            0
+          ]
+        },
+        {
+          "t": 0.187,
+          "distance": 4.533,
+          "angle": 23
+        },
+        {
+          "t": 0.486,
+          "angle": 13,
+          "rise": 16,
+          "distance": 5.661,
+          "look": [
+            0,
+            1.751,
+            0
+          ]
+        },
+        {
+          "t": 1.427,
+          "distance": 4.701,
+          "angle": -23,
+          "rise": 11,
+          "look": [
+            0,
+            1.851,
+            0
+          ]
+        }
       ]
-    }
+    },
+    "layers": [
+      {"kind":"card","name":"Key turn","start":0,"time":0.284,"at":[0.116,1.029,-0.833],"face":"camera","texture":"gleam","size":1.091,"color":"#fff8ae","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":7,"spin":11,"fade":[0,0.011,0.32,1]},
+      {"kind":"card","name":"First gap","start":0.063,"time":0.432,"at":[0.061,1.11,-0.623],"face":"camera","texture":"glow","size":[3.541,1.021],"color":"#ff9f1b","brightness":1.62,"fade":[0.76,0.284,0.458,1],"grow":[0.174,1,1.18,1.28],"move":[-0.066,0.176,0]},
+      {"kind":"light","name":"Inside","start":0.081,"time":1.186,"at":[0,1.19,-0.114],"color":"#ffc14a","brightness":2.831,"range":4.716,"fade":[0.907,0.179,0.09,0.422,0.473,1]},
+      {"kind":"beam","name":"Ray 1","start":0.302,"time":0.318,"from":[-0.22142,1.103,-0.183],"to":[-1.237,2.841,-0.276],"width":[0.437,0.006],"color":["#ffaf36","#ffe267","#ffaf26"],"texture":"trail","scroll":0.062,"grow":[0.071,0.741,1,0.493,0.016],"brightness":1.571,"light":0.779,"fade":[0.891,0.417,0.35,0.631,1],"reach":0.158,"minQuality":0.01},
+      {"kind":"beam","name":"Ray 2","start":0.333,"time":0.356,"from":[0.09648,1.103,-0.183],"to":[0.539,3.729,-0.285],"width":[0.657,0.006],"color":["#ffaf36","#ffe267","#ffaf26"],"texture":"trail","scroll":0.062,"grow":[0.071,0.741,1,0.493,0.016],"brightness":1.571,"light":0.779,"fade":[0.891,0.417,0.35,0.631,1],"reach":0.176,"minQuality":0.01},
+      {"kind":"beam","name":"Ray 3","start":0.266,"time":0.394,"from":[0.06659,1.103,-0.183],"to":[0.372,3.039,-0.479],"width":[0.236,0.006],"color":["#ffaf36","#ffe267","#ffaf26"],"texture":"trail","scroll":0.062,"grow":[0.071,0.741,1,0.493,0.016],"brightness":1.571,"light":0.779,"fade":[0.891,0.417,0.35,0.631,1],"reach":0.194,"minQuality":0.651},
+      {"kind":"beam","name":"Ray 4","start":0.356,"time":0.432,"from":[0.33491,1.103,-0.183],"to":[1.871,3.477,-0.162],"width":[0.453,0.006],"color":["#ffaf36","#ffe267","#ffaf26"],"texture":"trail","scroll":0.062,"grow":[0.071,0.741,1,0.493,0.016],"brightness":1.571,"light":0.779,"fade":[0.891,0.417,0.35,0.631,1],"reach":0.212,"minQuality":0.01},
+      {"kind":"beam","name":"Ray 5","start":0.4,"time":0.47,"from":[-0.11975,1.103,-0.183],"to":[-0.669,3.873,-0.175],"width":[0.628,0.006],"color":["#ffaf36","#ffe267","#ffaf26"],"texture":"trail","scroll":0.062,"grow":[0.071,0.741,1,0.493,0.016],"brightness":1.571,"light":0.779,"fade":[0.891,0.417,0.35,0.631,1],"reach":0.23,"minQuality":0.01},
+      {"kind":"card","name":"Unseal","start":0.257,"time":0.27,"at":[0,1.323,0],"face":"camera","texture":{"shape":"impact","seed":147,"points":13,"width":0.31,"rough":0.87},"size":[3.141,3.936],"color":["#ffe181","#ffb635","#e0690f"],"rotation":-21,"grow":[[0,0.196],[0.147,0.83],[0.404,1],[1,1.127]],"fade":[0.14,0,0.14,1],"spin":4,"brightness":1.23,"z":-0.091},
+      {"kind":"facet","name":"Prize","start":0.294,"time":1.311,"at":[0,1.156,-0.249],"form":"gem","radius":0.529,"height":1.233,"color":["#4cdbce","#23b3be","#3bc5bd","#76e3d1"],"move":[0,1.397,-0.172],"control":[[0.189,1.736,-0.146],[-0.094,1.627,-0.297]],"ease":"out","turn":[13,23,19],"spin":[-14,316,-24],"ink":"#173963","edge":"#a6fff4","rim":0.047,"sides":6,"shoulder":0.614,"light":0.067,"size":[[0,0.136],[0.149,0.934],[0.311,1.043],[0.446,0.956],[0.784,1],[0.897,1.031],[1,0.033]],"fade":[0.044,0.024,0.016,0.017,0.028,0.142,1]},
+      {"kind":"particles","name":"Rising gold","start":0.242,"at":[0,1.097,0],"texture":"gleam","count":21,"life":[0.471,1.056],"speed":[3.341,8.439],"size":[0.047,0.317,0.251,0.041],"color":["#fffde4","#ffdf82","#f6a340","#d5631f"],"spread":44,"rotation":[-38,34],"spin":[-41,53],"drag":2.163,"gravity":[0,-8.162,0],"brightness":1.437,"fade":[0.338,0.017,0.23,1],"area":[1.647,0.162,0.871]},
+      {"kind":"particles","name":"Scraps of foil","start":0.218,"at":[0,1.213,0],"texture":"square","count":9,"life":[0.581,0.927],"speed":[4.191,9.539],"size":[0.063,0.126,0.139,0.016],"color":["#fff695","#ffc057","#df7c14"],"spin":[-581,673],"rotation":[-180,180],"squash":[[0,0.647],[0.31,-0.178],[0.49,0.489],[0.619,0.267],[0.742,-0.384],[1,0.263]],"gravity":[0.229,-23.159,0],"drag":1.873,"spread":36,"fade":[0.149,0.021,0.047,0.038,0.193,1],"light":0.079,"area":[1.652,0.183,0.641]},
+      {"kind":"card","name":"Cut edge","start":0.501,"time":0.567,"at":[0.292,2.947,-0.592],"face":"camera","texture":"gleam","size":0.798,"color":"#daffff","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":14,"spin":11,"fade":[0,0.011,0.32,1]},
+      {"kind":"card","name":"Second edge","start":0.838,"time":0.498,"at":[-0.352,2.457,-0.691],"face":"camera","texture":"gleam","size":0.692,"color":"#a8fff2","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":-26,"spin":11,"fade":[0,0.011,0.32,1]},
+      {"kind":"sweep","name":"Ribbon","start":0.495,"time":0.847,"at":[0,2.381,-0.471],"pattern":"strand","radius":0.816,"width":0.057,"color":"#7bffe5","arc":303,"rotation":-96,"turn":[21,3,-12],"rise":0.593,"reach":0.597,"release":0.253,"bank":62,"twist":27,"fade":[0.491,0.297,0.113,0.187,1]},
+      {"kind":"light","name":"Gem","start":0.354,"time":0.926,"at":[0.017,2.284,-0.661],"color":"#65fff0","brightness":1.514,"range":2.196,"fade":[0.897,0.486,0.217,0.497,1]}
+    ]
   }
 }

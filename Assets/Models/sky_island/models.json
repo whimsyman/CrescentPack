@@ -3,59 +3,209 @@
     {
       "name": "Island_Large",
       "dims": [
-        50.486,
-        50.788,
-        19.781
+        52.697,
+        44.981,
+        20.326
       ],
-      "tris": 2930,
-      "collide": "fit",
+      "tris": 2680,
+      "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "Island_Large_Terrace": "hull"
+      },
+      "pivots": {
+        "Island_Large_Terrace": [
+          0.2925,
+          -1.7699,
+          0.524
+        ]
+      }
     },
     {
       "name": "Island_Small",
       "dims": [
-        16.831,
-        17.286,
-        8.884
+        21.658,
+        19.231,
+        9.151
       ],
-      "tris": 1580,
-      "collide": "fit",
+      "tris": 1832,
+      "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "Island_Small_Terrace": "hull"
+      },
+      "pivots": {
+        "Island_Small_Terrace": [
+          0.1003,
+          -0.7964,
+          0.6404
+        ]
+      }
     },
     {
       "name": "Bridge",
       "dims": [
-        18.681,
-        4.798,
-        4.715
+        18.826,
+        5.63,
+        5.559
       ],
-      "tris": 3220,
-      "collide": "fit",
+      "tris": 4604,
+      "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "Bridge_Plank00": "hull",
+        "Bridge_Plank01": "hull",
+        "Bridge_Plank02": "hull",
+        "Bridge_Plank03": "hull",
+        "Bridge_Plank04": "hull",
+        "Bridge_Plank05": "hull",
+        "Bridge_Plank06": "hull",
+        "Bridge_Plank07": "hull",
+        "Bridge_Plank08": "hull",
+        "Bridge_Plank09": "hull",
+        "Bridge_Plank10": "hull",
+        "Bridge_Plank11": "hull",
+        "Bridge_Plank12": "hull",
+        "Bridge_Plank13": "hull",
+        "Bridge_Plank14": "hull",
+        "Bridge_Plank15": "hull",
+        "Bridge_Plank16": "hull"
+      },
+      "pivots": {
+        "Bridge_Plank00": [
+          8.4706,
+          -0.3025,
+          0.048
+        ],
+        "Bridge_Plank01": [
+          7.4118,
+          -0.6017,
+          -0.0177
+        ],
+        "Bridge_Plank02": [
+          6.3529,
+          -0.861,
+          -0.035
+        ],
+        "Bridge_Plank03": [
+          5.2941,
+          -1.0804,
+          0.0434
+        ],
+        "Bridge_Plank04": [
+          4.2353,
+          -1.2599,
+          0.003
+        ],
+        "Bridge_Plank05": [
+          3.1765,
+          -1.3995,
+          -0.0456
+        ],
+        "Bridge_Plank06": [
+          2.1176,
+          -1.4992,
+          0.0306
+        ],
+        "Bridge_Plank07": [
+          1.0588,
+          -1.5591,
+          0.0231
+        ],
+        "Bridge_Plank08": [
+          0.0,
+          -1.579,
+          -0.0476
+        ],
+        "Bridge_Plank09": [
+          -1.0588,
+          -1.5591,
+          0.012
+        ],
+        "Bridge_Plank10": [
+          -2.1176,
+          -1.4992,
+          0.0388
+        ],
+        "Bridge_Plank11": [
+          -3.1765,
+          -1.3995,
+          -0.0406
+        ],
+        "Bridge_Plank12": [
+          -4.2353,
+          -1.2599,
+          -0.0089
+        ],
+        "Bridge_Plank13": [
+          -5.2941,
+          -1.0804,
+          0.0471
+        ],
+        "Bridge_Plank14": [
+          -6.3529,
+          -0.861,
+          -0.0258
+        ],
+        "Bridge_Plank15": [
+          -7.4118,
+          -0.6017,
+          -0.0281
+        ],
+        "Bridge_Plank16": [
+          -8.4706,
+          -0.3025,
+          0.0465
+        ]
+      }
     },
     {
       "name": "Stepping_Stones",
       "dims": [
-        8.77,
-        2.853,
-        0.4
+        12.223,
+        3.418,
+        0.922
       ],
-      "tris": 320,
-      "collide": "box",
+      "tris": 640,
+      "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "Stepping_Stones_Slab0": "hull",
+        "Stepping_Stones_Slab1": "hull",
+        "Stepping_Stones_Slab2": "hull",
+        "Stepping_Stones_Slab3": "hull"
+      },
+      "pivots": {
+        "Stepping_Stones_Slab0": [
+          4.548,
+          0.922,
+          0.2801
+        ],
+        "Stepping_Stones_Slab1": [
+          1.518,
+          0.922,
+          -0.4529
+        ],
+        "Stepping_Stones_Slab2": [
+          -1.655,
+          0.922,
+          0.0901
+        ],
+        "Stepping_Stones_Slab3": [
+          -4.851,
+          0.922,
+          -0.3319
+        ]
+      }
     },
     {
       "name": "Cloud",
       "dims": [
-        11.478,
-        4.782,
-        2.98
+        11.836,
+        6.214,
+        5.348
       ],
-      "tris": 560,
+      "tris": 600,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -63,11 +213,11 @@
     {
       "name": "Crystal",
       "dims": [
-        3.316,
-        2.718,
-        4.929
+        3.69,
+        3.678,
+        5.555
       ],
-      "tris": 398,
+      "tris": 1080,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -75,26 +225,129 @@
     {
       "name": "Hut",
       "dims": [
-        9.444,
-        8.949,
-        10.3
+        12.68,
+        12.833,
+        17.681
       ],
-      "tris": 724,
-      "collide": "fit",
-      "extra": {
-        "Hut_Glow": {
-          "color": "#ffe09a",
-          "material": "Neon",
-          "transparency": 0
-        }
+      "tris": 10276,
+      "collide": "none",
+      "extra": {},
+      "collision": {
+        "Hut_Foundation": "hull",
+        "Hut_Step": "box",
+        "Hut_Wall0": "hull",
+        "Hut_Wall1": "hull",
+        "Hut_Wall2": "hull",
+        "Hut_Wall3": "hull",
+        "Hut_Wall4": "hull",
+        "Hut_Wall5": "hull",
+        "Hut_Wall6": "hull",
+        "Hut_Wall7": "hull",
+        "Hut_Wall8": "hull",
+        "Hut_Wall9": "hull",
+        "Hut_Desk": "box",
+        "Hut_Orrery": "none"
       },
+      "motions": [
+        {
+          "name": "Orrery",
+          "parts": [
+            "Hut_Orrery"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 360
+        }
+      ],
       "pivots": {
-        "Hut_Door": [
-          0.8434,
-          2.2,
-          -3.3001
+        "Hut_Foundation": [
+          -0.0,
+          0.3455,
+          0.0765
+        ],
+        "Hut_Step": [
+          0.0,
+          0.2205,
+          -5.5745
+        ],
+        "Hut_Wall0": [
+          -3.4535,
+          4.4355,
+          -3.377
+        ],
+        "Hut_Wall1": [
+          -4.7176,
+          4.4355,
+          -1.1876
+        ],
+        "Hut_Wall2": [
+          -4.7176,
+          4.4355,
+          1.3406
+        ],
+        "Hut_Wall3": [
+          -3.4535,
+          4.4355,
+          3.53
+        ],
+        "Hut_Wall4": [
+          -1.2641,
+          4.4355,
+          4.7941
+        ],
+        "Hut_Wall5": [
+          1.2641,
+          4.4355,
+          4.7941
+        ],
+        "Hut_Wall6": [
+          3.4535,
+          4.4355,
+          3.53
+        ],
+        "Hut_Wall7": [
+          4.7176,
+          4.4355,
+          1.3406
+        ],
+        "Hut_Wall8": [
+          4.7176,
+          4.4355,
+          -1.1876
+        ],
+        "Hut_Wall9": [
+          3.4535,
+          4.4355,
+          -3.377
+        ],
+        "Hut_Desk": [
+          -0.031,
+          1.9495,
+          3.1815
+        ],
+        "Hut_Orrery": [
+          -0.0,
+          16.4835,
+          0.0765
         ]
       }
+    },
+    {
+      "name": "Windgrass",
+      "dims": [
+        4.553,
+        1.985,
+        1.912
+      ],
+      "tris": 832,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
     }
   ]
 }

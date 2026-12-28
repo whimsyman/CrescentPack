@@ -1,48 +1,205 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 0,
+  "sweepBeamsReduced": 0,
   "schema": 1,
-  "duration": 2.2,
+  "duration": 3.6,
   "loop": true,
   "samples": [
-    0.02,
-    0.3647,
-    0.7093,
-    1.054,
-    1.3987,
-    1.7433,
-    2.088
+    0.067,
+    0.624,
+    1.162,
+    1.643,
+    2.191,
+    2.851,
+    3.476
   ],
-  "peakParticles": 39,
-  "emitted": 53,
+  "peakParticles": 44,
+  "emitted": 71,
   "debris": 0,
-  "textures": 3,
+  "textures": 2,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 108,
+  "reviewProps": 11,
   "whiteFraction": 0,
-  "daylightFraction": 0.0224,
-  "overdraw": 0.0582,
+  "daylightFraction": 0.1073,
+  "overdraw": 0.0717,
   "review": [],
   "timeline": [
     {
-      "kind": "particles",
-      "name": "glow",
+      "kind": "card",
+      "name": "Wick 0 core",
       "start": 0,
-      "end": 4.33
+      "end": 3.6,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Wick 0 haze",
+      "start": 0,
+      "end": 3.6,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Wick 0 pool",
+      "start": 0,
+      "end": 3.6,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Wick 1 core",
+      "start": 0,
+      "end": 3.6,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Wick 1 haze",
+      "start": 0,
+      "end": 3.6,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Wick 1 pool",
+      "start": 0,
+      "end": 3.6,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Firefly 0",
+      "start": 0.04,
+      "end": 2.82,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Halo 0",
+      "start": 0.04,
+      "end": 2.82,
+      "minQuality": 0.451
+    },
+    {
+      "kind": "card",
+      "name": "Fleck 0",
+      "start": 0.04,
+      "end": 2.82,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Firefly 1",
+      "start": 1.3,
+      "end": 4.36,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Halo 1",
+      "start": 1.3,
+      "end": 4.36,
+      "minQuality": 0.451
+    },
+    {
+      "kind": "card",
+      "name": "Fleck 1",
+      "start": 1.3,
+      "end": 4.36,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Firefly 2",
+      "start": 2.85,
+      "end": 5.37,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Halo 2",
+      "start": 2.85,
+      "end": 5.37,
+      "minQuality": 0.451
+    },
+    {
+      "kind": "card",
+      "name": "Fleck 2",
+      "start": 2.85,
+      "end": 5.37,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Firefly 3",
+      "start": 0.451,
+      "end": 3.621,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Halo 3",
+      "start": 0.451,
+      "end": 3.621,
+      "minQuality": 0.451
+    },
+    {
+      "kind": "card",
+      "name": "Fleck 3",
+      "start": 0.451,
+      "end": 3.621,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Firefly 4",
+      "start": 2.127,
+      "end": 4.755,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Halo 4",
+      "start": 2.127,
+      "end": 4.755,
+      "minQuality": 0.451
+    },
+    {
+      "kind": "card",
+      "name": "Fleck 4",
+      "start": 2.127,
+      "end": 4.755,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "glow",
+      "name": "Grass sparks",
       "start": 0,
-      "end": 4.33
+      "end": 5.951,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "spark",
+      "name": "Swaying pollen",
       "start": 0,
-      "end": 3.57
-    },
-    {
-      "kind": "particles",
-      "name": "petal",
-      "start": 0,
-      "end": 4.22
+      "end": 6.468,
+      "minQuality": 0.61
     }
   ]
 }

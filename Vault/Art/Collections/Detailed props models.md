@@ -10,12 +10,12 @@ Dimensions are width × height × depth. Collision is a starting choice for the 
 
 | Model | Triangles | Dimensions in studs | Collision |
 |---|---:|---|---|
-| Greatsword | 7,182 | 2.8395 × 7.9 × 0.7 studs | none |
-| Oak Tree | 9,170 | 7.2326 × 10.7065 × 5.9733 studs | hull |
-| Pet Dragon | 6,392 | 2.5657 × 2.7658 × 2.4811 studs | none |
-| Plasma Blaster | 8,148 | 5.055 × 2.23 × 0.9761 studs | none |
-| Street Lantern | 3,954 | 2.388 × 6.7357 × 1.58 studs | hull |
-| Treasure Chest | 7,884 | 4.84 × 2.8927 × 3.096 studs | hull |
+| Greatsword | 5,228 | 2.364 × 7.015 × 0.887 studs | none |
+| Oak Tree | 8,446 | 13.0661 × 11.214 × 11.2303 studs | By mesh |
+| Pet Dragon | 4,416 | 4.2685 × 3.3136 × 3.7974 studs | none |
+| Plasma Blaster | 6,340 | 5.0162 × 2.269 × 0.973 studs | none |
+| Street Lantern | 3,088 | 3.23 × 7.99 × 1.346 studs | By mesh |
+| Treasure Chest | 9,852 | 4.84 × 2.9016 × 3.142 studs | hull |
 
 ## Moving parts
 
@@ -23,16 +23,26 @@ Use the fitted parent frame and preserve each named mesh. Coordinates below are 
 
 | Model | Node | Pivot |
 | --- | --- | --- |
-| Greatsword | greatsword_Glow | 0 / 1.548 / -0 |
-| Greatsword | greatsword | 0 / 1.548 / -0 |
-| Pet Dragon | WingL | -0.28 / 1.332 / 0.12 |
-| Pet Dragon | WingR | 0.28 / 1.332 / 0.12 |
-| Plasma Blaster | Trigger | -0.517 / 1.02 / 0.098 |
-| Plasma Blaster | plasma_blaster_Glow | -0.993 / 0.534 / 0.098 |
-| Plasma Blaster | plasma_blaster | -0.993 / 0.534 / 0.098 |
-| Street Lantern | Lamp_Glow | -0.754 / 5.976 / 0.002 |
-| Street Lantern | Lamp | -0.754 / 5.976 / 0.002 |
-| Treasure Chest | Lid | -0 / 1.733 / 1.44 |
+| Pet Dragon | Port | 0.557 / 1.189 / 0.219 |
+| Pet Dragon | Starboard | -0.557 / 1.189 / 0.219 |
+| Plasma Blaster | Cell_Glow | 1.139 / 0.734 / 0 |
+| Plasma Blaster | Cell | 1.139 / 0.734 / 0 |
+| Street Lantern | Lantern | -1.891 / 6.885 / -0 |
+| Street Lantern | Lantern_Glass | -1.891 / 6.885 / -0 |
+| Street Lantern | Lantern_Glow | -1.891 / 6.885 / -0 |
+| Treasure Chest | Lid | -0 / 1.733 / 1.463 |
+
+## Tested travel
+
+Use [[Mechanism]] with the fitted clone. Travel starts at zero, before model scaling. A negative value turns against the listed axis.
+
+| Model | Piece | Motion | Axis | Limits |
+| --- | --- | --- | --- | --- |
+| Pet Dragon | Port | swing | 0 / -0 / -1 | -16 to 18 degrees |
+| Pet Dragon | Starboard | swing | -0 / 0 / 1 | -16 to 18 degrees |
+| Plasma Blaster | Cell | swing | -1 / 0 / 0 | -360 to 0 degrees |
+| Street Lantern | Lantern | swing | 0 / -0 / -1 | -17 to 17 degrees |
+| Treasure Chest | Lid | swing | -1 / 0 / 0 | -108 to 0 degrees |
 
 ## Import
 

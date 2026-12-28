@@ -10,7 +10,7 @@ A short sidestep to the left. Play on a moving root and handle the actual displa
 
 ## Pose review
 
-Inspect RightUpperArm at the fastest turn. The largest sampled change is 26.6°. Peak speed occurs near 0.283 s. The preview rig reports 0.216 studs of floor penetration. Check contact again on the target avatar.
+Inspect RightUpperArm at the fastest turn. The largest sampled change is 26.6°. Peak speed occurs near 0.283 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 

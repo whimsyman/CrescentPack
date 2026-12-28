@@ -1,24 +1,34 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "The shield silhouette expands for a beat before breaking into blue shards. Fragments drop as the ring fades."
+summary: "A ward buckles, cracks from the hit and sheds plate-shaped fragments. The red accent is brief. A quiet blue residue falls back to the floor."
 ---
 # Effect · Guard Crack
 
-The shield silhouette expands for a beat before breaking into blue shards. Fragments drop as the ring fades.
+A ward buckles, cracks from the hit and sheds plate-shaped fragments. The red accent is brief. A quiet blue residue falls back to the floor.
 
-**Lifetime** 1.33 s · **Peak particles** 36 · **Layers** 5 · **Textures** 3
+**Lifetime** 0.83 s · **Peak particles** 89 · **Layers** 15 · **Textures** 8
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| shape | shape | 0 | 0.35 |
-| crack | card | 0.1 | 0.55 |
-| shard | particles | 0.32 | 1.33 |
-| shock | card | 0.35 | 0.79 |
-| light | light | 0.31 | 0.66 |
+| Collapsing shell | shape | 0 | 0.241 |
+| Hex cells | card | 0 | 0.172 |
+| Split from the wrist | card | 0.015 | 0.242 |
+| Red warning | card | 0.031 | 0.271 |
+| First crack | card | 0.008 | 0.161 |
+| Open break | card | 0.093 | 0.24 |
+| Falling plates | particles | 0.097 | 0.794 |
+| Broken facets | particles | 0.105 | 0.475 |
+| Stress sparks | particles | 0.089 | 0.482 |
+| Cooling seams | particles | 0.118 | 0.668 |
+| Dead seal | sweep | 0 | 0.474 |
+| Shell wash | light | 0 | 0.184 |
+| Hit on guard | light | 0.081 | 0.304 |
+| Stagger | shake | 0.078 | 0.226 |
+| sound | sound | 0.014 | 0.014 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.03% in the preview. The renderer counted 36 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.45% in the preview. The renderer counted 89 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

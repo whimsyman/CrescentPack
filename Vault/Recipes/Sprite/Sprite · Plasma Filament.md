@@ -21,6 +21,6 @@ A horizontally repeating beam strip with an uneven hot center.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/plasma_filament.json`.
+Source recipe in the pack is `Assets/Recipes/texture/plasma_filament.json`. The matching measurements are in `Assets/Reports/texture/plasma_filament.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

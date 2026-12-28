@@ -22,6 +22,6 @@ Eight bearings break up a quiet gate seal. Rotate the outer ring on another card
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/astral_gate.json`.
+Source recipe in the pack is `Assets/Recipes/texture/astral_gate.json`. The matching measurements are in `Assets/Reports/texture/astral_gate.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

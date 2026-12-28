@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "pixelSize": 1024,
+  "cellSize": 256,
+  "frames": 16,
+  "shape": "smoke",
+  "meanOpacity": 0.14351557195186615,
+  "interiorBlanks": 0,
+  "edgeFraction": 0.0,
+  "horizontalWrap": null,
+  "meanFrameDelta": 0.03213759884238243,
+  "peakFrameDelta": 0.06378220021724701,
+  "lastToFirst": 0.1976073682308197,
+  "cells": [
+    {
+      "frame": 0,
+      "alphaMean": 0.19763687252998352,
+      "alphaPeak": 0.9200000166893005,
+      "clearPixels": 12,
+      "edgeFraction": 0.0,
+      "delta": 0.1976073682308197
+    },
+    {
+      "frame": 1,
+      "alphaMean": 0.1935003250837326,
+      "alphaPeak": 0.9200000166893005,
+      "clearPixels": 13,
+      "edgeFraction": 0.0,
+      "delta": 0.017401956021785736
+    },
+    {
+      "frame": 2,
+      "alphaMean": 0.18741360306739807,
+      "alphaPeak": 0.9200000166893005,
+      "clearPixels": 13,
+      "edgeFraction": 0.0,
+      "delta": 0.02250032313168049
+    },
+    {
+      "frame": 3,
+      "alphaMean": 0.18273907899856567,
+      "alphaPeak": 0.9200000166893005,
+      "clearPixels": 13,
+      "edgeFraction": 0.0,
+      "delta": 0.02022441476583481
+    },
+    {
+      "frame": 4,
+      "alphaMean": 0.18071143329143524,
+      "alphaPeak": 0.9200000166893005,
+      "clearPixels": 13,
+      "edgeFraction": 0.0,
+      "delta": 0.02583504468202591
+    },
+    {
+      "frame": 5,
+      "alphaMean": 0.18155905604362488,
+      "alphaPeak": 0.9200000166893005,
+      "clearPixels": 18,
+      "edgeFraction": 0.0,
+      "delta": 0.025625532492995262
+    },
+    {
+      "frame": 6,
+      "alphaMean": 0.18373756110668182,
+      "alphaPeak": 0.9200000166893005,
+      "clearPixels": 22,
+      "edgeFraction": 0.0,
+      "delta": 0.03580128774046898
+    },
+    {
+      "frame": 7,
+      "alphaMean": 0.19071002304553986,
+      "alphaPeak": 0.9200000166893005,
+      "clearPixels": 19,
+      "edgeFraction": 0.0,
+      "delta": 0.042210277169942856
+    },
+    {
+      "frame": 8,
+      "alphaMean": 0.19861526787281036,
+      "alphaPeak": 0.9200000166893005,
+      "clearPixels": 16,
+      "edgeFraction": 0.0,
+      "delta": 0.041011784225702286
+    },
+    {
+      "frame": 9,
+      "alphaMean": 0.19740010797977448,
+      "alphaPeak": 0.9200000166893005,
+      "clearPixels": 15,
+      "edgeFraction": 0.0,
+      "delta": 0.03299562633037567
+    },
+    {
+      "frame": 10,
+      "alphaMean": 0.17595358192920685,
+      "alphaPeak": 0.9199269413948059,
+      "clearPixels": 16,
+      "edgeFraction": 0.0,
+      "delta": 0.029196808114647865
+    },
+    {
+      "frame": 11,
+      "alphaMean": 0.1295299082994461,
+      "alphaPeak": 0.9184697866439819,
+      "clearPixels": 16,
+      "edgeFraction": 0.0,
+      "delta": 0.05538743734359741
+    },
+    {
+      "frame": 12,
+      "alphaMean": 0.06898190826177597,
+      "alphaPeak": 0.8706331849098206,
+      "clearPixels": 18,
+      "edgeFraction": 0.0,
+      "delta": 0.06378220021724701
+    },
+    {
+      "frame": 13,
+      "alphaMean": 0.02339644357562065,
+      "alphaPeak": 0.5816662907600403,
+      "clearPixels": 28,
+      "edgeFraction": 0.0,
+      "delta": 0.0466717965900898
+    },
+    {
+      "frame": 14,
+      "alphaMean": 0.0042950669303536415,
+      "alphaPeak": 0.27379751205444336,
+      "clearPixels": 31,
+      "edgeFraction": 0.0,
+      "delta": 0.019193101674318314
+    },
+    {
+      "frame": 15,
+      "alphaMean": 0.00006874156679259613,
+      "alphaPeak": 0.037903860211372375,
+      "clearPixels": 256,
+      "edgeFraction": 0.0,
+      "delta": 0.004226356744766235
+    }
+  ],
+  "review": []
+}

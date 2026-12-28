@@ -1,15 +1,88 @@
 {
-  "about": "Vanishing in 0.7 s. A column snaps thin instead of fading, because a shrinking width reads as leaving while a fade reads as a bug. Play it again at the arrival point, and hide the character at 0.12 s.",
+  "about": "A blue and violet gate closes around the traveler. Hide the body at 0.153 seconds. The column pinches to a line, shoots upward, and leaves a broken floor seal. Use a fixed origin at the feet.",
   "spec": {
-    "length": 1.0,
+    "view": {
+      "look": [
+        0,
+        5.093,
+        0
+      ],
+      "distance": 12.461,
+      "angle": 32,
+      "rise": 13,
+      "samples": [
+        0.053,
+        0.154,
+        0.217,
+        0.281,
+        0.346,
+        0.46,
+        0.662
+      ],
+      "person": true,
+      "pose": "idle_breathing",
+      "actorKeys": [
+        {
+          "t": 0.153,
+          "visible": false
+        }
+      ],
+      "camera": [
+        {
+          "t": 0
+        },
+        {
+          "t": 0.146
+        },
+        {
+          "t": 0.293,
+          "look": [
+            0,
+            5.87,
+            0
+          ],
+          "distance": 13.713
+        },
+        {
+          "t": 0.473,
+          "look": [
+            0,
+            4.13,
+            0
+          ],
+          "distance": 10.853
+        },
+        {
+          "t": 0.85,
+          "look": [
+            0,
+            2.763,
+            0
+          ],
+          "distance": 9.82
+        }
+      ],
+      "backAngle": 132,
+      "backRise": 31,
+      "backDistance": 13.613
+    },
     "layers": [
-      {"kind": "shape", "name": "column", "form": "cylinder", "start": 0, "time": 0.34, "at": [0, 6, 0], "size": [[3.4, 12, 3.4], [3.8, 13, 3.8], [0.1, 17, 0.1]], "ease": "in", "color": ["#ffffff", "#a86bff"], "fade": [0.1, 0.15, 0.3]},
-      {"kind": "card", "name": "ground ring", "texture": "ring", "flat": true, "start": 0, "time": 0.4, "at": [0, 0.15, 0], "size": 14, "grow": [1, 0.2], "color": ["#6a2ee0", "#ffffff"], "fade": [1, 0.1, 0]},
-      {"kind": "card", "name": "release ring", "texture": "shock", "flat": true, "start": 0.32, "time": 0.4, "at": [0, 0.15, 0], "size": 20, "grow": [0.1, 0.9, 1], "color": ["#ffffff", "#7a3cf0"], "fade": [0, 0.4, 1]},
-      {"kind": "particles", "name": "slices", "texture": "square", "start": 0.02, "time": 0.26, "rate": 90, "life": [0.25, 0.5], "at": [0, 3, 0], "area": [3, 5, 2], "speed": [10, 26], "direction": "up", "size": [[0, 0.5], [1, 0]], "squash": [0, 2], "color": ["#ffffff", "#8a4bff"], "fade": [0, 0.1, 1]},
-      {"kind": "particles", "name": "dark wisps", "texture": "smoke", "start": 0.05, "time": 0.3, "rate": 36, "life": [0.4, 0.7], "at": [0, 2.6, 0], "area": [2.6, 4, 2.6], "speed": [2, 5], "direction": "up", "size": [2.2, 0.8], "rotation": [0, 360], "color": ["#3a1c78", "#150a30"], "fade": [0.35, 0.5, 1], "light": 0},
-      {"kind": "particles", "name": "left behind", "texture": "glow", "start": 0.32, "time": 0.05, "count": 24, "life": [0.3, 0.65], "at": [0, 3, 0], "area": [1.5, 5, 1.5], "shape": "cylinder", "speed": [4, 14], "drag": 4, "size": [0.5, 0], "color": ["#ffffff", "#a86bff"], "fade": [0, 1]},
-      {"kind": "light", "start": 0, "time": 0.5, "at": [0, 3, 0], "range": 18, "brightness": 5, "color": "#a86bff", "fade": [0.5, 0, 1]}
+      {"kind":"card","name":"Iris","start":0,"time":0.806,"at":[0,0.098,0],"flat":true,"texture":"glow","size":10.234,"color":"#181037","light":0,"fade":[0.02,0.019,0.11,0.46,1],"grow":[[0,0.25],[0.13,1],[0.8,0.96],[1,0.61]]},
+      {"kind":"card","name":"Waystone","start":0,"time":0.561,"at":[0,0.098,0],"flat":true,"texture":{"shape":"dial","points":8,"width":0.337,"seed":16},"size":9.477,"color":["#8162cc","#b873ff","#519dfa"],"grow":[[0,0.567],[0.16,0.979],[0.41,0.956],[0.763,0.513],[1,0.091]],"fade":[0.354,0.066,0.026,0.057,1],"spin":51,"light":0.354},
+      {"kind":"sweep","name":"Lip","start":0.033,"time":0.329,"at":[0,0.162,0],"pattern":"ring","radius":3.386,"width":0.26,"color":["#2184fb","#5fdcff","#eafdff"],"grow":[0.831,1.12,0.861,0.217],"size":[0.117,1,0.681,0.124],"fade":[0.069,0.013,0.103,0.541],"light":0.32},
+      {"kind":"sweep","name":"Band -1","start":0.016,"time":0.394,"at":[0,0.1,0],"pattern":"wind","radius":2.64,"width":0.491,"color":["#3763fc","#99feff","#fddaff"],"ink":"#3139a6","edge":"#d6ffff","bank":61,"twist":22,"rotation":0,"arc":330,"spin":173,"rise":6.731,"grow":[0.814,1.041,0.961,0.164,0.068],"size":[0.314,0.729,1.178,0.264],"fade":[0.237,0.061,0.07,0.231,0.76],"reach":0.163,"release":0.19,"light":0.216},
+      {"kind":"sweep","name":"Band 1","start":0.016,"time":0.394,"at":[0,0.1,0],"pattern":"wind","radius":2.64,"width":0.491,"color":["#3763fc","#99feff","#fddaff"],"ink":"#3139a6","edge":"#d6ffff","bank":61,"twist":22,"rotation":180,"arc":330,"spin":173,"rise":6.731,"grow":[0.814,1.041,0.961,0.164,0.068],"size":[0.314,0.729,1.178,0.264],"fade":[0.237,0.061,0.07,0.231,0.76],"reach":0.163,"release":0.19,"light":0.216},
+      {"kind":"beam","name":"Corona","start":0.053,"time":0.426,"from":[0,0.02,0],"to":[0,10.61,0],"width":[4.33,2.534],"color":["#5344b3","#5e27ce","#5a38ce"],"grow":[[0,0.337],[0.146,0.876],[0.39,1],[0.523,1.086],[0.734,0.273],[0.827,0.114],[1,0.003]],"texture":"trail","tile":11,"light":0.117,"reach":0.117,"brightness":1.273,"fade":[0.749,0.059,0.06,0.113,1]},
+      {"kind":"beam","name":"Prism","start":0.073,"time":0.386,"from":[0,0.02,0],"to":[0,10.61,0],"width":[3.516,2.132],"color":["#3750ff","#82e9ff","#ab49f2"],"texture":{"shape":"threads","width":0.741,"points":3,"seed":81},"grow":[[0,0.337],[0.146,0.876],[0.39,1],[0.523,1.086],[0.734,0.273],[0.827,0.114],[1,0.003]],"tile":7.334,"scroll":4.553,"reach":0.138,"light":0.391,"brightness":1.687,"fade":[0.724,0.042,0.014,0.061,1]},
+      {"kind":"shape","name":"Lift","start":0.096,"time":0.271,"at":[0,4.317,0],"form":"cylinder","size":[[3.611,8.634,3.611],[3.716,9.834,3.716],[2.113,11.07,2.113],[0.263,12.32,0.263],[0.05,13.418,0.05]],"color":["#7581ff","#a583ff","#e9ffff","#cec2ff"],"move":[0,2.433,0],"ease":"inout","fade":[0.738,0.378,0.133,0.227,0.87]},
+      {"kind":"beam","name":"Side -1","start":0.097,"time":0.276,"from":[-2.014,0.304,0.476],"to":[-0.644,9.741,-0.191],"width":[0.184,0.146],"color":["#e9f8ff","#eab6ff","#83caff"],"texture":"threads","reach":0.146,"release":0.148,"curve":[[2,3.697,2.134],[-1.369,-2.746,-2.714]],"fade":[0.269,0.039,0.092,0.227,1],"segments":16,"light":0.451,"brightness":1.231},
+      {"kind":"beam","name":"Side 1","start":0.114,"time":0.276,"from":[2.014,0.304,0.476],"to":[0.644,9.741,-0.191],"width":[0.184,0.146],"color":["#e9f8ff","#eab6ff","#83caff"],"texture":"threads","reach":0.146,"release":0.148,"curve":[[-2,3.697,2.134],[1.369,-2.746,-2.714]],"fade":[0.269,0.039,0.092,0.227,1],"segments":16,"light":0.451,"brightness":1.231},
+      {"kind":"particles","name":"Seams","start":0.131,"at":[0,0.431,0],"texture":"quill","count":41,"life":[0.21,0.367],"speed":[12,36],"size":[0.411,0.969,0.637,0.041],"color":["#a378ff","#e3ffff","#4793e9"],"spread":[3,4],"drag":2.117,"gravity":[0,-9,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1],"squash":0.719,"area":[3.421,0.156,3.413]},
+      {"kind":"card","name":"Break","start":0.274,"time":0.199,"at":[0,2.244,0],"face":"camera","texture":"gleam","size":8.993,"color":"#cfffff","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":0,"spin":0,"fade":[0,0.011,0.32,1]},
+      {"kind":"sweep","name":"Release","start":0.307,"time":0.413,"at":[0,0.112,0],"pattern":"ring","radius":4.514,"width":0.146,"color":["#b5ffff","#816deb","#3e40b5"],"grow":[[0,0.08],[0.23,0.76],[0.5,0.941],[1,1]],"size":[1,0.72,0.29,0.032],"fade":[0.06,0.13,0.42,1],"light":0.328},
+      {"kind":"particles","name":"Cinders","start":0.316,"at":[0,0.683,0],"texture":"shard","count":37,"life":[0.271,0.59],"speed":[2.183,10.137],"size":[0.486,0.43,0.29,0.014],"color":["#ecfeff","#8cc9f3","#8134cc"],"rotation":[0,180],"spin":[-283,392],"gravity":[0,3.17,0],"spread":71,"drag":3.782,"fade":[0,0.019,0.189,1],"light":0.38,"area":[1.277,0.152,1.277]},
+      {"kind":"card","name":"Halo","start":0.218,"time":0.473,"at":[0,2.476,0],"face":"camera","texture":"glow","size":8.36,"color":"#6045ff","brightness":1.62,"fade":[0.721,0.42,0.73,1],"grow":[0.174,1,1.18,1.28]},
+      {"kind":"light","name":"Glow","start":0.036,"time":0.714,"at":[0,1.913,0],"color":"#8261ff","brightness":5.369,"range":8.116,"fade":[0.749,0.27,0.311,0.671,1]}
     ]
   }
 }

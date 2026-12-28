@@ -34,4 +34,4 @@ assert(grid:remove("b") and #grid:query(0, 0, 4) == 0 and not grid:query(0, 0, 1
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[DayNight]] · [[DungeonKeys]] · [[Expedition]] · [[Maze]] · [[Mechanism]] · [[PropMotion]]
+[[Server modules]] · [[Testing game logic]] · [[DayNight]] · [[DungeonKeys]] · [[Expedition]] · [[HeldProp]] · [[Maze]] · [[Mechanism]]

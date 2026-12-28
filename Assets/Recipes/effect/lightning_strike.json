@@ -1,24 +1,147 @@
 {
-  "about": "A bolt from the sky. Lightning is fast on, fast off, and it repeats: three bolts at 0, 60 and 130 ms, each a new shape, and the middle one is dim. A faint leader warns for 0.25 s first, so players can dodge it.",
+  "about": "A fixed storm call with a clearly marked footprint. A thin leader descends before the main strike at 0.48 seconds. Glowing veins cool to dark scars while light chips fall back.",
   "spec": {
-    "length": 1.5,
-    "view": {"look": [0, 7, 0], "distance": 25},
+    "length": 1.613,
+    "view": {
+      "pose": "beam_cast",
+      "poseTime": 0.456,
+      "look": [
+        0,
+        6.87,
+        0
+      ],
+      "distance": 18.7,
+      "angle": 22,
+      "rise": 24,
+      "samples": [
+        0.114,
+        0.397,
+        0.467,
+        0.519,
+        0.601,
+        0.739,
+        1.053
+      ],
+      "person": [
+        -6.464,
+        0,
+        1.311
+      ],
+      "camera": [
+        {
+          "t": 0,
+          "look": [
+            0,
+            1.63,
+            0.67
+          ],
+          "distance": 13.96,
+          "angle": 27,
+          "rise": 21
+        },
+        {
+          "t": 0.241,
+          "look": [
+            0,
+            1.86,
+            0.516
+          ],
+          "distance": 14.349,
+          "angle": 25,
+          "rise": 23
+        },
+        {
+          "t": 0.449,
+          "look": [
+            0,
+            6.98,
+            0
+          ],
+          "distance": 19.849,
+          "angle": 21,
+          "rise": 18
+        },
+        {
+          "t": 0.563,
+          "look": [
+            0,
+            7.039,
+            0
+          ],
+          "distance": 19.183,
+          "angle": 20,
+          "rise": 18
+        },
+        {
+          "t": 0.756,
+          "look": [
+            0,
+            4.433,
+            0
+          ],
+          "distance": 15.816,
+          "angle": 16,
+          "rise": 23
+        },
+        {
+          "t": 1.139,
+          "look": [
+            0,
+            1.41,
+            0.135
+          ],
+          "distance": 12.074,
+          "angle": 12,
+          "rise": 28
+        },
+        {
+          "t": 1.595,
+          "look": [
+            0,
+            1.32,
+            0.214
+          ],
+          "distance": 11.127,
+          "angle": 7,
+          "rise": 32
+        }
+      ],
+      "backLook": [
+        0,
+        6.87,
+        0
+      ],
+      "backDistance": 21,
+      "backAngle": -77,
+      "backRise": 24
+    },
     "layers": [
-      {"kind": "card", "name": "warning", "texture": "rune", "flat": true, "start": 0, "time": 0.42, "at": [0, 0.1, 0], "size": 12, "grow": [0.5, 1], "spin": 40, "color": ["#9ab8ff", "#ffffff"], "fade": [1, 0.3, 0]},
-      {"kind": "card", "name": "leader", "texture": {"shape": "bolt", "frames": 1, "seed": 4}, "start": 0.1, "time": 0.22, "at": [0, 13, 0], "face": "up", "size": [5, 26], "color": "#6a8cff", "fade": [0.9, 0.6]},
-      {"kind": "card", "name": "bolt 1", "texture": {"shape": "bolt", "frames": 1, "seed": 2}, "start": 0.35, "time": 0.09, "at": [0, 13, 0], "face": "camera", "size": [11, 27], "color": ["#f4f7ff", "#a8bcff"], "fade": [0, 0, 0.6], "brightness": 1.2},
-      {"kind": "card", "name": "bolt 2", "texture": {"shape": "bolt", "frames": 1, "seed": 9}, "start": 0.42, "time": 0.06, "at": [0, 13, 0], "face": "camera", "size": [10, 27], "color": "#7f9cff", "fade": [0.3, 0.7]},
-      {"kind": "card", "name": "bolt 3", "texture": {"shape": "bolt", "frames": 1, "seed": 14}, "start": 0.48, "time": 0.16, "at": [0, 13, 0], "face": "camera", "size": [12, 27], "color": ["#f4f7ff", "#5a78ff"], "fade": [0, 0.1, 1], "brightness": 1.2},
-      {"kind": "card", "name": "flash", "texture": "flash", "start": 0.35, "time": 0.14, "at": [0, 1.5, 0], "face": "camera", "size": 17, "grow": [0.4, 1], "color": ["#ffffff", "#9ab8ff"], "fade": [0, 0.1, 1]},
-      {"kind": "card", "name": "ring", "texture": "shock", "flat": true, "start": 0.36, "time": 0.45, "at": [0, 0.2, 0], "size": 26, "grow": [0.1, 0.85, 1], "color": ["#ffffff", "#5a78ff"], "fade": [0, 0.4, 1]},
-      {"kind": "card", "name": "scorch", "texture": "crack", "flat": true, "start": 0.35, "time": 1.15, "at": [0, 0.08, 0], "size": 13, "color": [[0, "#ffffff"], [0.2, "#7f9cff"], [0.6, "#2a2f5a"], [1, "#15151c"]], "fade": [[0, 0], [0.6, 0.1], [1, 1]]},
-      {"kind": "particles", "name": "ground arcs", "texture": {"shape": "bolt", "frames": 16}, "start": 0.36, "time": 0.5, "rate": 26, "life": [0.08, 0.16], "at": [0, 0.9, 0], "area": [9, 0.8, 9], "shape": "disc", "size": [2.6, 2.2], "rotation": [0, 360], "color": ["#ffffff", "#7f9cff"], "fade": [0, 0.4], "flip": "random"},
-      {"kind": "particles", "name": "sparks", "texture": "streak", "start": 0.35, "time": 0.06, "count": 26, "life": [0.25, 0.6], "at": [0, 0.6, 0], "speed": [26, 54], "direction": "up", "spread": [75, 75], "gravity": [0, -95, 0], "face": "velocity", "size": [1.1, 0], "color": ["#ffffff", "#8fa8ff"], "fade": [0, 0, 1]},
-      {"kind": "particles", "name": "smoke", "texture": "smoke", "start": 0.4, "time": 0.2, "count": 12, "life": [0.6, 1.0], "at": [0, 0.8, 0], "area": [4, 0.4, 4], "speed": [3, 8], "direction": "up", "spread": [40, 40], "drag": 2, "size": [2, 5], "rotation": [0, 360], "color": ["#4a5068", "#23242e"], "fade": [0.4, 0.6, 1], "light": 0},
-      {"kind": "chunks", "name": "rocks", "start": 0.35, "time": 1.1, "count": 9, "size": [0.3, 0.8], "speed": [18, 34], "color": "#5a5a62"},
-      {"kind": "light", "start": 0.35, "time": 0.35, "at": [0, 6, 0], "range": 50, "brightness": 6, "color": "#8fa8ff", "fade": [0, 0.6, 0.2, 1]},
-      {"kind": "screen", "name": "impact frame", "start": 0.35, "time": 0.07, "brightness": 0.2, "contrast": 0.8, "saturation": -0.6, "fade": [0, 0, 1]},
-      {"kind": "shake", "start": 0.35, "time": 0.4, "amount": 1.1}
+      {"kind":"card","name":"Shadow of charge","start":0,"time":0.51,"at":[0,0.045,0],"flat":true,"texture":"glow","size":10.63,"color":"#170c2c","fade":[0.53,0.282,0.104,0.066,1],"grow":[1,1,1],"light":0},
+      {"kind":"card","name":"Strike area","start":0,"time":0.598,"at":[0.05,0.071,-0.08],"flat":true,"texture":{"shape":"dial","points":12,"width":0.24},"size":9.968,"color":["#6854e2","#a984ff","#e5ecff"],"spin":18,"brightness":1.341,"grow":[1,1],"fade":[[0,0.76],[0.17,0.12],[0.749,0.04],[1,1]]},
+      {"kind":"sweep","name":"Fixed perimeter","start":0,"time":0.584,"at":[0,0.1,0],"pattern":"ring","radius":4.267,"width":0.108,"color":["#687dff","#6689ff","#9964ff","#5e47d9"],"grow":[1,1],"size":[0.53,0.782,1.33,1.13,0.11],"fade":[0.331,0.204,0.143,0.018,1],"edge":"#b096ff"},
+      {"kind":"sweep","name":"Charge runs inward","start":0.041,"time":0.381,"at":[0,0.096,0],"pattern":"ring","radius":4.151,"width":0.083,"color":["#f5faff","#9bd7ff","#976aff","#5944ba"],"grow":[1,0.852,0.621,0.09],"size":[0.13,0.79,1,0.681],"fade":[0.773,0.132,0.02,1]},
+      {"kind":"particles","name":"Static lift","start":0,"time":0.354,"at":[0,0.1,0],"texture":"quill","count":0,"life":[0.211,0.46],"speed":[4,11],"size":[0.139,0.564,0.762,0.067],"color":["#f5faff","#9bd7ff","#976aff","#5944ba"],"rate":77,"area":[6.713,0,6.713],"shape":"disc","face":"velocity","spread":[6,6],"drag":1.216,"brightness":1.69,"fade":[0.56,0.021,0.241,1]},
+      {"kind":"light","name":"Charging cloud","start":0.036,"time":0.42,"at":[0,1.262,0],"color":"#6a57ff","brightness":1.87,"range":8.715,"fade":[1,0.724,0.246,0]},
+      {"kind":"lightning","name":"Feeler","start":0.287,"time":0.218,"from":[-1.86,22.08,0.321],"to":[0.05,0.071,-0.08],"width":0.047,"seed":841,"color":["#687dff","#6689ff","#9964ff","#5e47d9"],"reach":0.157,"edge":"#cfc6ff","segments":15,"forks":2,"jagged":0.713,"ripple":5.11,"fade":[[0,0.326],[0.179,0.062],[0.364,0.017],[0.781,0.396],[1,1]],"size":[[0,0.375],[0.258,1],[0.524,0.589],[1,0.013]],"brightness":1.369},
+      {"kind":"lightning","name":"Direct strike","start":0.435,"time":0.369,"from":[-1.86,22.08,0.321],"to":[0.05,0.071,-0.08],"width":0.302,"seed":841,"color":["#687dff","#6689ff","#9964ff","#5e47d9"],"reach":0.044,"edge":"#f2fbff","segments":15,"forks":6,"jagged":0.713,"ripple":5.11,"fade":[[0,0.326],[0.179,0.062],[0.364,0.017],[0.781,0.396],[1,1]],"size":[[0,0.31],[0.138,1],[0.36,0.436],[0.571,0.717],[0.72,0.24],[1,0.041]],"brightness":2.329},
+      {"kind":"card","name":"Scorch","start":0.473,"time":1.079,"at":[0,0.039,0],"flat":true,"texture":"glow","size":12.63,"color":"#050618","fade":[0,0.017,0.074,0.57,1],"grow":[0.49,0.956,1.104,1.139],"light":0},
+      {"kind":"card","name":"Flash paths","start":0.468,"time":0.896,"at":[0,0.076,0],"flat":true,"texture":{"shape":"fracture","seed":468,"points":13,"width":0.316,"rough":0.847},"size":12.858,"color":["#fdfcff","#a1bcff","#775aff","#382966"],"grow":[[0,0.17],[0.137,0.748],[0.384,1],[1,1.041]],"fade":[0,0.117,0.417,0.65,1],"brightness":1.492},
+      {"kind":"sweep","name":"Spreading current","start":0.475,"time":0.339,"at":[0,0.124,0],"pattern":"ring","radius":6.045,"width":0.234,"color":["#b8cfff","#8276ff","#6531dc"],"grow":[[0,0.08],[0.23,0.76],[0.5,0.941],[1,1]],"size":[1,0.72,0.29,0.032],"fade":[0.06,0.13,0.42,1],"edge":"#eaf6ff"},
+      {"kind":"card","name":"Pressure","start":0.476,"time":0.368,"at":[0,0.115,0],"flat":true,"texture":{"shape":"rime","seed":46,"points":29,"rough":0.712,"width":0.224},"size":13.724,"color":["#f5faff","#9bd7ff","#976aff","#5944ba"],"grow":[[0,0.03],[0.284,0.767],[0.67,0.959],[1,1]],"fade":[0,0.131,0.53,1],"brightness":1.871},
+      {"kind":"card","name":"Air ionizes","start":0.454,"time":0.239,"at":[0,8.645,0],"face":"camera","texture":"glow","size":[4.525,23.625],"color":"#5651ff","brightness":1.57,"fade":[0.727,0.58,0.62,1],"grow":[0.174,1,1.18,1.28]},
+      {"kind":"card","name":"Stone tears","start":0.478,"time":0.146,"at":[0,0.87,0],"face":"camera","texture":{"shape":"impact","seed":147,"points":13,"width":0.31,"rough":0.87},"size":[7.323,4.834],"color":["#f5faff","#9bd7ff","#976aff","#5944ba"],"rotation":11,"grow":[[0,0.196],[0.147,0.83],[0.404,1],[1,1.127]],"fade":[0.14,0,0.14,1],"spin":4},
+      {"kind":"card","name":"Contact","start":0.465,"time":0.243,"at":[0,0.751,0],"face":"camera","texture":"gleam","size":[9.329,5.731],"color":"#f2fbff","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":0,"spin":-4,"fade":[0,0.011,0.32,1]},
+      {"kind":"particles","name":"Charged dust","start":0.51,"at":[0,0.411,0],"texture":{"shape":"billow","frames":16,"points":7,"seed":492,"width":0.52,"rough":0.68},"count":8,"life":[0.393,0.718],"speed":[1,4.2],"size":[0.421,2.081,2.469],"color":["#7975af","#37334d","#292832"],"spread":[69,72],"drag":3.33,"gravity":[0,2.6,0],"rotation":[-25,31],"spin":[-47,41],"light":0.019,"fade":[0.84,0.51,0.59,1],"flip":"once","area":[5.338,0.263,5.338],"shape":"disc","surface":true,"minQuality":0.65},
+      {"kind":"particles","name":"Arcing sparks","start":0.478,"at":[0,0.31,0],"texture":"quill","count":29,"life":[0.22,0.52],"speed":[16,48],"size":[1.627,0.583,0.291,0],"color":["#f5faff","#9bd7ff","#976aff","#5944ba"],"spread":[84,87],"drag":3.42,"gravity":[0,-39,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1]},
+      {"kind":"particles","name":"Blackened stone","start":0.493,"at":[0,0.34,0],"texture":"shard","count":26,"life":[0.327,0.687],"speed":[11,27],"size":[0.52,0.598,0.23,0.07],"color":["#7975be","#272138","#0c0b19"],"rotation":[0,180],"spin":[-283,392],"gravity":[0,-47,0],"spread":[73,76],"drag":2.09,"fade":[0,0.019,0.189,1],"light":0.121},
+      {"kind":"particles","name":"Last static","start":0.512,"at":[0,0.327,0],"texture":"spark","count":37,"life":[0.623,0.981],"speed":[9,18],"size":[0.488,0.294,0.18,0],"color":["#f5faff","#9bd7ff","#976aff","#5944ba"],"spread":[78,75],"drag":3.285,"gravity":[0,-8,0],"brightness":1.87,"fade":[0,0.083,0.21,1],"area":[3,0.32,3]},
+      {"kind":"light","name":"Strike spill","start":0.462,"time":0.436,"at":[0,2.49,0],"color":"#8283ff","brightness":9.173,"range":11.84,"fade":[0.46,0,0.43,0.69,1]},
+      {"kind":"shake","name":"Thunderclap","start":0.478,"time":0.229,"at":[0.05,0.071,-0.08],"amount":0.311,"range":46},
+      {"kind":"sound","sound":"ElectricArc","start":0.31,"volume":0.42,"pitch":1},
+      {"kind":"sound","sound":"Explosion","start":0.483,"volume":0.33,"pitch":0.78},
+      {"kind":"chunks","name":"Stone chips","at":[0,0.119,0],"start":0.499,"time":0.639,"count":7,"range":1.33,"size":[0.136,0.359],"speed":[7.21,13.1],"gravity":47.7,"color":"#4f485f","material":"Slate","minQuality":0.61},
+      {"kind":"lightning","name":"Ground current","start":0.504,"time":0.199,"from":[0,0.17,0],"to":[3.417,0.078,-1.315],"width":0.122,"seed":632,"color":["#ad8eff","#a39bfe","#4726de"],"reach":0.08,"edge":"#f2fbff","segments":9,"forks":1,"jagged":0.877,"ripple":3.79,"fade":[[0,0.326],[0.179,0.062],[0.364,0.017],[0.781,0.396],[1,1]],"size":[[0,0.375],[0.258,1],[0.524,0.589],[1,0.013]],"brightness":1.836,"minQuality":0.66},
+      {"kind":"lightning","name":"Ground fork","start":0.554,"time":0.216,"from":[0,0.205,0],"to":[-3.731,0.135,0.484],"width":0.091,"seed":448,"color":["#ad8eff","#a39bfe","#4726de"],"reach":0.061,"edge":"#f2fbff","segments":9,"forks":0,"jagged":0.919,"ripple":3.79,"fade":[[0,0.326],[0.179,0.062],[0.364,0.017],[0.781,0.396],[1,1]],"size":[[0,0.375],[0.258,1],[0.524,0.589],[1,0.013]],"brightness":1.836,"minQuality":0.66}
     ]
   }
 }

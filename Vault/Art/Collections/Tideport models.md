@@ -1,27 +1,28 @@
 ---
 tags: ["assets", "models", "collection"]
-summary: "A bright fishing port. Combine the deck corners at eight-stud intervals, snap the gangway to the dock and run a boat delivery loop between the buoy and the lighthouse."
+summary: "Painted cutters, canvas and brass on the warm-water coast. Line up the flat deck edges every eight studs. The channel mark has two genuine cages, and the Fresnel lamp rotates separately."
 ---
 # Tideport models
 
-A bright fishing port. Combine the deck corners at eight-stud intervals, snap the gangway to the dock and run a boat delivery loop between the buoy and the lighthouse.
+Painted cutters, canvas and brass on the warm-water coast. Line up the flat deck edges every eight studs. The channel mark has two genuine cages, and the Fresnel lamp rotates separately.
 
 Dimensions are width × height × depth. Collision is a starting choice for the importer. Verify at avatar scale.
 
 | Model | Triangles | Dimensions in studs | Collision |
 |---|---:|---|---|
-| Pier | 1,848 | 7.983 × 3.382 × 8 studs | box |
-| Dock Railing | 816 | 7.441 × 3.154 × 0.739 studs | box |
-| Ferry | 1,208 | 5.091 × 8.642 × 8.514 studs | hull |
-| Rowboat | 924 | 4.344 × 1.862 × 8.514 studs | hull |
-| Channel Buoy | 664 | 2.986 × 4.998 × 2.855 studs | hull |
-| Lighthouse | 3,004 | 8.186 × 21.998 × 8.252 studs | fit |
-| Anchor | 376 | 3.727 × 4.615 × 0.454 studs | hull |
-| Life Ring | 776 | 3.196 × 3.196 × 0.729 studs | none |
-| Fish Basket | 996 | 2.514 × 2.915 × 2.391 studs | hull |
-| Palm | 1,780 | 8.715 × 10.383 × 8.655 studs | hull |
-| Treasure Map | 712 | 3.453 × 0.311 × 2.586 studs | none |
-| Harbour Bell | 588 | 4.937 × 4.452 × 2.435 studs | hull |
+| Pier | 3,864 | 7.947 × 3.516 × 7.982 studs | box |
+| Dock Railing | 2,700 | 8.005 × 3.414 × 0.875 studs | box |
+| Ferry | 6,766 | 11.418 × 17.548 × 23.11 studs | By mesh |
+| Rowboat | 4,104 | 5.269 × 2.768 × 11.144 studs | By mesh |
+| Channel Buoy | 1,328 | 3.06 × 5.967 × 3.06 studs | hull |
+| Lighthouse | 9,812 | 13.596 × 30.895 × 14.388 studs | By mesh |
+| Anchor | 1,008 | 4.604 × 5.162 × 0.671 studs | hull |
+| Life Ring | 856 | 3.571 × 3.571 × 0.684 studs | none |
+| Fish Basket | 2,508 | 2.532 × 3.208 × 2.506 studs | hull |
+| Palm | 2,512 | 11.55 × 12.689 × 9.33 studs | By mesh |
+| Treasure Map | 2,056 | 5.072 × 0.769 × 3.382 studs | none |
+| Harbour Bell | 2,868 | 5.194 × 6.633 × 2.977 studs | By mesh |
+| Beacon Reef | 1,398 | 25.565 × 3.344 × 21.007 studs | fit |
 
 ## Moving parts
 
@@ -29,11 +30,28 @@ Use the fitted parent frame and preserve each named mesh. Coordinates below are 
 
 | Model | Node | Pivot |
 | --- | --- | --- |
-| Ferry | Ferry_Sail | 0 / 5.311 / -0.271 |
-| Rowboat | Rowboat_OarR | 1.093 / 1.719 / -0.274 |
-| Rowboat | Rowboat_OarL | -1.093 / 1.719 / -0.274 |
-| Lighthouse | Lighthouse_Beacon_Glow | -0 / 18.223 / 0.033 |
-| Harbour Bell | HarbourBell_Bell | 0 / 3.837 / -0 |
+| Ferry | Ferry_Deck | -0 / 2.681 / 0.995 |
+| Ferry | Ferry_Sail | 0 / 12.796 / -1.139 |
+| Ferry | Ferry_Wheel | -0 / 5.162 / 7.12 |
+| Rowboat | Rowboat_Seat0 | 0 / 1.544 / -2.187 |
+| Rowboat | Rowboat_Seat1 | 0 / 1.544 / 0.367 |
+| Rowboat | Rowboat_Seat2 | -0 / 1.544 / 2.992 |
+| Rowboat | Rowboat_OarR | 0.886 / 1.795 / 0.085 |
+| Rowboat | Rowboat_OarL | -0.886 / 1.795 / 0.085 |
+| Lighthouse | Lighthouse_Gallery | 0 / 21.851 / 0.221 |
+| Lighthouse | Lighthouse_Beacon | -0 / 25 / 0.221 |
+| Lighthouse | Lighthouse_Beacon_Glow | -0 / 25 / 0.221 |
+| Palm | Palm_Trunk | 1.509 / 5.058 / 0.345 |
+| Harbour Bell | HarbourBell_Bell | 0 / 4.263 / -0 |
+
+## Tested travel
+
+Use [[Mechanism]] with the fitted clone. Travel starts at zero, before model scaling. A negative value turns against the listed axis.
+
+| Model | Piece | Motion | Axis | Limits |
+| --- | --- | --- | --- | --- |
+| Lighthouse | Beacon | swing | -0 / 1 / 0 | 0 to 360 degrees |
+| Harbour Bell | Bell | swing | -1 / 0 / 0 | -43 to 43 degrees |
 
 ## Import
 

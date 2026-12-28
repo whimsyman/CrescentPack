@@ -3,71 +3,130 @@
     {
       "name": "EmberFox",
       "dims": [
-        2.596,
-        2.18,
-        2.407
+        2.646,
+        4.249,
+        3.209
       ],
-      "tris": 1286,
+      "tris": 2418,
       "collide": "none",
       "extra": {},
+      "motions": [
+        {
+          "name": "Brush",
+          "parts": [
+            "EmberFox_Brush"
+          ],
+          "kind": "swing",
+          "axis": [
+            0.0,
+            -1.0,
+            -0.0
+          ],
+          "min": -13,
+          "max": 13
+        }
+      ],
       "pivots": {
+        "EmberFox_Neck": [
+          -0.3551,
+          1.513,
+          -0.9872
+        ],
         "EmberFox_Brush": [
-          0.1717,
-          0.867,
-          0.2801
+          -0.3551,
+          1.164,
+          0.5548
         ]
       }
     },
     {
       "name": "TidePup",
       "dims": [
-        2.207,
-        1.916,
-        2.035
+        2.3,
+        3.267,
+        2.602
       ],
-      "tris": 1360,
+      "tris": 2976,
       "collide": "none",
       "extra": {},
-      "pivots": {}
+      "pivots": {
+        "TidePup_Neck": [
+          -0.0597,
+          1.407,
+          -0.5971
+        ],
+        "TidePup_Tail": [
+          -0.0597,
+          1.067,
+          0.8259
+        ]
+      }
     },
     {
       "name": "MoonKitten",
       "dims": [
-        2.207,
-        1.685,
-        2.407
+        2.894,
+        2.38,
+        2.882
       ],
-      "tris": 1312,
+      "tris": 2568,
       "collide": "none",
       "extra": {},
+      "motions": [
+        {
+          "name": "Tail",
+          "parts": [
+            "MoonKitten_Tail"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -15,
+          "max": 16
+        }
+      ],
       "pivots": {
+        "MoonKitten_Neck": [
+          -0.5351,
+          1.369,
+          -0.3675
+        ],
         "MoonKitten_Tail": [
-          -0.1742,
-          0.703,
-          0.5742
+          -0.5351,
+          0.512,
+          0.7005
         ]
       }
     },
     {
       "name": "CloverBun",
       "dims": [
-        1.712,
-        1.919,
-        3.055
+        2.177,
+        2.46,
+        3.519
       ],
-      "tris": 1160,
+      "tris": 2522,
       "collide": "none",
       "extra": {},
-      "pivots": {}
+      "pivots": {
+        "CloverBun_Neck": [
+          0.2662,
+          1.1775,
+          -0.2678
+        ]
+      }
     },
     {
       "name": "SproutSlime",
       "dims": [
-        2.034,
-        2.082,
-        2.142
+        2.086,
+        1.907,
+        2.462
       ],
-      "tris": 672,
+      "tris": 1018,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -75,97 +134,221 @@
     {
       "name": "LanternBee",
       "dims": [
-        2.59,
-        2.362,
-        2.293
+        3.756,
+        2.886,
+        2.234
       ],
-      "tris": 920,
+      "tris": 2466,
       "collide": "none",
-      "extra": {},
+      "extra": {
+        "LanternBee_Glow": {
+          "color": "#ffb33e",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "LanternBee_WingR_Glass": {
+          "color": "#c2e6cc",
+          "material": "Glass",
+          "transparency": 0.55
+        },
+        "LanternBee_WingL_Glass": {
+          "color": "#c2e6cc",
+          "material": "Glass",
+          "transparency": 0.55
+        }
+      },
+      "motions": [
+        {
+          "name": "WingR",
+          "parts": [
+            "LanternBee_WingR_Glass",
+            "LanternBee_WingR"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "min": -23,
+          "max": 22
+        },
+        {
+          "name": "WingL",
+          "parts": [
+            "LanternBee_WingL_Glass",
+            "LanternBee_WingL"
+          ],
+          "kind": "swing",
+          "axis": [
+            0.0,
+            -0.0,
+            -1.0
+          ],
+          "min": -23,
+          "max": 22
+        }
+      ],
       "pivots": {
+        "LanternBee_WingR_Glass": [
+          0.3502,
+          1.3335,
+          -0.0168
+        ],
         "LanternBee_WingR": [
-          0.4953,
-          1.355,
-          0.0625
+          0.3502,
+          1.3335,
+          -0.0168
+        ],
+        "LanternBee_WingL_Glass": [
+          -0.3518,
+          1.3335,
+          -0.0168
         ],
         "LanternBee_WingL": [
-          -0.5047,
-          1.355,
-          0.0625
+          -0.3518,
+          1.3335,
+          -0.0168
         ]
       }
     },
     {
       "name": "PebbleOwl",
       "dims": [
-        1.983,
-        1.69,
-        2.403
+        1.907,
+        1.965,
+        2.701
       ],
-      "tris": 1096,
+      "tris": 2400,
       "collide": "none",
       "extra": {},
-      "pivots": {}
+      "pivots": {
+        "PebbleOwl_WingR": [
+          0.556,
+          1.268,
+          0.0895
+        ],
+        "PebbleOwl_WingL": [
+          -0.556,
+          1.268,
+          0.0895
+        ],
+        "PebbleOwl_Neck": [
+          -0.0,
+          1.35,
+          0.2495
+        ]
+      }
     },
     {
       "name": "StarWhale",
       "dims": [
-        2.706,
-        3.116,
-        2.21
+        3.597,
+        4.328,
+        2.362
       ],
-      "tris": 1036,
+      "tris": 1640,
       "collide": "none",
       "extra": {},
-      "pivots": {}
+      "pivots": {
+        "StarWhale_WingR": [
+          0.843,
+          0.6666,
+          -1.0651
+        ],
+        "StarWhale_WingL": [
+          -0.843,
+          0.6666,
+          -1.0651
+        ]
+      }
     },
     {
       "name": "PeachChick",
       "dims": [
-        2.055,
-        1.735,
-        2.17
+        1.774,
+        2.276,
+        2.621
       ],
-      "tris": 1000,
+      "tris": 1444,
       "collide": "none",
       "extra": {},
-      "pivots": {}
+      "pivots": {
+        "PeachChick_WingR": [
+          0.563,
+          1.0847,
+          -0.1592
+        ],
+        "PeachChick_WingL": [
+          -0.563,
+          1.0847,
+          -0.1593
+        ],
+        "PeachChick_Neck": [
+          0.0,
+          1.1527,
+          -0.1692
+        ]
+      }
     },
     {
       "name": "LotusFrog",
       "dims": [
-        2.183,
-        1.731,
-        1.767
+        2.477,
+        2.268,
+        1.961
       ],
-      "tris": 1046,
+      "tris": 2908,
       "collide": "none",
       "extra": {},
-      "pivots": {}
+      "pivots": {
+        "LotusFrog_Neck": [
+          -0.0129,
+          0.915,
+          0.2905
+        ]
+      }
     },
     {
       "name": "CocoaBear",
       "dims": [
-        1.94,
-        1.666,
-        2.126
+        2.09,
+        2.338,
+        2.947
       ],
-      "tris": 1372,
+      "tris": 2742,
       "collide": "none",
       "extra": {},
-      "pivots": {}
+      "pivots": {
+        "CocoaBear_Neck": [
+          -0.0588,
+          1.2828,
+          -0.0507
+        ]
+      }
     },
     {
       "name": "GlacierCub",
       "dims": [
-        1.872,
-        1.875,
-        2.79
+        2.095,
+        3.391,
+        3.015
       ],
-      "tris": 1288,
+      "tris": 2866,
       "collide": "none",
       "extra": {},
-      "pivots": {}
+      "pivots": {
+        "GlacierCub_Neck": [
+          -0.0366,
+          1.318,
+          -0.743
+        ],
+        "GlacierCub_Tail": [
+          -0.0366,
+          0.957,
+          0.73
+        ]
+      }
     }
   ]
 }

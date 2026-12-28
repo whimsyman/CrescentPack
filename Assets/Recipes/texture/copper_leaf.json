@@ -1,0 +1,13 @@
+{
+  "about": "Folded deciduous leaf. Alternate facing as it flutters so the midrib and underside read clearly.",
+  "spec": {
+    "shape": "leaf",
+    "size": 1024,
+    "frames": 1,
+    "points": 5,
+    "width": 0.588,
+    "rough": 0.74,
+    "seed": 16,
+    "color": "#ffb74d"
+  }
+}

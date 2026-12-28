@@ -1,29 +1,34 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "Twin exhaust cones have blue outer edges, a short bright core and a spray of fast embers."
+summary: "A pair of bright exhausts with short pressure diamonds. The upper edge drifts up while the thin afterburner tips peel away. Attach at rear axle ground level, facing forward."
 ---
 # Effect · Kart Boost
 
-Twin exhaust cones have blue outer edges, a short bright core and a spray of fast embers.
+A pair of bright exhausts with short pressure diamonds. The upper edge drifts up while the thin afterburner tips peel away. Attach at rear axle ground level, facing forward.
 
-**Lifetime** 0.99 s · **Peak particles** 26 · **Layers** 10 · **Textures** 4
+**Lifetime** 0.92 s · **Peak particles** 24 · **Layers** 15 · **Textures** 6
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| arc | beam | 0.012 | 0.862 |
-| arc | beam | 0.012 | 0.862 |
-| flame | particles | 0.033 | 0.993 |
-| flame | particles | 0.033 | 0.993 |
-| spark | particles | 0.067 | 0.777 |
-| light | light | 0.04 | 0.74 |
-| arc | beam | 0.024 | 0.894 |
-| arc | beam | 0.024 | 0.894 |
-| ring | card | 0.05 | 0.51 |
-| ring | card | 0.05 | 0.51 |
+| Cold sheath -1 | beam | 0 | 0.871 |
+| Jet -1 | beam | 0.011 | 0.871 |
+| Hot centre -1 | beam | 0.027 | 0.871 |
+| Slip lines -1 | beam | 0.057 | 0.871 |
+| Lip -1 | card | 0.013 | 0.884 |
+| Speed -1 | particles | 0.046 | 0.92 |
+| Reflected light -1 | light | 0.02 | 0.912 |
+| Cold sheath 1 | beam | 0 | 0.871 |
+| Jet 1 | beam | 0.011 | 0.871 |
+| Hot centre 1 | beam | 0.027 | 0.871 |
+| Slip lines 1 | beam | 0.078 | 0.871 |
+| Lip 1 | card | 0.013 | 0.884 |
+| Speed 1 | particles | 0.046 | 0.92 |
+| Reflected light 1 | light | 0.02 | 0.912 |
+| Wider lens | screen | 0 | 0.809 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.56% in the preview. The renderer counted 44 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.26% in the preview. The renderer counted 42 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

@@ -1,12 +1,12 @@
 ---
 tags: ["assets", "recipe", "cue"]
-summary: "The sword cut leaves three painted edges in space. Use it with a short, fast melee attack."
+summary: "A violet overhead cut with the outer edge attached to the sword tip. Three strokes peel away and fade at different rates."
 ---
 # Cue · Violet Edge
 
-The sword cut leaves three painted edges in space. Use it with a short, fast melee attack.
+A violet overhead cut with the outer edge attached to the sword tip. Three strokes peel away and fade at different rates.
 
-**Motion** Sword Strike · **Marker** Hit · 0.47 s · **Visual** Blade Fan · **Sound** Sword Whoosh
+**Motion** Sword Strike · **Marker** CutStart · 0.37 s · **Visual** Blade Fan · **Sound** Sword Whoosh
 
 ## Linked actions
 
@@ -16,16 +16,16 @@ The sword cut leaves three painted edges in space. Use it with a short, fast mel
 
 | Event | Frame | Time (s) |
 | --- | --- | --- |
-| Hit | 14 | 0.467 |
+| CutStart | 22 | 0.367 |
 
-The slowest measured audio onset is 6.01 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
+The slowest measured audio onset is 7.37 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
 
 ## Authored settings
 
 ```json
 {
   "animation": "sword_strike",
-  "marker": "Hit",
+  "marker": "CutStart",
   "effect": "blade_fan",
   "sound": "sword_whoosh",
   "volume": 0.56,
@@ -35,8 +35,25 @@ The slowest measured audio onset is 6.01 ms after the cue. Compare that take aga
     0
   ],
   "view": {
-    "distance": 14.2,
-    "angle": 38
+    "look": [
+      0.16,
+      3.687,
+      -1.14
+    ],
+    "distance": 11.46,
+    "angle": 74,
+    "rise": 9,
+    "samples": [
+      0.31,
+      0.394,
+      0.428,
+      0.49,
+      0.561,
+      0.661,
+      0.846
+    ],
+    "backAngle": -25,
+    "backRise": 23
   }
 }
 ```

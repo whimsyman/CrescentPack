@@ -1,196 +1,109 @@
 {
-  "about": "A clear heart floats just above a small companion. Two offset hearts trail behind at different speeds.",
+  "about": "A delighted hop and a heart that bobs twice, followed by two little replies. Trigger near a fox-sized companion at floor level.",
   "spec": {
-    "layers": [
-      {
-        "kind": "card",
-        "name": "heart",
-        "texture": "heart",
-        "start": 0,
-        "time": 0.85,
-        "at": [
-          0,
-          2.32,
-          0
-        ],
-        "size": 1.8,
-        "grow": [
-          0.1,
-          1.14,
-          0.96,
-          0.98,
-          0.78
-        ],
-        "color": "#f46baf",
-        "fade": [
-          0,
-          0,
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.12,
-        "face": "camera",
-        "move": [
-          0,
-          1.6,
-          0
-        ],
-        "ease": "out"
-      },
-      {
-        "kind": "card",
-        "name": "glow",
-        "texture": "glow",
-        "start": 0.045,
-        "time": 0.7,
-        "at": [
-          0,
-          2.32,
-          0
-        ],
-        "size": 3.7,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#f46baf",
-        "fade": [
-          0.39,
-          0.62,
-          1
-        ],
-        "light": 0.34,
-        "face": "camera",
-        "move": [
-          0,
-          1.6,
-          0
-        ]
-      },
-      {
-        "kind": "card",
-        "name": "heart",
-        "texture": "heart",
-        "start": 0.115,
-        "time": 0.64,
-        "at": [
-          0.79,
-          2.19,
-          0
-        ],
-        "size": 0.87,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#af3359",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.06,
-        "face": "camera",
-        "move": [
-          0.2844,
-          1,
-          0
-        ],
-        "rotation": 18.96,
-        "spin": -14.22
-      },
-      {
-        "kind": "card",
-        "name": "heart",
-        "texture": "heart",
-        "start": 0.21,
-        "time": 0.64,
-        "at": [
-          -0.76,
-          2.19,
-          0
-        ],
-        "size": 0.87,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#af3359",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.06,
-        "face": "camera",
-        "move": [
-          -0.2736,
-          1,
-          0
-        ],
-        "rotation": -18.240000000000002,
-        "spin": 13.68
-      },
-      {
-        "kind": "particles",
-        "name": "spark",
-        "texture": "spark",
-        "start": 0.11,
-        "time": 0.2,
-        "at": [
-          0,
-          2.2,
-          0
-        ],
-        "count": 7,
-        "color": [
-          "#dcf8ff",
-          "#ffb334"
-        ],
-        "light": 0.67,
-        "life": [
-          0.38,
-          0.71
-        ],
-        "rotation": 0,
-        "spin": 0,
-        "size": [
-          0.34,
-          0.47,
-          0
-        ],
-        "speed": [
-          1,
-          5
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          0.3,
-          0
-        ],
-        "drag": 2,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "face": "velocity",
-        "squash": 0.75
-      }
-    ],
     "view": {
-      "person": false,
-      "distance": 5.4,
       "look": [
         0,
-        2.95,
+        1.776,
         0
-      ]
-    }
+      ],
+      "distance": 4.928,
+      "angle": 19,
+      "rise": 13,
+      "samples": [
+        0.068,
+        0.179,
+        0.297,
+        0.456,
+        0.611,
+        0.767,
+        0.893
+      ],
+      "person": false,
+      "backDistance": 5.351,
+      "backRise": 18,
+      "stage": {
+        "prop": "pet",
+        "keys": [
+          {
+            "t": 0,
+            "turn": [
+              0,
+              3,
+              0
+            ]
+          },
+          {
+            "t": 0.062,
+            "scale": 0.927,
+            "turn": [
+              0,
+              -12,
+              0
+            ]
+          },
+          {
+            "t": 0.254,
+            "at": [
+              0,
+              0.265,
+              0
+            ],
+            "scale": 1.031,
+            "turn": [
+              -7,
+              -31,
+              4
+            ]
+          },
+          {
+            "t": 0.431,
+            "at": [
+              0,
+              0,
+              0
+            ],
+            "scale": 0.97,
+            "turn": [
+              0,
+              -22,
+              0
+            ]
+          },
+          {
+            "t": 0.577,
+            "scale": 1,
+            "turn": [
+              0,
+              -19,
+              0
+            ]
+          },
+          {
+            "t": 1.03,
+            "turn": [
+              0,
+              -6,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "layers": [
+      {"kind":"card","name":"Big heart rim","start":0.019,"time":0.926,"at":[0,2.423,0],"face":"camera","texture":"heart","size":1.46255,"color":"#8f233d","rotation":-13,"spin":22,"move":[0,1.018,0],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.043],[0.233,1.19],[0.373,0.811],[0.571,1.024],[0.749,0.899],[1,0.13]],"ease":"out","z":-0.023},
+      {"kind":"card","name":"Big heart shade","start":0.019,"time":0.926,"at":[0,2.423,0],"face":"camera","texture":"heart","size":1.34383,"color":["#ff535f","#ff586c","#fe7691","#f75589"],"rotation":-13,"spin":22,"move":[0,1.018,0],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.043],[0.233,1.19],[0.373,0.811],[0.571,1.024],[0.749,0.899],[1,0.13]],"ease":"out","z":0.002},
+      {"kind":"card","name":"Big heart face","start":0.019,"time":0.926,"at":[0,2.423,0],"face":"camera","texture":"heart","size":1.14933,"color":["#ff535f","#ff586c","#fe7691","#f75589"],"rotation":-13,"spin":22,"move":[0,1.018,0],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.043],[0.233,1.19],[0.373,0.811],[0.571,1.024],[0.749,0.899],[1,0.13]],"ease":"out","z":0.013,"brightness":1.36},
+      {"kind":"card","name":"Rosy light","start":0.071,"time":0.638,"at":[0,2.746,0],"face":"camera","texture":"glow","size":2.17,"color":"#ff315d","brightness":1.62,"fade":[0.911,0.651,0.813,1],"grow":[0.174,1,1.18,1.28],"z":-0.263},
+      {"kind":"card","name":"Wink","start":0.137,"time":0.52,"at":[0.367,3.129,-0.173],"face":"camera","texture":"gleam","size":0.581,"color":"#fff9d9","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":9,"spin":11,"fade":[0,0.011,0.32,1],"move":[0,0.408,0]},
+      {"kind":"card","name":"Small 0 rim","start":0.171,"time":0.647,"at":[-0.441,1.773,0.017],"face":"camera","texture":"heart","size":0.85229,"color":"#9b2b4c","rotation":-36,"spin":24,"move":[-0.843,1.131,0.02],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"z":-0.023},
+      {"kind":"card","name":"Small 0 shade","start":0.171,"time":0.647,"at":[-0.441,1.773,0.017],"face":"camera","texture":"heart","size":0.7831,"color":"#ff8878","rotation":-36,"spin":24,"move":[-0.843,1.131,0.02],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"z":0.002},
+      {"kind":"card","name":"Small 0 face","start":0.171,"time":0.647,"at":[-0.441,1.773,0.017],"face":"camera","texture":"heart","size":0.66976,"color":"#ff8878","rotation":-36,"spin":24,"move":[-0.843,1.131,0.02],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"z":0.013,"brightness":1.36},
+      {"kind":"card","name":"Small 1 rim","start":0.294,"time":0.647,"at":[0.441,1.773,0.017],"face":"camera","texture":"heart","size":0.7747,"color":"#9b2b4c","rotation":36,"spin":-24,"move":[0.843,1.131,0.02],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"z":-0.023},
+      {"kind":"card","name":"Small 1 shade","start":0.294,"time":0.647,"at":[0.441,1.773,0.017],"face":"camera","texture":"heart","size":0.71182,"color":"#fa6b9f","rotation":36,"spin":-24,"move":[0.843,1.131,0.02],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"z":0.002},
+      {"kind":"card","name":"Small 1 face","start":0.294,"time":0.647,"at":[0.441,1.773,0.017],"face":"camera","texture":"heart","size":0.60879,"color":"#fa6b9f","rotation":36,"spin":-24,"move":[0.843,1.131,0.02],"light":0.081,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"z":0.013,"brightness":1.36},
+      {"kind":"particles","name":"Blush","start":0.163,"at":[0,1.619,0],"texture":"gleam","count":11,"life":[0.236,0.518],"speed":[2.768,5.475],"size":[0.067,0.341,0.219,0.017],"color":["#fff7c9","#ffd889","#fd8882"],"spread":81,"rotation":[-38,34],"spin":[-41,53],"drag":2.157,"gravity":[0,-6.729,0],"brightness":1.437,"fade":[0.338,0.017,0.23,1]},
+      {"kind":"light","name":"Warm cheeks","start":0.101,"time":0.594,"at":[0,1.966,-0.416],"color":"#ff815f","brightness":2.676,"range":4.719,"fade":[0.767,0.391,0.629,1]}
+    ]
   }
 }

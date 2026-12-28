@@ -1,66 +1,128 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 42,
+  "sweepBeamsReduced": 36,
   "schema": 1,
-  "duration": 0.645,
+  "duration": 0.862,
   "loop": false,
   "samples": [
-    0.0203,
-    0.0735,
-    0.1142,
-    0.158,
-    0.2112,
-    0.2862,
-    0.3895
+    0.027,
+    0.094,
+    0.151,
+    0.25,
+    0.313,
+    0.414,
+    0.562
   ],
-  "peakParticles": 13,
-  "emitted": 13,
+  "peakParticles": 33,
+  "emitted": 33,
   "debris": 0,
-  "textures": 5,
-  "whiteFraction": 0,
-  "daylightFraction": 0.0287,
-  "overdraw": 0.0653,
+  "textures": 4,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 37,
+  "reviewProps": 0,
+  "whiteFraction": 0.0024,
+  "daylightFraction": 0.0448,
+  "overdraw": 0.1218,
   "review": [],
   "timeline": [
     {
-      "kind": "card",
-      "name": "shock",
+      "kind": "sweep",
+      "name": "Release",
       "start": 0,
-      "end": 0.39
+      "end": 0.389,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "swirl",
-      "start": 0.01,
-      "end": 0.43
+      "name": "Pressure",
+      "start": 0.024,
+      "end": 0.356,
+      "minQuality": 0
     },
     {
-      "kind": "card",
-      "name": "ring",
-      "start": 0,
-      "end": 0.42
+      "kind": "sweep",
+      "name": "Wake -1",
+      "start": 0.019,
+      "end": 0.541,
+      "minQuality": 0
     },
     {
-      "kind": "card",
-      "name": "ring",
-      "start": 0.088,
-      "end": 0.508
-    },
-    {
-      "kind": "trail",
-      "name": "curl",
-      "start": 0.065,
-      "end": 0.645
-    },
-    {
-      "kind": "trail",
-      "name": "curl",
-      "start": 0.065,
-      "end": 0.645
+      "kind": "beam",
+      "name": "Wing -1",
+      "start": 0.012,
+      "end": 0.391,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "streak",
-      "start": 0.1,
-      "end": 0.52
+      "name": "Tuft -1",
+      "start": 0.017,
+      "end": 0.455,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Wake 1",
+      "start": 0.04,
+      "end": 0.562,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Wing 1",
+      "start": 0.012,
+      "end": 0.391,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Tuft 1",
+      "start": 0.017,
+      "end": 0.455,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Follow -1",
+      "start": 0.063,
+      "end": 0.547,
+      "minQuality": 0.57
+    },
+    {
+      "kind": "sweep",
+      "name": "Follow 1",
+      "start": 0.097,
+      "end": 0.581,
+      "minQuality": 0.57
+    },
+    {
+      "kind": "particles",
+      "name": "Lift",
+      "start": 0.012,
+      "end": 0.481,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Push",
+      "start": 0,
+      "end": 0.384,
+      "minQuality": 0
     }
   ]
 }

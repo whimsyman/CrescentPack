@@ -1,0 +1,13 @@
+{
+  "about": "A looping flame silhouette with staggered curling forks. Pair a dark foot with a smaller, brighter center.",
+  "spec": {
+    "shape": "plume",
+    "size": 1024,
+    "frames": 16,
+    "points": 5,
+    "width": 0.317,
+    "rough": 0.791,
+    "seed": 819,
+    "color": "#ff8c3e"
+  }
+}

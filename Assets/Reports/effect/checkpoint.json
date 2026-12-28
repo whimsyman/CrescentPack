@@ -1,60 +1,142 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 32,
+  "sweepBeamsReduced": 26,
   "schema": 1,
-  "duration": 1.21,
+  "duration": 1.297,
   "loop": false,
   "samples": [
-    0.0851,
-    0.2142,
-    0.3668,
-    0.4842,
-    0.6367,
-    0.7952,
-    0.9771
+    0.033,
+    0.114,
+    0.274,
+    0.37,
+    0.539,
+    0.716,
+    1.042
   ],
-  "peakParticles": 24,
-  "emitted": 24,
+  "peakParticles": 26,
+  "emitted": 26,
   "debris": 0,
   "textures": 5,
-  "whiteFraction": 0,
-  "daylightFraction": 0.0321,
-  "overdraw": 0.0891,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 50,
+  "reviewProps": 0,
+  "whiteFraction": 0.0011,
+  "daylightFraction": 0.0744,
+  "overdraw": 0.0717,
   "review": [],
   "timeline": [
     {
       "kind": "card",
-      "name": "rune",
+      "name": "Seal",
       "start": 0,
-      "end": 1.2
+      "end": 1.231,
+      "minQuality": 0
     },
     {
-      "kind": "card",
-      "name": "ring",
-      "start": 0.055,
-      "end": 1.111
+      "kind": "sweep",
+      "name": "Release",
+      "start": 0.017,
+      "end": 0.591,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Lock -1",
+      "start": 0.069,
+      "end": 0.745,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "square",
-      "start": 0.06,
-      "end": 1.21
+      "name": "Blocks -1",
+      "start": 0.134,
+      "end": 1.297,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "star",
-      "start": 0.31,
-      "end": 1.16
+      "name": "Chime -1",
+      "start": 0.387,
+      "end": 0.83,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Lock 1",
+      "start": 0.069,
+      "end": 0.745,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Blocks 1",
+      "start": 0.134,
+      "end": 1.297,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "glow",
-      "start": 0.355,
-      "end": 1.055
+      "name": "Chime 1",
+      "start": 0.444,
+      "end": 0.887,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Saved rim",
+      "start": 0.252,
+      "end": 1.24,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Saved shade",
+      "start": 0.252,
+      "end": 1.24,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Saved face",
+      "start": 0.252,
+      "end": 1.24,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Tip",
+      "start": 0.341,
+      "end": 1.028,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Aura",
+      "start": 0.297,
+      "end": 1.138,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
-      "start": 0.16,
-      "end": 0.82
+      "name": "Halo",
+      "start": 0.077,
+      "end": 0.994,
+      "minQuality": 0
     }
   ]
 }

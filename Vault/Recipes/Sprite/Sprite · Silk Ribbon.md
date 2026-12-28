@@ -21,6 +21,6 @@ A smooth ribbon with a soft edge for a moving projectile.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/silk_ribbon.json`.
+Source recipe in the pack is `Assets/Recipes/texture/silk_ribbon.json`. The matching measurements are in `Assets/Reports/texture/silk_ribbon.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

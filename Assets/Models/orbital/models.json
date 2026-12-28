@@ -3,33 +3,63 @@
     {
       "name": "Cargo",
       "dims": [
-        4.436,
-        3.845,
-        3.63
+        3.755,
+        2.905,
+        2.801
       ],
-      "tris": 572,
-      "collide": "box",
+      "tris": 2204,
+      "collide": "fit",
       "extra": {
         "Cargo_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
           "material": "Neon",
           "transparency": 0
         }
       },
-      "pivots": {}
+      "collision": {
+        "Cargo_Cover": "hull"
+      },
+      "motions": [
+        {
+          "name": "Cover",
+          "parts": [
+            "Cargo_Cover"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 2.91
+        }
+      ],
+      "pivots": {
+        "Cargo_Cover": [
+          0.0,
+          2.401,
+          -0.0
+        ]
+      }
     },
     {
       "name": "FuelCell",
       "dims": [
-        2.082,
-        2.082,
-        3.395
+        1.651,
+        1.651,
+        3.429
       ],
-      "tris": 552,
+      "tris": 2116,
       "collide": "hull",
       "extra": {
         "FuelCell_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "FuelCell_2_Glow": {
+          "color": "#ffc059",
           "material": "Neon",
           "transparency": 0
         }
@@ -39,33 +69,75 @@
     {
       "name": "Reactor",
       "dims": [
-        5.975,
-        5.706,
-        6.81
+        6.322,
+        6.322,
+        7.027
       ],
-      "tris": 1424,
+      "tris": 5364,
       "collide": "hull",
       "extra": {
         "Reactor_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "Reactor_Coil_Glow": {
+          "color": "#6ef3e2",
           "material": "Neon",
           "transparency": 0
         }
       },
-      "pivots": {}
+      "collision": {
+        "Reactor_Coil": "none",
+        "Reactor_Coil_Glow": "none"
+      },
+      "motions": [
+        {
+          "name": "Coil",
+          "parts": [
+            "Reactor_Coil",
+            "Reactor_Coil_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 360
+        }
+      ],
+      "pivots": {
+        "Reactor_Coil": [
+          0.0,
+          3.622,
+          -0.0
+        ],
+        "Reactor_Coil_Glow": [
+          0.0,
+          3.622,
+          -0.0
+        ]
+      }
     },
     {
       "name": "Terminal",
       "dims": [
-        3.53,
-        2.432,
-        5.757
+        3.678,
+        2.731,
+        5.775
       ],
-      "tris": 880,
+      "tris": 2916,
       "collide": "hull",
       "extra": {
         "Terminal_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "Terminal_2_Glow": {
+          "color": "#ffc059",
           "material": "Neon",
           "transparency": 0
         }
@@ -75,106 +147,156 @@
     {
       "name": "SupplyDrone",
       "dims": [
-        4.861,
-        3.986,
-        1.709
+        6.27,
+        5.2,
+        1.955
       ],
-      "tris": 2008,
+      "tris": 6416,
       "collide": "none",
       "extra": {
         "SupplyDrone_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
           "material": "Neon",
           "transparency": 0
         },
         "SupplyDrone_FrontR_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
           "material": "Neon",
           "transparency": 0
         },
         "SupplyDrone_RearR_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
           "material": "Neon",
           "transparency": 0
         },
         "SupplyDrone_FrontL_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
           "material": "Neon",
           "transparency": 0
         },
         "SupplyDrone_RearL_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "FrontR",
+          "parts": [
+            "SupplyDrone_FrontR",
+            "SupplyDrone_FrontR_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 360
+        },
+        {
+          "name": "RearR",
+          "parts": [
+            "SupplyDrone_RearR",
+            "SupplyDrone_RearR_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        },
+        {
+          "name": "FrontL",
+          "parts": [
+            "SupplyDrone_FrontL",
+            "SupplyDrone_FrontL_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        },
+        {
+          "name": "RearL",
+          "parts": [
+            "SupplyDrone_RearL",
+            "SupplyDrone_RearL_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 360
+        }
+      ],
       "pivots": {
         "SupplyDrone_FrontR": [
-          1.68,
-          1.1325,
-          -1.27
+          2.137,
+          0.441,
+          -1.617
         ],
         "SupplyDrone_FrontR_Glow": [
-          1.68,
-          1.1325,
-          -1.27
+          2.137,
+          0.441,
+          -1.617
         ],
         "SupplyDrone_RearR": [
-          1.68,
-          1.1325,
-          1.27
+          2.137,
+          0.441,
+          1.617
         ],
         "SupplyDrone_RearR_Glow": [
-          1.68,
-          1.1325,
-          1.27
+          2.137,
+          0.441,
+          1.617
         ],
         "SupplyDrone_FrontL": [
-          -1.68,
-          1.1325,
-          -1.27
+          -2.137,
+          0.441,
+          -1.617
         ],
         "SupplyDrone_FrontL_Glow": [
-          -1.68,
-          1.1325,
-          -1.27
+          -2.137,
+          0.441,
+          -1.617
         ],
         "SupplyDrone_RearL": [
-          -1.68,
-          1.1325,
-          1.27
+          -2.137,
+          0.441,
+          1.617
         ],
         "SupplyDrone_RearL_Glow": [
-          -1.68,
-          1.1325,
-          1.27
+          -2.137,
+          0.441,
+          1.617
         ]
       }
     },
     {
       "name": "Belt",
       "dims": [
-        5.919,
-        8.0,
-        1.685
+        6.089,
+        7.99,
+        1.792
       ],
-      "tris": 736,
+      "tris": 2688,
       "collide": "box",
-      "extra": {},
-      "pivots": {}
-    },
-    {
-      "name": "Dropper",
-      "dims": [
-        8.16,
-        3.422,
-        8.86
-      ],
-      "tris": 980,
-      "collide": "fit",
       "extra": {
-        "Dropper_Glow": {
-          "color": "#69fbf2",
+        "Belt_Glow": {
+          "color": "#6ef3e2",
           "material": "Neon",
           "transparency": 0
         }
@@ -182,17 +304,118 @@
       "pivots": {}
     },
     {
+      "name": "Dropper",
+      "dims": [
+        8.919,
+        4.155,
+        9.603
+      ],
+      "tris": 3164,
+      "collide": "fit",
+      "extra": {
+        "Dropper_Stand0_Glow": {
+          "color": "#6ef3e2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "Dropper_Stand2_Glow": {
+          "color": "#6ef3e2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "Dropper_Header_Glow": {
+          "color": "#ffc059",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "Dropper_Release_Glow": {
+          "color": "#6ef3e2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "collision": {
+        "Dropper_Stand0": "fit",
+        "Dropper_Stand0_Glow": "fit",
+        "Dropper_Stand2": "fit",
+        "Dropper_Stand2_Glow": "fit",
+        "Dropper_Header": "fit",
+        "Dropper_Header_Glow": "fit",
+        "Dropper_Release": "none",
+        "Dropper_Release_Glow": "none"
+      },
+      "motions": [
+        {
+          "name": "Release",
+          "parts": [
+            "Dropper_Release",
+            "Dropper_Release_Glow"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 0.791
+        }
+      ],
+      "pivots": {
+        "Dropper_Stand0": [
+          3.4878,
+          3.3985,
+          0.0
+        ],
+        "Dropper_Stand0_Glow": [
+          3.736,
+          3.714,
+          -0.952
+        ],
+        "Dropper_Stand2": [
+          -3.4878,
+          3.3985,
+          -0.0
+        ],
+        "Dropper_Stand2_Glow": [
+          -3.736,
+          3.714,
+          -0.952
+        ],
+        "Dropper_Header": [
+          -0.0,
+          7.6318,
+          -0.0
+        ],
+        "Dropper_Header_Glow": [
+          1.5295,
+          7.997,
+          0.0
+        ],
+        "Dropper_Release": [
+          0.0,
+          5.328,
+          -0.0
+        ],
+        "Dropper_Release_Glow": [
+          0.0,
+          5.328,
+          -0.0
+        ]
+      }
+    },
+    {
       "name": "ShieldPost",
       "dims": [
-        1.969,
-        1.969,
-        5.76
+        2.11,
+        2.241,
+        6.341
       ],
-      "tris": 396,
+      "tris": 1608,
       "collide": "box",
       "extra": {
         "ShieldPost_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
           "material": "Neon",
           "transparency": 0
         }
@@ -202,133 +425,310 @@
     {
       "name": "JumpPad",
       "dims": [
-        6.795,
-        6.486,
-        1.04
+        6.88,
+        6.88,
+        1.008
       ],
-      "tris": 728,
-      "collide": "box",
+      "tris": 1340,
+      "collide": "hull",
       "extra": {
         "JumpPad_Glow": {
-          "color": "#69fbf2",
+          "color": "#ffc059",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "JumpPad_Launch_Glow": {
+          "color": "#6ef3e2",
           "material": "Neon",
           "transparency": 0
         }
       },
-      "pivots": {}
+      "collision": {
+        "JumpPad_Launch": "hull",
+        "JumpPad_Launch_Glow": "hull"
+      },
+      "motions": [
+        {
+          "name": "Launch",
+          "parts": [
+            "JumpPad_Launch",
+            "JumpPad_Launch_Glow"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 0.422
+        }
+      ],
+      "pivots": {
+        "JumpPad_Launch": [
+          0.0,
+          0.773,
+          -0.0
+        ],
+        "JumpPad_Launch_Glow": [
+          0.0,
+          0.773,
+          -0.0
+        ]
+      }
     },
     {
       "name": "Beacon",
       "dims": [
-        3.329,
-        3.329,
-        6.535
+        4.182,
+        3.959,
+        7.003
       ],
-      "tris": 824,
+      "tris": 1780,
       "collide": "hull",
       "extra": {
         "Beacon_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "Beacon_Radar_Glow": {
+          "color": "#6ef3e2",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "Beacon_Radar_2_Glow": {
+          "color": "#ffc059",
           "material": "Neon",
           "transparency": 0
         }
       },
-      "pivots": {}
+      "collision": {
+        "Beacon_Radar": "none",
+        "Beacon_Radar_Glow": "none",
+        "Beacon_Radar_2_Glow": "none"
+      },
+      "motions": [
+        {
+          "name": "Radar",
+          "parts": [
+            "Beacon_Radar",
+            "Beacon_Radar_Glow",
+            "Beacon_Radar_2_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        }
+      ],
+      "pivots": {
+        "Beacon_Radar": [
+          -0.0,
+          2.561,
+          0.6645
+        ],
+        "Beacon_Radar_Glow": [
+          -0.0,
+          2.561,
+          0.6645
+        ],
+        "Beacon_Radar_2_Glow": [
+          -0.0,
+          2.561,
+          0.6645
+        ]
+      }
     },
     {
       "name": "MedKit",
       "dims": [
-        3.14,
-        1.655,
-        2.745
+        2.63,
+        1.685,
+        2.312
       ],
-      "tris": 220,
+      "tris": 1228,
       "collide": "box",
-      "extra": {
-        "MedKit_Glow": {
-          "color": "#69fbf2",
-          "material": "Neon",
-          "transparency": 0
-        }
+      "extra": {},
+      "collision": {
+        "MedKit_Handle": "none"
       },
-      "pivots": {}
+      "motions": [
+        {
+          "name": "Handle",
+          "parts": [
+            "MedKit_Handle"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 90
+        }
+      ],
+      "pivots": {
+        "MedKit_Handle": [
+          -0.0,
+          1.916,
+          0.0332
+        ]
+      }
     },
     {
       "name": "RailCart",
       "dims": [
-        4.95,
-        6.217,
-        2.648
+        6.229,
+        6.585,
+        2.723
       ],
-      "tris": 1580,
-      "collide": "hull",
+      "tris": 4500,
+      "collide": "fit",
       "extra": {
+        "RailCart_Glow": {
+          "color": "#6ef3e2",
+          "material": "Neon",
+          "transparency": 0
+        },
         "RailCart_FrontR_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
           "material": "Neon",
           "transparency": 0
         },
         "RailCart_RearR_Glow": {
-          "color": "#69fbf2",
-          "material": "Neon",
-          "transparency": 0
-        },
-        "RailCart_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
           "material": "Neon",
           "transparency": 0
         },
         "RailCart_FrontL_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
           "material": "Neon",
           "transparency": 0
         },
         "RailCart_RearL_Glow": {
-          "color": "#69fbf2",
+          "color": "#6ef3e2",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "collision": {
+        "RailCart_FrontR": "hull",
+        "RailCart_FrontR_Glow": "hull",
+        "RailCart_RearR": "hull",
+        "RailCart_RearR_Glow": "hull",
+        "RailCart_FrontL": "hull",
+        "RailCart_FrontL_Glow": "hull",
+        "RailCart_RearL": "hull",
+        "RailCart_RearL_Glow": "hull"
+      },
+      "motions": [
+        {
+          "name": "FrontR",
+          "parts": [
+            "RailCart_FrontR",
+            "RailCart_FrontR_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        },
+        {
+          "name": "RearR",
+          "parts": [
+            "RailCart_RearR",
+            "RailCart_RearR_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        },
+        {
+          "name": "FrontL",
+          "parts": [
+            "RailCart_FrontL",
+            "RailCart_FrontL_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        },
+        {
+          "name": "RearL",
+          "parts": [
+            "RailCart_RearL",
+            "RailCart_RearL_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        }
+      ],
       "pivots": {
         "RailCart_FrontR": [
-          2.19,
-          0.7676,
-          -1.81
+          2.641,
+          0.819,
+          -1.918
         ],
         "RailCart_FrontR_Glow": [
-          2.19,
-          0.7676,
-          -1.81
+          2.641,
+          0.819,
+          -1.918
         ],
         "RailCart_RearR": [
-          2.19,
-          0.7676,
-          1.81
+          2.641,
+          0.819,
+          1.918
         ],
         "RailCart_RearR_Glow": [
-          2.19,
-          0.7676,
-          1.81
+          2.641,
+          0.819,
+          1.918
         ],
         "RailCart_FrontL": [
-          -2.19,
-          0.7676,
-          -1.81
+          -2.641,
+          0.819,
+          -1.918
         ],
         "RailCart_FrontL_Glow": [
-          -2.19,
-          0.7676,
-          -1.81
+          -2.641,
+          0.819,
+          -1.918
         ],
         "RailCart_RearL": [
-          -2.19,
-          0.7676,
-          1.81
+          -2.641,
+          0.819,
+          1.918
         ],
         "RailCart_RearL_Glow": [
-          -2.19,
-          0.7676,
-          1.81
+          -2.641,
+          0.819,
+          1.918
         ]
       }
     }

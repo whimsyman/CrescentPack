@@ -20,6 +20,6 @@ A feathered halo for a lamp behind glass. Scale this with distance and keep one 
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/lantern_halo.json`.
+Source recipe in the pack is `Assets/Recipes/texture/lantern_halo.json`. The matching measurements are in `Assets/Reports/texture/lantern_halo.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

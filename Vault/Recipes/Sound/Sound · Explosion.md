@@ -1,32 +1,41 @@
 ---
 tags: ["assets", "recipe", "sound"]
-summary: "A big explosion in 2 seconds: crack, boom, body, debris. The crack is over before the boom peaks. Debris is crackle that thins out, starting late, so the ear believes something broke."
+summary: "Short pressure crack and a broad rolling blast. Stone and metal scatter in two distinct groups as the pressure dissipates."
 ---
 # Sound · Explosion
 
-A big explosion in 2 seconds: crack, boom, body, debris. The crack is over before the boom peaks. Debris is crackle that thins out, starting late, so the ear believes something broke.
+Short pressure crack and a broad rolling blast. Stone and metal scatter in two distinct groups as the pressure dissipates.
 
-**Duration** 1.99 s · **Takes** 3 · **Peak** -1.7 dBFS · **Format** Stereo WAV
+**Duration** 1.91 s · **Takes** 3 · **Peak** -4.5 dBFS · **Format** Mono WAV
 
 ## Rendered takes
 
 | Take | Time (s) | Peak (dBFS) | RMS (dBFS) | Mono change (dB) | Onset (ms) | Seam ratio |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 1.993 | -1.7 | -10.988 | -0.6 | 0.023 | 0 |
-| 2 | 1.985 | -1.7 | -11.276 | -0.541 | 0.023 | 0 |
-| 3 | 1.96 | -1.7 | -10.997 | -0.583 | 0.023 | 0 |
+| 1 | 1.908 | -4.5 | -15.881 | 0 | 0.045 | 0 |
+| 2 | 1.951 | -4.5 | -15.296 | -0 | 0.045 | 0 |
+| 3 | 1.932 | -4.5 | -15.338 | 0 | 0.045 | 0 |
 
 ## Layer timing
 
 | Source | Material | Start (s) | Duration (s) | Gain |
 | --- | --- | --- | --- | --- |
-| noise |  | 0 | 0.06 | 1 |
-| sine |  | 0 | 0.9 | 0.6 |
-| noise |  | 0 | 1.4 | 0.9 |
-| rumble |  | 0 | 2 | 0.7 |
-| crackle |  | 0.18 | 1.3 | 0.8 |
+| rumble |  | 0 | 0.691 | 0.689 |
+| sine |  | 0.003 | 0.281 | 0.481 |
+| rustle |  | 0.009 | 0.237 | 0.602 |
+| rush |  | 0.017 | 0.537 | 0.558 |
+| noise |  | 0 | 0.159 | 0.886 |
+| rumble |  | 0.004 | 1.27 | 0.976 |
+| rumble |  | 0.031 | 1.842 | 0.717 |
+| noise |  | 0.019 | 0.771 | 0.786 |
+| fracture | stone | 0.083 | 0.774 | 0.872 |
+| fracture | metal | 0.163 | 0.629 | 0.342 |
+| struck | stone | 0.382 | 0.327 | 0.459 |
+| rush |  | 0.297 | 1.472 | 0.738 |
+| crackle |  | 0.313 | 1.435 | 0.577 |
+| fracture | stone | 0.513 | 1.146 | 0.429 |
 
-The latest measured onset is 0.02 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
+The latest measured onset is 0.05 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
 
 ## Files
 

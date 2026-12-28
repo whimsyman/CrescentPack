@@ -10,7 +10,7 @@ An R6 greeting. Lean into the salute, hold the hand near the brow, then lower th
 
 ## Pose review
 
-Inspect Right Arm at the fastest turn. The largest sampled change is 30.1°. Peak speed occurs near 0.250 s. The preview rig reports 0.089 studs of floor penetration. Check contact again on the target avatar.
+Inspect Right Arm at the fastest turn. The largest sampled change is 30.1°. Peak speed occurs near 0.250 s. The preview rig reports 0.000 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 

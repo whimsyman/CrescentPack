@@ -9,7 +9,9 @@
   "peakTime": 0.38333332538604736,
   "maxTurn": 18.74854850769043,
   "turnJoint": "RightUpperArm",
-  "floorPenetration": 0.12614232301712036,
+  "floorPenetration": 0.0049967169761657715,
+  "lowestBodyPart": "RightLowerLeg",
+  "lowestAt": 0.06666667014360428,
   "markers": [
     {
       "name": "Greet",
@@ -19,5 +21,38 @@
       "time": 0.36666667461395264
     }
   ],
-  "review": []
+  "review": [],
+  "previewFps": 30,
+  "previewFrames": 56,
+  "equipment": null,
+  "contacts": [
+    {
+      "name": "Greet",
+      "time": 0.36666667461395264,
+      "tip": [
+        2.43405818939209,
+        4.50002384185791,
+        -0.07484984397888184
+      ],
+      "right": [
+        2.43405818939209,
+        4.50002384185791,
+        -0.07484984397888184
+      ],
+      "left": [
+        -1.6444346904754639,
+        2.114955425262451,
+        -0.17942139506340027
+      ]
+    }
+  ],
+  "wristBend": [
+    0.0,
+    0.0
+  ],
+  "maxGripError": 0.0,
+  "maxSupportError": 0.0,
+  "shaftClearance": null,
+  "lowestTip": 2.13370680809021,
+  "lowestTipFrame": 0
 }

@@ -1,73 +1,27 @@
 {
-  "about": "A two-foot landing with a body thump, gritty sole contact and a short cloth tail. Increase volume with fall speed.",
+  "about": "Heavy boots land slightly apart on rock. A delayed fold of clothing settles over a few dislodged stones.",
   "spec": {
-    "variants": 4,
     "mono": true,
-    "peakDb": -4,
-    "room": 0.08,
-    "punch": 0.44,
-    "seed": 17867,
+    "variants": 4,
+    "punch": 0.24,
+    "highpass": 52,
+    "peakDb": -4.5,
+    "room": 0.166,
+    "seed": 99164,
     "layers": [
-      {
-        "wave": "sine",
-        "time": 0.339,
-        "volume": 0.84,
-        "drive": 1.6,
-        "pitch": [
-          141,
-          49
-        ]
-      },
-      {
-        "wave": "struck",
-        "time": 0.281,
-        "volume": 0.69,
-        "material": "stone",
-        "decay": 0.26976,
-        "pitch": 178,
-        "start": 0.024
-      },
-      {
-        "wave": "noise",
-        "time": 0.119,
-        "volume": 0.9,
-        "high": 304,
-        "low": 4216
-      },
-      {
-        "wave": "crackle",
-        "time": 0.318,
-        "volume": 0.38,
-        "high": 892,
-        "low": 5202,
-        "grain": 281,
-        "start": 0.051
-      },
-      {
-        "wave": "flutter",
-        "time": 0.261,
-        "volume": 0.46,
-        "low": 2110,
-        "pitch": 20,
-        "start": 0.062
-      },
-      {
-        "wave": "struck",
-        "time": 0.183,
-        "volume": 0.741,
-        "material": "wood",
-        "decay": 0.17568,
-        "pitch": 472
-      },
-      {
-        "wave": "noise",
-        "time": 0.144,
-        "volume": 0.55,
-        "high": 496,
-        "low": 2682,
-        "attack": 0.009,
-        "start": 0.026
-      }
+      {"wave":"struck","start":0,"time":0.415,"volume":0.83,"material":"stone","pitch":438,"decay":0.39923,"attack":0.0007,"low":3759,"drive":0.749},
+      {"wave":"struck","start":0.002,"time":0.327,"volume":0.511,"material":"stone","pitch":783,"decay":0.314574,"attack":0.0012,"low":4376,"high":584},
+      {"wave":"rumble","start":0.001,"time":0.281,"volume":0.541,"low":[584,211,127],"high":73,"drive":0.6,"attack":0.001,"curve":4.1},
+      {"wave":"noise","start":0.002,"time":0.087,"volume":0.513,"high":1147,"low":9618,"attack":0.0007,"curve":5.193},
+      {"wave":"fracture","start":0.008,"time":0.284,"volume":0.876,"material":"stone","pitch":1072,"grain":79,"ringTime":0.228,"jitter":0.003,"scatter":1.03,"high":516,"low":7532,"bounces":2},
+      {"wave":"rustle","start":0.042,"time":0.274,"volume":0.418,"pitch":[2334,907],"grain":189,"attack":0.016,"curve":2.147,"jitter":0.004,"ringTime":0.044,"low":5123,"high":964},
+      {"wave":"rumble","start":0,"time":0.691,"volume":0.689,"low":[639,258,94],"high":48,"drive":0.893,"curve":4.603,"attack":0.003},
+      {"wave":"sine","start":0.003,"time":0.281,"volume":0.481,"pitch":[101,54,39],"attack":0.003,"low":173,"drive":1.641,"curve":5.4},
+      {"wave":"rustle","start":0.009,"time":0.237,"volume":0.602,"pitch":[1452,723],"grain":214,"attack":0.008,"curve":1.35,"ringTime":0.048,"high":287,"low":3764},
+      {"wave":"rumble","start":0.03,"time":0.234,"volume":0.379,"low":[623,176],"high":74,"drive":0.4,"curve":3.72,"attack":0.003,"jitter":0.009},
+      {"wave":"struck","start":0.034,"time":0.271,"volume":0.549,"material":"stone","pitch":354,"decay":0.260702,"low":2745,"attack":0.001,"jitter":0.009},
+      {"wave":"rustle","start":0.055,"time":0.32,"volume":0.411,"pitch":[923,1988,791],"grain":251,"attack":0.064,"curve":1.35,"high":336,"low":3151,"ringTime":0.065,"jitter":0.012},
+      {"wave":"fracture","start":0.102,"time":0.337,"volume":0.462,"material":"stone","pitch":1474,"grain":32,"ringTime":0.246,"scatter":1.19,"bounces":2,"jitter":0.031,"low":6248}
     ]
   }
 }

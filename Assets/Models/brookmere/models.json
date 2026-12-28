@@ -3,11 +3,11 @@
     {
       "name": "MeadowElm",
       "dims": [
-        8.324,
-        6.599,
-        10.646
+        10.889,
+        8.886,
+        10.128
       ],
-      "tris": 708,
+      "tris": 2636,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -15,11 +15,11 @@
     {
       "name": "FlameMaple",
       "dims": [
-        9.271,
-        7.236,
-        11.424
+        10.234,
+        8.171,
+        10.739
       ],
-      "tris": 1100,
+      "tris": 3414,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -27,11 +27,11 @@
     {
       "name": "BlushCherry",
       "dims": [
-        8.324,
-        6.864,
-        10.295
+        13.06,
+        9.784,
+        9.439
       ],
-      "tris": 1608,
+      "tris": 3868,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -39,11 +39,11 @@
     {
       "name": "TallBirch",
       "dims": [
-        5.452,
-        5.468,
-        13.209
+        5.975,
+        4.826,
+        13.352
       ],
-      "tris": 1050,
+      "tris": 2648,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -51,11 +51,11 @@
     {
       "name": "RiverWillow",
       "dims": [
-        9.482,
-        8.957,
-        9.873
+        11.259,
+        8.881,
+        9.207
       ],
-      "tris": 1538,
+      "tris": 3716,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -63,11 +63,11 @@
     {
       "name": "BlueCypress",
       "dims": [
-        4.844,
-        4.465,
-        11.416
+        4.322,
+        4.145,
+        12.642
       ],
-      "tris": 1134,
+      "tris": 2346,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -75,11 +75,11 @@
     {
       "name": "MossShelf",
       "dims": [
-        5.597,
-        3.944,
-        4.03
+        4.67,
+        3.739,
+        2.432
       ],
-      "tris": 1044,
+      "tris": 704,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -87,11 +87,11 @@
     {
       "name": "SlateColumns",
       "dims": [
-        5.194,
-        4.261,
-        4.932
+        4.987,
+        3.755,
+        4.667
       ],
-      "tris": 680,
+      "tris": 832,
       "collide": "fit",
       "extra": {},
       "pivots": {}
@@ -99,11 +99,11 @@
     {
       "name": "Bluebells",
       "dims": [
-        2.275,
-        1.633,
-        2.223
+        2.801,
+        1.66,
+        2.298
       ],
-      "tris": 1850,
+      "tris": 2048,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -111,11 +111,11 @@
     {
       "name": "ReedBed",
       "dims": [
-        4.134,
-        3.186,
-        3.084
+        3.538,
+        2.125,
+        3.698
       ],
-      "tris": 1612,
+      "tris": 1212,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -123,11 +123,11 @@
     {
       "name": "ForestFern",
       "dims": [
-        2.17,
-        2.225,
-        1.96
+        3.542,
+        3.866,
+        2.64
       ],
-      "tris": 1160,
+      "tris": 2032,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -135,11 +135,11 @@
     {
       "name": "RiverStones",
       "dims": [
-        3.65,
-        2.026,
-        0.884
+        4.029,
+        2.506,
+        1.496
       ],
-      "tris": 338,
+      "tris": 752,
       "collide": "none",
       "extra": {},
       "pivots": {}

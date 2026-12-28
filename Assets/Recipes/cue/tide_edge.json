@@ -1,0 +1,25 @@
+{
+  "about": "Sword and painted edge follow one R15 swing. All layers sample the same motion.",
+  "spec": {
+    "animation": "tide_cut",
+    "marker": "CutStart",
+    "sound": "sword_whoosh",
+    "effect": "sword_slash",
+    "volume": 0.7,
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "view": {
+      "distance": 11.75,
+      "angle": -18,
+      "rise": 19,
+      "look": [
+        0,
+        2.3,
+        -0.64
+      ]
+    }
+  }
+}

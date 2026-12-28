@@ -1,72 +1,177 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 8,
+  "sweepBeamsReduced": 8,
   "schema": 1,
-  "duration": 1.9,
+  "duration": 1.807,
   "loop": false,
   "samples": [
-    0.0415,
-    0.152,
-    0.3271,
-    0.5206,
-    0.7234,
-    0.9445,
-    1.3316
+    0.044,
+    0.231,
+    0.369,
+    0.57,
+    0.73,
+    0.817,
+    1.009
   ],
-  "peakParticles": 59,
-  "emitted": 124,
+  "peakParticles": 110,
+  "emitted": 180,
   "debris": 0,
-  "textures": 6,
-  "whiteFraction": 0.0004,
-  "daylightFraction": 0.1176,
-  "overdraw": 0.1872,
+  "textures": 10,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 65,
+  "reviewProps": 0,
+  "whiteFraction": 0.0059,
+  "daylightFraction": 0.0419,
+  "overdraw": 0.4433,
   "review": [],
   "timeline": [
     {
       "kind": "shape",
-      "name": "core",
+      "name": "White ember",
       "start": 0,
-      "end": 1
+      "end": 0.753,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "shell",
+      "name": "Surface tongue",
       "start": 0,
-      "end": 1
+      "end": 0.753,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "halo",
+      "name": "Rolling edge",
       "start": 0,
-      "end": 1
+      "end": 0.753,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Heat",
+      "start": 0,
+      "end": 0.753,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Glancing edge",
+      "start": 0,
+      "end": 0.753,
+      "minQuality": 0
     },
     {
       "kind": "trail",
-      "name": "hot trail",
+      "name": "Cloak",
       "start": 0,
-      "end": 1.28
+      "end": 1.015,
+      "minQuality": 0
+    },
+    {
+      "kind": "trail",
+      "name": "Heart",
+      "start": 0,
+      "end": 0.936,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "flames",
+      "name": "Jet",
       "start": 0,
-      "end": 1.45
+      "end": 1.127,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "smoke",
-      "start": 0.04,
-      "end": 1.9
+      "name": "Receding soot",
+      "start": 0,
+      "end": 1.314,
+      "minQuality": 0.51
     },
     {
       "kind": "particles",
-      "name": "sparks",
+      "name": "Spitting",
       "start": 0,
-      "end": 1.6
+      "end": 1.224,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
+      "name": "Rebound",
       "start": 0,
-      "end": 1
+      "end": 0.753,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Hot slap",
+      "start": 0.753,
+      "end": 0.976,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Sizzle",
+      "start": 0.753,
+      "end": 1.164,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Mark",
+      "start": 0.753,
+      "end": 1.807,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Soot flowers",
+      "start": 0.753,
+      "end": 1.454,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Scatter",
+      "start": 0.753,
+      "end": 1.484,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Sparks",
+      "start": 0.753,
+      "end": 1.373,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Fire bloom",
+      "start": 0.753,
+      "end": 1.235,
+      "minQuality": 0
+    },
+    {
+      "kind": "shake",
+      "name": "Light hit",
+      "start": 0.753,
+      "end": 0.889,
+      "minQuality": 0
     }
   ]
 }

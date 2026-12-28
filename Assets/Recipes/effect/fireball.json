@@ -1,17 +1,122 @@
 {
-  "about": "A projectile in flight. A white-hot ball in a coloured shell, a flame trail that lives 0.35 s and dark smoke behind that. Everything uses follow or a trail, so in a game you attach it to the moving part; the preview moves it with move.",
+  "about": "A thrown coal with a licking twin wake. It curves outward before diving toward the contact. Anchor at the launcher's feet, facing the target. The landing flash is cosmetic.",
   "spec": {
-    "length": 1.3,
-    "view": {"look": [0, 3.4, -11], "distance": 21, "angle": 66, "person": [0, 0, 3]},
+    "view": {
+      "look": [
+        0,
+        3,
+        -9
+      ],
+      "distance": 18,
+      "angle": 68,
+      "rise": 12,
+      "samples": [
+        0.044,
+        0.231,
+        0.369,
+        0.57,
+        0.73,
+        0.817,
+        1.009
+      ],
+      "person": false,
+      "camera": [
+        {
+          "t": 0,
+          "look": [
+            0,
+            3.183,
+            -0.093
+          ],
+          "distance": 6.471,
+          "angle": 51,
+          "rise": 4
+        },
+        {
+          "t": 0.219,
+          "look": [
+            0.712,
+            3.802,
+            -3.521
+          ],
+          "distance": 7.12,
+          "angle": 62,
+          "rise": 8
+        },
+        {
+          "t": 0.483,
+          "look": [
+            0.927,
+            3.986,
+            -8.619
+          ],
+          "distance": 8.67,
+          "angle": 78,
+          "rise": 13
+        },
+        {
+          "t": 0.729,
+          "look": [
+            0.467,
+            1.531,
+            -15.439
+          ],
+          "distance": 10.605,
+          "angle": 73,
+          "rise": 24
+        },
+        {
+          "t": 0.941,
+          "look": [
+            0.245,
+            1.349,
+            -17.632
+          ],
+          "distance": 10.917,
+          "angle": 47,
+          "rise": 19
+        },
+        {
+          "t": 1.82,
+          "look": [
+            0,
+            1.316,
+            -18.032
+          ],
+          "distance": 9.087,
+          "angle": 21,
+          "rise": 14
+        }
+      ],
+      "backLook": [
+        0.342,
+        3,
+        -9.216
+      ],
+      "backDistance": 18.924,
+      "backAngle": 256,
+      "backRise": 24
+    },
     "layers": [
-      {"kind": "shape", "name": "core", "form": "ball", "start": 0, "time": 1.0, "ease": "linear", "at": [0, 3.2, 0], "move": [0, 0.6, -24], "size": [1.5, 1.5], "color": "#fff2c0", "fade": [0, 0, 0]},
-      {"kind": "card", "name": "shell", "texture": {"shape": "flame", "frames": 1}, "start": 0, "time": 1.0, "ease": "linear", "at": [0, 3.2, 0], "move": [0, 0.6, -24], "face": "camera", "size": 5, "spin": 500, "color": "#ff7a1e", "fade": [0.1, 0.1]},
-      {"kind": "card", "name": "halo", "texture": "glow", "start": 0, "time": 1.0, "ease": "linear", "at": [0, 3.2, 0], "move": [0, 0.6, -24], "face": "camera", "size": 9, "color": "#ff5a14", "fade": [0.35, 0.35]},
-      {"kind": "trail", "name": "hot trail", "texture": "trail", "start": 0, "time": 1.0, "ease": "linear", "at": [0, 3.2, 0], "move": [0, 0.6, -24], "life": 0.28, "width": 2.6, "size": [1, 0], "color": ["#ffe28a", "#ff5a14", "#a81208"], "fade": [0, 1], "brightness": 1.5},
-      {"kind": "particles", "name": "flames", "texture": {"shape": "flame", "frames": 16}, "start": 0, "time": 1.0, "ease": "linear", "at": [0, 3.2, 0], "move": [0, 0.6, -24], "rate": 60, "life": [0.25, 0.45], "area": [1, 1, 1], "speed": [1, 4], "direction": "back", "spread": [40, 40], "size": [[0, 2.4], [1, 0.5]], "rotation": [0, 360], "color": ["#fff0a8", "#ff8a1e", "#c81e0a"], "fade": [0.1, 0.2, 1]},
-      {"kind": "particles", "name": "smoke", "texture": "smoke", "start": 0.04, "time": 0.96, "ease": "linear", "at": [0, 3.2, 0], "move": [0, 0.6, -24], "rate": 26, "life": [0.5, 0.9], "area": [0.6, 0.6, 0.6], "speed": [1, 3], "direction": "up", "size": [1.2, 3.2], "rotation": [0, 360], "spin": [-60, 60], "color": ["#5c2a1c", "#1e1a1c"], "fade": [[0, 0.7], [0.3, 0.55], [1, 1]], "light": 0},
-      {"kind": "particles", "name": "sparks", "texture": "spark", "start": 0, "time": 1.0, "ease": "linear", "at": [0, 3.2, 0], "move": [0, 0.6, -24], "rate": 40, "life": [0.3, 0.6], "speed": [3, 9], "direction": "back", "spread": [60, 60], "gravity": [0, -14, 0], "size": [0.45, 0], "color": ["#fff2c0", "#ff6a1e"], "fade": [0, 1]},
-      {"kind": "light", "start": 0, "time": 1.0, "ease": "linear", "at": [0, 3.2, 0], "move": [0, 0.6, -24], "range": 18, "brightness": 4, "color": "#ff7a1e", "fade": [0, 0]}
+      {"kind":"shape","name":"White ember","start":0,"time":0.753,"at":[0,3.185,0],"form":"ball","size":[0.61,0.969,1.056,1.081,1.163],"color":["#f78213","#ffc927","#ff970c"],"land":[0,0.756,-18.263],"control":[[1.497,1.329,-3.173],[1.569,2.472,-10.751]],"ease":"linear","brightness":1.377,"fade":[0.1,0,0.02,0]},
+      {"kind":"card","name":"Surface tongue","start":0,"time":0.753,"at":[0,3.185,0],"face":"camera","texture":{"shape":"plume","frames":16,"width":0.71,"seed":38},"size":[1.324,2.108],"color":["#fff4ab","#fff98a","#ffed6e"],"land":[0,0.756,-18.263],"control":[[1.497,1.329,-3.173],[1.569,2.472,-10.751]],"ease":"linear","grow":[0.681,1.087,1.169,0.971,1.135],"rotation":57,"spin":74,"fade":[0.073,0.132,0.032,0.058],"brightness":1.626,"z":0.505},
+      {"kind":"card","name":"Rolling edge","start":0,"time":0.753,"at":[0,3.185,0],"face":"camera","texture":{"shape":"foam","points":8,"width":0.932,"seed":61},"size":2.052,"color":["#f43805","#ff7212","#ffb124"],"land":[0,0.756,-18.263],"control":[[1.497,1.329,-3.173],[1.569,2.472,-10.751]],"ease":"linear","rotation":-25,"spin":-331,"brightness":1.829,"grow":[0.43,1,1.19,0.966,1.111],"fade":[0.117,0,0,0],"z":0.18},
+      {"kind":"card","name":"Heat","start":0,"time":0.753,"at":[0,3.185,0],"face":"camera","texture":"glow","size":6.862,"color":"#ff530e","land":[0,0.756,-18.263],"control":[[1.497,1.329,-3.173],[1.569,2.472,-10.751]],"ease":"linear","brightness":1.527,"grow":[[0,0.21],[0.199,0.941],[0.554,1.09],[0.771,0.872],[0.883,0.531],[1,0.213]],"fade":[0.52,0.326,0.282,0.183,0.319]},
+      {"kind":"card","name":"Glancing edge","start":0,"time":0.753,"at":[0,3.185,0],"face":"camera","texture":"gleam","size":[3.138,0.923],"color":"#fffba5","land":[0,0.756,-18.263],"control":[[1.497,1.329,-3.173],[1.569,2.472,-10.751]],"ease":"linear","z":0.583,"rotation":9,"spin":-69,"brightness":2.691,"grow":[0.191,1.327,1.173,0.809,1.341],"fade":[0.12,0,0.416,0.186,0.034]},
+      {"kind":"trail","name":"Cloak","start":0,"time":0.753,"at":[0,3.185,0],"width":1.981,"life":0.262,"color":["#ff9716","#ff430a","#b31c0e","#4c1723"],"land":[0,0.756,-18.263],"control":[[1.497,1.329,-3.173],[1.569,2.472,-10.751]],"ease":"linear","texture":"trail","size":[0.832,0.966,0.73,0.21,0.029],"brightness":1.416,"light":0.102,"fade":[0,0.019,0.026,0.301,1]},
+      {"kind":"trail","name":"Heart","start":0,"time":0.753,"at":[0,3.185,0],"width":0.786,"life":0.183,"color":["#fffcaf","#ffcc18","#fe5406"],"land":[0,0.756,-18.263],"control":[[1.497,1.329,-3.173],[1.569,2.472,-10.751]],"ease":"linear","texture":"trail","size":[1,0.738,0.381,0],"brightness":1.593,"fade":[0,0.023,0.246,1]},
+      {"kind":"particles","name":"Jet","start":0,"time":0.753,"at":[0,3.185,0],"texture":{"shape":"plume","frames":16,"width":0.317,"rough":0.791,"seed":819},"count":0,"life":[0.179,0.374],"speed":[3.291,8.331],"size":[1.756,2.249,1.983,0.72,0.02],"color":["#fff69a","#ffc324","#fe5612","#bc1d0d","#7d1607"],"rate":68,"spread":25,"light":0.22,"face":"velocity","brightness":1.14,"flip":"loop","fps":25,"rotation":[-12,12],"spin":[-31,37],"drag":1.137,"gravity":[0,4.163,2.56],"fade":[0.253,0.054,0.154,0.263,1],"land":[0,0.756,-18.263],"control":[[1.497,1.329,-3.173],[1.569,2.472,-10.751]],"ease":"linear","direction":"back","area":[0.711,0.826,0.296],"squash":0.207},
+      {"kind":"particles","name":"Receding soot","start":0,"time":0.753,"at":[0,3.185,0],"texture":{"shape":"billow","frames":16,"points":7,"seed":492,"width":0.52,"rough":0.68},"count":0,"life":[0.269,0.561],"speed":[2.433,5.331],"size":[0.483,1.783,1.245,0.442],"color":["#a83719","#5d2826","#36232a","#1d1d2b"],"spread":24,"drag":3.33,"gravity":[0,2.6,0],"rotation":[-25,31],"spin":[-47,41],"light":0.09,"fade":[1,0.241,0.496,1],"flip":"once","land":[0,0.756,-18.263],"control":[[1.497,1.329,-3.173],[1.569,2.472,-10.751]],"ease":"linear","rate":23,"area":[0.544,0.476,0.853],"minQuality":0.51},
+      {"kind":"particles","name":"Spitting","start":0,"time":0.753,"at":[0,3.185,0],"texture":"quill","count":0,"life":[0.192,0.471],"speed":[5.163,10.721],"size":[0.298,0.368,0.288,0],"color":["#fffada","#ffbf48","#f98024","#a33615"],"spread":43,"drag":2.08,"gravity":[0,-14,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1],"land":[0,0.756,-18.263],"control":[[1.497,1.329,-3.173],[1.569,2.472,-10.751]],"ease":"linear","rate":51,"direction":"back"},
+      {"kind":"light","name":"Rebound","start":0,"time":0.753,"at":[0,3.185,0],"color":"#ff7714","brightness":5.127,"range":9.981,"fade":[0.394,0.112,0,0.057,0.081],"land":[0,0.756,-18.263],"control":[[1.497,1.329,-3.173],[1.569,2.472,-10.751]],"ease":"linear"},
+      {"kind":"card","name":"Hot slap","start":0.753,"time":0.223,"at":[0,0.756,-18.263],"face":"camera","texture":{"shape":"impact","seed":147,"points":13,"width":0.31,"rough":0.87},"size":7.394,"color":["#fff692","#ffaf1e","#e6400e"],"rotation":17,"grow":[[0,0.196],[0.147,0.83],[0.404,1],[1,1.127]],"fade":[0.14,0,0.14,1],"spin":4},
+      {"kind":"sweep","name":"Sizzle","start":0.753,"time":0.411,"at":[0,0.053,-18.263],"pattern":"ring","radius":3.98,"width":0.221,"color":"#ff840e","grow":[[0,0.08],[0.23,0.76],[0.5,0.941],[1,1]],"size":[1,0.72,0.29,0.032],"fade":[0.06,0.13,0.42,1],"edge":"#fff890","bank":61},
+      {"kind":"card","name":"Mark","start":0.753,"time":1.054,"at":[0,0.053,-18.263],"flat":true,"texture":{"shape":"fracture","points":7,"seed":93,"width":0.618},"size":6.192,"color":["#ffb31c","#d7370c","#431714","#1f1822"],"grow":[0.237,0.864,1,1.014],"fade":[0.188,0.054,0.141,1],"light":0.053},
+      {"kind":"particles","name":"Soot flowers","start":0.753,"at":[0,0.756,-18.263],"texture":{"shape":"billow","frames":16,"points":7,"seed":492,"width":0.52,"rough":0.68},"count":12,"life":[0.282,0.701],"speed":[5,12],"size":[0.57,1.591,1.72,1.083],"color":["#ed5b14","#6c2921","#472c27","#29202a"],"spread":76,"drag":3.421,"gravity":[0,2.6,0],"rotation":[-25,31],"spin":[-47,41],"light":0.019,"fade":[0.3,0.14,0.19,0.52,1],"flip":"once"},
+      {"kind":"particles","name":"Scatter","start":0.753,"time":0.138,"at":[0,0.756,-18.263],"texture":{"shape":"plume","frames":16,"width":0.317,"rough":0.791,"seed":819},"count":11,"life":[0.211,0.593],"speed":[4.278,12.156],"size":[1.172,1.763,0.926,0.028],"color":["#fff288","#ffb829","#f4480b","#9c1b09"],"rate":28,"spread":71,"light":0.411,"face":"camera","brightness":1.14,"flip":"loop","fps":25,"rotation":[-11,14],"spin":[-31,37],"drag":2.21,"gravity":[0,2.187,0],"fade":[0.83,0.013,0.071,0.162,0.41,1]},
+      {"kind":"particles","name":"Sparks","start":0.753,"at":[0,0.756,-18.263],"texture":"quill","count":48,"life":[0.139,0.62],"speed":[7,21],"size":[0.651,0.733,0.311,0.011],"color":["#fffada","#ffbf48","#f98024","#a33615"],"spread":[84,87],"drag":3.42,"gravity":[0,-28,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1]},
+      {"kind":"light","name":"Fire bloom","start":0.753,"time":0.482,"at":[0,0.756,-18.263],"color":"#ff7614","brightness":6.192,"range":11.186,"fade":[0,0.131,0.742,1]},
+      {"kind":"shake","name":"Light hit","start":0.753,"time":0.136,"at":[0,0.756,-18.263],"amount":0.109,"range":45}
     ]
   }
 }

@@ -1,26 +1,35 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "Vanishing in 0.7 s. A column snaps thin instead of fading, because a shrinking width reads as leaving while a fade reads as a bug. Play it again at the arrival point, and hide the character at 0.12 s."
+summary: "A blue and violet gate closes around the traveler. Hide the body at 0.153 seconds. The column pinches to a line, shoots upward, and leaves a broken floor seal. Use a fixed origin at the feet."
 ---
 # Effect · Teleport
 
-Vanishing in 0.7 s. A column snaps thin instead of fading, because a shrinking width reads as leaving while a fade reads as a bug. Play it again at the arrival point, and hide the character at 0.12 s.
+A blue and violet gate closes around the traveler. Hide the body at 0.153 seconds. The column pinches to a line, shoots upward, and leaves a broken floor seal. Use a fixed origin at the feet.
 
-**Lifetime** 1.05 s · **Peak particles** 56 · **Layers** 7 · **Textures** 5
+**Lifetime** 0.91 s · **Peak particles** 78 · **Layers** 16 · **Textures** 8
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| column | shape | 0 | 0.34 |
-| ground ring | card | 0 | 0.4 |
-| release ring | card | 0.32 | 0.72 |
-| slices | particles | 0.02 | 0.78 |
-| dark wisps | particles | 0.05 | 1.05 |
-| left behind | particles | 0.32 | 0.97 |
-| light | light | 0 | 0.5 |
+| Iris | card | 0 | 0.806 |
+| Waystone | card | 0 | 0.561 |
+| Lip | sweep | 0.033 | 0.362 |
+| Band -1 | sweep | 0.016 | 0.41 |
+| Band 1 | sweep | 0.016 | 0.41 |
+| Corona | beam | 0.053 | 0.479 |
+| Prism | beam | 0.073 | 0.459 |
+| Lift | shape | 0.096 | 0.367 |
+| Side -1 | beam | 0.097 | 0.373 |
+| Side 1 | beam | 0.114 | 0.39 |
+| Seams | particles | 0.131 | 0.498 |
+| Break | card | 0.274 | 0.473 |
+| Release | sweep | 0.307 | 0.72 |
+| Cinders | particles | 0.316 | 0.906 |
+| Halo | card | 0.218 | 0.691 |
+| Glow | light | 0.036 | 0.75 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.03% in the preview. The renderer counted 57 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.48% in the preview. The renderer counted 78 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

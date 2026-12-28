@@ -3,111 +3,89 @@
     {
       "name": "RiverSword",
       "dims": [
-        2.295,
-        0.691,
-        5.47
+        2.547,
+        0.718,
+        6.026
       ],
-      "tris": 868,
+      "tris": 2100,
       "collide": "none",
       "extra": {},
       "pivots": {
         "RiverSword_Handle": [
-          -0.0,
-          0.92,
-          0.0861
+          0.0,
+          0.0,
+          -0.0
         ]
       }
     },
     {
       "name": "GuardShield",
       "dims": [
-        3.114,
-        1.424,
-        3.709
+        2.941,
+        1.497,
+        4.012
       ],
-      "tris": 712,
+      "tris": 3268,
       "collide": "none",
       "extra": {},
       "pivots": {
         "GuardShield_Handle": [
-          -0.0,
-          1.8314,
-          0.5922
+          -0.429,
+          2.012,
+          0.5132
         ]
       }
     },
     {
       "name": "OreHammer",
       "dims": [
-        2.781,
-        1.372,
-        4.42
+        2.796,
+        1.262,
+        4.436
       ],
-      "tris": 1116,
+      "tris": 2062,
       "collide": "none",
-      "extra": {
-        "OreHammer_Handle_Glow": {
-          "color": "#ff9a2e",
-          "material": "Neon",
-          "transparency": 0
-        }
-      },
+      "extra": {},
       "pivots": {
         "OreHammer_Handle": [
-          -0.0,
-          0.92,
-          0.0445
-        ],
-        "OreHammer_Handle_Glow": [
-          -0.0,
-          0.92,
-          0.0445
+          0.0,
+          0.0,
+          -0.0
         ]
       }
     },
     {
       "name": "EmberAxe",
       "dims": [
-        3.082,
-        0.643,
-        4.894
+        2.526,
+        0.793,
+        4.55
       ],
-      "tris": 1072,
+      "tris": 2134,
       "collide": "none",
-      "extra": {
-        "EmberAxe_Handle_Glow": {
-          "color": "#ff9a2e",
-          "material": "Neon",
-          "transparency": 0
-        }
-      },
+      "extra": {},
       "pivots": {
         "EmberAxe_Handle": [
-          -0.0,
-          0.92,
-          0.0621
-        ],
-        "EmberAxe_Handle_Glow": [
-          -0.0,
-          0.92,
-          0.0621
+          0.0,
+          0.0,
+          -0.0
         ]
       }
     },
     {
       "name": "StarStaff",
       "dims": [
-        2.126,
-        1.01,
-        7.3
+        2.049,
+        0.638,
+        7.381
       ],
-      "tris": 1344,
+      "tris": 2368,
       "collide": "none",
       "extra": {},
       "pivots": {
         "StarStaff_Handle": [
           0.0,
-          1.186,
+          0.0,
           -0.0
         ]
       }
@@ -115,17 +93,17 @@
     {
       "name": "ScoutBow",
       "dims": [
-        1.218,
-        0.519,
-        5.906
+        0.836,
+        0.405,
+        5.774
       ],
-      "tris": 756,
+      "tris": 1824,
       "collide": "none",
       "extra": {},
       "pivots": {
         "ScoutBow_Handle": [
-          -0.0258,
-          2.953,
+          0.0,
+          0.0,
           -0.0
         ]
       }
@@ -133,11 +111,11 @@
     {
       "name": "Fletching",
       "dims": [
-        0.456,
-        0.434,
-        3.899
+        0.453,
+        0.442,
+        3.938
       ],
-      "tris": 164,
+      "tris": 680,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -145,11 +123,11 @@
     {
       "name": "ForgeAnvil",
       "dims": [
-        3.796,
-        2.511,
-        3.692
+        4.828,
+        2.821,
+        3.49
       ],
-      "tris": 852,
+      "tris": 986,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -157,15 +135,20 @@
     {
       "name": "Smelter",
       "dims": [
-        4.528,
-        4.671,
-        5.218
+        5.36,
+        4.659,
+        6.503
       ],
-      "tris": 1572,
+      "tris": 3540,
       "collide": "hull",
       "extra": {
         "Smelter_Glow": {
-          "color": "#ff9a2e",
+          "color": "#ec5c2c",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "Smelter_2_Glow": {
+          "color": "#ffc252",
           "material": "Neon",
           "transparency": 0
         }
@@ -175,11 +158,11 @@
     {
       "name": "OreCrate",
       "dims": [
-        3.121,
-        2.556,
-        2.182
+        3.177,
+        2.709,
+        2.499
       ],
-      "tris": 1126,
+      "tris": 1428,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -187,39 +170,44 @@
     {
       "name": "WeaponRack",
       "dims": [
-        5.882,
-        2.034,
-        6.604
+        5.567,
+        2.061,
+        5.502
       ],
-      "tris": 1224,
+      "tris": 2960,
       "collide": "box",
       "extra": {},
+      "collision": {
+        "WeaponRack_Blade1": "none",
+        "WeaponRack_Blade2": "none",
+        "WeaponRack_Blade3": "none"
+      },
       "pivots": {
         "WeaponRack_Blade1": [
-          1.65,
-          2.875,
-          0.287
+          -1.83,
+          1.911,
+          -0.176
         ],
         "WeaponRack_Blade2": [
-          -0.0,
-          2.875,
-          0.287
+          1.83,
+          3.138,
+          -0.176
         ],
         "WeaponRack_Blade3": [
-          -1.65,
-          2.875,
-          0.287
+          -1.83,
+          4.365,
+          -0.176
         ]
       }
     },
     {
       "name": "ForgeHelm",
       "dims": [
-        4.0,
-        2.503,
-        2.674
+        2.265,
+        3.192,
+        2.971
       ],
-      "tris": 536,
+      "tris": 1626,
       "collide": "none",
       "extra": {},
       "pivots": {}

@@ -1,13 +1,26 @@
 {
-  "about": "One step on stone. Heel, then sole 45 ms later, then grit. Play the variants at random and never the same twice in a row.",
+  "about": "Leather heel on dry stone. The slab gives a low knock and the ball of the foot comes down with a shorter scrape.",
   "spec": {
+    "mono": true,
     "variants": 6,
-    "room": 0.1,
+    "punch": 0.086,
+    "highpass": 65,
+    "peakDb": -8,
+    "room": 0.093,
+    "seed": 9985,
     "layers": [
-      {"wave": "struck", "material": "stone", "time": 0.09, "pitch": 210, "decay": 0.08, "volume": 0.9},
-      {"wave": "noise", "time": 0.05, "attack": 0.001, "decay": 0.04, "low": 2600, "high": 250, "volume": 0.8},
-      {"wave": "noise", "time": 0.07, "start": 0.045, "attack": 0.006, "decay": 0.055, "low": 4200, "high": 700, "volume": 0.45},
-      {"wave": "crackle", "time": 0.1, "start": 0.04, "decay": 0.09, "grain": 420, "low": 6500, "high": 1500, "volume": 0.5}
+      {"wave":"rumble","start":0,"time":0.09724,"volume":0.46,"low":[465,271,152],"high":69,"drive":0.358,"attack":0.00227,"curve":3.69},
+      {"wave":"struck","start":0.003,"time":0.12104,"volume":0.244,"material":"drum","pitch":173,"decay":0.12716,"low":1841,"attack":0.00206,"curve":0.742},
+      {"wave":"struck","start":0.001,"time":0.08228,"volume":0.175,"material":"wood","pitch":437.69,"decay":0.07915,"attack":0.0012,"high":222,"low":1863,"curve":1.14},
+      {"wave":"rustle","start":0.002,"time":0.119,"volume":0.232,"pitch":[1399.16,754.81],"grain":237,"attack":0.00227,"curve":2.24,"ringTime":0.019,"low":1841,"high":341},
+      {"wave":"rumble","start":0.053,"time":0.07888,"volume":0.351,"low":[634,227,95],"high":95,"drive":0.192,"attack":0.00252,"curve":4.33,"jitter":0.007},
+      {"wave":"rustle","start":0.042,"time":0.102,"volume":0.29,"pitch":[2485.35,1435.98],"grain":174,"attack":0.013,"curve":2.714,"ringTime":0.024,"low":2172.38,"high":438,"jitter":0.008},
+      {"wave":"struck","start":0,"time":0.329,"volume":0.63,"material":"stone","pitch":459,"decay":0.316498,"low":2586,"high":227,"attack":0.0009,"curve":0.93,"drive":0.489},
+      {"wave":"struck","start":0.002,"time":0.221,"volume":0.494,"material":"stone","pitch":803,"decay":0.21260199999999999,"low":4234,"high":381,"attack":0.0013},
+      {"wave":"rustle","start":0.002,"time":0.083,"volume":0.425,"pitch":[2521,1413],"grain":311,"attack":0.003,"curve":2.72,"high":752,"low":5781,"ringTime":0.012},
+      {"wave":"struck","start":0.052,"time":0.277,"volume":0.472,"material":"stone","pitch":371,"decay":0.266474,"low":2185,"drive":0.419,"jitter":0.006},
+      {"wave":"fracture","start":0.063,"time":0.167,"volume":0.227,"material":"stone","pitch":1238,"grain":59,"ringTime":0.095,"high":637,"low":4274,"jitter":0.007,"bounces":2},
+      {"wave":"rustle","start":0.096,"time":0.104,"volume":0.16,"pitch":2115,"grain":136,"attack":0.01,"curve":1.35,"low":3716,"high":1603,"ringTime":0.017,"jitter":0.024}
     ]
   }
 }

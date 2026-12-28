@@ -21,6 +21,6 @@ A sixteen frame branching arc for a charged fence or a brief electric hit.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/coil_arc.json`.
+Source recipe in the pack is `Assets/Recipes/texture/coil_arc.json`. The matching measurements are in `Assets/Reports/texture/coil_arc.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

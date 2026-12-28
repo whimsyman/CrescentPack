@@ -3,11 +3,11 @@
     {
       "name": "VaultArch",
       "dims": [
-        8.56,
-        2.0,
-        10.529
+        8.448,
+        3.435,
+        12.307
       ],
-      "tris": 1100,
+      "tris": 3280,
       "collide": "fit",
       "extra": {},
       "pivots": {}
@@ -15,17 +15,36 @@
     {
       "name": "IronGate",
       "dims": [
-        8.56,
-        2.0,
-        10.539
+        8.448,
+        3.435,
+        12.307
       ],
-      "tris": 1660,
+      "tris": 6720,
       "collide": "fit",
       "extra": {},
+      "collision": {
+        "IronGate_Portcullis": "hull"
+      },
+      "motions": [
+        {
+          "name": "Portcullis",
+          "parts": [
+            "IronGate_Portcullis"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 7.495
+        }
+      ],
       "pivots": {
         "IronGate_Portcullis": [
           0.0,
-          3.62,
+          4.436,
           -0.0
         ]
       }
@@ -33,11 +52,11 @@
     {
       "name": "KeepWall",
       "dims": [
-        8.0,
-        1.66,
-        7.895
+        7.973,
+        2.114,
+        7.983
       ],
-      "tris": 572,
+      "tris": 1552,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -45,11 +64,11 @@
     {
       "name": "RuneColumn",
       "dims": [
-        2.0,
-        2.0,
-        8.055
+        1.826,
+        2.6,
+        8.086
       ],
-      "tris": 352,
+      "tris": 1272,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -57,11 +76,11 @@
     {
       "name": "Flagstones",
       "dims": [
-        8.0,
-        8.0,
-        0.74
+        7.986,
+        7.984,
+        0.486
       ],
-      "tris": 440,
+      "tris": 1380,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -69,53 +88,152 @@
     {
       "name": "KeepStairs",
       "dims": [
-        8.0,
-        8.025,
-        4.0
+        7.967,
+        12.064,
+        11.705
       ],
-      "tris": 704,
-      "collide": "fit",
+      "tris": 2856,
+      "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "KeepStairs_Tread00": "hull",
+        "KeepStairs_Tread01": "hull",
+        "KeepStairs_Tread02": "hull",
+        "KeepStairs_Tread03": "hull",
+        "KeepStairs_Tread04": "hull",
+        "KeepStairs_Tread05": "hull",
+        "KeepStairs_Tread06": "hull",
+        "KeepStairs_Tread07": "hull",
+        "KeepStairs_Tread08": "hull",
+        "KeepStairs_Tread09": "hull",
+        "KeepStairs_Tread10": "hull",
+        "KeepStairs_Tread11": "hull"
+      },
+      "pivots": {
+        "KeepStairs_Tread00": [
+          0.0,
+          0.3333,
+          -5.478
+        ],
+        "KeepStairs_Tread01": [
+          0.0,
+          0.6667,
+          -4.478
+        ],
+        "KeepStairs_Tread02": [
+          0.0,
+          1.0,
+          -3.478
+        ],
+        "KeepStairs_Tread03": [
+          0.0,
+          1.3333,
+          -2.478
+        ],
+        "KeepStairs_Tread04": [
+          0.0,
+          1.6667,
+          -1.478
+        ],
+        "KeepStairs_Tread05": [
+          0.0,
+          2.0,
+          -0.478
+        ],
+        "KeepStairs_Tread06": [
+          0.0,
+          2.3333,
+          0.522
+        ],
+        "KeepStairs_Tread07": [
+          -0.0,
+          2.6667,
+          1.522
+        ],
+        "KeepStairs_Tread08": [
+          -0.0,
+          3.0,
+          2.522
+        ],
+        "KeepStairs_Tread09": [
+          -0.0,
+          3.3333,
+          3.522
+        ],
+        "KeepStairs_Tread10": [
+          -0.0,
+          3.6667,
+          4.522
+        ],
+        "KeepStairs_Tread11": [
+          -0.0,
+          4.0,
+          5.522
+        ]
+      }
     },
     {
       "name": "Reliquary",
       "dims": [
-        4.55,
-        4.55,
-        5.99
+        2.983,
+        2.586,
+        5.347
       ],
-      "tris": 844,
+      "tris": 1566,
       "collide": "hull",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "Reliquary_Relic": "none"
+      },
+      "pivots": {
+        "Reliquary_Relic": [
+          0.0,
+          4.129,
+          -0.0
+        ]
+      }
     },
     {
       "name": "EmberBowl",
       "dims": [
-        3.1,
-        2.948,
-        5.436
+        3.013,
+        3.022,
+        5.856
       ],
-      "tris": 702,
+      "tris": 1688,
       "collide": "hull",
       "extra": {
-        "EmberBowl_Glow": {
-          "color": "#ff9252",
+        "EmberBowl_Fire_Glow": {
+          "color": "#ff812d",
           "material": "Neon",
           "transparency": 0
         }
       },
-      "pivots": {}
+      "collision": {
+        "EmberBowl_Fire": "none",
+        "EmberBowl_Fire_Glow": "none"
+      },
+      "pivots": {
+        "EmberBowl_Fire": [
+          0.0819,
+          3.052,
+          0.0054
+        ],
+        "EmberBowl_Fire_Glow": [
+          0.0819,
+          3.052,
+          0.0054
+        ]
+      }
     },
     {
       "name": "SkeletonKey",
       "dims": [
-        2.0,
-        0.709,
-        4.55
+        1.82,
+        0.672,
+        4.282
       ],
-      "tris": 456,
+      "tris": 1284,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -123,17 +241,36 @@
     {
       "name": "SpikeTrap",
       "dims": [
-        5.0,
-        5.0,
-        2.515
+        5.719,
+        5.733,
+        2.771
       ],
-      "tris": 476,
+      "tris": 2468,
       "collide": "box",
       "extra": {},
+      "collision": {
+        "SpikeTrap_Spikes": "none"
+      },
+      "motions": [
+        {
+          "name": "Spikes",
+          "parts": [
+            "SpikeTrap_Spikes"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 2.302
+        }
+      ],
       "pivots": {
         "SpikeTrap_Spikes": [
           0.0,
-          0.58,
+          0.526,
           -0.0
         ]
       }
@@ -141,11 +278,11 @@
     {
       "name": "AncientBanner",
       "dims": [
-        4.914,
-        0.765,
-        6.442
+        5.486,
+        0.808,
+        5.356
       ],
-      "tris": 472,
+      "tris": 1196,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -153,29 +290,50 @@
     {
       "name": "MimicChest",
       "dims": [
-        4.21,
-        2.97,
-        3.563
+        4.596,
+        3.434,
+        4.132
       ],
-      "tris": 932,
+      "tris": 5636,
       "collide": "hull",
       "extra": {
         "MimicChest_Jaw_Glow": {
-          "color": "#ff9252",
+          "color": "#ff812d",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "collision": {
+        "MimicChest_Jaw": "none",
+        "MimicChest_Jaw_Glow": "none"
+      },
+      "motions": [
+        {
+          "name": "Jaw",
+          "parts": [
+            "MimicChest_Jaw",
+            "MimicChest_Jaw_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -65,
+          "max": 19
+        }
+      ],
       "pivots": {
         "MimicChest_Jaw": [
           -0.0,
-          1.847,
-          1.0739
+          2.0095,
+          1.4884
         ],
         "MimicChest_Jaw_Glow": [
           -0.0,
-          1.847,
-          1.0739
+          2.0095,
+          1.4884
         ]
       }
     }

@@ -10,7 +10,7 @@ A friendly greeting with the hand above the head, a short double wave, and a rel
 
 ## Pose review
 
-Inspect RightUpperArm at the fastest turn. The largest sampled change is 18.7°. Peak speed occurs near 0.383 s. The preview rig reports 0.126 studs of floor penetration. Check contact again on the target avatar.
+Inspect RightUpperArm at the fastest turn. The largest sampled change is 18.7°. Peak speed occurs near 0.383 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 

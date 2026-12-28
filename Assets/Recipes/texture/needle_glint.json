@@ -1,0 +1,13 @@
+{
+  "about": "A cross with long pulled tips. Rotate sparingly where polished edges meet.",
+  "spec": {
+    "shape": "gleam",
+    "size": 1024,
+    "frames": 1,
+    "points": 4,
+    "width": 0.28,
+    "rough": 0.17,
+    "seed": 86,
+    "color": "#ffeabe"
+  }
+}

@@ -1,104 +1,229 @@
 {
   "schema": 1,
   "marker": "Harvest",
-  "time": 0.4333333373069763,
+  "time": 0.4166666567325592,
   "events": [
     {
       "name": "Harvest",
       "value": "",
-      "authored": 0.41999998688697815,
-      "frame": 13,
-      "time": 0.4333333373069763
+      "authored": 0.4169999957084656,
+      "frame": 25,
+      "time": 0.4166666567325592
     }
   ],
+  "previewEvents": 1,
+  "previewFps": 30,
+  "previewFrames": 48,
   "maxAudioOnsetMs": 1.678004503250122,
   "animation": {
     "schema": 1,
     "rig": "R15",
-    "fps": 30.0,
-    "duration": 1.1666666269302368,
+    "fps": 60.0,
+    "duration": 1.2999999523162842,
     "loop": false,
-    "frames": 36,
-    "peakSpeed": 26.77469253540039,
-    "peakTime": 0.44999998807907104,
-    "maxTurn": 42.26958465576172,
-    "turnJoint": "RightLowerArm",
-    "floorPenetration": 0.1478087306022644,
+    "frames": 79,
+    "peakSpeed": 10.174561500549316,
+    "peakTime": 0.7083333134651184,
+    "maxTurn": 9.69845962524414,
+    "turnJoint": "RightFoot",
+    "floorPenetration": 0.004997014999389648,
+    "lowestBodyPart": "LeftLowerLeg",
+    "lowestAt": 0.2666666805744171,
     "markers": [
       {
         "name": "Harvest",
         "value": "",
-        "authored": 0.41999998688697815,
-        "frame": 13,
-        "time": 0.4333333373069763
+        "authored": 0.4169999957084656,
+        "frame": 25,
+        "time": 0.4166666567325592
       },
       {
         "name": "Store",
         "value": "",
-        "authored": 0.8700000047683716,
-        "frame": 26,
-        "time": 0.8666666746139526
+        "authored": 0.8429999947547913,
+        "frame": 51,
+        "time": 0.8500000238418579
       }
     ],
-    "review": []
+    "review": [],
+    "previewFps": 30,
+    "previewFrames": 51,
+    "equipment": null,
+    "contacts": [
+      {
+        "name": "Harvest",
+        "time": 0.4166666567325592,
+        "tip": [
+          0.7332911491394043,
+          0.900149405002594,
+          -2.2455358505249023
+        ],
+        "right": [
+          0.7332911491394043,
+          0.900149405002594,
+          -2.2455358505249023
+        ],
+        "left": [
+          -0.7332911491394043,
+          0.900149405002594,
+          -2.2455358505249023
+        ]
+      },
+      {
+        "name": "Store",
+        "time": 0.8500000238418579,
+        "tip": [
+          0.8257807493209839,
+          2.6126914024353027,
+          -1.6303812265396118
+        ],
+        "right": [
+          0.8257807493209839,
+          2.6126914024353027,
+          -1.6303812265396118
+        ],
+        "left": [
+          -0.8257807493209839,
+          2.6126914024353027,
+          -1.6303812265396118
+        ]
+      }
+    ],
+    "wristBend": [
+      0.0,
+      0.0
+    ],
+    "maxGripError": 0.0,
+    "maxSupportError": 0.0,
+    "shaftClearance": null,
+    "lowestTip": 0.8911461234092712,
+    "lowestTipFrame": 29
   },
   "effect": {
+    "lightningBeams": 0,
+    "lightningBeamsReduced": 0,
+    "previewQuality": 1,
+    "phonePreview": false,
+    "facetBeams": 0,
+    "facetBeamsReduced": 0,
+    "sweepBeams": 24,
+    "sweepBeamsReduced": 18,
     "schema": 1,
-    "duration": 1.1,
+    "duration": 0.963,
     "loop": false,
     "samples": [
-      0.0453,
-      0.1254,
-      0.2214,
-      0.3228,
-      0.4721,
-      0.6322,
-      0.8296
+      0.037,
+      0.114,
+      0.203,
+      0.318,
+      0.451,
+      0.583,
+      0.791
     ],
-    "peakParticles": 20,
-    "emitted": 20,
+    "peakParticles": 58,
+    "emitted": 58,
     "debris": 0,
     "textures": 5,
-    "whiteFraction": 0,
-    "daylightFraction": 0.0257,
-    "overdraw": 0.1726,
+    "edgeContact": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "previewFps": 30,
+    "previewFrames": 40,
+    "reviewProps": 2,
+    "whiteFraction": 0.0011,
+    "daylightFraction": 0.0202,
+    "overdraw": 0.1341,
     "review": [],
     "timeline": [
       {
-        "kind": "particles",
-        "name": "smoke",
-        "start": 0,
-        "end": 1.1
-      },
-      {
-        "kind": "particles",
-        "name": "petal",
-        "start": 0.035,
-        "end": 0.745
-      },
-      {
         "kind": "card",
-        "name": "star",
+        "name": "Root hole",
+        "start": 0.04,
+        "end": 0.821,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Soil puff",
+        "start": 0.073,
+        "end": 0.6,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Dirt",
+        "start": 0.063,
+        "end": 0.581,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Outside leaves",
+        "start": 0.113,
+        "end": 0.76,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Rustle -1",
+        "start": 0.087,
+        "end": 0.51,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Rustle 1",
         "start": 0.15,
-        "end": 1
+        "end": 0.573,
+        "minQuality": 0
       },
       {
         "kind": "card",
-        "name": "glow",
-        "start": 0.195,
-        "end": 0.895
+        "name": "Lift",
+        "start": 0.146,
+        "end": 0.665,
+        "minQuality": 0
       },
       {
         "kind": "card",
-        "name": "ring",
-        "start": 0.035,
-        "end": 0.385
+        "name": "Picked",
+        "start": 0.261,
+        "end": 0.717,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Heel",
+        "start": 0.367,
+        "end": 0.586,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Warm motes",
+        "start": 0.191,
+        "end": 0.963,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Warm reflection",
+        "start": 0.104,
+        "end": 0.694,
+        "minQuality": 0
       },
       {
         "kind": "sound",
         "name": "sound",
         "start": 0,
-        "end": 0
+        "end": 0,
+        "minQuality": 0
       }
     ]
   },
@@ -109,7 +234,16 @@
         "peakDb": -3.9999997170243584,
         "rmsDb": -16.831192657710645,
         "monoDb": -8.678947198979593e-15,
+        "bandLimitedMonoDb": -0.31104986426713777,
+        "crestDb": 12.831192940686286,
+        "peakMs": 39.75056838989258,
+        "clippedFrames": 0,
+        "dc": [
+          -0.0010417070655056378,
+          -0.0010417070655056378
+        ],
         "seamRatio": 0.0,
+        "seamLevelDb": 2.855717157656699,
         "onsetMs": 1.678004503250122
       },
       {
@@ -117,7 +251,16 @@
         "peakDb": -3.9999997170243584,
         "rmsDb": -15.43477814697436,
         "monoDb": 1.8707952851133369e-13,
+        "bandLimitedMonoDb": -0.3307177618291314,
+        "crestDb": 11.434778429950002,
+        "peakMs": 30.997732162475582,
+        "clippedFrames": 0,
+        "dc": [
+          -0.0008035540580983869,
+          -0.0008035540580983869
+        ],
         "seamRatio": 0.0,
+        "seamLevelDb": 2.618342699260345,
         "onsetMs": 1.405895709991455
       },
       {
@@ -125,7 +268,16 @@
         "peakDb": -3.9999997170243584,
         "rmsDb": -15.483005054974688,
         "monoDb": 8.389648959013516e-14,
+        "bandLimitedMonoDb": -0.35904387851720687,
+        "crestDb": 11.48300533795033,
+        "peakMs": 31.020408630371097,
+        "clippedFrames": 0,
+        "dc": [
+          -0.0009604131706616288,
+          -0.0009604131706616288
+        ],
         "seamRatio": 0.0,
+        "seamLevelDb": 2.591951298150735,
         "onsetMs": 1.405895709991455
       },
       {
@@ -133,7 +285,16 @@
         "peakDb": -3.9999997170243584,
         "rmsDb": -15.85063573785196,
         "monoDb": 1.2439824318537224e-13,
+        "bandLimitedMonoDb": -0.32924710174026106,
+        "crestDb": 11.850636020827602,
+        "peakMs": 41.81406021118164,
+        "clippedFrames": 0,
+        "dc": [
+          -0.0012677880662029669,
+          -0.0012677880662029669
+        ],
         "seamRatio": 0.0,
+        "seamLevelDb": 2.5985137920297903,
         "onsetMs": 1.405895709991455
       }
     ],

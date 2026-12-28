@@ -11,6 +11,9 @@
       "time": 0.4000000059604645
     }
   ],
+  "previewEvents": 1,
+  "previewFps": 30,
+  "previewFrames": 75,
   "maxAudioOnsetMs": 0.1587301641702652,
   "animation": {
     "schema": 1,
@@ -23,7 +26,9 @@
     "peakTime": 0.25,
     "maxTurn": 63.020023345947266,
     "turnJoint": "RightUpperArm",
-    "floorPenetration": 0.12577968835830688,
+    "floorPenetration": 0.004992961883544922,
+    "lowestBodyPart": "RightLowerLeg",
+    "lowestAt": 1.3333333730697632,
     "markers": [
       {
         "name": "Cheer",
@@ -33,89 +38,236 @@
         "time": 0.4000000059604645
       }
     ],
-    "review": []
+    "review": [],
+    "previewFps": 30,
+    "previewFrames": 63,
+    "equipment": null,
+    "contacts": [
+      {
+        "name": "Cheer",
+        "time": 0.4000000059604645,
+        "tip": [
+          2.478302240371704,
+          4.257376670837402,
+          0.8307515978813171
+        ],
+        "right": [
+          2.478302240371704,
+          4.257376670837402,
+          0.8307515978813171
+        ],
+        "left": [
+          -2.4886364936828613,
+          3.940839290618897,
+          1.5020445585250854
+        ]
+      }
+    ],
+    "wristBend": [
+      0.0,
+      0.0
+    ],
+    "maxGripError": 0.0,
+    "maxSupportError": 0.0,
+    "shaftClearance": null,
+    "lowestTip": 1.852718472480774,
+    "lowestTipFrame": 6
   },
   "effect": {
+    "lightningBeams": 0,
+    "lightningBeamsReduced": 0,
+    "previewQuality": 1,
+    "phonePreview": false,
+    "facetBeams": 0,
+    "facetBeamsReduced": 0,
+    "sweepBeams": 0,
+    "sweepBeamsReduced": 0,
     "schema": 1,
-    "duration": 1.82,
+    "duration": 1.871,
     "loop": false,
     "samples": [
-      0.0662,
-      0.1721,
-      0.331,
-      0.5252,
-      0.7635,
-      1.046,
-      1.3903
+      0.067,
+      0.162,
+      0.302,
+      0.431,
+      0.683,
+      0.987,
+      1.431
     ],
-    "peakParticles": 78,
-    "emitted": 78,
+    "peakParticles": 198,
+    "emitted": 198,
     "debris": 0,
-    "textures": 3,
-    "whiteFraction": 0,
-    "daylightFraction": 0.0667,
-    "overdraw": 0.1253,
+    "textures": 5,
+    "edgeContact": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "previewFps": 30,
+    "previewFrames": 67,
+    "reviewProps": 0,
+    "whiteFraction": 0.0008,
+    "daylightFraction": 0.0742,
+    "overdraw": 0.1416,
     "review": [],
     "timeline": [
       {
-        "kind": "particles",
-        "name": "square",
+        "kind": "card",
+        "name": "Photo finish",
         "start": 0,
-        "end": 1.73
+        "end": 1.871,
+        "minQuality": 0
       },
       {
-        "kind": "particles",
-        "name": "square",
+        "kind": "card",
+        "name": "Fuse -1",
         "start": 0,
-        "end": 1.73
-      },
-      {
-        "kind": "particles",
-        "name": "square",
-        "start": 0.045,
-        "end": 1.775
-      },
-      {
-        "kind": "particles",
-        "name": "square",
-        "start": 0.045,
-        "end": 1.775
-      },
-      {
-        "kind": "particles",
-        "name": "square",
-        "start": 0.09,
-        "end": 1.82
-      },
-      {
-        "kind": "particles",
-        "name": "square",
-        "start": 0.09,
-        "end": 1.82
+        "end": 0.361,
+        "minQuality": 0
       },
       {
         "kind": "card",
-        "name": "star",
-        "start": 0.09,
-        "end": 0.78
+        "name": "Flare -1",
+        "start": 0,
+        "end": 0.471,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Foil -1",
+        "start": 0,
+        "end": 1.836,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Coral -1",
+        "start": 0.039,
+        "end": 1.653,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Aqua -1",
+        "start": 0.016,
+        "end": 1.532,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Glints -1",
+        "start": 0,
+        "end": 0.761,
+        "minQuality": 0
+      },
+      {
+        "kind": "trail",
+        "name": "Gold pennant -1",
+        "start": 0.013,
+        "end": 1.403,
+        "minQuality": 0.264
+      },
+      {
+        "kind": "trail",
+        "name": "Blue pennant -1",
+        "start": 0.042,
+        "end": 1.517,
+        "minQuality": 0.264
+      },
+      {
+        "kind": "trail",
+        "name": "Red pennant -1",
+        "start": 0.071,
+        "end": 1.631,
+        "minQuality": 0.671
+      },
+      {
+        "kind": "light",
+        "name": "Flash -1",
+        "start": 0,
+        "end": 0.51,
+        "minQuality": 0
       },
       {
         "kind": "card",
-        "name": "star",
-        "start": 0.09,
-        "end": 0.78
+        "name": "Fuse 1",
+        "start": 0.027,
+        "end": 0.388,
+        "minQuality": 0
       },
       {
         "kind": "card",
-        "name": "shock",
-        "start": 0.085,
-        "end": 0.555
+        "name": "Flare 1",
+        "start": 0.027,
+        "end": 0.498,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Foil 1",
+        "start": 0.027,
+        "end": 1.863,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Coral 1",
+        "start": 0.066,
+        "end": 1.68,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Aqua 1",
+        "start": 0.043,
+        "end": 1.559,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Glints 1",
+        "start": 0.027,
+        "end": 0.788,
+        "minQuality": 0
+      },
+      {
+        "kind": "trail",
+        "name": "Gold pennant 1",
+        "start": 0.013,
+        "end": 1.403,
+        "minQuality": 0.264
+      },
+      {
+        "kind": "trail",
+        "name": "Blue pennant 1",
+        "start": 0.042,
+        "end": 1.517,
+        "minQuality": 0.264
+      },
+      {
+        "kind": "trail",
+        "name": "Red pennant 1",
+        "start": 0.071,
+        "end": 1.631,
+        "minQuality": 0.671
+      },
+      {
+        "kind": "light",
+        "name": "Flash 1",
+        "start": 0.027,
+        "end": 0.537,
+        "minQuality": 0
       },
       {
         "kind": "sound",
         "name": "sound",
         "start": 0,
-        "end": 0
+        "end": 0,
+        "minQuality": 0
       }
     ]
   },
@@ -126,7 +278,16 @@
         "peakDb": -1.6999997119851575,
         "rmsDb": -21.5242306408296,
         "monoDb": -0.46552138254403735,
+        "bandLimitedMonoDb": -0.8214767657620158,
+        "crestDb": 19.824230928844443,
+        "peakMs": 2.3809523582458496,
+        "clippedFrames": 0,
+        "dc": [
+          3.725769426031155e-7,
+          3.591811702190433e-7
+        ],
         "seamRatio": 0.0,
+        "seamLevelDb": 2.087805442094247,
         "onsetMs": 0.1587301641702652
       }
     ],

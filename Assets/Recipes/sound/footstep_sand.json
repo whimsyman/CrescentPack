@@ -1,79 +1,24 @@
 {
-  "about": "Close footfall with dry sand shifting. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "about": "A heel pressing loose beach sand into a shallow hollow. Fine grains hiss as they spill around the toe.",
   "spec": {
-    "variants": 5,
     "mono": true,
+    "variants": 5,
+    "punch": 0.086,
+    "highpass": 65,
     "peakDb": -8,
-    "room": 0.028,
-    "punch": 0.055,
-    "seed": 23817,
+    "room": 0.036,
+    "seed": 25633,
     "layers": [
-      {
-        "wave": "sine",
-        "time": 0.111,
-        "volume": 0.24,
-        "drive": 0.4,
-        "pitch": [
-          245,
-          96
-        ],
-        "attack": 0.009,
-        "curve": 1.6
-      },
-      {
-        "wave": "struck",
-        "time": 0.2015,
-        "volume": 0.224,
-        "material": "stone",
-        "decay": 0.19344,
-        "pitch": 104,
-        "attack": 0.004
-      },
-      {
-        "wave": "noise",
-        "time": 0.1581,
-        "volume": 0.68,
-        "high": 490,
-        "low": [
-          1823.9999999999998,
-          3200
-        ],
-        "attack": 0.009,
-        "curve": 1.35
-      },
-      {
-        "wave": "scrape",
-        "time": 0.193,
-        "volume": 0.3872,
-        "grain": 1250,
-        "low": 2750,
-        "pitch": 615,
-        "start": 0.025,
-        "attack": 0.017
-      },
-      {
-        "wave": "noise",
-        "time": 0.1612,
-        "volume": 0.57,
-        "high": 318.5,
-        "low": 2080.0,
-        "attack": 0.018,
-        "start": 0.089,
-        "curve": 1.9
-      },
-      {
-        "wave": "scrape",
-        "time": 0.122,
-        "volume": 0.144,
-        "attack": 0.032,
-        "low": 1482,
-        "grain": 240,
-        "pitch": [
-          326,
-          576
-        ],
-        "start": 0.078
-      }
+      {"wave":"rumble","start":0,"time":0.16874,"volume":0.418,"low":[465,271,152],"high":69,"drive":0.358,"attack":0.00868,"curve":3.69},
+      {"wave":"struck","start":0.003,"time":0.21004,"volume":0.159,"material":"drum","pitch":139,"decay":0.22066,"low":1123,"attack":0.0079,"curve":0.742},
+      {"wave":"struck","start":0.001,"time":0.14278,"volume":0.051,"material":"wood","pitch":351.67,"decay":0.13735,"attack":0.0012,"high":222,"low":1863,"curve":1.14},
+      {"wave":"rustle","start":0.002,"time":0.2065,"volume":0.232,"pitch":[853.48,460.43],"grain":237,"attack":0.00868,"curve":2.24,"ringTime":0.019,"low":1123,"high":341},
+      {"wave":"rumble","start":0.082,"time":0.13688,"volume":0.288,"low":[634,227,95],"high":95,"drive":0.192,"attack":0.00963,"curve":4.33,"jitter":0.007},
+      {"wave":"rustle","start":0.071,"time":0.177,"volume":0.29,"pitch":[1516.05,875.94],"grain":174,"attack":0.013,"curve":2.714,"ringTime":0.024,"low":1325.14,"high":438,"jitter":0.008},
+      {"wave":"rustle","start":0.005,"time":0.178,"volume":0.541,"pitch":[2042,1028,1355],"grain":493,"attack":0.009,"curve":1.35,"ringTime":0.019,"low":4748,"high":412,"scatter":0.662},
+      {"wave":"rustle","start":0.051,"time":0.203,"volume":0.278,"pitch":[791,2176,3294,1632],"grain":358,"attack":0.068,"curve":1.35,"ringTime":0.045,"high":[614,1763,1224],"low":[4151,6704,3802],"jitter":0.013},
+      {"wave":"crackle","start":0.041,"time":0.216,"volume":0.143,"attack":0.069,"grain":2858,"high":1768,"low":7358,"jitter":0.015,"curve":1.92},
+      {"wave":"fracture","start":0.073,"time":0.136,"volume":0.261,"material":"stone","pitch":1873,"grain":224,"ringTime":0.042,"low":4581,"high":911,"jitter":0.009,"bounces":0}
     ]
   }
 }

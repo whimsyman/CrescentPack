@@ -9,7 +9,9 @@
   "peakTime": 0.25,
   "maxTurn": 63.020023345947266,
   "turnJoint": "RightUpperArm",
-  "floorPenetration": 0.12577968835830688,
+  "floorPenetration": 0.004992961883544922,
+  "lowestBodyPart": "RightLowerLeg",
+  "lowestAt": 1.3333333730697632,
   "markers": [
     {
       "name": "Cheer",
@@ -19,5 +21,38 @@
       "time": 0.4000000059604645
     }
   ],
-  "review": []
+  "review": [],
+  "previewFps": 30,
+  "previewFrames": 63,
+  "equipment": null,
+  "contacts": [
+    {
+      "name": "Cheer",
+      "time": 0.4000000059604645,
+      "tip": [
+        2.478302240371704,
+        4.257376670837402,
+        0.8307515978813171
+      ],
+      "right": [
+        2.478302240371704,
+        4.257376670837402,
+        0.8307515978813171
+      ],
+      "left": [
+        -2.4886364936828613,
+        3.9408392906188965,
+        1.5020445585250854
+      ]
+    }
+  ],
+  "wristBend": [
+    0.0,
+    0.0
+  ],
+  "maxGripError": 0.0,
+  "maxSupportError": 0.0,
+  "shaftClearance": null,
+  "lowestTip": 1.852718472480774,
+  "lowestTipFrame": 6
 }

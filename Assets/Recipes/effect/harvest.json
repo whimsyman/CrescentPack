@@ -1,209 +1,123 @@
 {
-  "about": "Green leaves lift in an arc above a warm soil puff. A small gold star marks the harvested crop.",
+  "about": "A squash lifts with a little earth stuck to its roots. Loose soil falls back into the bed, green leaves sweep outward and the reward catches a warm glint. Pick up the crop on the server.",
   "spec": {
-    "layers": [
-      {
-        "kind": "particles",
-        "name": "smoke",
-        "texture": "smoke",
-        "start": 0,
-        "time": 0.2,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "count": 6,
-        "color": "#ab8050",
-        "light": 0,
-        "life": [
-          0.5,
-          1.1
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -45,
-          45
-        ],
-        "size": [
-          0.3,
-          1.48,
-          1.97
-        ],
-        "speed": [
-          1,
-          4
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          0.9,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0.22,
-          0.46,
-          1
-        ],
-        "area": [
-          2,
-          0.2,
-          2
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "petal",
-        "texture": "petal",
-        "start": 0.035,
-        "time": 0.2,
-        "at": [
-          0,
-          0.5,
-          0
-        ],
-        "count": 14,
-        "color": [
-          "#a5d659",
-          "#3cb785"
-        ],
-        "light": 0.18,
-        "life": [
-          0.38,
-          0.71
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          0.39,
-          0.65,
-          0.12
-        ],
-        "speed": [
-          5,
-          12
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          -17,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ]
-      },
-      {
-        "kind": "card",
-        "name": "star",
-        "texture": "star",
-        "start": 0.15,
-        "time": 0.85,
-        "at": [
-          0,
-          1,
-          0
-        ],
-        "size": 1.8,
-        "grow": [
-          0.1,
-          1.14,
-          0.96,
-          0.98,
-          0.78
-        ],
-        "color": "#ffb334",
-        "fade": [
-          0,
-          0,
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.12,
-        "face": "camera",
-        "move": [
-          0,
-          1.6,
-          0
-        ],
-        "ease": "out"
-      },
-      {
-        "kind": "card",
-        "name": "glow",
-        "texture": "glow",
-        "start": 0.195,
-        "time": 0.7,
-        "at": [
-          0,
-          1,
-          0
-        ],
-        "size": 3.7,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#ffb334",
-        "fade": [
-          0.39,
-          0.62,
-          1
-        ],
-        "light": 0.34,
-        "face": "camera",
-        "move": [
-          0,
-          1.6,
-          0
-        ]
-      },
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0.035,
-        "time": 0.35,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 4,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#78c74e",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true
-      }
-    ],
     "view": {
+      "look": [
+        0,
+        1.135,
+        0
+      ],
+      "distance": 4.718,
+      "angle": 28,
+      "rise": 23,
+      "samples": [
+        0.037,
+        0.114,
+        0.203,
+        0.318,
+        0.451,
+        0.583,
+        0.791
+      ],
       "person": false,
-      "distance": 6.7
-    }
+      "backRise": 36,
+      "backDistance": 5.094,
+      "stage": [
+        "soil",
+        {
+          "prop": "squash",
+          "at": [
+            0,
+            0.253,
+            0
+          ],
+          "keys": [
+            {
+              "t": 0,
+              "at": [
+                0,
+                0.25,
+                0
+              ],
+              "turn": [
+                0,
+                33,
+                0
+              ],
+              "scale": 1.174
+            },
+            {
+              "t": 0.069,
+              "at": [
+                0,
+                0.22,
+                0
+              ],
+              "turn": [
+                0,
+                17,
+                -8
+              ],
+              "scale": 1.094
+            },
+            {
+              "t": 0.337,
+              "at": [
+                0,
+                1.443,
+                0.04
+              ],
+              "turn": [
+                0,
+                137,
+                8
+              ],
+              "scale": 1.381
+            },
+            {
+              "t": 0.417,
+              "at": [
+                0,
+                1.552,
+                0.12
+              ],
+              "turn": [
+                0,
+                159,
+                9
+              ],
+              "scale": 1.223
+            },
+            {
+              "t": 0.614,
+              "at": [
+                0,
+                1.978,
+                0.639
+              ],
+              "turn": [
+                0,
+                211,
+                -9
+              ],
+              "scale": 0
+            }
+          ]
+        }
+      ]
+    },
+    "layers": [
+      {"kind":"card","name":"Root hole","start":0.04,"time":0.781,"at":[0,0.31,0],"flat":true,"texture":"glow","size":2.636,"color":"#26191a","grow":[0.016,0.782,1,1.043],"fade":[0.17,0.021,0.071,0.157,1],"light":0},
+      {"kind":"particles","name":"Soil puff","start":0.073,"at":[0,0.396,0],"texture":{"shape":"billow","frames":16,"points":7,"seed":492,"width":0.52,"rough":0.68},"count":13,"life":[0.254,0.527],"speed":[2.717,6.167],"size":[0.226,0.548,0.617,0.441],"color":["#af7843","#895c3e","#603925"],"spread":19,"drag":4.531,"gravity":[0,-1.863,0],"rotation":[-25,31],"spin":[-47,41],"light":0.019,"fade":[0.391,0.287,0.541,1],"flip":"once","shape":"cylinder","surface":true,"area":[0.831,0.146,0.831]},
+      {"kind":"particles","name":"Dirt","start":0.063,"at":[0,0.396,0],"texture":"shard","count":19,"life":[0.219,0.518],"speed":[2.141,7.648],"size":[0.112,0.148,0.091,0.03],"color":["#915b39","#754120","#492f28"],"rotation":[0,180],"spin":[-693,813],"gravity":[0,-29.913,0],"spread":54,"drag":1.31,"fade":[0,0.023,0.13,1],"light":0.051},
+      {"kind":"particles","name":"Outside leaves","start":0.113,"at":[0,0.634,0],"texture":"leaf","count":11,"life":[0.281,0.647],"speed":[3.927,8.663],"size":[0.211,0.493,0.381,0.031],"color":["#b6d35f","#84c455","#58a445","#446d42"],"spread":68,"spin":[-461,391],"rotation":[0,360],"gravity":[0.524,-14.497,0.117],"drag":3.529,"light":0.103,"fade":[0.173,0.041,0.03,0.352,1]},
+      {"kind":"sweep","name":"Rustle -1","start":0.087,"time":0.423,"at":[0,0.377,0],"pattern":"wind","radius":1.036,"width":0.267,"color":"#a5ce4f","edge":"#faff9c","ink":"#5e8237","rotation":-77,"arc":-161,"rise":1.296,"bank":61,"twist":-31,"reach":0.233,"release":0.167,"grow":[0.473,1,1.108,0.817],"fade":[0.338,0.102,0.391,1]},
+      {"kind":"sweep","name":"Rustle 1","start":0.15,"time":0.423,"at":[0,0.377,0],"pattern":"wind","radius":1.036,"width":0.267,"color":"#a5ce4f","edge":"#faff9c","ink":"#5e8237","rotation":96,"arc":161,"rise":1.296,"bank":61,"twist":-31,"reach":0.233,"release":0.167,"grow":[0.473,1,1.108,0.817],"fade":[0.338,0.102,0.391,1]},
+      {"kind":"card","name":"Lift","start":0.146,"time":0.519,"at":[0,1.403,0],"face":"camera","texture":"glow","size":2.677,"color":"#ffad21","brightness":1.62,"fade":[0.891,0.712,0.517,1],"grow":[0.277,1,0.791,0.327],"move":[0,0.537,0],"z":-0.63},
+      {"kind":"card","name":"Picked","start":0.261,"time":0.456,"at":[0.436,2.135,-0.292],"face":"camera","texture":"gleam","size":1.487,"color":"#fff39d","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":7,"spin":11,"fade":[0,0.011,0.32,1],"z":0.135},
+      {"kind":"card","name":"Heel","start":0.367,"time":0.219,"at":[-0.591,1.773,-0.367],"face":"camera","texture":"gleam","size":0.733,"color":"#ffcc44","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":-21,"spin":11,"fade":[0,0.011,0.32,1]},
+      {"kind":"particles","name":"Warm motes","start":0.191,"at":[0,0.381,0],"texture":"gleam","count":15,"life":[0.374,0.772],"speed":[3.268,7.173],"size":[0.073,0.273,0.209,0.036],"color":["#fffde4","#ffdf82","#f6a340","#d5631f"],"area":[1.861,0.041,1.731],"direction":"up","spread":19,"rotation":[0,90],"spin":[-71,82],"gravity":[0,-4.271,0],"drag":1.611,"brightness":1.891,"fade":[0.476,0.119,0.126,0.347,1]},
+      {"kind":"light","name":"Warm reflection","start":0.104,"time":0.59,"at":[0,0.477,0],"color":"#ffb42f","brightness":2.61,"range":3.84,"fade":[0.736,0.171,0.246,0.766,1],"move":[0,1.324,0]}
+    ]
   }
 }

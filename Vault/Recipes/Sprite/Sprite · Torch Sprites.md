@@ -22,6 +22,6 @@ A dense eight by eight flipbook intended for close fire inspection.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/torch_sprites.json`.
+Source recipe in the pack is `Assets/Recipes/texture/torch_sprites.json`. The matching measurements are in `Assets/Reports/texture/torch_sprites.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

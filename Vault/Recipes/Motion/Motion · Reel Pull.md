@@ -1,27 +1,27 @@
 ---
 tags: ["assets", "recipe", "animation"]
-summary: "A planted loop for hauling in a fish. The arms lag behind the back lean and the reel clicks on each pull."
+summary: "Rock back against a tug, wind forward and recover without a jump at the loop. The rod shares the casting grip."
 ---
 # Motion · Reel Pull
 
-A planted loop for hauling in a fish. The arms lag behind the back lean and the reel clicks on each pull.
+Rock back against a tug, wind forward and recover without a jump at the loop. The rod shares the casting grip.
 
-**Rig** R15 · **Duration** 0.80 s · **Sample rate** 30 fps · **Loop** Yes
+**Rig** R15 · **Duration** 0.80 s · **Sample rate** 60 fps · **Loop** Yes
 
 ## Pose review
 
-Inspect LeftLowerArm at the fastest turn. The largest sampled change is 10.9°. Peak speed occurs near 0.217 s. The preview rig reports 0.122 studs of floor penetration. Check contact again on the target avatar.
+Inspect LeftLowerArm at the fastest turn. The largest sampled change is 18.2°. Peak speed occurs near 0.142 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 
-0 · 0.18 · 0.31 · 0.52 · 0.67
+0 · 0.133 · 0.283 · 0.367 · 0.517 · 0.667
 
 ## Sampled markers
 
 | Marker | Authored (s) | Frame | Rendered (s) |
 | --- | --- | --- | --- |
-| Pull | 0.26 | 8 | 0.267 |
-| Reel | 0.59 | 18 | 0.6 |
+| Pull | 0.267 | 16 | 0.267 |
+| Reel | 0.55 | 33 | 0.55 |
 
 ## Files
 

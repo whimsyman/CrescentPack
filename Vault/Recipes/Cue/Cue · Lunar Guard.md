@@ -18,7 +18,7 @@ The metal catch, guard sparks and arm deflection use a single Parry marker. A fa
 | --- | --- | --- |
 | Parry | 6 | 0.2 |
 
-The slowest measured audio onset is 0.23 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
+The slowest measured audio onset is 0.11 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
 
 ## Authored settings
 

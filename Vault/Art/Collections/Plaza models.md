@@ -1,31 +1,46 @@
 ---
 tags: ["assets", "models", "collection"]
-summary: "A bright fantasy lobby in sixteen low-poly models: fountain, gate, benches, lamps, trees, stall, signpost and the floor inlay. Shows how a set stays one family: a shared set of closely related colors, the same chunky chamfers, the same two trims (dark stone foot, gold cap), and proportions pushed the same way (thick at the bottom, tops that overhang). The floor inlay is a real carved disc, so no layers of thin parts lie in one plane and flicker."
+summary: "The court of the evening star. A walkable stone gateway, a stepped fountain with crossing jets and a linen market sail over baskets of pears."
 ---
 # Plaza models
 
-A bright fantasy lobby in sixteen low-poly models: fountain, gate, benches, lamps, trees, stall, signpost and the floor inlay. Shows how a set stays one family: a shared set of closely related colors, the same chunky chamfers, the same two trims (dark stone foot, gold cap), and proportions pushed the same way (thick at the bottom, tops that overhang). The floor inlay is a real carved disc, so no layers of thin parts lie in one plane and flicker.
+The court of the evening star. A walkable stone gateway, a stepped fountain with crossing jets and a linen market sail over baskets of pears.
 
 Dimensions are width × height × depth. Collision is a starting choice for the importer. Verify at avatar scale.
 
 | Model | Triangles | Dimensions in studs | Collision |
 |---|---:|---|---|
-| Bench | 884 | 4.917 × 2.783 × 1.833 studs | hull |
-| Lamp | 696 | 1.8 × 8.69 × 1.559 studs | hull |
-| Fountain | 1,630 | 13 × 7.55 × 13 studs | fit |
-| Gate | 1,192 | 16.567 × 14.59 × 4.167 studs | fit |
-| Tree Round | 694 | 6.333 × 9.642 × 5.708 studs | hull |
-| Tree Tall | 240 | 4.528 × 9.039 × 4.612 studs | hull |
-| Bush | 560 | 3.465 × 1.684 × 2.165 studs | none |
-| Rock | 356 | 3.485 × 1.784 × 2.114 studs | hull |
-| Flowers | 768 | 1.871 × 1.191 × 1.776 studs | none |
-| Planter | 576 | 3.62 × 2.338 × 1.76 studs | hull |
-| Signpost | 548 | 5.811 × 6.31 × 1.577 studs | hull |
-| Stall | 1,536 | 6.61 × 5.711 × 4.169 studs | fit |
-| Banner | 440 | 2.85 × 8.62 × 1.276 studs | hull |
-| Crate | 660 | 2.16 × 2.08 × 2.16 studs | box |
-| Fence | 368 | 6.209 × 3.05 × 0.509 studs | box |
-| Inlay | 1,592 | 16 × 0.5 × 16 studs | box |
+| Bench | 1,660 | 5.212 × 3.261 × 2.317 studs | hull |
+| Lamp | 1,596 | 2.189 × 9.594 × 1.914 studs | hull |
+| Fountain | 5,544 | 13.028 × 7.909 × 13.028 studs | By mesh |
+| Gate | 6,384 | 17.187 × 14.667 × 4.736 studs | By mesh |
+| Tree Round | 1,632 | 7.603 × 9.934 × 6.526 studs | By mesh |
+| Tree Tall | 676 | 4.193 × 11.527 × 4.288 studs | By mesh |
+| Bush | 1,064 | 3.858 × 1.692 × 2.657 studs | none |
+| Rock | 268 | 3.264 × 1.93 × 2.626 studs | hull |
+| Flowers | 712 | 2.621 × 1.642 × 2.09 studs | none |
+| Planter | 2,256 | 5.022 × 3.106 × 2.239 studs | hull |
+| Signpost | 1,024 | 5.906 × 6.936 × 1.34 studs | hull |
+| Stall | 6,124 | 8.828 × 9.156 × 6.249 studs | fit |
+| Banner | 840 | 3.645 × 8.419 × 1.34 studs | hull |
+| Crate | 1,752 | 3.226 × 2.957 × 3.226 studs | box |
+| Fence | 1,560 | 5.985 × 3.952 × 0.671 studs | box |
+| Inlay | 2,128 | 16 × 0.497 × 16 studs | box |
+
+## Moving parts
+
+Use the fitted parent frame and preserve each named mesh. Coordinates below are local X, Y, Z in studs before scaling. See [[Moving parts]].
+
+| Model | Node | Pivot |
+| --- | --- | --- |
+| Fountain | Fountain_Pool_Water | 0 / 1.616 / -0 |
+| Fountain | Fountain_Jets_Water | 0 / 1.717 / -0 |
+| Fountain | Fountain_Jets_2_Water | 0 / 1.717 / -0 |
+| Gate | Gate_West | 6.222 / 7.333 / 0 |
+| Gate | Gate_East | -6.222 / 7.333 / -0 |
+| Gate | Gate_Arch | 0 / 6.159 / -0 |
+| Tree Round | Tree_Round_Trunk | 0.396 / 3.221 / -0.183 |
+| Tree Tall | Tree_Tall_Trunk | -0.002 / 4.815 / -0.023 |
 
 ## Import
 

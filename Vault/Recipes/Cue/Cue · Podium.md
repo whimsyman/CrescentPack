@@ -35,8 +35,15 @@ The slowest measured audio onset is 0.16 ms after the cue. Compare that take aga
     0
   ],
   "view": {
-    "distance": 14.2,
-    "angle": 38
+    "stage": [],
+    "look": [
+      0,
+      3.327,
+      0
+    ],
+    "distance": 10.641,
+    "angle": -21,
+    "rise": 14
   }
 }
 ```

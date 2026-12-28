@@ -1,28 +1,40 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "A level-up that everyone nearby should notice, 2 seconds. Ring, pillar, then falling confetti-like stars. It climbs while the sound climbs, and the brightest moment is at 0.27 s with the last note."
+summary: "A two-step promotion. A burst of amber light on the last note lifts two folded gold stripes. Confetti falls past the shoulders with a slower second beat."
 ---
 # Effect · Level Up
 
-A level-up that everyone nearby should notice, 2 seconds. Ring, pillar, then falling confetti-like stars. It climbs while the sound climbs, and the brightest moment is at 0.27 s with the last note.
+A two-step promotion. A burst of amber light on the last note lifts two folded gold stripes. Confetti falls past the shoulders with a slower second beat.
 
-**Lifetime** 2.20 s · **Peak particles** 46 · **Layers** 9 · **Textures** 6
+**Lifetime** 1.82 s · **Peak particles** 90 · **Layers** 21 · **Textures** 6
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| ground ring | card | 0 | 0.55 |
-| rune | card | 0 | 1.8 |
-| pillar | shape | 0.1 | 1 |
-| rising light | particles | 0.05 | 1.45 |
-| burst | card | 0.27 | 0.49 |
-| stars | particles | 0.3 | 1.9 |
-| back shade | card | 0.05 | 1.25 |
-| light | light | 0 | 1.4 |
+| Foundation | card | 0 | 1.411 |
+| Note | sweep | 0.093 | 0.779 |
+| Lift -1 | sweep | 0.061 | 0.792 |
+| Lifted light -1 | particles | 0.127 | 0.594 |
+| Bunting -1 | particles | 0.271 | 1.825 |
+| Pin -1 | card | 0.376 | 0.863 |
+| Lift 1 | sweep | 0.098 | 0.829 |
+| Lifted light 1 | particles | 0.127 | 0.594 |
+| Bunting 1 | particles | 0.271 | 1.825 |
+| Pin 1 | card | 0.425 | 0.912 |
+| Stars | particles | 0.283 | 1.609 |
+| Burst | card | 0.239 | 0.91 |
+| Third note | card | 0.271 | 0.585 |
+| Rank 0 rim | card | 0.257 | 1.433 |
+| Rank 0 shade | card | 0.257 | 1.433 |
+| Rank 0 face | card | 0.257 | 1.433 |
+| Rank 1 rim | card | 0.341 | 1.517 |
+| Rank 1 shade | card | 0.341 | 1.517 |
+| Rank 1 face | card | 0.341 | 1.517 |
+| Fill | light | 0.124 | 1.473 |
 | sound | sound | 0 | 0 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.04% in the preview. The renderer counted 54 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.57% in the preview. The renderer counted 90 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

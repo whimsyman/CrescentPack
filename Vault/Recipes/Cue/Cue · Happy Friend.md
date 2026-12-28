@@ -6,7 +6,7 @@ summary: "A companion chirps when the palm lands. Each of two pats uses a differ
 
 A companion chirps when the palm lands. Each of two pats uses a different take when both IDs are present.
 
-**Motion** Pet Pat · **Marker** Pat · 0.47 s · **Visual** Pet Affection · **Sound** Pet Chirp
+**Motion** Pet Pat · **Marker** Pat · 0.48 s · **Visual** Pet Affection · **Sound** Pet Chirp
 
 ## Linked actions
 
@@ -16,14 +16,10 @@ A companion chirps when the palm lands. Each of two pats uses a different take w
 
 | Event | Frame | Time (s) |
 | --- | --- | --- |
-| Pat | 14 | 0.467 |
-| Pat | 24 | 0.8 |
+| Pat | 29 | 0.483 |
+| Pat | 47 | 0.783 |
 
 The slowest measured audio onset is 0.54 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
-
-## Review
-
-- The preview shows the first event. Each matching marker triggers a fresh cue in Studio.
 
 ## Authored settings
 
@@ -35,13 +31,84 @@ The slowest measured audio onset is 0.54 ms after the cue. Compare that take aga
   "sound": "pet_chirp",
   "volume": 0.56,
   "offset": [
+    1.123,
     0,
-    0,
-    -2.35
+    -2.091
   ],
   "view": {
-    "distance": 10.4,
-    "angle": 53
+    "look": [
+      -0.716,
+      2.531,
+      1.211
+    ],
+    "angle": -23,
+    "rise": 14,
+    "distance": 7.956,
+    "stage": {
+      "prop": "pet",
+      "keys": [
+        {
+          "t": 0,
+          "turn": [
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "t": 0.093,
+          "turn": [
+            0,
+            -4,
+            -3
+          ],
+          "scale": 0.931
+        },
+        {
+          "t": 0.176,
+          "scale": 1,
+          "turn": [
+            0,
+            -11,
+            3
+          ]
+        },
+        {
+          "t": 0.3,
+          "turn": [
+            0,
+            -14,
+            1
+          ]
+        },
+        {
+          "t": 0.47,
+          "at": [
+            0,
+            0.141,
+            0
+          ],
+          "turn": [
+            -4,
+            -21,
+            5
+          ]
+        },
+        {
+          "t": 0.663,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "turn": [
+            0,
+            -24,
+            0
+          ]
+        }
+      ]
+    }
   }
 }
 ```

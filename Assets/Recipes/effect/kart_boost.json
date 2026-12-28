@@ -1,375 +1,51 @@
 {
-  "about": "Twin exhaust cones have blue outer edges, a short bright core and a spray of fast embers.",
+  "about": "A pair of bright exhausts with short pressure diamonds. The upper edge drifts up while the thin afterburner tips peel away. Attach at rear axle ground level, facing forward.",
   "spec": {
-    "layers": [
-      {
-        "kind": "beam",
-        "name": "arc",
-        "start": 0.012,
-        "time": 0.85,
-        "to": [
-          -0.89,
-          0.73,
-          4.7
-        ],
-        "width": [
-          1.46,
-          0.15
-        ],
-        "color": "#43baf2",
-        "grow": [
-          0.12,
-          1,
-          0.8,
-          0
-        ],
-        "fade": [
-          0.08,
-          0.13,
-          0.23,
-          1
-        ],
-        "light": 0.32,
-        "from": [
-          -0.89,
-          0.74,
-          0
-        ],
-        "reach": 0.11
-      },
-      {
-        "kind": "beam",
-        "name": "arc",
-        "start": 0.012,
-        "time": 0.85,
-        "to": [
-          0.89,
-          0.73,
-          4.7
-        ],
-        "width": [
-          1.46,
-          0.15
-        ],
-        "color": "#22d2d0",
-        "grow": [
-          0.12,
-          1,
-          0.8,
-          0
-        ],
-        "fade": [
-          0.08,
-          0.13,
-          0.23,
-          1
-        ],
-        "light": 0.32,
-        "from": [
-          0.89,
-          0.74,
-          0
-        ],
-        "reach": 0.11
-      },
-      {
-        "kind": "particles",
-        "name": "flame",
-        "texture": "flame",
-        "start": 0.033,
-        "time": 0.66,
-        "at": [
-          -0.89,
-          0.7,
-          0
-        ],
-        "count": 3,
-        "color": [
-          "#dcf8ff",
-          "#43baf2"
-        ],
-        "light": 0.52,
-        "life": [
-          0.15,
-          0.3
-        ],
-        "rotation": 0,
-        "spin": 0,
-        "size": [
-          1.31,
-          0.92,
-          0
-        ],
-        "speed": [
-          7,
-          14
-        ],
-        "spread": 6,
-        "gravity": [
-          0,
-          0,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "rate": 21,
-        "direction": "back",
-        "face": "velocity"
-      },
-      {
-        "kind": "particles",
-        "name": "flame",
-        "texture": "flame",
-        "start": 0.033,
-        "time": 0.66,
-        "at": [
-          0.89,
-          0.7,
-          0
-        ],
-        "count": 3,
-        "color": [
-          "#dcf8ff",
-          "#43baf2"
-        ],
-        "light": 0.52,
-        "life": [
-          0.15,
-          0.3
-        ],
-        "rotation": 0,
-        "spin": 0,
-        "size": [
-          1.31,
-          0.92,
-          0
-        ],
-        "speed": [
-          7,
-          14
-        ],
-        "spread": 6,
-        "gravity": [
-          0,
-          0,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "rate": 21,
-        "direction": "back",
-        "face": "velocity"
-      },
-      {
-        "kind": "particles",
-        "name": "spark",
-        "texture": "spark",
-        "start": 0.067,
-        "time": 0.2,
-        "at": [
-          0,
-          0.7,
-          0
-        ],
-        "count": 12,
-        "color": [
-          "#dcf8ff",
-          "#ffb334"
-        ],
-        "light": 0.67,
-        "life": [
-          0.38,
-          0.71
-        ],
-        "rotation": 0,
-        "spin": 0,
-        "size": [
-          0.5,
-          0.35,
-          0
-        ],
-        "speed": [
-          10,
-          17
-        ],
-        "spread": 12,
-        "gravity": [
-          0,
-          0,
-          0
-        ],
-        "drag": 2,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "face": "velocity",
-        "squash": 0.75,
-        "area": [
-          2,
-          0.2,
-          0.2
-        ],
-        "direction": "back"
-      },
-      {
-        "kind": "light",
-        "start": 0.04,
-        "time": 0.7,
-        "at": [
-          0,
-          0.6,
-          1
-        ],
-        "color": "#22d2d0",
-        "brightness": 1.4,
-        "range": 11,
-        "fade": [
-          0,
-          0.54,
-          1
-        ]
-      },
-      {
-        "kind": "beam",
-        "name": "arc",
-        "start": 0.024,
-        "time": 0.87,
-        "to": [
-          -0.89,
-          0.73,
-          4.9
-        ],
-        "width": [
-          2.3,
-          0.31
-        ],
-        "color": "#2c45a7",
-        "grow": [
-          0.12,
-          1,
-          0.8,
-          0
-        ],
-        "fade": [
-          0.18,
-          0.28,
-          0.38,
-          1
-        ],
-        "light": 0.08,
-        "from": [
-          -0.89,
-          0.74,
-          0
-        ],
-        "reach": 0.14
-      },
-      {
-        "kind": "beam",
-        "name": "arc",
-        "start": 0.024,
-        "time": 0.87,
-        "to": [
-          0.89,
-          0.73,
-          4.9
-        ],
-        "width": [
-          2.3,
-          0.31
-        ],
-        "color": "#2c45a7",
-        "grow": [
-          0.12,
-          1,
-          0.8,
-          0
-        ],
-        "fade": [
-          0.18,
-          0.28,
-          0.38,
-          1
-        ],
-        "light": 0.08,
-        "from": [
-          0.89,
-          0.74,
-          0
-        ],
-        "reach": 0.14
-      },
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0.05,
-        "time": 0.46,
-        "at": [
-          -0.89,
-          0.77,
-          0.47
-        ],
-        "size": 1.71,
-        "grow": [
-          0.56,
-          1,
-          0.4
-        ],
-        "color": "#244f98",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.05,
-        "face": "camera"
-      },
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0.05,
-        "time": 0.46,
-        "at": [
-          0.89,
-          0.77,
-          0.47
-        ],
-        "size": 1.71,
-        "grow": [
-          0.56,
-          1,
-          0.4
-        ],
-        "color": "#244f98",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.05,
-        "face": "camera"
-      }
-    ],
     "view": {
-      "person": false,
-      "distance": 7.8,
       "look": [
         0,
-        0.69,
-        1.8
-      ]
-    }
+        1.096,
+        0.763
+      ],
+      "distance": 6.819,
+      "angle": 129,
+      "rise": 19,
+      "samples": [
+        0.037,
+        0.097,
+        0.193,
+        0.373,
+        0.62,
+        0.751,
+        0.907
+      ],
+      "person": false,
+      "stage": "kart",
+      "backAngle": 236,
+      "backRise": 31,
+      "backLook": [
+        0,
+        0.826,
+        0.842
+      ],
+      "backDistance": 6.397
+    },
+    "layers": [
+      {"kind":"beam","name":"Cold sheath -1","start":0,"time":0.871,"from":[-0.898,0.706,0.47],"to":[-0.99623,0.98023,4.564],"width":[1.162,0.214],"color":["#1465a7","#186bde","#1aa8ec","#064fa9"],"texture":{"shape":"slipstream","points":4,"width":0.827,"rough":0.813,"seed":16},"reach":0.073,"light":0.067,"tile":1.519,"scroll":5.137,"grow":[[0,0.21],[0.127,1.128],[0.297,0.949],[0.531,1.033],[0.761,1.011],[0.857,0.771],[1,0]],"fade":[0.083,0.091,0.077,0.101,0.103,0.547,1],"brightness":1.27},
+      {"kind":"beam","name":"Jet -1","start":0.011,"time":0.86,"from":[-0.898,0.706,0.47],"to":[-0.98349,0.94465,4.033],"width":[0.918,0.079],"color":["#4feaff","#71fcff","#2cc6ff"],"texture":"slipstream","reach":0.073,"light":0.472,"tile":1.519,"scroll":5.137,"grow":[[0,0.21],[0.127,1.128],[0.297,0.949],[0.531,1.033],[0.761,1.011],[0.857,0.771],[1,0]],"fade":[0.083,0.091,0.077,0.101,0.103,0.547,1],"brightness":1.271},
+      {"kind":"beam","name":"Hot centre -1","start":0.027,"time":0.844,"from":[-0.898,0.706,0.47],"to":[-0.95282,0.85903,2.755],"width":[0.314,0.029],"color":["#c5f9ff","#e5ffff","#52edfc"],"texture":"trail","reach":0.073,"light":0.691,"tile":1.519,"scroll":5.137,"grow":[[0,0.21],[0.127,1.128],[0.297,0.949],[0.531,1.033],[0.761,1.011],[0.857,0.771],[1,0]],"fade":[0.083,0.091,0.077,0.101,0.103,0.547,1],"brightness":1.546},
+      {"kind":"beam","name":"Slip lines -1","start":0.057,"time":0.814,"from":[-0.898,0.706,0.47],"to":[-0.98704,0.95457,4.181],"width":[0.839,0.618],"color":"#94fbff","texture":{"shape":"threads","rough":0.43,"points":2,"width":0.392},"reach":0.073,"light":0.429,"tile":4.337,"scroll":7.481,"grow":[[0,0.21],[0.127,1.128],[0.297,0.949],[0.531,1.033],[0.761,1.011],[0.857,0.771],[1,0]],"fade":[0.963,0.613,0.467,0.589,0.661,1],"brightness":1.176,"minQuality":0.56},
+      {"kind":"card","name":"Lip -1","start":0.013,"time":0.871,"at":[-0.898,0.706,0.596],"face":"camera","texture":"glow","size":1.476,"color":"#58deff","brightness":1.753,"grow":[[0,0.21],[0.127,1.128],[0.297,0.949],[0.531,1.033],[0.761,1.011],[0.857,0.771],[1,0]],"fade":[0.373,0.258,0.368,0.196,0.391,1]},
+      {"kind":"particles","name":"Speed -1","start":0.046,"time":0.641,"at":[-0.898,0.706,1.083],"texture":"quill","count":9,"life":[0.113,0.233],"speed":[11.213,23.481],"size":[0.269,0.81,0.479,0.077],"color":["#fff8dd","#ffe287","#ff941d"],"spread":11,"drag":1.219,"gravity":[0,-9.137,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1],"rate":19,"area":[0.339,0.316,0.168],"squash":0.351,"direction":"back"},
+      {"kind":"light","name":"Reflected light -1","start":0.02,"time":0.892,"at":[-0.898,0.706,0.983],"color":"#208cff","brightness":4.531,"range":5.141,"fade":[0.689,0.21,0.293,0.177,0.313,1]},
+      {"kind":"beam","name":"Cold sheath 1","start":0,"time":0.871,"from":[0.898,0.706,0.47],"to":[0.99623,0.98023,4.564],"width":[1.162,0.214],"color":["#1465a7","#186bde","#1aa8ec","#064fa9"],"texture":{"shape":"slipstream","points":4,"width":0.827,"rough":0.813,"seed":16},"reach":0.073,"light":0.067,"tile":1.519,"scroll":5.137,"grow":[[0,0.21],[0.127,1.128],[0.297,0.949],[0.531,1.033],[0.761,1.011],[0.857,0.771],[1,0]],"fade":[0.083,0.091,0.077,0.101,0.103,0.547,1],"brightness":1.27},
+      {"kind":"beam","name":"Jet 1","start":0.011,"time":0.86,"from":[0.898,0.706,0.47],"to":[0.98349,0.94465,4.033],"width":[0.918,0.079],"color":["#4feaff","#71fcff","#2cc6ff"],"texture":"slipstream","reach":0.073,"light":0.472,"tile":1.519,"scroll":5.137,"grow":[[0,0.21],[0.127,1.128],[0.297,0.949],[0.531,1.033],[0.761,1.011],[0.857,0.771],[1,0]],"fade":[0.083,0.091,0.077,0.101,0.103,0.547,1],"brightness":1.271},
+      {"kind":"beam","name":"Hot centre 1","start":0.027,"time":0.844,"from":[0.898,0.706,0.47],"to":[0.95282,0.85903,2.755],"width":[0.314,0.029],"color":["#c5f9ff","#e5ffff","#52edfc"],"texture":"trail","reach":0.073,"light":0.691,"tile":1.519,"scroll":5.137,"grow":[[0,0.21],[0.127,1.128],[0.297,0.949],[0.531,1.033],[0.761,1.011],[0.857,0.771],[1,0]],"fade":[0.083,0.091,0.077,0.101,0.103,0.547,1],"brightness":1.546},
+      {"kind":"beam","name":"Slip lines 1","start":0.078,"time":0.793,"from":[0.898,0.706,0.47],"to":[0.98704,0.95457,4.181],"width":[0.839,0.618],"color":"#94fbff","texture":{"shape":"threads","rough":0.43,"points":2,"width":0.392},"reach":0.073,"light":0.429,"tile":4.337,"scroll":7.481,"grow":[[0,0.21],[0.127,1.128],[0.297,0.949],[0.531,1.033],[0.761,1.011],[0.857,0.771],[1,0]],"fade":[0.963,0.613,0.467,0.589,0.661,1],"brightness":1.176,"minQuality":0.56},
+      {"kind":"card","name":"Lip 1","start":0.013,"time":0.871,"at":[0.898,0.706,0.596],"face":"camera","texture":"glow","size":1.476,"color":"#58deff","brightness":1.753,"grow":[[0,0.21],[0.127,1.128],[0.297,0.949],[0.531,1.033],[0.761,1.011],[0.857,0.771],[1,0]],"fade":[0.373,0.258,0.368,0.196,0.391,1]},
+      {"kind":"particles","name":"Speed 1","start":0.046,"time":0.641,"at":[0.898,0.706,1.083],"texture":"quill","count":9,"life":[0.113,0.233],"speed":[11.213,23.481],"size":[0.269,0.81,0.479,0.077],"color":["#fff8dd","#ffe287","#ff941d"],"spread":11,"drag":1.219,"gravity":[0,-9.137,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1],"rate":19,"area":[0.339,0.316,0.168],"squash":0.351,"direction":"back"},
+      {"kind":"light","name":"Reflected light 1","start":0.02,"time":0.892,"at":[0.898,0.706,0.983],"color":"#208cff","brightness":4.531,"range":5.141,"fade":[0.689,0.21,0.293,0.177,0.313,1]},
+      {"kind":"screen","name":"Wider lens","start":0,"time":0.809,"fov":2.71,"contrast":0.029,"fade":[1,0.317,0.624,1],"minQuality":0.63}
+    ]
   }
 }

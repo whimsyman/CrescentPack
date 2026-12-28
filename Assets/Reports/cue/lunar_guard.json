@@ -11,7 +11,10 @@
       "time": 0.20000000298023224
     }
   ],
-  "maxAudioOnsetMs": 0.22675736248493195,
+  "previewEvents": 1,
+  "previewFps": 30,
+  "previewFrames": 34,
+  "maxAudioOnsetMs": 0.11337868124246597,
   "animation": {
     "schema": 1,
     "rig": "R15",
@@ -23,7 +26,9 @@
     "peakTime": 0.18333333730697632,
     "maxTurn": 44.04739761352539,
     "turnJoint": "LeftUpperArm",
-    "floorPenetration": 0.12531763315200806,
+    "floorPenetration": 0.004993617534637451,
+    "lowestBodyPart": "RightLowerLeg",
+    "lowestAt": 0.30000001192092896,
     "markers": [
       {
         "name": "Parry",
@@ -40,132 +45,277 @@
         "time": 0.46666666865348816
       }
     ],
-    "review": []
+    "review": [],
+    "previewFps": 30,
+    "previewFrames": 33,
+    "equipment": null,
+    "contacts": [
+      {
+        "name": "Parry",
+        "time": 0.20000000298023224,
+        "tip": [
+          0.13391482830047607,
+          3.338799953460694,
+          -2.0233333110809326
+        ],
+        "right": [
+          0.13391482830047607,
+          3.338799953460694,
+          -2.0233333110809326
+        ],
+        "left": [
+          -0.571219265460968,
+          3.2582156658172607,
+          -1.9167683124542236
+        ]
+      },
+      {
+        "name": "Recover",
+        "time": 0.46666666865348816,
+        "tip": [
+          1.1876561641693115,
+          3.733438014984131,
+          -2.1568589210510254
+        ],
+        "right": [
+          1.1876561641693115,
+          3.733438014984131,
+          -2.1568589210510254
+        ],
+        "left": [
+          -1.965633749961853,
+          2.7978920936584473,
+          -0.7267125844955444
+        ]
+      }
+    ],
+    "wristBend": [
+      0.0,
+      0.0
+    ],
+    "maxGripError": 0.0,
+    "maxSupportError": 0.0,
+    "shaftClearance": null,
+    "lowestTip": 2.9262020587921143,
+    "lowestTipFrame": 1
   },
   "effect": {
+    "lightningBeams": 0,
+    "lightningBeamsReduced": 0,
+    "previewQuality": 1,
+    "phonePreview": false,
+    "facetBeams": 0,
+    "facetBeamsReduced": 0,
+    "sweepBeams": 25,
+    "sweepBeamsReduced": 17,
     "schema": 1,
-    "duration": 0.84,
+    "duration": 0.729,
     "loop": false,
     "samples": [
-      0.0428,
-      0.108,
-      0.1568,
-      0.2017,
-      0.275,
-      0.4054,
-      0.6091
+      0.023,
+      0.052,
+      0.087,
+      0.126,
+      0.184,
+      0.251,
+      0.428
     ],
-    "peakParticles": 31,
-    "emitted": 31,
+    "peakParticles": 60,
+    "emitted": 60,
     "debris": 0,
     "textures": 6,
-    "whiteFraction": 0.0002,
-    "daylightFraction": 0.1074,
-    "overdraw": 0.3729,
+    "edgeContact": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "previewFps": 30,
+    "previewFrames": 33,
+    "reviewProps": 0,
+    "whiteFraction": 0.0222,
+    "daylightFraction": 0.1079,
+    "overdraw": 0.2441,
     "review": [],
     "timeline": [
       {
         "kind": "card",
-        "name": "shock",
-        "start": 0.06,
-        "end": 0.38
-      },
-      {
-        "kind": "card",
-        "name": "arc",
-        "start": 0.04,
-        "end": 0.3
-      },
-      {
-        "kind": "card",
-        "name": "ring",
+        "name": "Negative space",
         "start": 0,
-        "end": 0.155
+        "end": 0.104,
+        "minQuality": 0
       },
       {
         "kind": "card",
-        "name": "arc",
-        "start": 0.075,
-        "end": 0.335
+        "name": "Guard hit",
+        "start": 0.005,
+        "end": 0.123,
+        "minQuality": 0
       },
       {
         "kind": "card",
-        "name": "arc",
-        "start": 0.09,
-        "end": 0.35
+        "name": "Warm steel",
+        "start": 0,
+        "end": 0.167,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Pressure circle",
+        "start": 0.012,
+        "end": 0.407,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Opening sweep",
+        "start": 0.029,
+        "end": 0.383,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Glancing edge",
+        "start": 0.068,
+        "end": 0.347,
+        "minQuality": 0.61
       },
       {
         "kind": "card",
-        "name": "star",
-        "start": 0.11,
-        "end": 0.29
+        "name": "Guard line",
+        "start": 0.006,
+        "end": 0.222,
+        "minQuality": 0
       },
       {
         "kind": "card",
-        "name": "ring",
-        "start": 0.135,
-        "end": 0.455
+        "name": "Counter spark",
+        "start": 0.048,
+        "end": 0.297,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Guard glint",
+        "start": 0.121,
+        "end": 0.327,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Skimming sparks",
+        "start": 0.008,
+        "end": 0.401,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Glance off",
+        "start": 0.021,
+        "end": 0.414,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Fine metal",
+        "start": 0.069,
+        "end": 0.619,
+        "minQuality": 0.66
+      },
+      {
+        "kind": "particles",
+        "name": "Guard flakes",
+        "start": 0.034,
+        "end": 0.404,
+        "minQuality": 0
       },
       {
         "kind": "light",
-        "name": "light",
-        "start": 0.11,
-        "end": 0.3
+        "name": "Reflected on sleeve",
+        "start": 0,
+        "end": 0.251,
+        "minQuality": 0
       },
       {
-        "kind": "particles",
-        "name": "spark",
-        "start": 0.112,
-        "end": 0.822
-      },
-      {
-        "kind": "particles",
-        "name": "shard",
-        "start": 0.13,
-        "end": 0.84
+        "kind": "shake",
+        "name": "Block",
+        "start": 0,
+        "end": 0.129,
+        "minQuality": 0
       },
       {
         "kind": "sound",
         "name": "sound",
         "start": 0,
-        "end": 0
+        "end": 0,
+        "minQuality": 0
       }
     ]
   },
   "sound": {
     "versions": [
       {
-        "seconds": 0.629092970521542,
-        "peakDb": -3.9999997170243584,
-        "rmsDb": -21.426407515253707,
-        "monoDb": 9.643274665532861e-15,
+        "seconds": 0.8993424036281179,
+        "peakDb": -4.400000282195824,
+        "rmsDb": -20.603590914546565,
+        "monoDb": -7.377105119132708e-14,
+        "bandLimitedMonoDb": -1.1576073326566512,
+        "crestDb": 16.20359063235074,
+        "peakMs": 15.714285850524902,
+        "clippedFrames": 0,
+        "dc": [
+          0.00002233011502320948,
+          0.00002233011502320948
+        ],
         "seamRatio": 0.0,
+        "seamLevelDb": 6.440411346068285,
         "onsetMs": 0.11337868124246596
       },
       {
-        "seconds": 0.6099319727891156,
-        "peakDb": -3.9999997170243584,
-        "rmsDb": -20.71009572953761,
-        "monoDb": -1.8370438237840509e-13,
+        "seconds": 0.9522675736961452,
+        "peakDb": -4.400000282195824,
+        "rmsDb": -20.502054588692516,
+        "monoDb": 1.2729122558503205e-13,
+        "bandLimitedMonoDb": -1.2419287228138045,
+        "crestDb": 16.10205430649669,
+        "peakMs": 6.099773406982422,
+        "clippedFrames": 0,
+        "dc": [
+          0.00009890708476718136,
+          0.00009890708476718136
+        ],
         "seamRatio": 0.0,
-        "onsetMs": 0.22675736248493197
+        "seamLevelDb": 6.494797256880782,
+        "onsetMs": 0.09070295095443726
       },
       {
-        "seconds": 0.5741723356009071,
-        "peakDb": -3.9999997170243584,
-        "rmsDb": -20.667048907643427,
-        "monoDb": -9.305760052239321e-14,
+        "seconds": 0.9350566893424036,
+        "peakDb": -4.400000282195824,
+        "rmsDb": -22.825029659420615,
+        "monoDb": -8.58251445232434e-14,
+        "bandLimitedMonoDb": -1.0462653329974627,
+        "crestDb": 18.42502937722479,
+        "peakMs": 7.687074661254883,
+        "clippedFrames": 0,
+        "dc": [
+          0.00004903860704562294,
+          0.00004903860704562294
+        ],
         "seamRatio": 0.0,
-        "onsetMs": 0.11337868124246596
+        "seamLevelDb": 6.552554585679525,
+        "onsetMs": 0.06802721321582794
       }
     ],
     "sampleRate": 44100,
     "channels": "mono",
     "loop": false,
     "bandsPercent": [
-      6.774618625640869,
-      83.52454376220703,
-      9.700836181640623
+      14.67762565612793,
+      44.69767379760742,
+      40.62470626831055
     ]
   },
   "review": []

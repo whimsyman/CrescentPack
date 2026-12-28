@@ -20,6 +20,6 @@ A flat block of paper to tumble down in a multi-color celebration.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/confetti.json`.
+Source recipe in the pack is `Assets/Recipes/texture/confetti.json`. The matching measurements are in `Assets/Reports/texture/confetti.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

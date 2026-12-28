@@ -10,12 +10,12 @@ Dimensions are width × height × depth. Collision is a starting choice for the 
 
 | Model | Triangles | Dimensions in studs | Collision |
 |---|---:|---|---|
-| Greatsword | 2,184 | 2.816 × 7.9 × 0.7 studs | none |
-| Oak Tree | 1,076 | 6.984 × 10.548 × 5.822 studs | hull |
-| Pet Dragon | 2,822 | 2.564 × 2.747 × 2.479 studs | none |
-| Plasma Blaster | 3,692 | 5.055 × 2.23 × 0.975 studs | none |
-| Street Lantern | 1,952 | 2.38 × 6.724 × 1.582 studs | hull |
-| Treasure Chest | 6,172 | 4.828 × 2.878 × 3.092 studs | hull |
+| Greatsword | 4,760 | 2.364 × 7.015 × 0.887 studs | none |
+| Oak Tree | 6,206 | 12.755 × 11.214 × 10.804 studs | By mesh |
+| Pet Dragon | 6,480 | 4.269 × 3.314 × 3.812 studs | none |
+| Plasma Blaster | 6,340 | 5.016 × 2.269 × 0.973 studs | none |
+| Street Lantern | 3,088 | 3.23 × 7.99 × 1.346 studs | By mesh |
+| Treasure Chest | 9,132 | 4.84 × 2.902 × 3.142 studs | hull |
 
 ## Moving parts
 
@@ -23,17 +23,28 @@ Use the fitted parent frame and preserve each named mesh. Coordinates below are 
 
 | Model | Node | Pivot |
 | --- | --- | --- |
-| Greatsword | greatsword_Handle | 0 / 1.548 / -0 |
-| Greatsword | greatsword_Handle_Glow | 0 / 1.548 / -0 |
-| Pet Dragon | pet_dragon_WingR | 0.28 / 1.313 / 0.122 |
-| Pet Dragon | pet_dragon_WingL | -0.28 / 1.313 / 0.122 |
-| Plasma Blaster | plasma_blaster_Handle | -0.993 / 0.534 / 0.098 |
-| Plasma Blaster | plasma_blaster_Handle_Glow | -0.993 / 0.534 / 0.098 |
-| Plasma Blaster | plasma_blaster_Trigger | -0.517 / 1.02 / 0.098 |
-| Street Lantern | street_lantern_Lamp | -0.75 / 5.964 / -0.01 |
-| Street Lantern | street_lantern_Lamp_Glass | -0.75 / 5.964 / -0.01 |
-| Street Lantern | street_lantern_Lamp_Glow | -0.75 / 5.964 / -0.01 |
-| Treasure Chest | treasure_chest_Lid | -0 / 1.733 / 1.442 |
+| Oak Tree | oak_tree_Trunk | 0 / 0 / -0 |
+| Pet Dragon | pet_dragon_Port | 0.557 / 1.189 / 0.226 |
+| Pet Dragon | pet_dragon_Starboard | -0.557 / 1.189 / 0.226 |
+| Plasma Blaster | plasma_blaster_Cell_Glow | 1.139 / 0.734 / 0 |
+| Plasma Blaster | plasma_blaster_Cell | 1.139 / 0.734 / 0 |
+| Street Lantern | street_lantern_Post | 0 / 0 / -0 |
+| Street Lantern | street_lantern_Lantern | -1.891 / 6.885 / -0 |
+| Street Lantern | street_lantern_Lantern_Glass | -1.891 / 6.885 / -0 |
+| Street Lantern | street_lantern_Lantern_Glow | -1.891 / 6.885 / -0 |
+| Treasure Chest | treasure_chest_Lid | -0 / 1.733 / 1.463 |
+
+## Tested travel
+
+Use [[Mechanism]] with the fitted clone. Travel starts at zero, before model scaling. A negative value turns against the listed axis.
+
+| Model | Piece | Motion | Axis | Limits |
+| --- | --- | --- | --- | --- |
+| Pet Dragon | Port | swing | 0 / -0 / -1 | -16 to 18 degrees |
+| Pet Dragon | Starboard | swing | -0 / 0 / 1 | -16 to 18 degrees |
+| Plasma Blaster | Cell | swing | -1 / 0 / 0 | -360 to 0 degrees |
+| Street Lantern | Lantern | swing | 0 / -0 / -1 | -17 to 17 degrees |
+| Treasure Chest | Lid | swing | -1 / 0 / 0 | -108 to 0 degrees |
 
 ## Import
 

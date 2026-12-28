@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "pixelSize": 1024,
+  "cellSize": 1024,
+  "frames": 1,
+  "shape": "petal",
+  "meanOpacity": 0.35635906457901,
+  "interiorBlanks": 0,
+  "edgeFraction": 0.01808406598865986,
+  "horizontalWrap": null,
+  "meanFrameDelta": 0.0,
+  "peakFrameDelta": 0.0,
+  "lastToFirst": 0.0,
+  "cells": [
+    {
+      "frame": 0,
+      "alphaMean": 0.35635906457901,
+      "alphaPeak": 1.0,
+      "clearPixels": 0,
+      "edgeFraction": 0.01808406598865986,
+      "delta": 0.0
+    }
+  ],
+  "review": []
+}

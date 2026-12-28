@@ -1,14 +1,22 @@
 {
-  "about": "A fast blade cutting air. The noise band sweeps up then down with resonance, which is what the ear hears as speed; a thin reversed breath leads into it and a faint blade ring trails behind.",
+  "about": "A long blade passing the ear. The strongest air displacement sits about 45 ms after CutStart, close to the fastest frame of tide_cut. Play the hit separately on actual contact.",
   "spec": {
+    "mono": true,
     "variants": 4,
-    "room": 0.12,
-    "punch": 0.25,
+    "punch": 0.112,
+    "highpass": 52,
+    "peakDb": -5.2,
+    "room": 0.119,
+    "seed": 5281,
     "layers": [
-      {"wave": "noise", "time": 0.26, "attack": 0.07, "decay": 0.18, "curve": 2, "low": [[0, 900], [0.35, 5200], [1, 700]], "high": [[0, 300], [0.35, 1400], [1, 250]], "peak": 0.72, "wide": 0.35, "volume": 1.0},
-      {"wave": "noise", "time": 0.18, "start": 0.03, "attack": 0.05, "decay": 0.12, "low": [[0, 3000], [0.4, 11000], [1, 3000]], "high": 3500, "volume": 0.35, "wide": 0.6},
-      {"wave": "sine", "time": 0.2, "start": 0.02, "attack": 0.05, "decay": 0.14, "pitch": [[0, 180], [0.4, 420], [1, 140]], "volume": 0.25},
-      {"wave": "struck", "material": "blade", "start": 0.06, "time": 0.35, "pitch": 1900, "decay": 0.28, "attack": 0.02, "high": 1500, "volume": 0.07}
+      {"wave":"rustle","start":0,"time":0.141,"volume":0.234,"pitch":[1178,2974,543],"grain":284,"attack":0.016,"curve":2.1,"high":326,"low":5463,"ringTime":0.021},
+      {"wave":"rush","start":0,"time":0.181,"volume":0.814,"pitch":[1742,3613,1752,823],"attack":0.042,"hold":0.029,"curve":1.28,"closest":0.336,"low":[2417,7561,3215],"high":439,"peak":0.284},
+      {"wave":"rush","start":0.007,"time":0.26,"volume":0.573,"pitch":[483,1377,432],"attack":0.031,"hold":0.022,"curve":1.28,"closest":0.267,"low":3089,"high":193},
+      {"wave":"rumble","start":0.008,"time":0.162,"volume":0.288,"low":[339,729,94],"high":118,"drive":0.559,"attack":0.028,"curve":4.61},
+      {"wave":"noise","start":0.016,"time":0.115,"volume":0.341,"high":[871,2671,774],"low":[3889,9214,4118],"attack":0.031,"curve":3.3,"peak":0.313},
+      {"wave":"struck","start":0.036,"time":0.249,"volume":0.243,"material":"blade","pitch":[1174,968],"decay":0.463,"attack":0.012,"high":1175,"low":3987},
+      {"wave":"rustle","start":0.056,"time":0.211,"volume":0.277,"pitch":[2642,1136,842],"grain":161,"attack":0.016,"curve":2.946,"jitter":0.006,"ringTime":0.037,"high":312,"low":3612},
+      {"wave":"rush","start":0.068,"time":0.271,"volume":0.361,"pitch":[1216,444],"attack":0.014,"hold":0.011,"curve":1.28,"closest":0.129,"low":2476,"high":611,"jitter":0.006}
     ]
   }
 }

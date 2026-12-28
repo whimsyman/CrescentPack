@@ -23,6 +23,6 @@ A fast, sharp electric perimeter to show the edge of a hazardous zone.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/storm_rim.json`.
+Source recipe in the pack is `Assets/Recipes/texture/storm_rim.json`. The matching measurements are in `Assets/Reports/texture/storm_rim.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

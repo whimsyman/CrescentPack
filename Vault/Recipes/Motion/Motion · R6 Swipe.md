@@ -14,7 +14,7 @@ A quick R6 melee sweep. The torso carries both shoulders as one block, with a na
 
 ## Pose review
 
-Inspect Right Arm at the fastest turn. The largest sampled change is 33.4°. Peak speed occurs near 0.283 s. The preview rig reports 0.112 studs of floor penetration. Check contact again on the target avatar.
+Inspect Right Arm at the fastest turn. The largest sampled change is 33.4°. Peak speed occurs near 0.250 s. The preview rig reports 0.000 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 
@@ -24,6 +24,7 @@ Inspect Right Arm at the fastest turn. The largest sampled change is 33.4°. Pea
 
 | Marker | Authored (s) | Frame | Rendered (s) |
 | --- | --- | --- | --- |
+| CutStart | 0.233 | 7 | 0.233 |
 | Hit | 0.32 | 10 | 0.333 |
 
 ## Files

@@ -22,6 +22,6 @@ A torn outward wave to show how far a ground hit will travel.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/drum_wave.json`.
+Source recipe in the pack is `Assets/Recipes/texture/drum_wave.json`. The matching measurements are in `Assets/Reports/texture/drum_wave.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

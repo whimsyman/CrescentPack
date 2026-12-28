@@ -22,6 +22,6 @@ Directional lines for a compact burst behind a racing kart.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/speed_fan.json`.
+Source recipe in the pack is `Assets/Recipes/texture/speed_fan.json`. The matching measurements are in `Assets/Reports/texture/speed_fan.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

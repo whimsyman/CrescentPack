@@ -1,12 +1,12 @@
 ---
 tags: ["assets", "recipe", "sound"]
-summary: "Two densities of wood contact and a short nail ping. Play a single take on each confirmed construction action."
+summary: "A builder tapping a new block into position. One loud wood contact and a quieter bounce on the fastener."
 ---
 # Sound · Hammer Build
 
-Two densities of wood contact and a short nail ping. Play a single take on each confirmed construction action.
+A builder tapping a new block into position. One loud wood contact and a quieter bounce on the fastener.
 
-**Duration** 0.32 s · **Takes** 4 · **Peak** -4.0 dBFS · **Format** Mono WAV
+**Duration** 0.39 s · **Takes** 4 · **Peak** -6.6 dBFS · **Format** Mono WAV
 
 ## Linked actions
 
@@ -16,21 +16,25 @@ Two densities of wood contact and a short nail ping. Play a single take on each 
 
 | Take | Time (s) | Peak (dBFS) | RMS (dBFS) | Mono change (dB) | Onset (ms) | Seam ratio |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 0.323 | -4 | -19.709 | -0 | 0.227 | 0 |
-| 2 | 0.331 | -4 | -19.788 | -0 | 0.068 | 0 |
-| 3 | 0.329 | -4 | -20.306 | -0 | 0.204 | 0 |
-| 4 | 0.335 | -4 | -19.113 | -0 | 0.227 | 0 |
+| 1 | 0.391 | -6.6 | -22.525 | 0 | 0.272 | 0 |
+| 2 | 0.408 | -6.6 | -22.146 | 0 | 0.136 | 0 |
+| 3 | 0.406 | -6.6 | -22.402 | 0 | 0.113 | 0 |
+| 4 | 0.354 | -6.6 | -22.684 | -0 | 0.249 | 0 |
 
 ## Layer timing
 
 | Source | Material | Start (s) | Duration (s) | Gain |
 | --- | --- | --- | --- | --- |
-| struck | wood | 0 | 0.223 | 0.82 |
-| struck | metal | 0.004 | 0.356 | 0.38 |
-| noise |  | 0 | 0.094 | 0.67 |
-| sine |  | 0 | 0.097 | 0.36 |
+| struck | wood | 0 | 0.284 | 0.68 |
+| struck | wood | 0.003 | 0.439 | 0.542 |
+| rumble |  | 0 | 0.256 | 0.601 |
+| noise |  | 0.001 | 0.093 | 0.724 |
+| struck | metal | 0.003 | 0.217 | 0.417 |
+| struck | metal | 0.078 | 0.188 | 0.19 |
+| rustle |  | 0.026 | 0.147 | 0.244 |
+| fracture | wood | 0.075 | 0.221 | 0.244 |
 
-The latest measured onset is 0.23 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
+The latest measured onset is 0.27 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
 
 ## Files
 

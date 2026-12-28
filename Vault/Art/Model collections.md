@@ -12,6 +12,7 @@ Look up a model by its collection, triangle count and collision hint.
 - [[Brookmere models]]
 - [[Clockwood models]]
 - [[Companions models]]
+- [[Daywork models]]
 - [[Hearthvale models]]
 - [[Honeyfield models]]
 - [[Loft models]]

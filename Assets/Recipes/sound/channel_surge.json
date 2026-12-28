@@ -1,0 +1,35 @@
+{
+  "about": "A pulse of electricity builds in both palms. The field opens at 0.833 seconds and drops out after the sustained cast. Use on Charge, before the visual release.",
+  "spec": {
+    "mono": true,
+    "variants": 3,
+    "punch": 0.179,
+    "highpass": 52,
+    "peakDb": -5.1,
+    "room": 0.231,
+    "seed": 69414,
+    "layers": [
+      {"wave":"struck","start":0,"time":0.214,"volume":0.241,"material":"ceramic","pitch":736,"decay":0.205868,"high":541,"low":4736},
+      {"wave":"rush","start":0,"time":0.814,"volume":0.498,"pitch":[308,1941],"attack":0.624,"hold":0.062,"curve":1.28,"closest":0.817,"low":[822,5439],"high":311,"peak":0.147},
+      {"wave":"crackle","start":0.021,"time":0.742,"volume":0.573,"attack":0.514,"grain":272,"high":[236,1738],"low":[4165,9359]},
+      {"wave":"sine","start":0.032,"time":0.741,"volume":0.125,"pitch":[173,584],"glide":"in","attack":0.581,"hold":0.043,"high":91,"low":[1217,2498],"voices":[3,9],"peak":0.254,"fm":[2.67,1.62]},
+      {"wave":"fracture","start":0.091,"time":0.651,"volume":0.246,"material":"glass","pitch":[1311,2917],"grain":47,"ringTime":0.078,"scatter":0.763,"bounces":1,"low":7198,"high":2142,"attack":0.403},
+      {"wave":"struck","start":0.417,"time":0.311,"volume":0.214,"material":"blade","pitch":1225,"decay":0.299182,"reverse":true,"low":4332,"attack":0.017},
+      {"wave":"rush","start":0.697,"time":0.314,"volume":0.717,"pitch":[617,3527,1326],"attack":0.118,"hold":0.027,"curve":1.28,"closest":0.392,"high":454,"low":6412},
+      {"wave":"rumble","start":0.796,"time":0.306,"volume":0.71,"low":[731,211,113],"high":50,"drive":0.4,"attack":0.031,"curve":4.6},
+      {"wave":"noise","start":0.834,"time":0.179,"volume":0.739,"high":457,"low":[8379,1948],"attack":0.001,"curve":4.7,"drive":0.419},
+      {"wave":"sine","start":0.834,"time":0.206,"volume":0.518,"pitch":[172,71,55],"drive":1.54,"curve":5.8},
+      {"wave":"struck","start":0.839,"time":0.26,"volume":0.227,"material":"blade","pitch":517,"decay":0.25012,"low":3468,"drive":0.43},
+      {"wave":"crackle","start":0.846,"time":1.341,"volume":1.12,"grain":981,"attack":0.006,"hold":1.077,"high":1617,"low":[8391,4878,6961,3198],"tremolo":[13,0.614]},
+      {"wave":"sine","start":0.858,"time":1.303,"volume":0.213,"pitch":[136,114,122,119,103,67],"low":[481,751,834,463],"attack":0.008,"high":71,"hold":1.072,"drive":0.517,"fm":[3.41,2.1],"vibrato":[36,0.019]},
+      {"wave":"rustle","start":0.865,"time":1.461,"volume":0.647,"pitch":[1876,2697,1312,2142,896],"grain":187,"attack":0.003,"curve":1.35,"high":243,"low":6153,"ringTime":0.081,"hold":0.973},
+      {"wave":"rumble","start":0.907,"time":1.421,"volume":0.371,"low":[636,317,638,354,161],"high":67,"drive":0.369,"attack":0.046,"hold":0.928},
+      {"wave":"triangle","start":0.949,"time":1.251,"volume":0.216,"pitch":[761,461,403,391,469,146],"low":[3621,934,2784,619],"high":314,"attack":0.002,"hold":1.013,"voices":[4,29],"vibrato":[26,0.043],"tremolo":[15,0.462]},
+      {"wave":"fracture","start":0.966,"time":1.194,"volume":0.527,"material":"metal","pitch":[2533,1544,2177,721],"grain":106,"ringTime":0.063,"high":977,"low":9114,"attack":0.006,"hold":0.762},
+      {"wave":"rush","start":1.808,"time":0.574,"volume":0.526,"pitch":[923,2137,621],"attack":0.119,"hold":0.1435,"curve":1.28,"closest":0.311,"high":351,"low":3246},
+      {"wave":"struck","start":2.014,"time":0.327,"volume":0.151,"material":"ice","pitch":1297,"decay":0.314574,"high":791,"low":5422},
+      {"wave":"crackle","start":2.027,"time":0.428,"volume":0.443,"grain":527,"low":[4197,1147],"high":638,"curve":2.331},
+      {"wave":"crackle","start":0.843,"time":0.211,"volume":0.681,"grain":1371,"high":431,"low":[8136,3125],"drive":0.567}
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "pixelSize": 512,
+  "cellSize": 512,
+  "frames": 1,
+  "shape": "checker",
+  "meanOpacity": 0.9289778470993042,
+  "interiorBlanks": 0,
+  "edgeFraction": 0.0,
+  "horizontalWrap": 0.0,
+  "meanFrameDelta": 0.0,
+  "peakFrameDelta": 0.0,
+  "lastToFirst": 0.0,
+  "cells": [
+    {
+      "frame": 0,
+      "alphaMean": 0.9289778470993042,
+      "alphaPeak": 1.0,
+      "clearPixels": 16,
+      "edgeFraction": 0.0,
+      "delta": 0.0
+    }
+  ],
+  "review": []
+}

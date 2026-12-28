@@ -3,33 +3,65 @@
     {
       "name": "HarborCannon",
       "dims": [
-        3.696,
-        4.285,
-        3.115
+        3.982,
+        4.491,
+        4.471
       ],
-      "tris": 2268,
+      "tris": 3788,
       "collide": "none",
       "extra": {
         "HarborCannon_Aim_Glow": {
-          "color": "#64f6fb",
+          "color": "#8af9f7",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "Turn",
+          "parts": [
+            "HarborCannon_Turn"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 360
+        },
+        {
+          "name": "Aim",
+          "parts": [
+            "HarborCannon_Aim",
+            "HarborCannon_Aim_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -11,
+          "max": 27,
+          "parentPart": "HarborCannon_Turn"
+        }
+      ],
       "pivots": {
         "HarborCannon_Turn": [
           0.0,
-          1.04,
+          1.118,
           -0.0
         ],
         "HarborCannon_Aim": [
           0.0,
-          2.21,
+          3.118,
           -0.0
         ],
         "HarborCannon_Aim_Glow": [
           0.0,
-          2.21,
+          3.118,
           -0.0
         ]
       }
@@ -37,33 +69,65 @@
     {
       "name": "TwinFlare",
       "dims": [
-        3.696,
-        4.258,
-        3.019
+        3.982,
+        4.325,
+        4.355
       ],
-      "tris": 2912,
+      "tris": 4212,
       "collide": "none",
       "extra": {
         "TwinFlare_Aim_Glow": {
-          "color": "#64f6fb",
+          "color": "#ff9942",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "Turn",
+          "parts": [
+            "TwinFlare_Turn"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 360
+        },
+        {
+          "name": "Aim",
+          "parts": [
+            "TwinFlare_Aim",
+            "TwinFlare_Aim_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -8,
+          "max": 19,
+          "parentPart": "TwinFlare_Turn"
+        }
+      ],
       "pivots": {
         "TwinFlare_Turn": [
           0.0,
-          1.04,
+          1.118,
           -0.0
         ],
         "TwinFlare_Aim": [
           0.0,
-          2.21,
+          3.118,
           -0.0
         ],
         "TwinFlare_Aim_Glow": [
           0.0,
-          2.21,
+          3.118,
           -0.0
         ]
       }
@@ -71,22 +135,53 @@
     {
       "name": "Lobber",
       "dims": [
-        3.696,
-        3.772,
-        4.189
+        3.982,
+        4.28,
+        5.565
       ],
-      "tris": 2228,
+      "tris": 3156,
       "collide": "none",
       "extra": {},
+      "motions": [
+        {
+          "name": "Turn",
+          "parts": [
+            "Lobber_Turn"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 360
+        },
+        {
+          "name": "Aim",
+          "parts": [
+            "Lobber_Aim"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -33,
+          "max": 22,
+          "parentPart": "Lobber_Turn"
+        }
+      ],
       "pivots": {
         "Lobber_Turn": [
           0.0,
-          1.04,
+          1.118,
           -0.0
         ],
         "Lobber_Aim": [
           0.0,
-          2.21,
+          3.242,
           -0.0
         ]
       }
@@ -94,28 +189,50 @@
     {
       "name": "FrostNeedle",
       "dims": [
-        3.696,
-        3.696,
-        4.535
+        3.982,
+        3.982,
+        5.341
       ],
-      "tris": 1380,
+      "tris": 2092,
       "collide": "none",
       "extra": {
+        "FrostNeedle_Glow": {
+          "color": "#8af9f7",
+          "material": "Neon",
+          "transparency": 0
+        },
         "FrostNeedle_Turn_Glow": {
-          "color": "#64f6fb",
+          "color": "#8af9f7",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "Turn",
+          "parts": [
+            "FrostNeedle_Turn",
+            "FrostNeedle_Turn_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 360
+        }
+      ],
       "pivots": {
         "FrostNeedle_Turn": [
           0.0,
-          1.04,
+          2.529,
           -0.0
         ],
         "FrostNeedle_Turn_Glow": [
           0.0,
-          1.04,
+          2.529,
           -0.0
         ]
       }
@@ -123,22 +240,65 @@
     {
       "name": "SkyRadar",
       "dims": [
-        3.696,
-        4.157,
-        4.383
+        3.982,
+        4.493,
+        5.476
       ],
-      "tris": 1840,
+      "tris": 3656,
       "collide": "none",
-      "extra": {},
+      "extra": {
+        "SkyRadar_Aim_Glow": {
+          "color": "#8af9f7",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "motions": [
+        {
+          "name": "Turn",
+          "parts": [
+            "SkyRadar_Turn"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 360
+        },
+        {
+          "name": "Aim",
+          "parts": [
+            "SkyRadar_Aim",
+            "SkyRadar_Aim_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -12,
+          "max": 21,
+          "parentPart": "SkyRadar_Turn"
+        }
+      ],
       "pivots": {
         "SkyRadar_Turn": [
           0.0,
-          1.04,
+          1.118,
           -0.0
         ],
         "SkyRadar_Aim": [
           0.0,
-          2.21,
+          3.348,
+          -0.0
+        ],
+        "SkyRadar_Aim_Glow": [
+          0.0,
+          3.348,
           -0.0
         ]
       }
@@ -146,15 +306,15 @@
     {
       "name": "StormCoil",
       "dims": [
-        3.696,
-        3.696,
-        4.905
+        3.982,
+        3.982,
+        5.838
       ],
-      "tris": 1856,
+      "tris": 3700,
       "collide": "none",
       "extra": {
         "StormCoil_Glow": {
-          "color": "#64f6fb",
+          "color": "#d7a2ff",
           "material": "Neon",
           "transparency": 0
         }
@@ -164,47 +324,108 @@
     {
       "name": "SignalMine",
       "dims": [
-        2.858,
-        2.858,
-        0.953
+        2.958,
+        2.71,
+        1.242
       ],
-      "tris": 544,
+      "tris": 1188,
       "collide": "none",
       "extra": {
         "SignalMine_Glow": {
-          "color": "#ff963c",
+          "color": "#ff9942",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "SignalMine_Button_Glow": {
+          "color": "#ff9942",
           "material": "Neon",
           "transparency": 0
         }
       },
-      "pivots": {}
+      "motions": [
+        {
+          "name": "Button",
+          "parts": [
+            "SignalMine_Button",
+            "SignalMine_Button_Glow"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 0.111
+        }
+      ],
+      "pivots": {
+        "SignalMine_Button": [
+          0.0,
+          1.01,
+          -0.0
+        ],
+        "SignalMine_Button_Glow": [
+          0.0,
+          1.01,
+          -0.0
+        ]
+      }
     },
     {
       "name": "RepairRelay",
       "dims": [
-        3.696,
-        3.696,
-        4.365
+        3.982,
+        3.982,
+        5.46
       ],
-      "tris": 1132,
+      "tris": 2860,
       "collide": "none",
       "extra": {
-        "RepairRelay_Glow": {
-          "color": "#64f6fb",
+        "RepairRelay_Turn_Glow": {
+          "color": "#bdff94",
           "material": "Neon",
           "transparency": 0
         }
       },
-      "pivots": {}
+      "motions": [
+        {
+          "name": "Turn",
+          "parts": [
+            "RepairRelay_Turn",
+            "RepairRelay_Turn_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 360
+        }
+      ],
+      "pivots": {
+        "RepairRelay_Turn": [
+          0.0,
+          3.943,
+          -0.0
+        ],
+        "RepairRelay_Turn_Glow": [
+          0.0,
+          3.943,
+          -0.0
+        ]
+      }
     },
     {
       "name": "LaneWall",
       "dims": [
-        5.42,
-        1.614,
-        2.418
+        7.136,
+        1.796,
+        3.422
       ],
-      "tris": 580,
+      "tris": 2116,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -212,20 +433,57 @@
     {
       "name": "PowerCore",
       "dims": [
-        3.696,
-        3.696,
-        5.518
+        3.982,
+        3.982,
+        5.641
       ],
-      "tris": 1236,
+      "tris": 3108,
       "collide": "fit",
       "extra": {
         "PowerCore_Glow": {
-          "color": "#64f6fb",
+          "color": "#ff9942",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "PowerCore_Core_Glow": {
+          "color": "#ff9942",
           "material": "Neon",
           "transparency": 0
         }
       },
-      "pivots": {}
+      "collision": {
+        "PowerCore_Core": "none",
+        "PowerCore_Core_Glow": "none"
+      },
+      "motions": [
+        {
+          "name": "Core",
+          "parts": [
+            "PowerCore_Core",
+            "PowerCore_Core_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 360
+        }
+      ],
+      "pivots": {
+        "PowerCore_Core": [
+          0.0,
+          2.181,
+          -0.0
+        ],
+        "PowerCore_Core_Glow": [
+          0.0,
+          2.181,
+          -0.0
+        ]
+      }
     }
   ]
 }

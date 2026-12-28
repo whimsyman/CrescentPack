@@ -1,28 +1,44 @@
 ---
 tags: ["assets", "directory", "texture"]
-summary: "Choose from 28 original designs. Each entry points to the editable settings in the pack."
+summary: "Choose from 50 original designs. Each entry points to the editable settings in the pack."
 ---
 # Sprite recipes
 
-Choose from 28 original designs. Each entry points to the editable settings in the pack.
+Choose from 50 original designs. Each entry points to the editable settings in the pack.
 
 - [[Sprite · Alchemist]]
 - [[Sprite · Astral Gate]]
+- [[Sprite · Blackthorn]]
+- [[Sprite · Blue Current]]
+- [[Sprite · Branch Lightning]]
 - [[Sprite · Claw]]
+- [[Sprite · Coal Tongues]]
 - [[Sprite · Coil Arc]]
 - [[Sprite · Confetti]]
+- [[Sprite · Copper Leaf]]
+- [[Sprite · Curl Smoke]]
 - [[Sprite · Drift]]
 - [[Sprite · Drum Wave]]
+- [[Sprite · Exhaust Jet]]
+- [[Sprite · Flying Sliver]]
 - [[Sprite · Friendship]]
+- [[Sprite · Glass Frost]]
 - [[Sprite · Hearth]]
 - [[Sprite · Lantern Halo]]
 - [[Sprite · Medic]]
 - [[Sprite · Mistral]]
+- [[Sprite · Needle Glint]]
 - [[Sprite · North Star]]
+- [[Sprite · Orchard Flower]]
 - [[Sprite · Pearl Glint]]
 - [[Sprite · Plasma Filament]]
 - [[Sprite · Pond Ripple]]
+- [[Sprite · Pool Foam]]
 - [[Sprite · Prism Chip]]
+- [[Sprite · Promotion]]
+- [[Sprite · Race Stripe]]
+- [[Sprite · Radiant Fault]]
+- [[Sprite · Rain Bead]]
 - [[Sprite · Rain Needle]]
 - [[Sprite · Saber Sweep]]
 - [[Sprite · Sea Foam]]
@@ -32,7 +48,13 @@ Choose from 28 original designs. Each entry points to the editable settings in t
 - [[Sprite · Soot Puff]]
 - [[Sprite · Speed Fan]]
 - [[Sprite · Storm Rim]]
+- [[Sprite · Strike Ink]]
+- [[Sprite · Sun Dial]]
+- [[Sprite · Tire Track]]
 - [[Sprite · Torch Sprites]]
+- [[Sprite · Ward Glass]]
+- [[Sprite · Water Crown]]
 - [[Sprite · Willow]]
+- [[Sprite · Woven Light]]
 
 [[Particle textures]] · [[Asset recipes]]

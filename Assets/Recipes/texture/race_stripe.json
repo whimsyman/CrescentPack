@@ -1,0 +1,9 @@
+{
+  "about": "Double checks with stitched piping. Set fourteen checks along a strip seven times as long as it is wide.",
+  "spec": {
+    "shape": "checker",
+    "size": 512,
+    "points": 14,
+    "color": "#ffdc91"
+  }
+}

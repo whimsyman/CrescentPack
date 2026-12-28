@@ -1,251 +1,43 @@
 {
-  "about": "Small rock chips, a gemstone flash and slow gold flecks distinguish a valuable mining hit from a normal one.",
+  "about": "A pick splits a copper vein. Slate falls away first. Three amber facets lift and turn inside the dusty silhouette before the gold flecks settle.",
   "spec": {
-    "layers": [
-      {
-        "kind": "chunks",
-        "name": "fragments",
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "start": 0,
-        "time": 0.72,
-        "count": 10,
-        "gravity": 49,
-        "speed": [
-          6,
-          13
-        ],
-        "size": [
-          0.2,
-          0.55
-        ],
-        "color": "#715669"
-      },
-      {
-        "kind": "card",
-        "name": "star",
-        "texture": "star",
-        "start": 0.02,
-        "time": 0.18,
-        "at": [
-          0,
-          0.83,
-          0
-        ],
-        "size": 3.35,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": [
-          "#dcf8ff",
-          "#ffb334"
-        ],
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "camera",
-        "spin": 42
-      },
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0.045,
-        "time": 0.32,
-        "at": [
-          0,
-          0.83,
-          0
-        ],
-        "size": 4.1875,
-        "grow": [
-          0.24,
-          0.88,
-          1.1
-        ],
-        "color": "#ffb334",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "camera"
-      },
-      {
-        "kind": "light",
-        "start": 0.02,
-        "time": 0.19,
-        "at": [
-          0,
-          0.83,
-          0
-        ],
-        "color": "#ffb334",
-        "brightness": 1.4,
-        "range": 11,
-        "fade": [
-          0,
-          0.54,
-          1
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "shard",
-        "texture": "shard",
-        "start": 0.04,
-        "time": 0.2,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "count": 13,
-        "color": "#ffb334",
-        "light": 0.18,
-        "life": [
-          0.38,
-          0.71
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          0.6,
-          0.4,
-          0.2
-        ],
-        "speed": [
-          5,
-          14
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          -22,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "smoke",
-        "texture": "smoke",
-        "start": 0.07,
-        "time": 0.2,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "count": 6,
-        "color": "#b5a087",
-        "light": 0,
-        "life": [
-          0.5,
-          1.1
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -45,
-          45
-        ],
-        "size": [
-          0.6,
-          2.2,
-          3.4
-        ],
-        "speed": [
-          1,
-          4
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          0.9,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0.22,
-          0.46,
-          1
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "star",
-        "texture": "star",
-        "start": 0.17,
-        "time": 0.2,
-        "at": [
-          0,
-          0.6,
-          0
-        ],
-        "count": 5,
-        "color": "#ffb334",
-        "light": 0.18,
-        "life": [
-          0.6,
-          1.08
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -39,
-          39
-        ],
-        "size": [
-          0,
-          0.63,
-          0.2
-        ],
-        "speed": [
-          3,
-          6
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          0.15,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ]
-      }
-    ],
     "view": {
+      "look": [
+        0,
+        1.485,
+        0
+      ],
+      "distance": 5.896,
+      "angle": 33,
+      "rise": 21,
+      "samples": [
+        0.032,
+        0.067,
+        0.123,
+        0.233,
+        0.351,
+        0.506,
+        0.67
+      ],
       "person": false,
-      "distance": 8
-    }
+      "stage": "ore",
+      "backRise": 33,
+      "backDistance": 7.172
+    },
+    "layers": [
+      {"kind":"card","name":"Pressure","start":0,"time":0.897,"at":[0,0.021,0],"flat":true,"texture":"glow","size":5.716,"color":"#121222","light":0,"fade":[0.02,0.019,0.11,0.46,1],"grow":[[0,0.25],[0.13,1],[0.8,0.96],[1,0.61]]},
+      {"kind":"card","name":"Peeled ore","start":0,"time":0.669,"at":[0,0.073,0],"flat":true,"texture":{"shape":"fracture","seed":416,"points":8,"width":0.43},"size":5.187,"color":["#fffdad","#ffac33","#e26822","#732810"],"grow":[[0,0.021],[0.139,0.852],[0.36,1],[1,1]],"fade":[0.062,0.088,0.139,0.282,1],"light":0.071},
+      {"kind":"card","name":"Contact","start":0,"time":0.239,"at":[0,0.958,0],"face":"camera","texture":"gleam","size":[5.425,4.713],"color":"#fff49b","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":24,"spin":11,"fade":[0,0.011,0.32,1]},
+      {"kind":"card","name":"Shatter","start":0.018,"time":0.187,"at":[0,0.958,0],"face":"camera","texture":{"shape":"impact","seed":147,"points":13,"width":0.31,"rough":0.87},"size":5.241,"color":["#fffcd3","#fbb938","#d76213"],"rotation":-12,"grow":[[0,0.196],[0.147,0.83],[0.404,1],[1,1.127]],"fade":[0.14,0,0.14,1],"spin":4},
+      {"kind":"facet","name":"Nugget 1","start":0.025,"time":0.637,"at":[0,0.958,0],"form":"gem","radius":0.30631,"height":0.64541,"color":"#fe8c13","sides":5,"ink":"#9e380d","edge":"#fff498","turn":[4,24,27],"spin":[67,195,54],"move":[-1.05263,0.249,0.29148],"ease":"linear","control":[[-0.35856,1.75571,0.22208],[-0.9509,1.68471,0.27552]],"size":[[0,0.03],[0.234,1],[0.68,0.86],[1,0.043]],"light":0.192,"fade":[0.029,0.051,0.093,0.04,1]},
+      {"kind":"facet","name":"Nugget 2","start":0.048,"time":0.834,"at":[0,0.958,0],"form":"gem","radius":0.35073,"height":0.73901,"color":"#fe8c13","sides":5,"ink":"#9e380d","edge":"#fff498","turn":[4,24,-26],"spin":[67,195,-52],"move":[0.31279,1.236,-0.33096],"ease":"linear","control":[[0.10655,2.28573,-0.25216],[0.28256,2.46838,-0.31284]],"size":[[0,0.03],[0.234,1],[0.68,0.86],[1,0.043]],"light":0.192,"fade":[0.029,0.051,0.093,0.04,1]},
+      {"kind":"facet","name":"Nugget 3","start":0.071,"time":0.559,"at":[0,0.958,0],"form":"gem","radius":0.19161,"height":0.40373,"color":"#fe8c13","sides":5,"ink":"#9e380d","edge":"#fff498","turn":[4,24,-31],"spin":[67,195,-62],"move":[1.66884,-0.107,0.40404],"ease":"linear","control":[[0.56846,1.56454,0.30784],[1.50757,1.40204,0.38191]],"size":[[0,0.03],[0.234,1],[0.68,0.86],[1,0.043]],"light":0.192,"fade":[0.029,0.051,0.093,0.04,1]},
+      {"kind":"chunks","name":"Stone","start":0.017,"time":0.839,"at":[0,0.62,0],"pattern":"burst","count":8,"size":[0.137,0.347],"speed":[6.474,14.36],"gravity":62,"color":"#665e65","material":"Slate","form":"wedge"},
+      {"kind":"particles","name":"Slate flakes","start":0.014,"at":[0,0.958,0],"texture":"shard","count":23,"life":[0.207,0.499],"speed":[6.249,14.372],"size":[0.316,0.467,0.243,0.01],"color":["#a89683","#695f60","#4c444a"],"rotation":[0,180],"spin":[-693,813],"gravity":[0,-49.4,0],"spread":[79,84],"drag":1.31,"fade":[0,0.023,0.13,1],"light":0.051},
+      {"kind":"particles","name":"Dust glints","start":0.019,"at":[0,0.958,0],"texture":"quill","count":18,"life":[0.15,0.364],"speed":[7.173,18.436],"size":[0.329,0.683,0.434,0.011],"color":["#fffde4","#ffdf82","#f6a340","#d5631f"],"spread":[84,87],"drag":3.42,"gravity":[0,-28,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1]},
+      {"kind":"particles","name":"Flakes of gold","start":0.063,"at":[0,0.958,0],"texture":"gleam","count":12,"life":[0.381,0.758],"speed":[4.17,12.45],"size":[0.321,0.511,0.176,0.076],"color":["#fffada","#ffbf48","#f98024","#a33615"],"spin":[-130,164],"drag":3.821,"spread":67,"gravity":[0,-17.731,0],"fade":[0.543,0.018,0.091,0.414,1],"brightness":1.882},
+      {"kind":"particles","name":"Dust","start":0.035,"at":[0,0.62,0],"texture":{"shape":"billow","frames":16,"points":7,"seed":492,"width":0.52,"rough":0.68},"count":13,"life":[0.348,0.716],"speed":[2.411,9.883],"size":[0.359,0.865,1.438,1.239],"color":["#9a7762","#817469","#62565a"],"spread":81,"drag":3.33,"gravity":[0,-2.177,0],"rotation":[-25,31],"spin":[-47,41],"light":0.019,"fade":[0.326,0.251,0.473,0.78,1],"flip":"once"},
+      {"kind":"light","name":"Gold bounce","start":0,"time":0.363,"at":[0,0.958,0],"color":"#ffab31","brightness":3.918,"range":6.118,"fade":[0.151,0.019,0.585,1]}
+    ]
   }
 }

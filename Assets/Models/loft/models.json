@@ -3,11 +3,11 @@
     {
       "name": "CoveSofa",
       "dims": [
-        8.985,
-        3.47,
-        3.996
+        9.228,
+        3.993,
+        3.761
       ],
-      "tris": 2036,
+      "tris": 3652,
       "collide": "fit",
       "extra": {},
       "pivots": {}
@@ -15,9 +15,9 @@
     {
       "name": "ReadingChair",
       "dims": [
-        3.765,
-        3.47,
-        3.996
+        3.363,
+        3.506,
+        3.822
       ],
       "tris": 1128,
       "collide": "fit",
@@ -27,47 +27,60 @@
     {
       "name": "OakDesk",
       "dims": [
-        6.86,
-        3.515,
-        3.257
+        6.918,
+        3.435,
+        3.17
       ],
-      "tris": 848,
+      "tris": 1152,
       "collide": "fit",
       "extra": {},
+      "collision": {
+        "OakDesk_Drawer": "none"
+      },
+      "motions": [
+        {
+          "name": "Drawer",
+          "parts": [
+            "OakDesk_Drawer"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            0.0,
+            -0.9999999
+          ],
+          "min": 0,
+          "max": 1.986
+        }
+      ],
       "pivots": {
         "OakDesk_Drawer": [
-          -1.931,
-          2.394,
-          -1.4413
+          -1.991,
+          2.379,
+          -1.4179
         ]
       }
     },
     {
       "name": "WorkStation",
       "dims": [
-        3.33,
-        1.576,
-        2.533
+        3.856,
+        2.503,
+        2.889
       ],
-      "tris": 1336,
+      "tris": 2596,
       "collide": "none",
-      "extra": {
-        "WorkStation_Glow": {
-          "color": "#ffd888",
-          "material": "Neon",
-          "transparency": 0
-        }
-      },
+      "extra": {},
       "pivots": {}
     },
     {
       "name": "BlossomBed",
       "dims": [
-        5.972,
-        8.267,
-        3.868
+        6.127,
+        8.485,
+        3.957
       ],
-      "tris": 880,
+      "tris": 3092,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -75,35 +88,51 @@
     {
       "name": "FloorLight",
       "dims": [
-        2.828,
-        2.828,
-        6.627
+        2.856,
+        2.856,
+        6.337
       ],
-      "tris": 748,
+      "tris": 1126,
       "collide": "none",
       "extra": {
         "FloorLight_Glow": {
-          "color": "#ffd888",
+          "color": "#ffcf82",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "Pull",
+          "parts": [
+            "FloorLight_Pull"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 0.17
+        }
+      ],
       "pivots": {
         "FloorLight_Pull": [
-          -0.688,
-          5.172,
-          -0.0
+          -0.731,
+          4.9079,
+          -0.307
         ]
       }
     },
     {
       "name": "ParlourPlant",
       "dims": [
-        5.076,
-        5.997,
-        4.515
+        3.367,
+        3.389,
+        6.043
       ],
-      "tris": 888,
+      "tris": 2052,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -111,11 +140,11 @@
     {
       "name": "CoffeeTable",
       "dims": [
-        4.729,
-        2.571,
-        1.829
+        4.903,
+        2.777,
+        3.678
       ],
-      "tris": 492,
+      "tris": 1224,
       "collide": "fit",
       "extra": {},
       "pivots": {}
@@ -123,29 +152,23 @@
     {
       "name": "FrameTV",
       "dims": [
-        6.384,
-        1.395,
-        4.21
+        6.91,
+        1.591,
+        4.264
       ],
-      "tris": 236,
+      "tris": 1428,
       "collide": "box",
-      "extra": {
-        "FrameTV_Glow": {
-          "color": "#ffd888",
-          "material": "Neon",
-          "transparency": 0
-        }
-      },
+      "extra": {},
       "pivots": {}
     },
     {
       "name": "Bookcase",
       "dims": [
-        4.933,
-        1.984,
-        6.768
+        4.761,
+        2.144,
+        7.107
       ],
-      "tris": 1760,
+      "tris": 5780,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -153,46 +176,241 @@
     {
       "name": "HazelWardrobe",
       "dims": [
-        5.123,
-        3.089,
-        7.073
+        5.287,
+        3.402,
+        7.137
       ],
-      "tris": 940,
-      "collide": "box",
+      "tris": 4516,
+      "collide": "fit",
       "extra": {},
+      "collision": {
+        "HazelWardrobe_DoorA": "box",
+        "HazelWardrobe_DoorB": "box"
+      },
+      "motions": [
+        {
+          "name": "DoorA",
+          "parts": [
+            "HazelWardrobe_DoorA"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -106,
+          "max": 0
+        },
+        {
+          "name": "DoorB",
+          "parts": [
+            "HazelWardrobe_DoorB"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 106
+        }
+      ],
       "pivots": {
         "HazelWardrobe_DoorA": [
-          2.327,
-          3.749,
-          -1.2847
+          2.353,
+          3.805,
+          -1.318
         ],
         "HazelWardrobe_DoorB": [
-          -2.327,
-          3.749,
-          -1.2848
+          -2.353,
+          3.805,
+          -1.318
         ]
       }
     },
     {
       "name": "SunClock",
       "dims": [
-        3.292,
-        0.596,
-        3.292
+        3.652,
+        0.728,
+        3.652
       ],
-      "tris": 1272,
+      "tris": 3040,
       "collide": "none",
       "extra": {},
+      "motions": [
+        {
+          "name": "Minute",
+          "parts": [
+            "SunClock_Minute"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "min": 0,
+          "max": 360
+        },
+        {
+          "name": "Hour",
+          "parts": [
+            "SunClock_Hour"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "min": 0,
+          "max": 360
+        }
+      ],
       "pivots": {
         "SunClock_Minute": [
           0.0,
-          1.646,
-          -0.16
+          1.8261,
+          -0.1903
         ],
         "SunClock_Hour": [
           0.0,
-          1.646,
-          -0.231
+          1.8261,
+          -0.2872
+        ]
+      }
+    },
+    {
+      "name": "SwivelChair",
+      "dims": [
+        2.51,
+        2.797,
+        3.872
+      ],
+      "tris": 1176,
+      "collide": "fit",
+      "extra": {},
+      "collision": {
+        "SwivelChair_Swivel": "fit"
+      },
+      "motions": [
+        {
+          "name": "Swivel",
+          "parts": [
+            "SwivelChair_Swivel"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 360
+        }
+      ],
+      "pivots": {
+        "SwivelChair_Swivel": [
+          0.1089,
+          1.2858,
+          -0.0788
+        ]
+      }
+    },
+    {
+      "name": "Nightstand",
+      "dims": [
+        2.416,
+        2.096,
+        2.441
+      ],
+      "tris": 1020,
+      "collide": "fit",
+      "extra": {},
+      "collision": {
+        "Nightstand_Drawer": "none"
+      },
+      "motions": [
+        {
+          "name": "Drawer",
+          "parts": [
+            "Nightstand_Drawer"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            0.0,
+            -1.0
+          ],
+          "min": 0,
+          "max": 1.019
+        }
+      ],
+      "pivots": {
+        "Nightstand_Drawer": [
+          0.0,
+          1.841,
+          -0.74
+        ]
+      }
+    },
+    {
+      "name": "ReadingLamp",
+      "dims": [
+        0.984,
+        1.398,
+        1.73
+      ],
+      "tris": 678,
+      "collide": "none",
+      "extra": {
+        "ReadingLamp_Glow": {
+          "color": "#ffd798",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "LoftShell",
+      "dims": [
+        29.078,
+        19.051,
+        10.476
+      ],
+      "tris": 1408,
+      "collide": "none",
+      "extra": {},
+      "collision": {
+        "LoftShell_Floor": "box",
+        "LoftShell_RearWall": "box",
+        "LoftShell_SideWall": "box",
+        "LoftShell_Rug": "none"
+      },
+      "pivots": {
+        "LoftShell_Floor": [
+          -0.0,
+          0.25,
+          -0.0
+        ],
+        "LoftShell_RearWall": [
+          -0.0,
+          5.4843,
+          9.3408
+        ],
+        "LoftShell_SideWall": [
+          14.36,
+          5.479,
+          2.0163
+        ],
+        "LoftShell_Rug": [
+          4.651,
+          0.5375,
+          -1.476
         ]
       }
     }

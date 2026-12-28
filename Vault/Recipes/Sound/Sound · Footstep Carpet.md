@@ -1,35 +1,38 @@
 ---
 tags: ["assets", "recipe", "sound"]
-summary: "Close footfall with muffled fabric. Trigger on the planted-foot marker and rotate takes without immediate repeats."
+summary: "Soft indoor tread with a close cloth brush. The low padded heel reaches the floor before the toe scuffs the pile."
 ---
 # Sound · Footstep Carpet
 
-Close footfall with muffled fabric. Trigger on the planted-foot marker and rotate takes without immediate repeats.
+Soft indoor tread with a close cloth brush. The low padded heel reaches the floor before the toe scuffs the pile.
 
-**Duration** 0.25 s · **Takes** 5 · **Peak** -8.0 dBFS · **Format** Mono WAV
+**Duration** 0.33 s · **Takes** 5 · **Peak** -8.0 dBFS · **Format** Mono WAV
 
 ## Rendered takes
 
 | Take | Time (s) | Peak (dBFS) | RMS (dBFS) | Mono change (dB) | Onset (ms) | Seam ratio |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 0.246 | -8 | -20.273 | 0 | 0.385 | 0 |
-| 2 | 0.249 | -8 | -19.542 | 0 | 0.658 | 0 |
-| 3 | 0.244 | -8 | -20.13 | 0 | 0.975 | 0 |
-| 4 | 0.249 | -8 | -19.279 | 0 | 1.066 | 0 |
-| 5 | 0.247 | -8 | -20.082 | 0 | 0.317 | 0 |
+| 1 | 0.332 | -8 | -22.751 | 0 | 1.361 | 0 |
+| 2 | 0.319 | -8 | -23.765 | -0 | 2.132 | 0 |
+| 3 | 0.323 | -8 | -22.349 | 0 | 1.293 | 0 |
+| 4 | 0.327 | -8 | -20.721 | 0 | 2.222 | 0 |
+| 5 | 0.323 | -8 | -22.75 | -0 | 1.156 | 0 |
 
 ## Layer timing
 
 | Source | Material | Start (s) | Duration (s) | Gain |
 | --- | --- | --- | --- | --- |
-| sine |  | 0 | 0.111 | 0.24 |
-| struck | drum | 0 | 0.098 | 0.224 |
-| noise |  | 0 | 0.076 | 0.68 |
-| noise |  | 0.019 | 0.133 | 0.352 |
-| noise |  | 0.089 | 0.078 | 0.57 |
-| scrape |  | 0.078 | 0.122 | 0.144 |
+| rumble |  | 0 | 0.14 | 0.644 |
+| struck | drum | 0.003 | 0.174 | 0.214 |
+| struck | wood | 0.001 | 0.119 | 0.022 |
+| rustle |  | 0.002 | 0.172 | 0.211 |
+| rumble |  | 0.051 | 0.114 | 0.217 |
+| rustle |  | 0.04 | 0.147 | 0.264 |
+| rustle |  | 0 | 0.131 | 0.432 |
+| rustle |  | 0.061 | 0.142 | 0.266 |
+| rush |  | 0.041 | 0.18 | 0.117 |
 
-The latest measured onset is 1.07 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
+The latest measured onset is 2.22 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
 
 ## Files
 

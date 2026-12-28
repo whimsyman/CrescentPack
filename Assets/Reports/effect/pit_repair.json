@@ -1,48 +1,142 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 32,
+  "sweepBeamsReduced": 26,
   "schema": 1,
-  "duration": 1.32,
+  "duration": 1.259,
   "loop": false,
   "samples": [
-    0.0544,
-    0.1953,
-    0.3681,
-    0.5282,
-    0.6562,
-    0.8547,
-    1.0787
+    0.068,
+    0.147,
+    0.316,
+    0.461,
+    0.567,
+    0.732,
+    1.054
   ],
-  "peakParticles": 24,
-  "emitted": 24,
+  "peakParticles": 22,
+  "emitted": 39,
   "debris": 0,
   "textures": 4,
-  "whiteFraction": 0,
-  "daylightFraction": 0.0487,
-  "overdraw": 0.0776,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 49,
+  "reviewProps": 1,
+  "whiteFraction": 0.0013,
+  "daylightFraction": 0.0833,
+  "overdraw": 0.1471,
   "review": [],
   "timeline": [
     {
-      "kind": "card",
-      "name": "ring",
+      "kind": "sweep",
+      "name": "Service bay",
       "start": 0,
-      "end": 0.8
+      "end": 0.96,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Scan -1",
+      "start": 0.027,
+      "end": 0.739,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "square",
-      "start": 0.12,
-      "end": 0.79
+      "name": "Rivets -1",
+      "start": 0.112,
+      "end": 0.825,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "plus",
-      "start": 0.47,
-      "end": 1.32
+      "name": "Weld -1",
+      "start": 0.112,
+      "end": 0.501,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Lift -1",
+      "start": 0.107,
+      "end": 0.798,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Scan 1",
+      "start": 0.027,
+      "end": 0.739,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Rivets 1",
+      "start": 0.138,
+      "end": 0.851,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "glow",
-      "start": 0.515,
-      "end": 1.215
+      "name": "Weld 1",
+      "start": 0.138,
+      "end": 0.527,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Lift 1",
+      "start": 0.107,
+      "end": 0.798,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "All clear rim",
+      "start": 0.427,
+      "end": 1.259,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "All clear shade",
+      "start": 0.427,
+      "end": 1.259,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "All clear face",
+      "start": 0.427,
+      "end": 1.259,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Fresh paint",
+      "start": 0.539,
+      "end": 1.222,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Ready",
+      "start": 0.457,
+      "end": 1.19,
+      "minQuality": 0
     }
   ]
 }

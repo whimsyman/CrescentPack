@@ -1,25 +1,39 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "A green sigil turns under the target as curling vines wind upward, ending in a spray of leaves."
+summary: "Reddish barbs break the soil. Two vines lace across the ankles and grow pale tips above the knots. Leaves shake free as the snare releases."
 ---
 # Effect · Thorn Snare
 
-A green sigil turns under the target as curling vines wind upward, ending in a spray of leaves.
+Reddish barbs break the soil. Two vines lace across the ankles and grow pale tips above the knots. Leaves shake free as the snare releases.
 
-**Lifetime** 1.98 s · **Peak particles** 24 · **Layers** 6 · **Textures** 4
+**Lifetime** 2.22 s · **Peak particles** 40 · **Layers** 20 · **Textures** 7
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| rune | card | 0 | 1.7 |
-| ring | card | 0.055 | 1.551 |
-| curl | trail | 0.12 | 1.64 |
-| curl | trail | 0.12 | 1.64 |
-| curl | trail | 0.12 | 1.64 |
-| petal | particles | 0.7 | 1.98 |
+| Shade | card | 0 | 1.764 |
+| Roots | card | 0 | 1.834 |
+| Bind -1 | beam | 0.061 | 1.548 |
+| Ankle -1 | beam | 0.019 | 1.525 |
+| Shoot -1 | beam | 0.287 | 1.49 |
+| Soil -1 | particles | 0.071 | 0.5 |
+| Break -1 | particles | 0.267 | 1.19 |
+| Release -1 | particles | 1.164 | 2.08 |
+| Briar rose -1 | card | 0.413 | 1.425 |
+| Pollen -1 | card | 0.439 | 1.416 |
+| Wax -1 | light | 0.334 | 1.315 |
+| Bind 1 | beam | 0.145 | 1.632 |
+| Ankle 1 | beam | 0.072 | 1.578 |
+| Shoot 1 | beam | 0.406 | 1.609 |
+| Soil 1 | particles | 0.142 | 0.571 |
+| Break 1 | particles | 0.382 | 1.305 |
+| Release 1 | particles | 1.307 | 2.223 |
+| Briar rose 1 | card | 0.497 | 1.509 |
+| Pollen 1 | card | 0.523 | 1.5 |
+| Wax 1 | light | 0.418 | 1.399 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 24 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 70 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

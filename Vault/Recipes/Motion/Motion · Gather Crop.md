@@ -6,7 +6,7 @@ summary: "Crouch over a plant, lift it sharply at Harvest and cradle the crop be
 
 Crouch over a plant, lift it sharply at Harvest and cradle the crop before standing up.
 
-**Rig** R15 · **Duration** 1.17 s · **Sample rate** 30 fps · **Loop** No
+**Rig** R15 · **Duration** 1.30 s · **Sample rate** 60 fps · **Loop** No
 
 ## Linked actions
 
@@ -14,18 +14,18 @@ Crouch over a plant, lift it sharply at Harvest and cradle the crop before stand
 
 ## Pose review
 
-Inspect RightLowerArm at the fastest turn. The largest sampled change is 42.3°. Peak speed occurs near 0.450 s. The preview rig reports 0.148 studs of floor penetration. Check contact again on the target avatar.
+Inspect RightFoot at the fastest turn. The largest sampled change is 9.7°. Peak speed occurs near 0.708 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 
-0 · 0.31 · 0.42 · 0.58 · 0.76 · 1.16
+0 · 0.253 · 0.417 · 0.493 · 0.651 · 0.781 · 1.016 · 1.301
 
 ## Sampled markers
 
 | Marker | Authored (s) | Frame | Rendered (s) |
 | --- | --- | --- | --- |
-| Harvest | 0.42 | 13 | 0.433 |
-| Store | 0.87 | 26 | 0.867 |
+| Harvest | 0.417 | 25 | 0.417 |
+| Store | 0.843 | 51 | 0.85 |
 
 ## Files
 

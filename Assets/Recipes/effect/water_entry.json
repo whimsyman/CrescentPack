@@ -1,165 +1,83 @@
 {
-  "about": "A small splash at water level. Two waves outlive the spray, so a fishing float stays visible.",
+  "about": "Cupped water rises around a small falling object. Split blue sheets collapse into bright foam. Two low waves move out after the last drops come down. Place the origin on the surface.",
   "spec": {
-    "layers": [
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0,
-        "time": 0.83,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 6.2,
-        "grow": [
-          0.25,
-          0.83,
-          1
-        ],
-        "color": "#317bab",
-        "fade": [
-          0.16,
-          0.42,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true
-      },
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0.13,
-        "time": 0.82,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 4.5,
-        "grow": [
-          0.25,
-          0.83,
-          1
-        ],
-        "color": "#dcf8ff",
-        "fade": [
-          0.16,
-          0.42,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true
-      },
-      {
-        "kind": "particles",
-        "name": "bubble",
-        "texture": "bubble",
-        "start": 0.02,
-        "time": 0.2,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "count": 13,
-        "color": [
-          "#dcf8ff",
-          "#43baf2"
-        ],
-        "light": 0.18,
-        "life": [
-          0.27,
-          0.48
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          0.43,
-          0.37,
-          0
-        ],
-        "speed": [
-          3,
-          8
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          -23,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "streak",
-        "texture": "streak",
-        "start": 0.01,
-        "time": 0.2,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "count": 15,
-        "color": "#43baf2",
-        "light": 0.18,
-        "life": [
-          0.17,
-          0.32
-        ],
-        "rotation": 0,
-        "spin": 0,
-        "size": [
-          0.7,
-          0.38,
-          0.21
-        ],
-        "speed": [
-          5,
-          13
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          -27,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "squash": 0.5,
-        "face": "velocity"
-      }
-    ],
     "view": {
-      "person": false,
-      "distance": 6,
       "look": [
         0,
-        0.69,
+        1.071,
         0
+      ],
+      "distance": 5.436,
+      "angle": 41,
+      "rise": 18,
+      "samples": [
+        0.055,
+        0.13,
+        0.19,
+        0.265,
+        0.39,
+        0.565,
+        0.831
+      ],
+      "person": false,
+      "backDistance": 5.983,
+      "backRise": 42,
+      "camera": [
+        {
+          "t": 0,
+          "distance": 4.367,
+          "angle": 39,
+          "rise": 17
+        },
+        {
+          "t": 0.214,
+          "distance": 4.867,
+          "angle": 41,
+          "rise": 15
+        },
+        {
+          "t": 0.572,
+          "distance": 5.481,
+          "angle": 44,
+          "rise": 27,
+          "look": [
+            0,
+            0.557,
+            0
+          ]
+        },
+        {
+          "t": 1.25,
+          "distance": 5.311,
+          "angle": 47,
+          "rise": 35,
+          "look": [
+            0,
+            0.293,
+            0
+          ]
+        }
       ]
-    }
+    },
+    "layers": [
+      {"kind":"card","name":"Surface","start":0,"time":1.306,"at":[0,0.019,0],"flat":true,"texture":"glow","size":8.267,"color":"#0c354e","light":0.031,"grow":[0.153,0.653,1,1.12],"fade":[0.19,0.149,0.489,1]},
+      {"kind":"sweep","name":"Fast ripple","start":0.016,"time":1.127,"at":[0,0.041,0],"pattern":"ring","radius":3.873,"width":0.092,"color":"#77c3dd","grow":[[0,0.096],[0.274,0.579],[0.665,0.901],[1,1]],"size":[1,0.72,0.29,0.032],"fade":[0.421,0.191,0.373,0.746,1],"bank":19,"edge":"#cff9ff","light":0.367},
+      {"kind":"sweep","name":"Return","start":0.282,"time":1.046,"at":[0,0.027,0],"pattern":"ring","radius":2.949,"width":0.127,"color":"#488fb7","grow":[[0,0.096],[0.274,0.579],[0.665,0.901],[1,1]],"size":[1,0.72,0.29,0.032],"fade":[0.417,0.299,0.476,0.641,1],"bank":19,"edge":"#e5fcff","light":0.367},
+      {"kind":"card","name":"White water","start":0.011,"time":0.763,"at":[0,0.084,0],"flat":true,"texture":{"shape":"foam","width":0.682,"rough":0.657,"seed":491,"points":11},"size":5.596,"color":["#c3fcff","#b6f7fa","#397da8"],"grow":[[0,0.039],[0.263,0.671],[0.627,0.925],[1,1]],"rotation":14,"spin":23,"fade":[0.431,0.134,0.211,0.541,1],"light":0.19},
+      {"kind":"card","name":"Dark cavity","start":0,"time":0.529,"at":[0,0.23326,0],"face":"camera","texture":{"shape":"crown","frames":16,"points":8,"width":0.926,"rough":0.792,"seed":44},"size":[4.781,3.822],"color":["#31587f","#0f5c94","#154b71"],"move":[0,0.5502,0],"ease":"out","grow":[[0,0.459],[0.211,0.863],[0.479,0.972],[1,1.074]],"rotation":-4,"spin":2,"light":0.067,"brightness":1.286,"fade":[0.142,0.059,0.021,0.126,0.353,1],"z":-0.241},
+      {"kind":"card","name":"Curl","start":0.016,"time":0.512,"at":[0,0.22724,0],"face":"camera","texture":{"shape":"crown","frames":16,"points":8,"width":0.926,"rough":0.792,"seed":44},"size":[4.563,3.873],"color":["#95f4ff","#4fd5f8","#3596bd","#23749b"],"move":[0,0.53599,0],"ease":"out","grow":[[0,0.459],[0.211,0.863],[0.479,0.972],[1,1.074]],"rotation":-3,"spin":1.5,"light":0.067,"brightness":1.286,"fade":[0.142,0.059,0.021,0.126,0.353,1],"z":-0.119},
+      {"kind":"card","name":"Falling rim","start":0.074,"time":0.438,"at":[0,0.1503,0],"face":"camera","texture":{"shape":"crown","frames":16,"points":8,"width":0.926,"rough":0.792,"seed":372},"size":[4.583,2.431],"color":["#f3ffff","#b1f4fc","#6dd1f3"],"move":[0,0.35452,0],"ease":"out","grow":[[0,0.459],[0.211,0.863],[0.479,0.972],[1,1.074]],"rotation":5,"spin":-2.5,"light":0.067,"brightness":1.286,"fade":[0.142,0.059,0.021,0.126,0.353,1],"z":0.245},
+      {"kind":"card","name":"Right curl","start":0.019,"time":0.448,"at":[-0.643,0.27407,0.47],"face":"camera","texture":{"shape":"crown","frames":16,"points":8,"width":0.926,"rough":0.792,"seed":979},"size":[2.823,3.449],"color":["#ddffff","#5cd0f9","#2788c3"],"move":[0,0.64645,0],"ease":"out","grow":[[0,0.459],[0.211,0.863],[0.479,0.972],[1,1.074]],"rotation":-13,"spin":6.5,"light":0.067,"brightness":1.286,"fade":[0.142,0.059,0.021,0.126,0.353,1],"z":-0.183},
+      {"kind":"card","name":"Left curl","start":0.052,"time":0.448,"at":[0.643,0.27407,-0.47],"face":"camera","texture":{"shape":"crown","frames":16,"points":8,"width":0.926,"rough":0.792,"seed":346},"size":[2.823,3.449],"color":["#ddffff","#5cd0f9","#2788c3"],"move":[0,0.64645,0],"ease":"out","grow":[[0,0.459],[0.211,0.863],[0.479,0.972],[1,1.074]],"rotation":13,"spin":-6.5,"light":0.067,"brightness":1.286,"fade":[0.142,0.059,0.021,0.126,0.353,1],"z":-0.183},
+      {"kind":"particles","name":"Broken foam","start":0.056,"at":[0,0.096,0],"texture":{"shape":"billow","frames":16,"points":7,"seed":492,"width":0.52,"rough":0.68},"count":16,"life":[0.267,0.521],"speed":[0.738,2.94],"size":[0.173,0.728,0.922,0.384],"color":["#a3faff","#4ec5dc","#2178a1"],"spread":23,"drag":4.941,"gravity":[0,1.316,0],"rotation":[-25,31],"spin":[-47,41],"light":0.154,"fade":[0.611,0.147,0.249,1],"flip":"once","area":[2.273,0.12,2.273],"shape":"cylinder","surface":true},
+      {"kind":"particles","name":"Jet","start":0.019,"at":[0,0.084,0],"texture":"bead","count":17,"life":[0.302,0.659],"speed":[8.273,15.37],"size":[0.189,0.463,0.314,0.13,0.02],"color":["#f2ffff","#a2f3ff","#5cc8eb","#3795bf"],"face":"velocity","spread":41,"spin":[-61,53],"drag":1.441,"gravity":[0,-46.82,0],"fade":[0.012,0.036,0.067,0.219,1],"light":0.36,"squash":0.131},
+      {"kind":"particles","name":"Mist","start":0.063,"at":[0,0.084,0],"texture":"bead","count":39,"life":[0.281,0.603],"speed":[5.123,13.961],"size":[0.121,0.21,0.159,0.074,0.015],"color":["#f2ffff","#a2f3ff","#5cc8eb","#3795bf"],"face":"velocity","spread":76,"spin":[-61,53],"drag":1.471,"gravity":[0,-32.281,0],"fade":[0.012,0.036,0.067,0.219,1],"light":0.36,"minQuality":0.451},
+      {"kind":"card","name":"Drips 1","start":0.33,"time":0.471,"at":[1.068,0.066,-0.471],"flat":true,"texture":{"shape":"foam","seed":197,"points":7,"width":0.377},"size":1.928,"color":["#9fdef2","#638fac"],"grow":[[0,0.039],[0.263,0.671],[0.627,0.925],[1,1]],"rotation":0,"spin":23,"fade":[0.39,0.247,0.562,1],"light":0.314},
+      {"kind":"card","name":"Drips 2","start":0.431,"time":0.471,"at":[-1.342,0.086,0.413],"flat":true,"texture":{"shape":"foam","seed":197,"points":7,"width":0.377},"size":1.883,"color":["#9fdef2","#638fac"],"grow":[[0,0.039],[0.263,0.671],[0.627,0.925],[1,1]],"rotation":66,"spin":23,"fade":[0.39,0.247,0.562,1],"light":0.314},
+      {"kind":"card","name":"Drips 3","start":0.473,"time":0.471,"at":[0.286,0.06,1.496],"flat":true,"texture":{"shape":"foam","seed":197,"points":7,"width":0.377},"size":1.303,"color":["#9fdef2","#638fac"],"grow":[[0,0.039],[0.263,0.671],[0.627,0.925],[1,1]],"rotation":132,"spin":23,"fade":[0.39,0.247,0.562,1],"light":0.314},
+      {"kind":"sweep","name":"Blue shoulder 1","start":0.039,"time":0.373,"at":[0,0.166,0],"pattern":"wind","radius":1.389,"width":0.683,"color":"#83dbf7","rotation":-98,"arc":-128,"bank":69,"twist":12,"rise":0.566,"reach":0.161,"release":0.112,"grow":[0.368,0.901,1.214],"fade":[0.371,0.273,0.481,1],"edge":"#dcf9ff","light":0.143},
+      {"kind":"sweep","name":"Blue shoulder 2","start":0.083,"time":0.373,"at":[0,0.166,0],"pattern":"wind","radius":1.389,"width":0.683,"color":"#83dbf7","rotation":49,"arc":128,"bank":69,"twist":12,"rise":0.566,"reach":0.161,"release":0.112,"grow":[0.368,0.901,1.214],"fade":[0.371,0.273,0.481,1],"edge":"#dcf9ff","light":0.143},
+      {"kind":"particles","name":"Spray","start":0.153,"at":[0,0.169,0],"texture":"spark","count":16,"life":[0.241,0.57],"speed":[3.814,7.883],"size":[0.189,0.388,0.145,0],"color":["#defaff","#82d6f8"],"shape":"disc","area":[2.368,0.091,2.369],"surface":true,"gravity":[0,-26.11,0],"spread":71,"drag":1.427,"fade":[0.253,0.067,0.269,1],"brightness":1.213}
+    ]
   }
 }

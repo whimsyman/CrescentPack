@@ -3,47 +3,65 @@
     {
       "name": "StartTile",
       "dims": [
-        8.0,
-        8.0,
-        1.54
+        7.986,
+        7.986,
+        1.551
       ],
-      "tris": 608,
+      "tris": 3104,
       "collide": "box",
-      "extra": {},
+      "extra": {
+        "StartTile_Glow": {
+          "color": "#83ead2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
       "pivots": {}
     },
     {
       "name": "SafeTile",
       "dims": [
-        8.0,
-        8.0,
-        1.56
+        7.986,
+        7.986,
+        1.541
       ],
-      "tris": 492,
+      "tris": 3352,
       "collide": "box",
-      "extra": {},
+      "extra": {
+        "SafeTile_Glow": {
+          "color": "#83ead2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
       "pivots": {}
     },
     {
       "name": "BoostTile",
       "dims": [
-        8.0,
-        8.0,
-        1.563
+        7.986,
+        7.986,
+        1.553
       ],
-      "tris": 424,
+      "tris": 3040,
       "collide": "box",
-      "extra": {},
+      "extra": {
+        "BoostTile_Glow": {
+          "color": "#ffdb79",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
       "pivots": {}
     },
     {
       "name": "FinishTile",
       "dims": [
-        8.0,
-        8.0,
-        1.563
+        7.986,
+        7.986,
+        1.552
       ],
-      "tris": 1460,
+      "tris": 4332,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -51,41 +69,188 @@
     {
       "name": "ShatterTile",
       "dims": [
-        8.0,
-        8.0,
-        1.565
+        7.986,
+        7.986,
+        1.538
       ],
-      "tris": 668,
-      "collide": "box",
+      "tris": 3344,
+      "collide": "fit",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "ShatterTile_Edge1": "box",
+        "ShatterTile_Edge2": "box",
+        "ShatterTile_Edge3": "box",
+        "ShatterTile_Edge4": "box",
+        "ShatterTile_Shard1": "hull",
+        "ShatterTile_Shard2": "hull",
+        "ShatterTile_Shard3": "hull",
+        "ShatterTile_Shard4": "hull"
+      },
+      "motions": [
+        {
+          "name": "Shard1",
+          "parts": [
+            "ShatterTile_Shard1"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 8.0
+        },
+        {
+          "name": "Shard2",
+          "parts": [
+            "ShatterTile_Shard2"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 8.0
+        },
+        {
+          "name": "Shard3",
+          "parts": [
+            "ShatterTile_Shard3"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 8.0
+        },
+        {
+          "name": "Shard4",
+          "parts": [
+            "ShatterTile_Shard4"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 8.0
+        }
+      ],
+      "pivots": {
+        "ShatterTile_Edge1": [
+          0.3485,
+          0.7688,
+          -3.5965
+        ],
+        "ShatterTile_Edge2": [
+          -3.5965,
+          0.7688,
+          -0.3485
+        ],
+        "ShatterTile_Edge3": [
+          -0.3485,
+          0.7688,
+          3.5965
+        ],
+        "ShatterTile_Edge4": [
+          3.5965,
+          0.7688,
+          0.3485
+        ],
+        "ShatterTile_Shard1": [
+          0.0,
+          1.053,
+          -0.0
+        ],
+        "ShatterTile_Shard2": [
+          0.0,
+          1.053,
+          -0.0
+        ],
+        "ShatterTile_Shard3": [
+          0.0,
+          1.053,
+          -0.0
+        ],
+        "ShatterTile_Shard4": [
+          0.0,
+          1.053,
+          -0.0
+        ]
+      }
     },
     {
       "name": "SaveBeacon",
       "dims": [
-        6.22,
-        6.22,
-        7.802
+        6.425,
+        6.404,
+        8.621
       ],
-      "tris": 892,
+      "tris": 1992,
       "collide": "hull",
-      "extra": {},
+      "extra": {
+        "SaveBeacon_Glow": {
+          "color": "#83ead2",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
       "pivots": {}
     },
     {
       "name": "BounceSpring",
       "dims": [
-        4.873,
-        4.873,
-        4.238
+        5.468,
+        5.458,
+        4.018
       ],
-      "tris": 1274,
-      "collide": "box",
-      "extra": {},
+      "tris": 2372,
+      "collide": "hull",
+      "extra": {
+        "BounceSpring_Cap_Glow": {
+          "color": "#ffdb79",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "collision": {
+        "BounceSpring_Cap": "hull",
+        "BounceSpring_Cap_Glow": "hull"
+      },
+      "motions": [
+        {
+          "name": "Cap",
+          "parts": [
+            "BounceSpring_Cap",
+            "BounceSpring_Cap_Glow"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 1.218
+        }
+      ],
       "pivots": {
         "BounceSpring_Cap": [
           0.0,
-          3.521,
+          3.527,
+          -0.0
+        ],
+        "BounceSpring_Cap_Glow": [
+          0.0,
+          3.527,
           -0.0
         ]
       }
@@ -93,17 +258,49 @@
     {
       "name": "SpinHazard",
       "dims": [
-        16.456,
-        2.125,
-        2.57
+        17.011,
+        2.324,
+        2.963
       ],
-      "tris": 1404,
-      "collide": "box",
-      "extra": {},
+      "tris": 2360,
+      "collide": "hull",
+      "extra": {
+        "SpinHazard_Bar_Glow": {
+          "color": "#ff754b",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "collision": {
+        "SpinHazard_Bar": "none",
+        "SpinHazard_Bar_Glow": "none"
+      },
+      "motions": [
+        {
+          "name": "Bar",
+          "parts": [
+            "SpinHazard_Bar",
+            "SpinHazard_Bar_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 360
+        }
+      ],
       "pivots": {
         "SpinHazard_Bar": [
           0.0,
-          1.82,
+          1.911,
+          -0.0
+        ],
+        "SpinHazard_Bar_Glow": [
+          0.0,
+          1.911,
           -0.0
         ]
       }
@@ -111,33 +308,80 @@
     {
       "name": "LaserGate",
       "dims": [
-        8.313,
-        0.947,
-        5.884
+        8.288,
+        1.24,
+        6.842
       ],
-      "tris": 1312,
+      "tris": 2272,
       "collide": "none",
       "extra": {
+        "LaserGate_Glow": {
+          "color": "#ff754b",
+          "material": "Neon",
+          "transparency": 0
+        },
         "LaserGate_Bottom_Glow": {
-          "color": "#ff4557",
+          "color": "#ff754b",
           "material": "Neon",
           "transparency": 0
         },
         "LaserGate_Top_Glow": {
-          "color": "#ff4557",
+          "color": "#ff754b",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "Bottom",
+          "parts": [
+            "LaserGate_Bottom_Glow",
+            "LaserGate_Bottom"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 0.762
+        },
+        {
+          "name": "Top",
+          "parts": [
+            "LaserGate_Top_Glow",
+            "LaserGate_Top"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 0.901
+        }
+      ],
       "pivots": {
         "LaserGate_Bottom_Glow": [
           0.0,
-          1.7,
+          1.738,
+          -0.0
+        ],
+        "LaserGate_Bottom": [
+          0.0,
+          1.738,
           -0.0
         ],
         "LaserGate_Top_Glow": [
           0.0,
-          3.661,
+          4.026,
+          -0.0
+        ],
+        "LaserGate_Top": [
+          0.0,
+          4.026,
           -0.0
         ]
       }
@@ -145,28 +389,49 @@
     {
       "name": "WindFan",
       "dims": [
-        6.336,
-        6.336,
-        2.319
+        6.538,
+        6.528,
+        2.451
       ],
-      "tris": 916,
+      "tris": 2032,
       "collide": "hull",
       "extra": {
         "WindFan_Fan_Glow": {
-          "color": "#82fff8",
+          "color": "#83ead2",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "collision": {
+        "WindFan_Fan": "none",
+        "WindFan_Fan_Glow": "none"
+      },
+      "motions": [
+        {
+          "name": "Fan",
+          "parts": [
+            "WindFan_Fan",
+            "WindFan_Fan_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        }
+      ],
       "pivots": {
         "WindFan_Fan": [
           0.0,
-          1.861,
+          1.917,
           -0.0
         ],
         "WindFan_Fan_Glow": [
           0.0,
-          1.861,
+          1.917,
           -0.0
         ]
       }
@@ -174,27 +439,72 @@
     {
       "name": "TimeToken",
       "dims": [
-        2.45,
-        0.638,
-        2.45
+        2.402,
+        0.744,
+        3.006
       ],
-      "tris": 648,
+      "tris": 1348,
       "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "TimeToken_Hour": "none",
+        "TimeToken_Minute": "none"
+      },
+      "motions": [
+        {
+          "name": "Hour",
+          "parts": [
+            "TimeToken_Hour"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "min": 0,
+          "max": 360
+        },
+        {
+          "name": "Minute",
+          "parts": [
+            "TimeToken_Minute"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "min": 0,
+          "max": 360
+        }
+      ],
+      "pivots": {
+        "TimeToken_Hour": [
+          0.0,
+          1.201,
+          -0.209
+        ],
+        "TimeToken_Minute": [
+          0.0,
+          1.201,
+          -0.294
+        ]
+      }
     },
     {
       "name": "Hoop",
       "dims": [
-        8.488,
-        1.071,
-        8.488
+        14.487,
+        1.178,
+        9.748
       ],
-      "tris": 704,
+      "tris": 2324,
       "collide": "none",
       "extra": {
         "Hoop_Glow": {
-          "color": "#82fff8",
+          "color": "#83ead2",
           "material": "Neon",
           "transparency": 0
         }
@@ -204,23 +514,48 @@
     {
       "name": "SpikeField",
       "dims": [
-        8.0,
-        8.0,
-        3.183
+        7.986,
+        7.986,
+        3.832
       ],
-      "tris": 632,
+      "tris": 6424,
       "collide": "box",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "SpikeField_Spikes": "none"
+      },
+      "motions": [
+        {
+          "name": "Spikes",
+          "parts": [
+            "SpikeField_Spikes"
+          ],
+          "kind": "slide",
+          "axis": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 1.768
+        }
+      ],
+      "pivots": {
+        "SpikeField_Spikes": [
+          0.0,
+          0.172,
+          -0.0
+        ]
+      }
     },
     {
       "name": "BalanceRail",
       "dims": [
-        1.466,
-        11.988,
-        1.153
+        1.849,
+        11.933,
+        1.51
       ],
-      "tris": 396,
+      "tris": 840,
       "collide": "box",
       "extra": {},
       "pivots": {}

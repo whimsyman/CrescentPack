@@ -251,12 +251,17 @@
     ],
     "markers": [
       {
+        "t": 0.23333,
+        "name": "CutStart"
+      },
+      {
         "t": 0.32,
         "name": "Hit"
       }
     ],
     "overlap": 0.012,
     "priority": "Action",
-    "rig": "R6"
+    "rig": "R6",
+    "holds": "sword"
   }
 }

@@ -1,78 +1,26 @@
 {
-  "about": "Close footfall with soft grass folding. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "about": "Soft field grass. The heel pushes stems apart and two denser brushes mark the sole settling and lifting.",
   "spec": {
-    "variants": 5,
     "mono": true,
+    "variants": 5,
+    "punch": 0.086,
+    "highpass": 65,
     "peakDb": -8,
-    "room": 0.028,
-    "punch": 0.055,
+    "room": 0.036,
     "seed": 25891,
     "layers": [
-      {
-        "wave": "sine",
-        "time": 0.111,
-        "volume": 0.24,
-        "drive": 0.4,
-        "pitch": [
-          245,
-          96
-        ],
-        "attack": 0.009,
-        "curve": 1.6
-      },
-      {
-        "wave": "struck",
-        "time": 0.1365,
-        "volume": 0.224,
-        "material": "wood",
-        "decay": 0.13104000000000002,
-        "pitch": 155,
-        "attack": 0.004
-      },
-      {
-        "wave": "noise",
-        "time": 0.1071,
-        "volume": 0.68,
-        "high": 780,
-        "low": [
-          2827.2,
-          4960
-        ],
-        "attack": 0.009,
-        "curve": 1.35
-      },
-      {
-        "wave": "flutter",
-        "time": 0.181,
-        "volume": 0.44880000000000003,
-        "low": 3110,
-        "pitch": 28,
-        "start": 0.017,
-        "attack": 0.017
-      },
-      {
-        "wave": "noise",
-        "time": 0.1092,
-        "volume": 0.57,
-        "high": 507.0,
-        "low": 3224.0,
-        "attack": 0.018,
-        "start": 0.089,
-        "curve": 1.9
-      },
-      {
-        "wave": "scrape",
-        "time": 0.122,
-        "volume": 0.144,
-        "attack": 0.032,
-        "low": 1482,
-        "grain": 240,
-        "pitch": [
-          326,
-          576
-        ],
-        "start": 0.078
-      }
+      {"wave":"rumble","start":0,"time":0.13442,"volume":0.317,"low":[465,271,152],"high":69,"drive":0.358,"attack":0.01386,"curve":3.69},
+      {"wave":"struck","start":0.003,"time":0.16732,"volume":0.142,"material":"drum","pitch":158,"decay":0.17578,"low":862,"attack":0.01261,"curve":0.742},
+      {"wave":"struck","start":0.001,"time":0.11374,"volume":0.061,"material":"wood","pitch":399.74,"decay":0.10942,"attack":0.0012,"high":222,"low":1863,"curve":1.14},
+      {"wave":"rustle","start":0.002,"time":0.1645,"volume":0.153,"pitch":[655.12,353.42],"grain":237,"attack":0.01386,"curve":2.24,"ringTime":0.019,"low":862,"high":341},
+      {"wave":"rumble","start":0.063,"time":0.10904,"volume":0.181,"low":[634,227,95],"high":95,"drive":0.192,"attack":0.01538,"curve":4.33,"jitter":0.007},
+      {"wave":"rustle","start":0.052,"time":0.141,"volume":0.19125,"pitch":[1163.7,672.36],"grain":174,"attack":0.013,"curve":2.714,"ringTime":0.024,"low":1017.16,"high":438,"jitter":0.008},
+      {"wave":"rustle","start":0,"time":0.124,"volume":0.272,"pitch":[1651,873,687],"grain":283,"attack":0.015,"curve":0.419,"high":369,"low":2541,"ringTime":0.031,"scatter":1.28},
+      {"wave":"fracture","start":0.014,"time":0.166,"volume":0.148,"material":"wood","pitch":1082,"grain":93,"ringTime":0.047,"attack":0.014,"bounces":0,"low":4751,"high":612,"jitter":0.009},
+      {"wave":"rustle","start":0.054,"time":0.184,"volume":0.347,"pitch":[731,1246,2387,1246],"grain":227,"attack":0.034,"curve":2.01,"ringTime":0.033,"low":4562,"high":451,"jitter":0.011,"scatter":1.6},
+      {"wave":"rustle","start":0.137,"time":0.166,"volume":0.225,"pitch":[3471,1571],"grain":176,"attack":0.019,"curve":1.35,"ringTime":0.019,"low":5100,"high":809,"jitter":0.014},
+      {"wave":"rustle","start":0.082,"time":0.176,"volume":0.154,"pitch":2961,"grain":81,"attack":0.029,"curve":1.35,"high":1521,"ringTime":0.062,"jitter":0.014,"low":7164},
+      {"wave":"rush","start":0.013,"time":0.211,"volume":0.207,"pitch":[433,1104,741],"attack":0.043,"hold":0.05275,"curve":1.28,"closest":0.383,"high":295,"low":2178}
     ]
   }
 }

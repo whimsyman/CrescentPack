@@ -1,0 +1,565 @@
+{
+  "schema": 1,
+  "marker": "Gather",
+  "time": 0.10000000149011612,
+  "events": [
+    {
+      "name": "Gather",
+      "value": "",
+      "authored": 0.10000000149011612,
+      "frame": 6,
+      "time": 0.10000000149011612
+    }
+  ],
+  "previewEvents": 1,
+  "previewFps": 30,
+  "previewFrames": 103,
+  "maxAudioOnsetMs": 0.8163265585899353,
+  "animation": {
+    "schema": 1,
+    "rig": "R15",
+    "fps": 60.0,
+    "duration": 1.75,
+    "loop": false,
+    "frames": 106,
+    "peakSpeed": 125.8699722290039,
+    "peakTime": 0.8916666507720947,
+    "maxTurn": 33.13470458984375,
+    "turnJoint": "RightFoot",
+    "floorPenetration": 0.004999697208404541,
+    "lowestBodyPart": "LeftLowerLeg",
+    "lowestAt": 0.75,
+    "markers": [
+      {
+        "name": "Gather",
+        "value": "",
+        "authored": 0.10000000149011612,
+        "frame": 6,
+        "time": 0.10000000149011612
+      },
+      {
+        "name": "Release",
+        "value": "",
+        "authored": 0.949999988079071,
+        "frame": 57,
+        "time": 0.949999988079071
+      },
+      {
+        "name": "Impact",
+        "value": "",
+        "authored": 1.4700000286102295,
+        "frame": 88,
+        "time": 1.4666666984558103
+      }
+    ],
+    "review": [],
+    "previewFps": 30,
+    "previewFrames": 64,
+    "equipment": null,
+    "contacts": [
+      {
+        "name": "Gather",
+        "time": 0.10000000149011612,
+        "tip": [
+          2.1090376377105713,
+          2.826294422149658,
+          -0.40029311180114746
+        ],
+        "right": [
+          2.1090376377105713,
+          2.826294422149658,
+          -0.40029311180114746
+        ],
+        "left": [
+          -0.21332871913909912,
+          3.0059027671813965,
+          -1.8651825189590456
+        ]
+      },
+      {
+        "name": "Release",
+        "time": 0.949999988079071,
+        "tip": [
+          -0.33593854308128357,
+          3.357211112976074,
+          -3.077730894088745
+        ],
+        "right": [
+          -0.33593854308128357,
+          3.357211112976074,
+          -3.077730894088745
+        ],
+        "left": [
+          -2.1921372413635254,
+          2.3122141361236572,
+          0.006222035735845566
+        ]
+      },
+      {
+        "name": "Impact",
+        "time": 1.4666666984558103,
+        "tip": [
+          0.9147164225578308,
+          2.7475388050079346,
+          -2.1451849937438965
+        ],
+        "right": [
+          0.9147164225578308,
+          2.7475388050079346,
+          -2.1451849937438965
+        ],
+        "left": [
+          -1.683818817138672,
+          2.5258278846740723,
+          -1.1058429479599
+        ]
+      }
+    ],
+    "wristBend": [
+      0.0,
+      0.0
+    ],
+    "maxGripError": 0.0,
+    "maxSupportError": 0.0,
+    "shaftClearance": null,
+    "lowestTip": 2.5348432064056396,
+    "lowestTipFrame": 0
+  },
+  "effect": {
+    "lightningBeams": 0,
+    "lightningBeamsReduced": 0,
+    "previewQuality": 1,
+    "phonePreview": false,
+    "facetBeams": 116,
+    "facetBeamsReduced": 68,
+    "sweepBeams": 16,
+    "sweepBeamsReduced": 16,
+    "schema": 1,
+    "duration": 3.13,
+    "loop": false,
+    "samples": [
+      0.256,
+      0.681,
+      0.827,
+      0.934,
+      1.183,
+      1.541,
+      1.921
+    ],
+    "peakParticles": 88,
+    "emitted": 217,
+    "debris": 0,
+    "textures": 10,
+    "edgeContact": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "previewFps": 30,
+    "previewFrames": 105,
+    "reviewProps": 0,
+    "whiteFraction": 0.0161,
+    "daylightFraction": 0.0574,
+    "overdraw": 0.6782,
+    "review": [],
+    "timeline": [
+      {
+        "kind": "facet",
+        "name": "Winter seed",
+        "start": 0,
+        "end": 0.85,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Cold breath",
+        "start": 0,
+        "end": 0.85,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "First catch",
+        "start": 0.113,
+        "end": 0.367,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Flake",
+        "start": 0.546,
+        "end": 0.816,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Hoarfrost",
+        "start": 0,
+        "end": 1.227,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Nucleus",
+        "start": 0.16,
+        "end": 1.152,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Gather",
+        "start": 0,
+        "end": 0.85,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Release",
+        "start": 0.813,
+        "end": 0.972,
+        "minQuality": 0
+      },
+      {
+        "kind": "facet",
+        "name": "Thrown core",
+        "start": 0.85,
+        "end": 1.37,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Corona",
+        "start": 0.85,
+        "end": 1.37,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Flight",
+        "start": 0.85,
+        "end": 1.37,
+        "minQuality": 0
+      },
+      {
+        "kind": "trail",
+        "name": "Wake",
+        "start": 0.85,
+        "end": 1.65,
+        "minQuality": 0
+      },
+      {
+        "kind": "trail",
+        "name": "Hairline",
+        "start": 0.85,
+        "end": 1.761,
+        "minQuality": 0.6
+      },
+      {
+        "kind": "particles",
+        "name": "Spindrift",
+        "start": 0.85,
+        "end": 1.76,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Glint in flight",
+        "start": 1.046,
+        "end": 1.163,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Split bed",
+        "start": 1.38,
+        "end": 2.86,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Frost bed",
+        "start": 1.38,
+        "end": 2.99,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Veins",
+        "start": 1.393,
+        "end": 2.875,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Rolling frost",
+        "start": 1.387,
+        "end": 1.897,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Break line",
+        "start": 1.383,
+        "end": 1.773,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Returning echo",
+        "start": 1.474,
+        "end": 1.889,
+        "minQuality": 0.55
+      },
+      {
+        "kind": "card",
+        "name": "Impact flare",
+        "start": 1.37,
+        "end": 1.555,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Flash",
+        "start": 1.37,
+        "end": 1.55,
+        "minQuality": 0
+      },
+      {
+        "kind": "facet",
+        "name": "Keystone",
+        "start": 1.432,
+        "end": 2.5851,
+        "minQuality": 0
+      },
+      {
+        "kind": "facet",
+        "name": "North tooth",
+        "start": 1.49,
+        "end": 2.6106,
+        "minQuality": 0
+      },
+      {
+        "kind": "facet",
+        "name": "Long knife",
+        "start": 1.515,
+        "end": 2.6216,
+        "minQuality": 0
+      },
+      {
+        "kind": "facet",
+        "name": "Broken right",
+        "start": 1.575,
+        "end": 2.648,
+        "minQuality": 0.44
+      },
+      {
+        "kind": "facet",
+        "name": "Skate",
+        "start": 1.553,
+        "end": 2.6383,
+        "minQuality": 0.44
+      },
+      {
+        "kind": "facet",
+        "name": "Blue ice",
+        "start": 1.624,
+        "end": 2.6696,
+        "minQuality": 0.74
+      },
+      {
+        "kind": "facet",
+        "name": "Sliver",
+        "start": 1.603,
+        "end": 2.6603,
+        "minQuality": 0.74
+      },
+      {
+        "kind": "particles",
+        "name": "Flying chips",
+        "start": 1.496,
+        "end": 2.289,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Grinding frost",
+        "start": 1.551,
+        "end": 2.161,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Kicked powder",
+        "start": 1.48,
+        "end": 2.44,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Core",
+        "start": 1.37,
+        "end": 1.915,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Face light",
+        "start": 1.536,
+        "end": 2.624,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Top glint",
+        "start": 1.583,
+        "end": 1.922,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Foot glint",
+        "start": 1.74,
+        "end": 2.065,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Right glint",
+        "start": 1.922,
+        "end": 2.186,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Drifting frost",
+        "start": 1.686,
+        "end": 2.633,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Breaking facets",
+        "start": 2.286,
+        "end": 2.965,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Vapour",
+        "start": 2.24,
+        "end": 3.13,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Ground scatter",
+        "start": 1.413,
+        "end": 2.687,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Pressure front",
+        "start": 1.402,
+        "end": 1.881,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Frost along the ground",
+        "start": 1.763,
+        "end": 2.601,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Below the ice",
+        "start": 1.567,
+        "end": 2.503,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Heart light",
+        "start": 1.541,
+        "end": 2.661,
+        "minQuality": 0
+      },
+      {
+        "kind": "sound",
+        "name": "sound",
+        "start": 0,
+        "end": 0,
+        "minQuality": 0
+      }
+    ]
+  },
+  "sound": {
+    "versions": [
+      {
+        "seconds": 2.776439909297052,
+        "peakDb": -4.199999605998178,
+        "rmsDb": -21.315992627857128,
+        "monoDb": -3.6644443729025065e-14,
+        "bandLimitedMonoDb": -1.183053079378051,
+        "crestDb": 17.115993021858948,
+        "peakMs": 1372.9478759765625,
+        "clippedFrames": 0,
+        "dc": [
+          -0.000037796501477622295,
+          -0.000037796501477622295
+        ],
+        "seamRatio": 0.0,
+        "seamLevelDb": -17.697976077473573,
+        "onsetMs": 0.8163265585899353
+      },
+      {
+        "seconds": 2.784512471655329,
+        "peakDb": -4.199999605998178,
+        "rmsDb": -20.308897784010377,
+        "monoDb": -1.15719295986396e-13,
+        "bandLimitedMonoDb": -1.2009101397230575,
+        "crestDb": 16.108898178012197,
+        "peakMs": 1375.9637451171875,
+        "clippedFrames": 0,
+        "dc": [
+          5.651276215893013e-6,
+          5.651276215893013e-6
+        ],
+        "seamRatio": 0.0,
+        "seamLevelDb": -16.338153632198093,
+        "onsetMs": 0.6122449040412903
+      },
+      {
+        "seconds": 2.8106349206349206,
+        "peakDb": -4.199999605998178,
+        "rmsDb": -19.1166717409738,
+        "monoDb": 1.5525672211507646e-13,
+        "bandLimitedMonoDb": -1.161097988089172,
+        "crestDb": 14.916672134975622,
+        "peakMs": 835.1927490234375,
+        "clippedFrames": 0,
+        "dc": [
+          -0.00003635114898342274,
+          -0.00003635114898342274
+        ],
+        "seamRatio": 0.0,
+        "seamLevelDb": -19.41784382413315,
+        "onsetMs": 0.27210885286331177
+      }
+    ],
+    "sampleRate": 44100,
+    "channels": "mono",
+    "loop": false,
+    "bandsPercent": [
+      20.5421085357666,
+      69.46898651123047,
+      9.98888874053955
+    ]
+  },
+  "review": []
+}

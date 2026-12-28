@@ -10,7 +10,7 @@ An R6 run cycle using whole limbs. Hips dip near each planted leg, then rise int
 
 ## Pose review
 
-Inspect Right Leg at the fastest turn. The largest sampled change is 12.5°. Peak speed occurs near 0.550 s. The preview rig reports 0.054 studs of floor penetration. Check contact again on the target avatar.
+Inspect Right Leg at the fastest turn. The largest sampled change is 12.5°. Peak speed occurs near 0.550 s. The preview rig reports -0.000 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 

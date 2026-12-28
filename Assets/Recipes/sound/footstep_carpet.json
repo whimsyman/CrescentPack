@@ -1,78 +1,23 @@
 {
-  "about": "Close footfall with muffled fabric. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "about": "Soft indoor tread with a close cloth brush. The low padded heel reaches the floor before the toe scuffs the pile.",
   "spec": {
-    "variants": 5,
     "mono": true,
+    "variants": 5,
+    "punch": 0.086,
+    "highpass": 65,
     "peakDb": -8,
-    "room": 0.028,
-    "punch": 0.055,
-    "seed": 27506,
+    "room": 0.067,
+    "seed": 57533,
     "layers": [
-      {
-        "wave": "sine",
-        "time": 0.111,
-        "volume": 0.24,
-        "drive": 0.4,
-        "pitch": [
-          245,
-          96
-        ],
-        "attack": 0.009,
-        "curve": 1.6
-      },
-      {
-        "wave": "struck",
-        "time": 0.0975,
-        "volume": 0.224,
-        "material": "drum",
-        "decay": 0.0936,
-        "pitch": 128,
-        "attack": 0.004
-      },
-      {
-        "wave": "noise",
-        "time": 0.0765,
-        "volume": 0.68,
-        "high": 180,
-        "low": [
-          937.0799999999999,
-          1644
-        ],
-        "attack": 0.009,
-        "curve": 1.35
-      },
-      {
-        "wave": "noise",
-        "time": 0.133,
-        "volume": 0.35200000000000004,
-        "high": 137,
-        "low": 1200,
-        "attack": 0.017,
-        "start": 0.019
-      },
-      {
-        "wave": "noise",
-        "time": 0.078,
-        "volume": 0.57,
-        "high": 117.0,
-        "low": 1068.6000000000001,
-        "attack": 0.018,
-        "start": 0.089,
-        "curve": 1.9
-      },
-      {
-        "wave": "scrape",
-        "time": 0.122,
-        "volume": 0.144,
-        "attack": 0.032,
-        "low": 1482,
-        "grain": 240,
-        "pitch": [
-          326,
-          576
-        ],
-        "start": 0.078
-      }
+      {"wave":"rumble","start":0,"time":0.14014,"volume":0.644,"low":[465,271,152],"high":69,"drive":0.358,"attack":0.01225,"curve":3.69},
+      {"wave":"struck","start":0.003,"time":0.17444,"volume":0.214,"material":"drum","pitch":126,"decay":0.18326,"low":880,"attack":0.01115,"curve":0.742},
+      {"wave":"struck","start":0.001,"time":0.11858,"volume":0.022,"material":"wood","pitch":318.78,"decay":0.11407,"attack":0.0012,"high":222,"low":1863,"curve":1.14},
+      {"wave":"rustle","start":0.002,"time":0.1715,"volume":0.211,"pitch":[668.8,360.8],"grain":237,"attack":0.01225,"curve":2.24,"ringTime":0.019,"low":880,"high":341},
+      {"wave":"rumble","start":0.051,"time":0.11368,"volume":0.217,"low":[634,227,95],"high":95,"drive":0.192,"attack":0.0136,"curve":4.33,"jitter":0.007},
+      {"wave":"rustle","start":0.04,"time":0.147,"volume":0.26375,"pitch":[1188,686.4],"grain":174,"attack":0.013,"curve":2.714,"ringTime":0.024,"low":1038.4,"high":438,"jitter":0.008},
+      {"wave":"rustle","start":0,"time":0.131,"volume":0.432,"pitch":[1279,821],"grain":214,"attack":0.007,"curve":1.35,"low":2096,"high":454,"ringTime":0.047,"scatter":0.61},
+      {"wave":"rustle","start":0.061,"time":0.142,"volume":0.266,"pitch":[1296,2463,1441],"grain":181,"attack":0.042,"curve":1.35,"ringTime":0.055,"jitter":0.014,"low":3413,"high":679},
+      {"wave":"rush","start":0.041,"time":0.18,"volume":0.117,"pitch":731,"attack":0.05022,"hold":0.045,"curve":1.28,"closest":0.38,"high":371,"low":1525,"jitter":0.013}
     ]
   }
 }

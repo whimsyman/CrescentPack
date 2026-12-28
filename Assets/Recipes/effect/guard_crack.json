@@ -1,164 +1,44 @@
 {
-  "about": "The shield silhouette expands for a beat before breaking into blue shards. Fragments drop as the ring fades.",
+  "about": "A ward buckles, cracks from the hit and sheds plate-shaped fragments. The red accent is brief. A quiet blue residue falls back to the floor.",
   "spec": {
-    "layers": [
-      {
-        "kind": "shape",
-        "form": "ball",
-        "time": 0.35,
-        "material": "ForceField",
-        "size": [
-          5,
-          5.5,
-          5.9
-        ],
-        "at": [
-          0,
-          2.65,
-          0
-        ],
-        "color": [
-          "#43baf2",
-          "#dcf8ff"
-        ],
-        "fade": [
-          0.78,
-          0.58,
-          1
-        ]
-      },
-      {
-        "kind": "card",
-        "name": "crack",
-        "texture": "crack",
-        "start": 0.1,
-        "time": 0.45,
-        "at": [
-          0,
-          2.65,
-          0
-        ],
-        "size": 6.4,
-        "grow": [
-          0.6,
-          1,
-          1
-        ],
-        "color": "#47b8e8",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.15,
-        "face": "camera"
-      },
-      {
-        "kind": "particles",
-        "name": "shard",
-        "texture": "shard",
-        "start": 0.32,
-        "time": 0.2,
-        "at": [
-          0,
-          2.65,
-          0
-        ],
-        "count": 36,
-        "color": [
-          "#dcf8ff",
-          "#43baf2"
-        ],
-        "light": 0.18,
-        "life": [
-          0.46,
-          1.01
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          1,
-          0.7,
-          0
-        ],
-        "speed": [
-          5,
-          13
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          -22,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "shape": "ball",
-        "area": [
-          5,
-          5,
-          5
-        ],
-        "surface": true
-      },
-      {
-        "kind": "card",
-        "name": "shock",
-        "texture": "shock",
-        "start": 0.35,
-        "time": 0.44,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 10,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#43baf2",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true
-      },
-      {
-        "kind": "light",
-        "start": 0.31,
-        "time": 0.35,
-        "at": [
-          0,
-          2.65,
-          0
-        ],
-        "color": "#43baf2",
-        "brightness": 1.4,
-        "range": 11,
-        "fade": [
-          0,
-          0.54,
-          1
-        ]
-      }
-    ],
+    "length": 0.827,
     "view": {
-      "person": true
-    }
+      "look": [
+        0,
+        2.46,
+        -0.52
+      ],
+      "distance": 10.788,
+      "angle": 29,
+      "rise": 16,
+      "samples": [
+        0.024,
+        0.068,
+        0.122,
+        0.163,
+        0.238,
+        0.318,
+        0.49
+      ],
+      "pose": "guard_catch",
+      "poseTime": 0.12
+    },
+    "layers": [
+      {"kind":"shape","name":"Collapsing shell","start":0,"time":0.241,"at":[0,2.614,0],"form":"ball","size":[6.36,5.07,8.54],"color":["#73d3f1","#fff5f4","#ee746f"],"material":"ForceField","fade":[0.314,0.03,0.73,1],"ease":"linear"},
+      {"kind":"card","name":"Hex cells","start":0,"time":0.172,"at":[0,2.614,0],"face":"camera","texture":{"shape":"lattice","points":4,"width":0.431},"size":6.839,"color":["#54c3ff","#ffdfdd","#fd6551"],"grow":[1,0.943,1.186],"fade":[0.237,0.034,0.529,1],"brightness":1.251},
+      {"kind":"card","name":"Split from the wrist","start":0.015,"time":0.227,"at":[0.238,3.168,-2.851],"face":"camera","texture":{"shape":"fracture","seed":117,"points":10,"width":0.25,"rough":0.893},"size":6.72,"color":["#ffffff","#ffa0bb","#d670fe"],"rotation":23,"grow":[0.139,0.77,1.093,1.21],"fade":[0,0.028,0.23,1],"brightness":1.471},
+      {"kind":"card","name":"Red warning","start":0.031,"time":0.24,"at":[0.238,3.168,-2.851],"face":"camera","texture":"glow","size":[6.23,5.18],"color":"#ff573c","brightness":1.62,"fade":[0.34,0.62,0.78,1],"grow":[0.174,1,1.18,1.28]},
+      {"kind":"card","name":"First crack","start":0.008,"time":0.153,"at":[0.238,3.168,-2.851],"face":"camera","texture":"gleam","size":[3.567,1.413],"color":"#ffddaf","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":13,"spin":11,"fade":[0,0.011,0.32,1]},
+      {"kind":"card","name":"Open break","start":0.093,"time":0.147,"at":[0.238,3.168,-2.851],"face":"camera","texture":{"shape":"impact","seed":147,"points":13,"width":0.31,"rough":0.87},"size":[4.693,3.517],"color":["#fffbff","#ffa9e2","#f24ab8","#9d3a9a"],"rotation":18,"grow":[[0,0.196],[0.147,0.83],[0.404,1],[1,1.127]],"fade":[0.14,0,0.14,1],"spin":4},
+      {"kind":"particles","name":"Falling plates","start":0.097,"at":[0,2.614,0],"texture":"shard","count":29,"life":[0.317,0.697],"speed":[3.41,12.68],"size":[0.847,1.286,0.71,0.092],"color":["#dbf7ff","#67bdef","#374e8b","#101938"],"rotation":[0,180],"spin":[-283,392],"gravity":[0,-48,0],"spread":[87,89],"drag":1.49,"fade":[0,0.019,0.189,1],"light":0.19,"area":[5.375,5.375,5.375],"shape":"ball","surface":true},
+      {"kind":"particles","name":"Broken facets","start":0.105,"at":[0.238,3.168,-2.851],"texture":"shard","count":15,"life":[0.17,0.37],"speed":[2,14],"size":[0.486,0.43,0.29,0.014],"color":["#faacb5","#813b7f","#351e4f"],"rotation":[0,180],"spin":[-283,392],"gravity":[0,-28,0],"spread":[73,76],"drag":2.09,"fade":[0,0.019,0.189,1],"light":0.121,"direction":"front"},
+      {"kind":"particles","name":"Stress sparks","start":0.089,"at":[0.238,3.168,-2.851],"texture":"quill","count":17,"life":[0.147,0.393],"speed":[3,26],"size":[0.81,0.444,0.066,0],"color":["#fff4ff","#ffa4d8","#7169e8"],"spread":[83,88],"drag":3.42,"gravity":[0,-14,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1],"direction":"front"},
+      {"kind":"particles","name":"Cooling seams","start":0.118,"at":[0,2.614,0],"texture":"spark","count":28,"life":[0.249,0.55],"speed":[0.1,2.2],"size":[0.488,0.294,0.18,0],"color":["#efffff","#89f9ff","#53a6eb","#166caf"],"spread":[78,75],"drag":2.093,"gravity":[0,-16,0],"brightness":1.87,"fade":[0,0.083,0.21,1],"area":[6,6,6],"surface":true,"shape":"ball","minQuality":0.61},
+      {"kind":"sweep","name":"Dead seal","start":0,"time":0.474,"at":[0,0.071,0],"pattern":"ring","radius":2.717,"width":0.097,"color":["#47baff","#f7b3cf","#554881"],"grow":[0.929,0.796,1.49,1.536],"size":[1,0.72,0.29,0.032],"fade":[0.04,0.113,0.613,1],"edge":"#caedff"},
+      {"kind":"light","name":"Shell wash","start":0,"time":0.184,"at":[0,2.614,0],"color":"#59c4ff","brightness":3.71,"range":7.13,"fade":[0,0.5,1]},
+      {"kind":"light","name":"Hit on guard","start":0.081,"time":0.223,"at":[0.238,3.168,-2.851],"color":"#ff877c","brightness":4.57,"range":5.42,"fade":[0.316,0.07,0.319,1]},
+      {"kind":"shake","name":"Stagger","start":0.078,"time":0.148,"at":[0.238,3.168,-2.851],"amount":0.142,"range":28},
+      {"kind":"sound","sound":"ShieldBreak","start":0.014,"volume":0.55,"pitch":1}
+    ]
   }
 }

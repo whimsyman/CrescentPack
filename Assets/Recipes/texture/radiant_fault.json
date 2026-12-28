@@ -1,0 +1,12 @@
+{
+  "about": "Long radial cuts split into small veins with several widths. Use a dark first stamp and an icy second one slightly above it.",
+  "spec": {
+    "shape": "fracture",
+    "points": 14,
+    "seed": 119,
+    "width": 0.325,
+    "rough": 0.615,
+    "size": 1024,
+    "color": "#abd5ff"
+  }
+}

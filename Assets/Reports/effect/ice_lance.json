@@ -1,0 +1,380 @@
+{
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 116,
+  "facetBeamsReduced": 68,
+  "sweepBeams": 16,
+  "sweepBeamsReduced": 16,
+  "schema": 1,
+  "duration": 3.13,
+  "loop": false,
+  "samples": [
+    0.256,
+    0.681,
+    0.827,
+    0.934,
+    1.183,
+    1.541,
+    1.921
+  ],
+  "peakParticles": 88,
+  "emitted": 217,
+  "debris": 0,
+  "textures": 10,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 105,
+  "reviewProps": 0,
+  "whiteFraction": 0.0161,
+  "daylightFraction": 0.0574,
+  "overdraw": 0.6782,
+  "review": [],
+  "timeline": [
+    {
+      "kind": "facet",
+      "name": "Winter seed",
+      "start": 0,
+      "end": 0.85,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Cold breath",
+      "start": 0,
+      "end": 0.85,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "First catch",
+      "start": 0.113,
+      "end": 0.367,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Flake",
+      "start": 0.546,
+      "end": 0.816,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Hoarfrost",
+      "start": 0,
+      "end": 1.227,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Nucleus",
+      "start": 0.16,
+      "end": 1.152,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Gather",
+      "start": 0,
+      "end": 0.85,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Release",
+      "start": 0.813,
+      "end": 0.972,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Thrown core",
+      "start": 0.85,
+      "end": 1.37,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Corona",
+      "start": 0.85,
+      "end": 1.37,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Flight",
+      "start": 0.85,
+      "end": 1.37,
+      "minQuality": 0
+    },
+    {
+      "kind": "trail",
+      "name": "Wake",
+      "start": 0.85,
+      "end": 1.65,
+      "minQuality": 0
+    },
+    {
+      "kind": "trail",
+      "name": "Hairline",
+      "start": 0.85,
+      "end": 1.761,
+      "minQuality": 0.6
+    },
+    {
+      "kind": "particles",
+      "name": "Spindrift",
+      "start": 0.85,
+      "end": 1.76,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Glint in flight",
+      "start": 1.046,
+      "end": 1.163,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Split bed",
+      "start": 1.38,
+      "end": 2.86,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Frost bed",
+      "start": 1.38,
+      "end": 2.99,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Veins",
+      "start": 1.393,
+      "end": 2.875,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Rolling frost",
+      "start": 1.387,
+      "end": 1.897,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Break line",
+      "start": 1.383,
+      "end": 1.773,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Returning echo",
+      "start": 1.474,
+      "end": 1.889,
+      "minQuality": 0.55
+    },
+    {
+      "kind": "card",
+      "name": "Impact flare",
+      "start": 1.37,
+      "end": 1.555,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Flash",
+      "start": 1.37,
+      "end": 1.55,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Keystone",
+      "start": 1.432,
+      "end": 2.5851,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "North tooth",
+      "start": 1.49,
+      "end": 2.6106,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Long knife",
+      "start": 1.515,
+      "end": 2.6216,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Broken right",
+      "start": 1.575,
+      "end": 2.648,
+      "minQuality": 0.44
+    },
+    {
+      "kind": "facet",
+      "name": "Skate",
+      "start": 1.553,
+      "end": 2.6383,
+      "minQuality": 0.44
+    },
+    {
+      "kind": "facet",
+      "name": "Blue ice",
+      "start": 1.624,
+      "end": 2.6696,
+      "minQuality": 0.74
+    },
+    {
+      "kind": "facet",
+      "name": "Sliver",
+      "start": 1.603,
+      "end": 2.6603,
+      "minQuality": 0.74
+    },
+    {
+      "kind": "particles",
+      "name": "Flying chips",
+      "start": 1.496,
+      "end": 2.289,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Grinding frost",
+      "start": 1.551,
+      "end": 2.161,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Kicked powder",
+      "start": 1.48,
+      "end": 2.44,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Core",
+      "start": 1.37,
+      "end": 1.915,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Face light",
+      "start": 1.536,
+      "end": 2.624,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Top glint",
+      "start": 1.583,
+      "end": 1.922,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Foot glint",
+      "start": 1.74,
+      "end": 2.065,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Right glint",
+      "start": 1.922,
+      "end": 2.186,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Drifting frost",
+      "start": 1.686,
+      "end": 2.633,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Breaking facets",
+      "start": 2.286,
+      "end": 2.965,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Vapour",
+      "start": 2.24,
+      "end": 3.13,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Ground scatter",
+      "start": 1.413,
+      "end": 2.687,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Pressure front",
+      "start": 1.402,
+      "end": 1.881,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Frost along the ground",
+      "start": 1.763,
+      "end": 2.601,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Below the ice",
+      "start": 1.567,
+      "end": 2.503,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Heart light",
+      "start": 1.541,
+      "end": 2.661,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 0,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 1.37,
+      "end": 1.37,
+      "minQuality": 0
+    }
+  ]
+}

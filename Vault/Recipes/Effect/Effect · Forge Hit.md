@@ -1,26 +1,33 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "A white hot contact glances off an anvil, sends sparks both ways and leaves a wisp of charcoal."
+summary: "A glancing blow to hot iron. The left spray breaks into short filings, the right one burns on, then a wisp of scale drifts off. Keep the hit 1.19 studs above the floor."
 ---
 # Effect · Forge Hit
 
-A white hot contact glances off an anvil, sends sparks both ways and leaves a wisp of charcoal.
+A glancing blow to hot iron. The left spray breaks into short filings, the right one burns on, then a wisp of scale drifts off. Keep the hit 1.19 studs above the floor.
 
-**Lifetime** 1.19 s · **Peak particles** 26 · **Layers** 7 · **Textures** 4
+**Lifetime** 0.90 s · **Peak particles** 97 · **Layers** 10 · **Textures** 6
+
+## Linked actions
+
+[[Cue · Iron Bloom]]
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| star | card | 0 | 0.18 |
-| ring | card | 0.025 | 0.345 |
-| light | light | 0 | 0.19 |
-| spark | particles | 0.023 | 0.733 |
-| spark | particles | 0.023 | 0.733 |
-| smoke | particles | 0.085 | 1.185 |
-| fragments | chunks | 0.049 | 0.769 |
+| Contact | card | 0 | 0.174 |
+| Warm flash | card | 0 | 0.355 |
+| Hard metal | card | 0.013 | 0.154 |
+| Shear -1 | particles | 0.003 | 0.279 |
+| Shear 1 | particles | 0.003 | 0.484 |
+| Crown | particles | 0.019 | 0.412 |
+| Hot filings | particles | 0.082 | 0.699 |
+| Iron flakes | chunks | 0.041 | 0.753 |
+| Scale vapor | particles | 0.103 | 0.898 |
+| Light on tool | light | 0 | 0.318 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.04% in the preview. The renderer counted 26 emitted particles and 4 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.50% in the preview. The renderer counted 97 emitted particles and 5 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

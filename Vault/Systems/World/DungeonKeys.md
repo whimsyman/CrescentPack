@@ -35,4 +35,4 @@ end
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[Expedition]] · [[DayNight]] · [[InterestGrid]] · [[Maze]] · [[Mechanism]] · [[PropMotion]]
+[[Server modules]] · [[Testing game logic]] · [[Expedition]] · [[DayNight]] · [[HeldProp]] · [[InterestGrid]] · [[Maze]] · [[Mechanism]]

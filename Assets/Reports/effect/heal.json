@@ -1,72 +1,191 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 32,
+  "sweepBeamsReduced": 26,
   "schema": 1,
-  "duration": 2.7,
+  "duration": 2.01,
   "loop": false,
   "samples": [
-    0.0982,
-    0.2684,
-    0.5173,
-    0.7922,
-    1.0803,
-    1.4208,
-    1.9446
+    0.138,
+    0.264,
+    0.417,
+    0.67,
+    0.935,
+    1.231,
+    1.534
   ],
-  "peakParticles": 35,
-  "emitted": 50,
+  "peakParticles": 39,
+  "emitted": 44,
   "debris": 0,
-  "textures": 4,
-  "whiteFraction": 0.0032,
-  "daylightFraction": 0.0698,
-  "overdraw": 0.445,
+  "textures": 6,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 71,
+  "reviewProps": 0,
+  "whiteFraction": 0.0001,
+  "daylightFraction": 0.0778,
+  "overdraw": 0.2043,
   "review": [],
   "timeline": [
     {
       "kind": "card",
-      "name": "rune",
+      "name": "Gold lining",
       "start": 0,
-      "end": 1.8
+      "end": 1.779,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Dew",
+      "start": 0.101,
+      "end": 1.463,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "ground light",
+      "name": "Rosette",
       "start": 0,
-      "end": 1.8
+      "end": 1.779,
+      "minQuality": 0
     },
     {
-      "kind": "trail",
-      "name": "ribbon A",
-      "start": 0.1,
-      "end": 1.82
+      "kind": "card",
+      "name": "Soil",
+      "start": 0,
+      "end": 1.771,
+      "minQuality": 0
     },
     {
-      "kind": "trail",
-      "name": "ribbon B",
-      "start": 0.1,
-      "end": 1.82
+      "kind": "sweep",
+      "name": "Stem -1",
+      "start": 0.047,
+      "end": 1.371,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "plus signs",
-      "start": 0.15,
-      "end": 2.15
+      "name": "Leaves -1",
+      "start": 0.163,
+      "end": 1.82,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "motes",
-      "start": 0,
-      "end": 2.7
+      "name": "Light -1",
+      "start": 0.197,
+      "end": 1.874,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Stem 1",
+      "start": 0.214,
+      "end": 1.538,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Leaves 1",
+      "start": 0.296,
+      "end": 1.953,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Light 1",
+      "start": 0.333,
+      "end": 2.01,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Restore 0 rim",
+      "start": 0.231,
+      "end": 1.369,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Restore 0 shade",
+      "start": 0.231,
+      "end": 1.369,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Restore 0 face",
+      "start": 0.231,
+      "end": 1.369,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Restore 1 rim",
+      "start": 0.488,
+      "end": 1.626,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Restore 1 shade",
+      "start": 0.488,
+      "end": 1.626,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Restore 1 face",
+      "start": 0.488,
+      "end": 1.626,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Restore 2 rim",
+      "start": 0.745,
+      "end": 1.883,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Restore 2 shade",
+      "start": 0.745,
+      "end": 1.883,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Restore 2 face",
+      "start": 0.745,
+      "end": 1.883,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
-      "start": 0,
-      "end": 1.8
+      "name": "Leaf light",
+      "start": 0.172,
+      "end": 1.819,
+      "minQuality": 0
     },
     {
       "kind": "sound",
       "name": "sound",
       "start": 0,
-      "end": 0
+      "end": 0,
+      "minQuality": 0
     }
   ]
 }

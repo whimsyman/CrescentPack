@@ -1,17 +1,20 @@
 {
   "schema": 1,
-  "marker": "Hit",
-  "time": 0.3333333432674408,
+  "marker": "CutStart",
+  "time": 0.23333333432674408,
   "events": [
     {
-      "name": "Hit",
+      "name": "CutStart",
       "value": "",
-      "authored": 0.3199999928474426,
-      "frame": 10,
-      "time": 0.3333333432674408
+      "authored": 0.23332999646663663,
+      "frame": 7,
+      "time": 0.23333333432674408
     }
   ],
-  "maxAudioOnsetMs": 6.00907039642334,
+  "previewEvents": 1,
+  "previewFps": 30,
+  "previewFrames": 34,
+  "maxAudioOnsetMs": 7.369614601135254,
   "animation": {
     "schema": 1,
     "rig": "R6",
@@ -19,12 +22,21 @@
     "duration": 0.7333333492279053,
     "loop": false,
     "frames": 23,
-    "peakSpeed": 39.20322036743164,
-    "peakTime": 0.28333333134651184,
+    "peakSpeed": 81.40850830078125,
+    "peakTime": 0.25,
     "maxTurn": 33.39601135253906,
     "turnJoint": "Right Arm",
-    "floorPenetration": 0.11180680990219116,
+    "floorPenetration": 1.1920928955078125e-7,
+    "lowestBodyPart": "Right Leg",
+    "lowestAt": 0.06666667014360428,
     "markers": [
+      {
+        "name": "CutStart",
+        "value": "",
+        "authored": 0.23332999646663663,
+        "frame": 7,
+        "time": 0.23333333432674408
+      },
       {
         "name": "Hit",
         "value": "",
@@ -33,110 +45,367 @@
         "time": 0.3333333432674408
       }
     ],
-    "review": []
+    "review": [],
+    "previewFps": 30,
+    "previewFrames": 33,
+    "equipment": {
+      "item": "sword",
+      "length": 4.0,
+      "contact": [
+        0.0,
+        -0.0,
+        -4.0
+      ],
+      "driven": false,
+      "prop": {
+        "set": "daywork",
+        "model": "KestrelSword",
+        "rotation": [
+          [
+            -4.3711388286737935e-8,
+            0.0,
+            1.0
+          ],
+          [
+            -1.0,
+            -4.3711388286737935e-8,
+            -4.3711388286737935e-8
+          ],
+          [
+            4.3711388286737935e-8,
+            -1.0,
+            1.910685465164705e-15
+          ]
+        ],
+        "contact": [
+          -1.7484555314695174e-7,
+          4.0,
+          -7.64274186065882e-15
+        ]
+      },
+      "mount": [
+        -0.0,
+        0.0,
+        -0.0
+      ],
+      "supportMount": null,
+      "handOffset": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "mountRotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "support": null,
+      "supportMountRotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "contacts": [
+      {
+        "name": "CutStart",
+        "time": 0.23333333432674408,
+        "tip": [
+          4.137388229370117,
+          6.021069526672363,
+          1.8032586574554443
+        ],
+        "right": [
+          2.2174205780029297,
+          2.663796901702881,
+          0.7822557687759399
+        ],
+        "left": [
+          -1.5786560773849487,
+          2.6544041633605957,
+          -1.3927416801452637
+        ]
+      },
+      {
+        "name": "Hit",
+        "time": 0.3333333432674408,
+        "tip": [
+          -0.467179536819458,
+          7.423614501953125,
+          -1.9343271255493164
+        ],
+        "right": [
+          0.850807785987854,
+          3.6507489681243896,
+          -2.1028475761413574
+        ],
+        "left": [
+          -1.5908937454223633,
+          2.435756206512451,
+          1.1948745250701904
+        ]
+      }
+    ],
+    "wristBend": [
+      0.0,
+      0.0
+    ],
+    "maxGripError": 0.0,
+    "maxSupportError": 0.0,
+    "shaftClearance": [
+      {
+        "part": "Torso",
+        "clearance": 0.7384340167045593,
+        "frame": 21,
+        "time": 0.699999988079071
+      },
+      {
+        "part": "Head",
+        "clearance": 1.011263370513916,
+        "frame": 10,
+        "time": 0.3333333432674408
+      }
+    ],
+    "lowestTip": 4.437446594238281,
+    "lowestTipFrame": 0
   },
   "effect": {
+    "lightningBeams": 0,
+    "lightningBeamsReduced": 0,
+    "previewQuality": 1,
+    "phonePreview": false,
+    "facetBeams": 0,
+    "facetBeamsReduced": 0,
+    "sweepBeams": 35,
+    "sweepBeamsReduced": 29,
     "schema": 1,
-    "duration": 0.55,
+    "duration": 0.69,
     "loop": false,
     "samples": [
-      0.0147,
-      0.0493,
-      0.0814,
-      0.1107,
-      0.1507,
-      0.2201,
-      0.3268
+      0.033,
+      0.067,
+      0.101,
+      0.147,
+      0.208,
+      0.298,
+      0.436
     ],
-    "peakParticles": 18,
-    "emitted": 18,
+    "peakParticles": 45,
+    "emitted": 45,
     "debris": 0,
     "textures": 4,
-    "whiteFraction": 0.0069,
-    "daylightFraction": 0.0494,
-    "overdraw": 0.0511,
+    "edgeContact": [
+      0,
+      0,
+      0,
+      0.0797,
+      0,
+      0,
+      0
+    ],
+    "previewFps": 30,
+    "previewFrames": 32,
+    "reviewProps": 0,
+    "whiteFraction": 0.0071,
+    "daylightFraction": 0.0927,
+    "overdraw": 0.1213,
     "review": [],
     "timeline": [
       {
-        "kind": "card",
-        "name": "main arc",
+        "kind": "sweep",
+        "name": "Tempered edge",
         "start": 0,
-        "end": 0.24
+        "end": 0.51,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Returning strand",
+        "start": 0.033,
+        "end": 0.387,
+        "minQuality": 0
       },
       {
         "kind": "card",
-        "name": "after arc",
-        "start": 0.03,
-        "end": 0.37
+        "name": "Tip reflection",
+        "start": 0,
+        "end": 0.125,
+        "minQuality": 0
       },
       {
         "kind": "card",
-        "name": "thin edge",
+        "name": "Lens falloff",
         "start": 0,
-        "end": 0.18
+        "end": 0.125,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Catch",
+        "start": 0.04,
+        "end": 0.147,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Glint on the cutting edge",
+        "start": 0.087,
+        "end": 0.247,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Last light",
+        "start": 0.111,
+        "end": 0.28,
+        "minQuality": 0
       },
       {
         "kind": "particles",
-        "name": "sparks",
-        "start": 0.05,
-        "end": 0.43
+        "name": "Steel chaff",
+        "start": 0.0475,
+        "end": 0.515,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Skipping sparks",
+        "start": 0.04,
+        "end": 0.595,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Tip spray",
+        "start": 0.121,
+        "end": 0.491,
+        "minQuality": 0
       },
       {
         "kind": "light",
-        "name": "light",
+        "name": "Blade bounce",
         "start": 0,
-        "end": 0.2
+        "end": 0.126,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Afterimage",
+        "start": 0.089,
+        "end": 0.347,
+        "minQuality": 0
       },
       {
         "kind": "sound",
         "name": "sound",
         "start": 0,
-        "end": 0
+        "end": 0,
+        "minQuality": 0
       }
     ]
   },
   "sound": {
     "versions": [
       {
-        "seconds": 0.494875283446712,
-        "peakDb": -1.6999997119851575,
-        "rmsDb": -15.734268253012145,
-        "monoDb": -0.16677505598702147,
+        "seconds": 0.4270294784580499,
+        "peakDb": -5.199999944923393,
+        "rmsDb": -21.995388583804026,
+        "monoDb": 4.8216373327664085e-14,
+        "bandLimitedMonoDb": -0.1723712574559544,
+        "crestDb": 16.79538863888063,
+        "peakMs": 62.51700592041016,
+        "clippedFrames": 0,
+        "dc": [
+          -0.00010306630395985728,
+          -0.00010306630395985728
+        ],
         "seamRatio": 0.0,
-        "onsetMs": 4.44444465637207
+        "seamLevelDb": 0.5401276664151735,
+        "onsetMs": 7.369614601135254
       },
       {
-        "seconds": 0.4731065759637188,
-        "peakDb": -1.6999997119851575,
-        "rmsDb": -15.787171045494484,
-        "monoDb": -0.16982246459402092,
+        "seconds": 0.4288888888888889,
+        "peakDb": -5.199999944923393,
+        "rmsDb": -19.693175995369415,
+        "monoDb": -2.6519005330215477e-14,
+        "bandLimitedMonoDb": -0.20489336293239016,
+        "crestDb": 14.493176050446024,
+        "peakMs": 63.42403793334961,
+        "clippedFrames": 0,
+        "dc": [
+          -0.00007206108553756157,
+          -0.00007206108553756157
+        ],
         "seamRatio": 0.0,
-        "onsetMs": 6.00907039642334
+        "seamLevelDb": 0.3782060157008096,
+        "onsetMs": 4.421768665313721
       },
       {
-        "seconds": 0.4845804988662131,
-        "peakDb": -1.6999997119851575,
-        "rmsDb": -14.915555914179045,
-        "monoDb": -0.17073162473991543,
+        "seconds": 0.4221768707482993,
+        "peakDb": -5.199999944923393,
+        "rmsDb": -20.98993445780213,
+        "monoDb": -1.2777338931831245e-13,
+        "bandLimitedMonoDb": -0.23708591719338223,
+        "crestDb": 15.789934512878736,
+        "peakMs": 68.95691680908203,
+        "clippedFrames": 0,
+        "dc": [
+          0.0003457265305923965,
+          0.0003457265305923965
+        ],
         "seamRatio": 0.0,
-        "onsetMs": 3.2879817485809326
+        "seamLevelDb": 0.08755049329845405,
+        "onsetMs": 4.897959232330322
       },
       {
-        "seconds": 0.4854195011337869,
-        "peakDb": -1.6999997119851575,
-        "rmsDb": -14.58527165421694,
-        "monoDb": -0.17040469151073484,
+        "seconds": 0.4263492063492064,
+        "peakDb": -5.199999944923393,
+        "rmsDb": -21.021292024227677,
+        "monoDb": -2.4590350397108893e-14,
+        "bandLimitedMonoDb": -0.25303699078237746,
+        "crestDb": 15.821292079304284,
+        "peakMs": 58.707481384277344,
+        "clippedFrames": 0,
+        "dc": [
+          -0.000059709894790293055,
+          -0.000059709894790293055
+        ],
         "seamRatio": 0.0,
-        "onsetMs": 4.149659633636475
+        "seamLevelDb": -0.01625200249006786,
+        "onsetMs": 4.172335624694824
       }
     ],
     "sampleRate": 44100,
-    "channels": "stereo",
+    "channels": "mono",
     "loop": false,
     "bandsPercent": [
-      0.09805824607610704,
-      36.68876647949219,
-      63.21317672729492
+      1.075210690498352,
+      71.89234161376953,
+      27.032447814941406
     ]
   },
   "review": []

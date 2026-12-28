@@ -23,6 +23,6 @@ A short, rough crescent to layer as three claw marks on a target.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/claw.json`.
+Source recipe in the pack is `Assets/Recipes/texture/claw.json`. The matching measurements are in `Assets/Reports/texture/claw.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

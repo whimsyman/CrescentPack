@@ -1,234 +1,51 @@
 {
-  "about": "A green sigil turns under the target as curling vines wind upward, ending in a spray of leaves.",
+  "about": "Reddish barbs break the soil. Two vines lace across the ankles and grow pale tips above the knots. Leaves shake free as the snare releases.",
   "spec": {
-    "layers": [
-      {
-        "kind": "card",
-        "name": "rune",
-        "texture": "rune",
-        "start": 0,
-        "time": 1.7,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 8,
-        "grow": [
-          0.65,
-          1,
-          1,
-          1,
-          1
-        ],
-        "color": "#54af64",
-        "fade": [
-          1,
-          0.13,
-          0.16,
-          0.25,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true,
-        "spin": 60
-      },
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0.055,
-        "time": 1.496,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 7.04,
-        "grow": [
-          0.7,
-          1,
-          1
-        ],
-        "color": [
-          "#dcf8ff",
-          "#54af64"
-        ],
-        "fade": [
-          0.36,
-          0.44,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true
-      },
-      {
-        "kind": "trail",
-        "texture": "trail",
-        "name": "curl",
-        "start": 0.12,
-        "time": 0.94,
-        "at": [
-          0,
-          0.12,
-          0
-        ],
-        "orbit": [
-          2.1,
-          0.91,
-          3.9,
-          0
-        ],
-        "life": 0.58,
-        "width": 0.95,
-        "size": [
-          1,
-          0.7,
-          0
-        ],
-        "ease": "linear",
-        "fade": [
-          0.08,
-          1
-        ],
-        "light": 0.5,
-        "color": [
-          "#3cb785",
-          "#256454"
-        ]
-      },
-      {
-        "kind": "trail",
-        "texture": "trail",
-        "name": "curl",
-        "start": 0.12,
-        "time": 0.94,
-        "at": [
-          0,
-          0.12,
-          0
-        ],
-        "orbit": [
-          2.1,
-          0.91,
-          3.9,
-          120
-        ],
-        "life": 0.58,
-        "width": 0.95,
-        "size": [
-          1,
-          0.7,
-          0
-        ],
-        "ease": "linear",
-        "fade": [
-          0.08,
-          1
-        ],
-        "light": 0.5,
-        "color": [
-          "#3cb785",
-          "#256454"
-        ]
-      },
-      {
-        "kind": "trail",
-        "texture": "trail",
-        "name": "curl",
-        "start": 0.12,
-        "time": 0.94,
-        "at": [
-          0,
-          0.12,
-          0
-        ],
-        "orbit": [
-          2.1,
-          0.91,
-          3.9,
-          240
-        ],
-        "life": 0.58,
-        "width": 0.95,
-        "size": [
-          1,
-          0.7,
-          0
-        ],
-        "ease": "linear",
-        "fade": [
-          0.08,
-          1
-        ],
-        "light": 0.5,
-        "color": [
-          "#3cb785",
-          "#256454"
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "petal",
-        "texture": "petal",
-        "start": 0.7,
-        "time": 0.2,
-        "at": [
-          0,
-          2,
-          0
-        ],
-        "count": 24,
-        "color": [
-          "#ccdf6d",
-          "#3cb785"
-        ],
-        "light": 0.18,
-        "life": [
-          0.55,
-          1.28
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          0.5,
-          0.35,
-          0
-        ],
-        "speed": [
-          2,
-          6
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          -5,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "area": [
-          4,
-          3.2,
-          4
-        ]
-      }
-    ],
     "view": {
+      "look": [
+        0,
+        2.432,
+        0
+      ],
+      "distance": 8.431,
+      "angle": 169,
+      "rise": 18,
+      "samples": [
+        0.084,
+        0.242,
+        0.399,
+        0.553,
+        0.731,
+        1.174,
+        1.537
+      ],
       "person": true,
-      "distance": 11
-    }
+      "pose": "idle_breathing",
+      "backAngle": 26,
+      "backRise": 34,
+      "backDistance": 8.713
+    },
+    "layers": [
+      {"kind":"card","name":"Shade","start":0,"time":1.764,"at":[0,0.082,0],"flat":true,"texture":"glow","size":7.851,"color":"#111f17","light":0,"fade":[0.02,0.019,0.11,0.46,1],"grow":[0.54,1,0.92,0.831]},
+      {"kind":"card","name":"Roots","start":0,"time":1.834,"at":[0,0.097,0],"flat":true,"texture":{"shape":"fracture","points":7,"width":0.47,"seed":94},"size":7.769,"color":["#6c4026","#82a53b","#496d3d","#2a411d"],"grow":[[0,0.324],[0.137,1],[0.691,1.031],[1,1.091]],"light":0.037,"fade":[0.383,0.029,0.011,0.136,0.352,1]},
+      {"kind":"beam","name":"Bind -1","start":0.061,"time":1.487,"from":[-1.911,0.124,-0.579],"to":[2.061,3.161,0.763],"width":[1.373,0.819],"color":["#71462a","#719544","#91ab31","#90843f"],"texture":{"shape":"briar","width":0.437,"points":4,"rough":0.871,"seed":17},"curve":[[-1.814,0.329,3.826],[1.649,-1.036,1.691]],"grow":[[0,0.371],[0.193,1.094],[0.373,0.97],[0.756,0.963],[1,0.291]],"fade":[[0,0.261],[0.187,0.062],[0.465,0.017],[0.779,0.061],[1,1]],"segments":19,"tile":4.132,"light":0.053,"reach":0.347,"release":1.161},
+      {"kind":"beam","name":"Ankle -1","start":0.019,"time":1.506,"from":[-1.341,0.037,-1.917],"to":[1.276,1.734,1.016],"width":[1.119,0.823],"color":["#5f2e23","#804e23","#676b2b","#75441d"],"texture":{"shape":"briar","width":0.437,"points":4,"rough":0.871,"seed":17},"curve":[[2.379,0.764,-1.43],[1.491,-0.941,0.181]],"grow":[[0,0.371],[0.193,1.094],[0.373,0.97],[0.756,0.963],[1,0.291]],"fade":[[0,0.261],[0.187,0.062],[0.465,0.017],[0.779,0.061],[1,1]],"segments":19,"tile":5.429,"light":0.053,"reach":0.243,"release":1.18},
+      {"kind":"beam","name":"Shoot -1","start":0.287,"time":1.203,"from":[-1.092,0.04,-0.491],"to":[-2.463,2.64,1.052],"width":[0.944,0.273],"color":["#638b39","#95af39","#afc851"],"texture":{"shape":"briar","width":0.437,"points":4,"rough":0.871,"seed":17},"curve":[[-1.924,0.853,0],[0.214,-0.419,0.741]],"grow":[[0,0.371],[0.193,1.094],[0.373,0.97],[0.756,0.963],[1,0.291]],"fade":[[0,0.261],[0.187,0.062],[0.465,0.017],[0.779,0.061],[1,1]],"segments":19,"tile":5.759,"light":0.053,"reach":0.326,"release":0.877},
+      {"kind":"particles","name":"Soil -1","start":0.071,"at":[-1.911,0.124,-0.579],"texture":"shard","count":13,"life":[0.231,0.429],"speed":[2.331,9.316],"size":[0.279,0.391,0.334,0.086],"color":["#996531","#5f492e","#3b3321"],"rotation":[0,180],"spin":[-693,813],"gravity":[0,-33.739,0],"spread":47,"drag":1.31,"fade":[0,0.023,0.13,1],"light":0.051},
+      {"kind":"particles","name":"Break -1","start":0.267,"at":[-1.229,0.591,-0.146],"texture":"leaf","count":13,"life":[0.472,0.923],"speed":[3.117,9.471],"size":[0.119,0.549,0.429,0.111],"color":["#b6d35f","#84c455","#58a445","#446d42"],"spread":51,"spin":[-461,391],"rotation":[0,360],"gravity":[0,-8.763,0],"drag":2.397,"light":0.103,"fade":[0.173,0.041,0.03,0.352,1]},
+      {"kind":"particles","name":"Release -1","start":1.164,"at":[1.683,1.763,0.738],"texture":"leaf","count":9,"life":[0.457,0.916],"speed":[2.376,6.961],"size":[0.158,0.497,0.349,0.043],"color":["#cda130","#ab5828","#862b27"],"spread":[58,59],"spin":[-176,134],"rotation":[0,360],"gravity":[0,-19.71,0],"drag":2.397,"light":0.103,"fade":[0.173,0.041,0.03,0.352,1]},
+      {"kind":"card","name":"Briar rose -1","start":0.413,"time":1.012,"at":[2.061,3.161,0.763],"face":"camera","texture":{"shape":"bloom","points":5,"seed":17,"width":0.491},"size":0.943,"color":"#da5043","grow":[[0,0.011],[0.274,1.117],[0.496,0.93],[0.781,1.021],[1,0.076]],"spin":13,"rotation":-12,"brightness":1.027,"fade":[0.039,0.013,0.017,0.217,1],"light":0.103},
+      {"kind":"card","name":"Pollen -1","start":0.439,"time":0.977,"at":[2.061,3.161,0.763],"face":"camera","texture":"bead","size":0.318,"color":"#ffcf47","grow":[0.05,0.861,1,0.937,0.738,0.147],"fade":[0.174,0.031,0.071,0.163,1],"z":0.068},
+      {"kind":"light","name":"Wax -1","start":0.334,"time":0.981,"at":[1.216,2.339,0.941],"color":"#a5cb3c","brightness":2.461,"range":4.761,"fade":[0.812,0.314,0.42,1]},
+      {"kind":"beam","name":"Bind 1","start":0.145,"time":1.487,"from":[1.911,0.124,0.579],"to":[-2.061,3.877,-0.763],"width":[1.373,0.819],"color":["#71462a","#719544","#91ab31","#90843f"],"texture":{"shape":"briar","width":0.437,"points":4,"rough":0.871,"seed":17},"curve":[[1.814,0.329,-3.826],[-1.649,-1.036,-1.691]],"grow":[[0,0.371],[0.193,1.094],[0.373,0.97],[0.756,0.963],[1,0.291]],"fade":[[0,0.261],[0.187,0.062],[0.465,0.017],[0.779,0.061],[1,1]],"segments":19,"tile":4.132,"light":0.053,"reach":0.347,"release":1.161},
+      {"kind":"beam","name":"Ankle 1","start":0.072,"time":1.506,"from":[1.341,0.037,1.917],"to":[-1.276,1.734,-1.016],"width":[1.119,0.823],"color":["#5f2e23","#804e23","#676b2b","#75441d"],"texture":{"shape":"briar","width":0.437,"points":4,"rough":0.871,"seed":17},"curve":[[-2.379,0.764,1.43],[-1.491,-0.941,-0.181]],"grow":[[0,0.371],[0.193,1.094],[0.373,0.97],[0.756,0.963],[1,0.291]],"fade":[[0,0.261],[0.187,0.062],[0.465,0.017],[0.779,0.061],[1,1]],"segments":19,"tile":5.429,"light":0.053,"reach":0.243,"release":1.18},
+      {"kind":"beam","name":"Shoot 1","start":0.406,"time":1.203,"from":[1.092,0.04,0.491],"to":[2.463,3.376,-1.052],"width":[0.944,0.273],"color":["#638b39","#95af39","#afc851"],"texture":{"shape":"briar","width":0.437,"points":4,"rough":0.871,"seed":17},"curve":[[1.924,0.853,0],[-0.214,-0.419,-0.741]],"grow":[[0,0.371],[0.193,1.094],[0.373,0.97],[0.756,0.963],[1,0.291]],"fade":[[0,0.261],[0.187,0.062],[0.465,0.017],[0.779,0.061],[1,1]],"segments":19,"tile":5.759,"light":0.053,"reach":0.326,"release":0.877},
+      {"kind":"particles","name":"Soil 1","start":0.142,"at":[1.911,0.124,0.579],"texture":"shard","count":13,"life":[0.231,0.429],"speed":[2.331,9.316],"size":[0.279,0.391,0.334,0.086],"color":["#996531","#5f492e","#3b3321"],"rotation":[0,180],"spin":[-693,813],"gravity":[0,-33.739,0],"spread":47,"drag":1.31,"fade":[0,0.023,0.13,1],"light":0.051},
+      {"kind":"particles","name":"Break 1","start":0.382,"at":[1.229,0.591,0.146],"texture":"leaf","count":13,"life":[0.472,0.923],"speed":[3.117,9.471],"size":[0.119,0.549,0.429,0.111],"color":["#b6d35f","#84c455","#58a445","#446d42"],"spread":51,"spin":[-461,391],"rotation":[0,360],"gravity":[0,-8.763,0],"drag":2.397,"light":0.103,"fade":[0.173,0.041,0.03,0.352,1]},
+      {"kind":"particles","name":"Release 1","start":1.307,"at":[-1.683,1.763,-0.738],"texture":"leaf","count":9,"life":[0.457,0.916],"speed":[2.376,6.961],"size":[0.158,0.497,0.349,0.043],"color":["#cda130","#ab5828","#862b27"],"spread":[58,59],"spin":[-176,134],"rotation":[0,360],"gravity":[0,-19.71,0],"drag":2.397,"light":0.103,"fade":[0.173,0.041,0.03,0.352,1]},
+      {"kind":"card","name":"Briar rose 1","start":0.497,"time":1.012,"at":[-2.061,3.877,-0.763],"face":"camera","texture":{"shape":"bloom","points":5,"seed":17,"width":0.491},"size":0.943,"color":"#da5043","grow":[[0,0.011],[0.274,1.117],[0.496,0.93],[0.781,1.021],[1,0.076]],"spin":13,"rotation":12,"brightness":1.027,"fade":[0.039,0.013,0.017,0.217,1],"light":0.103},
+      {"kind":"card","name":"Pollen 1","start":0.523,"time":0.977,"at":[-2.061,3.877,-0.763],"face":"camera","texture":"bead","size":0.318,"color":"#ffcf47","grow":[0.05,0.861,1,0.937,0.738,0.147],"fade":[0.174,0.031,0.071,0.163,1],"z":0.068},
+      {"kind":"light","name":"Wax 1","start":0.418,"time":0.981,"at":[-1.216,2.339,-0.941],"color":"#a5cb3c","brightness":2.461,"range":4.761,"fade":[0.812,0.314,0.42,1]}
+    ]
   }
 }

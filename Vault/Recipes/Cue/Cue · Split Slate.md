@@ -1,10 +1,10 @@
 ---
 tags: ["assets", "recipe", "cue"]
-summary: "Time a mining strike to a burst of ore and a short stone ring. Put the ore roughly three studs in front."
+summary: "Catch the seam with the pick point. Ore fragments start at the Hit marker."
 ---
 # Cue · Split Slate
 
-Time a mining strike to a burst of ore and a short stone ring. Put the ore roughly three studs in front.
+Catch the seam with the pick point. Ore fragments start at the Hit marker.
 
 **Motion** Mine Ore · **Marker** Hit · 0.57 s · **Visual** Ore Break · **Sound** Pickaxe Ore
 
@@ -16,9 +16,9 @@ Time a mining strike to a burst of ore and a short stone ring. Put the ore rough
 
 | Event | Frame | Time (s) |
 | --- | --- | --- |
-| Hit | 17 | 0.567 |
+| Hit | 34 | 0.567 |
 
-The slowest measured audio onset is 0.16 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
+The slowest measured audio onset is 0.14 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
 
 ## Authored settings
 
@@ -28,15 +28,30 @@ The slowest measured audio onset is 0.16 ms after the cue. Compare that take aga
   "marker": "Hit",
   "effect": "ore_break",
   "sound": "pickaxe_ore",
-  "volume": 0.56,
+  "volume": 0.62,
   "offset": [
+    0.04,
     0,
-    0,
-    -2.9
+    -3.549
   ],
   "view": {
-    "distance": 10.4,
-    "angle": 53
+    "look": [
+      0,
+      2.991,
+      2.038
+    ],
+    "distance": 9.117,
+    "angle": -73,
+    "rise": 14,
+    "samples": [
+      0.061,
+      0.4037,
+      0.5247,
+      0.5667,
+      0.6337,
+      0.7797,
+      1.0107
+    ]
   }
 }
 ```

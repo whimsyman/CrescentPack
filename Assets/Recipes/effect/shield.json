@@ -1,16 +1,43 @@
 {
-  "about": "A bubble shield that loops while it is up. The ball is a ForceField, which only shows at its rim, so the player sees out. Slow hexagon-like flecks and a turning ring keep it alive without covering the view.",
+  "about": "A glass ward around a standing player. Two broken orbit lines, a faint hexagonal surface and a floor seal stay legible through the loop. Follow the character and stop the returned handle when protection ends.",
   "spec": {
-    "length": 2,
+    "length": 2.6,
     "loop": true,
+    "view": {
+      "look": [
+        0,
+        2.74,
+        0
+      ],
+      "distance": 8.34,
+      "angle": 31,
+      "rise": 15,
+      "samples": [
+        0.093,
+        0.471,
+        0.874,
+        1.237,
+        1.65,
+        2.081,
+        2.53
+      ],
+      "pose": "idle_breathing",
+      "poseTime": 0,
+      "backRise": 29
+    },
     "layers": [
-      {"kind": "shape", "name": "bubble", "form": "ball", "material": "ForceField", "start": 0, "time": 2, "at": [0, 3, 0], "size": [9, 9.25, 9], "ease": "linear", "color": ["#6fd0ff", "#a8e6ff", "#6fd0ff"], "fade": [0, 0]},
-      {"kind": "card", "name": "rim", "texture": "bubble", "start": 0, "time": 2, "at": [0, 3, 0], "face": "camera", "size": [10.2, 10.2], "color": "#4fb8ff", "fade": [0.25, 0.4, 0.25]},
-      {"kind": "card", "name": "ground ring", "texture": "ring", "flat": true, "start": 0, "time": 2, "at": [0, 0.12, 0], "size": 10.5, "color": "#2f8ce0", "fade": [0.2, 0.35, 0.2]},
-      {"kind": "card", "name": "rune ring", "texture": {"shape": "rune", "points": 6}, "flat": true, "start": 0, "time": 2, "at": [0, 0.1, 0], "size": 8.5, "spin": 60, "ease": "linear", "color": "#3f9be8", "fade": [0.45, 0.45]},
-      {"kind": "particles", "name": "flecks", "texture": {"shape": "square"}, "start": 0, "time": 2, "rate": 12, "life": [0.6, 1.0], "at": [0, 3, 0], "shape": "ball", "surface": true, "area": [9, 9, 9], "speed": [0, 0.2], "size": [[0, 0], [0.3, 0.55], [1, 0]], "rotation": [45, 45], "color": "#c8f0ff", "fade": [0.2, 0.3, 1]},
-      {"kind": "particles", "name": "motes", "texture": "glow", "start": 0, "time": 2, "rate": 10, "life": [0.8, 1.4], "at": [0, 0.3, 0], "shape": "disc", "surface": true, "area": [9.5, 0, 9.5], "speed": [2, 4], "direction": "up", "size": [0.35, 0], "color": "#8fdcff", "fade": [0.1, 0.2, 1]},
-      {"kind": "light", "start": 0, "time": 2, "at": [0, 3, 0], "range": 13, "brightness": 1.2, "color": "#6fc8ff", "fade": [0, 0.2, 0]}
+      {"kind":"shape","name":"Ice glass","start":0,"time":2.6,"at":[0,2.614,0],"form":"ball","size":[6.18,6.33,6.18],"color":["#5dbddc","#91e6f9","#5dbddc"],"material":"ForceField","ease":"linear","fade":[0.64,0.519,0.64]},
+      {"kind":"card","name":"Plated shell","start":0,"time":2.6,"at":[0,2.614,0],"face":"camera","texture":{"shape":"lattice","points":4,"width":0.387},"size":6.774,"color":"#72d0f3","grow":[1,1.022,1],"fade":[0.64,0.563,0.749,0.64],"brightness":1.025},
+      {"kind":"card","name":"Edge","start":0,"time":2.6,"at":[0,2.614,0],"face":"camera","texture":{"shape":"bubble","width":0.017},"size":7.236,"color":"#81e4ff","grow":[1,1.022,1],"fade":[0.327,0.588,0.327],"brightness":1.241},
+      {"kind":"sweep","name":"Frosted rim","start":0,"time":2.6,"at":[0,2.614,0],"pattern":"wind","radius":3.287,"width":0.468,"color":"#59bcee","rotation":123,"arc":151,"rise":0.011,"reach":0,"release":2.6,"edge":"#bdf5ff","turn":[-18,9,17],"ease":"linear","spin":360,"fade":[0.07,0.291,0.12,0.07],"grow":[1,1.023,1]},
+      {"kind":"sweep","name":"Counterweight","start":0,"time":2.6,"at":[0,2.614,0],"pattern":"wind","radius":3.286,"width":0.324,"color":"#5899dd","rotation":-71,"arc":128,"reach":0,"release":2.6,"turn":[-18,9,17],"edge":"#b2f8ff","ease":"linear","spin":360,"fade":[0.131,0.257,0.131],"grow":[1,1.023,1]},
+      {"kind":"sweep","name":"Fine ward","start":0,"time":2.6,"at":[0,2.614,0],"pattern":"strand","radius":3.412,"width":0.061,"color":"#9bebff","rotation":-26,"arc":-154,"turn":[7,0,-13],"reach":0,"release":2.6,"ease":"linear","spin":-360,"fade":[0.132,0.12,0.36,0.132],"minQuality":0.63},
+      {"kind":"sweep","name":"Seal edge","start":0,"time":2.6,"at":[0,0.071,0],"pattern":"ring","radius":2.464,"width":0.084,"color":"#4596cb","grow":[0.994,1.014,0.994],"size":[1,0.81,1],"fade":[0.148,0.37,0.148],"edge":"#93e9ff"},
+      {"kind":"card","name":"Compass seal","start":0,"time":2.6,"at":[0,0.063,0],"flat":true,"texture":{"shape":"dial","points":8,"width":0.244},"size":5.67,"color":"#5dc6f1","rotation":-16,"spin":90,"ease":"linear","fade":[0.28,0.48,0.28],"brightness":1.223},
+      {"kind":"card","name":"North flare","start":0.13,"time":0.87,"at":[-1.81,4.689,-1.488],"face":"camera","texture":"gleam","size":[1.256,1.812],"color":"#d9fdff","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":-25,"spin":11,"fade":[0,0.011,0.32,1]},
+      {"kind":"card","name":"Low flare","start":1.289,"time":0.943,"at":[2.458,1.844,-1.833],"face":"camera","texture":"gleam","size":[0.986,1.518],"color":"#a6f6ff","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":28,"spin":11,"fade":[0,0.011,0.32,1]},
+      {"kind":"particles","name":"Suspended ice","start":0,"time":2.6,"at":[0,2.614,0],"texture":"gleam","count":0,"life":[0.448,0.911],"speed":[0.03,0.24],"size":[[0,0],[0.29,0.387],[1,0]],"color":["#fbffff","#62dfff"],"rate":13,"shape":"ball","area":[6.186,6.186,6.186],"surface":true,"rotation":[-31,39],"spin":[-91,91],"follow":true,"fade":[0,0.12,0.67,1],"brightness":1.77},
+      {"kind":"light","name":"Floor wash","start":0,"time":2.6,"at":[0,1.807,0],"color":"#46b1ff","brightness":1.674,"range":6.7,"fade":[0.123,0.413,0.123]}
     ]
   }
 }

@@ -1,23 +1,31 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "Two rear tires throw a short double plume of clay and skid sparks. Attach to the axle near ground level."
+summary: "Two tires laid into a slide. Rubber stripes hug the contact patches while clay, hot grit and a curl of dust break away. Play on a moving axle attachment aligned to the road at ground height. Stop in the air."
 ---
 # Effect · Drift
 
-Two rear tires throw a short double plume of clay and skid sparks. Attach to the axle near ground level.
+Two tires laid into a slide. Rubber stripes hug the contact patches while clay, hot grit and a curl of dust break away. Play on a moving axle attachment aligned to the road at ground height. Stop in the air.
 
-**Lifetime** 1.49 s · **Peak particles** 23 · **Layers** 4 · **Textures** 2
+**Lifetime** 1.49 s · **Peak particles** 67 · **Layers** 12 · **Textures** 7
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| smoke | particles | 0 | 1.49 |
-| smoke | particles | 0 | 1.49 |
-| spark | particles | 0.078 | 1.118 |
-| spark | particles | 0.078 | 1.118 |
+| Contact -1 | trail | 0 | 1.493 |
+| Clay -1 | particles | 0 | 1.341 |
+| Rubber -1 | particles | 0.071 | 1.318 |
+| Pressure -1 | particles | 0.041 | 1.011 |
+| Hot grit -1 | particles | 0.096 | 1.077 |
+| Contact heat -1 | card | 0.062 | 0.742 |
+| Contact 1 | trail | 0 | 1.493 |
+| Clay 1 | particles | 0.034 | 1.375 |
+| Rubber 1 | particles | 0.071 | 1.318 |
+| Pressure 1 | particles | 0.041 | 1.011 |
+| Hot grit 1 | particles | 0.096 | 1.077 |
+| Contact heat 1 | card | 0.062 | 0.742 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 52 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.01% in the preview. The renderer counted 132 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

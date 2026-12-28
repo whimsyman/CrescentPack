@@ -1,60 +1,135 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 35,
+  "sweepBeamsReduced": 29,
   "schema": 1,
-  "duration": 0.55,
+  "duration": 0.69,
   "loop": false,
   "samples": [
-    0.0147,
-    0.0493,
-    0.0814,
-    0.1107,
-    0.1507,
-    0.2201,
-    0.3268
+    0.033,
+    0.067,
+    0.101,
+    0.147,
+    0.208,
+    0.298,
+    0.436
   ],
-  "peakParticles": 18,
-  "emitted": 18,
+  "peakParticles": 45,
+  "emitted": 45,
   "debris": 0,
   "textures": 4,
-  "whiteFraction": 0.0069,
-  "daylightFraction": 0.0494,
-  "overdraw": 0.0511,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 32,
+  "reviewProps": 0,
+  "whiteFraction": 0.017,
+  "daylightFraction": 0.0883,
+  "overdraw": 0.272,
   "review": [],
   "timeline": [
     {
-      "kind": "card",
-      "name": "main arc",
+      "kind": "sweep",
+      "name": "Tempered edge",
       "start": 0,
-      "end": 0.24
+      "end": 0.51,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Returning strand",
+      "start": 0.033,
+      "end": 0.387,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "after arc",
-      "start": 0.03,
-      "end": 0.37
+      "name": "Tip reflection",
+      "start": 0,
+      "end": 0.125,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "thin edge",
+      "name": "Lens falloff",
       "start": 0,
-      "end": 0.18
+      "end": 0.125,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Catch",
+      "start": 0.04,
+      "end": 0.147,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Glint on the cutting edge",
+      "start": 0.087,
+      "end": 0.247,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Last light",
+      "start": 0.111,
+      "end": 0.28,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "sparks",
-      "start": 0.05,
-      "end": 0.43
+      "name": "Steel chaff",
+      "start": 0.0475,
+      "end": 0.515,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Skipping sparks",
+      "start": 0.04,
+      "end": 0.595,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Tip spray",
+      "start": 0.121,
+      "end": 0.491,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
+      "name": "Blade bounce",
       "start": 0,
-      "end": 0.2
+      "end": 0.126,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Afterimage",
+      "start": 0.089,
+      "end": 0.347,
+      "minQuality": 0
     },
     {
       "kind": "sound",
       "name": "sound",
       "start": 0,
-      "end": 0
+      "end": 0,
+      "minQuality": 0
     }
   ]
 }

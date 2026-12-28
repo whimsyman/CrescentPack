@@ -1,55 +1,24 @@
 {
-  "about": "Steel on mineral. A hard point of contact, a brittle stone body and several softer chips fall away.",
+  "about": "Steel pick on a hard vein of ore. The rock takes the first hit and a thin metallic rebound survives the breaking stone.",
   "spec": {
-    "variants": 5,
     "mono": true,
-    "peakDb": -4,
-    "room": 0.08,
-    "punch": 0.19,
-    "seed": 19754,
+    "variants": 5,
+    "punch": 0.24,
+    "highpass": 52,
+    "peakDb": -6,
+    "room": 0.241,
+    "seed": 31765,
     "layers": [
-      {
-        "wave": "struck",
-        "time": 0.31,
-        "volume": 0.79,
-        "material": "stone",
-        "decay": 0.2976,
-        "pitch": 214
-      },
-      {
-        "wave": "struck",
-        "time": 0.389,
-        "volume": 0.53,
-        "material": "metal",
-        "decay": 0.37344,
-        "pitch": 617
-      },
-      {
-        "wave": "sine",
-        "time": 0.147,
-        "volume": 0.39,
-        "drive": 1.6,
-        "pitch": [
-          240,
-          71
-        ]
-      },
-      {
-        "wave": "crackle",
-        "time": 0.35,
-        "volume": 0.71,
-        "high": 1506,
-        "low": 6209,
-        "grain": 117,
-        "start": 0.031
-      },
-      {
-        "wave": "noise",
-        "time": 0.055,
-        "volume": 0.77,
-        "high": 860,
-        "low": 7438
-      }
+      {"wave":"struck","start":0,"time":0.415,"volume":0.83,"material":"stone","pitch":438,"decay":0.39923,"attack":0.0007,"low":3759,"drive":0.749},
+      {"wave":"struck","start":0.002,"time":0.327,"volume":0.511,"material":"stone","pitch":783,"decay":0.314574,"attack":0.0012,"low":4376,"high":584},
+      {"wave":"rumble","start":0.001,"time":0.281,"volume":0.541,"low":[584,211,127],"high":73,"drive":0.6,"attack":0.001,"curve":4.1},
+      {"wave":"noise","start":0.002,"time":0.087,"volume":0.513,"high":1147,"low":9618,"attack":0.0007,"curve":5.193},
+      {"wave":"fracture","start":0.008,"time":0.284,"volume":0.876,"material":"stone","pitch":1072,"grain":79,"ringTime":0.228,"jitter":0.003,"scatter":1.03,"high":516,"low":7532,"bounces":2},
+      {"wave":"rustle","start":0.042,"time":0.274,"volume":0.418,"pitch":[2334,907],"grain":189,"attack":0.016,"curve":2.147,"jitter":0.004,"ringTime":0.044,"low":5123,"high":964},
+      {"wave":"struck","start":0.002,"time":0.447,"volume":0.293,"material":"metal","pitch":664,"decay":0.430014,"attack":0.0008,"low":5946,"high":386},
+      {"wave":"struck","start":0.003,"time":0.583,"volume":0.357,"material":"blade","pitch":874,"decay":0.560846,"low":7149,"high":953},
+      {"wave":"fracture","start":0.039,"time":0.374,"volume":0.57,"material":"stone","pitch":1387,"grain":37,"ringTime":0.326,"low":6237,"high":375,"bounces":3,"scatter":1.35,"jitter":0.011},
+      {"wave":"fracture","start":0.139,"time":0.236,"volume":0.218,"material":"ceramic","pitch":1856,"grain":22,"ringTime":0.115,"jitter":0.027,"low":6937,"high":1343,"bounces":3}
     ]
   }
 }

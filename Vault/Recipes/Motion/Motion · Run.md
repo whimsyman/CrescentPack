@@ -10,7 +10,7 @@ A run cycle, 0.6 s for two steps. The body is lowest just after a foot lands and
 
 ## Pose review
 
-Inspect LeftUpperLeg at the fastest turn. The largest sampled change is 56.5°. Peak speed occurs near 0.117 s. The preview rig reports 0.161 studs of floor penetration. Check contact again on the target avatar.
+Inspect LeftUpperLeg at the fastest turn. The largest sampled change is 56.5°. Peak speed occurs near 0.117 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 

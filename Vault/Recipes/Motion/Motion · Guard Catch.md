@@ -14,7 +14,7 @@ Cross the forearms while giving ground, snap open at the deflect marker and retu
 
 ## Pose review
 
-Inspect LeftUpperArm at the fastest turn. The largest sampled change is 44.0°. Peak speed occurs near 0.183 s. The preview rig reports 0.125 studs of floor penetration. Check contact again on the target avatar.
+Inspect LeftUpperArm at the fastest turn. The largest sampled change is 44.0°. Peak speed occurs near 0.183 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 

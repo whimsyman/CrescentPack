@@ -3,23 +3,23 @@
     {
       "name": "Fir",
       "dims": [
-        6.079,
-        5.178,
-        11.254
+        6.579,
+        5.917,
+        12.181
       ],
-      "tris": 552,
-      "collide": "hull",
+      "tris": 1604,
+      "collide": "none",
       "extra": {},
       "pivots": {}
     },
     {
       "name": "Saplings",
       "dims": [
-        5.339,
-        3.662,
-        7.329
+        5.977,
+        3.509,
+        7.118
       ],
-      "tris": 968,
+      "tris": 2676,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -27,23 +27,23 @@
     {
       "name": "WhitePine",
       "dims": [
-        6.533,
-        6.999,
-        12.605
+        7.337,
+        7.399,
+        14.158
       ],
-      "tris": 392,
-      "collide": "hull",
+      "tris": 2516,
+      "collide": "none",
       "extra": {},
       "pivots": {}
     },
     {
       "name": "Redcaps",
       "dims": [
-        2.527,
-        2.061,
-        1.73
+        2.939,
+        2.508,
+        1.875
       ],
-      "tris": 642,
+      "tris": 2280,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -51,11 +51,11 @@
     {
       "name": "Stump",
       "dims": [
-        3.293,
-        3.396,
-        1.828
+        3.48,
+        3.643,
+        1.32
       ],
-      "tris": 1526,
+      "tris": 822,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -63,11 +63,11 @@
     {
       "name": "LogStack",
       "dims": [
-        5.042,
-        2.24,
-        2.24
+        5.782,
+        2.365,
+        2.155
       ],
-      "tris": 1176,
+      "tris": 1924,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -75,23 +75,44 @@
     {
       "name": "Firepit",
       "dims": [
-        3.459,
-        3.44,
-        2.704
+        3.651,
+        3.8,
+        2.949
       ],
-      "tris": 2032,
+      "tris": 3370,
       "collide": "hull",
-      "extra": {},
-      "pivots": {}
+      "extra": {
+        "Firepit_Flames_Glow": {
+          "color": "#ffbc37",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "collision": {
+        "Firepit_Flames": "none",
+        "Firepit_Flames_Glow": "none"
+      },
+      "pivots": {
+        "Firepit_Flames": [
+          -0.0574,
+          0.6504,
+          -0.0378
+        ],
+        "Firepit_Flames_Glow": [
+          -0.0574,
+          0.6504,
+          -0.0378
+        ]
+      }
     },
     {
       "name": "TrailMarker",
       "dims": [
-        3.847,
-        0.925,
-        5.72
+        4.294,
+        2.062,
+        5.994
       ],
-      "tris": 364,
+      "tris": 1120,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -99,11 +120,11 @@
     {
       "name": "StoneCairn",
       "dims": [
-        2.504,
-        2.061,
-        3.072
+        3.407,
+        3.14,
+        3.163
       ],
-      "tris": 842,
+      "tris": 700,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -111,11 +132,11 @@
     {
       "name": "Wildflowers",
       "dims": [
-        2.334,
-        1.869,
-        1.495
+        2.615,
+        2.375,
+        2.223
       ],
-      "tris": 790,
+      "tris": 1296,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -123,11 +144,11 @@
     {
       "name": "BerryBush",
       "dims": [
-        2.999,
-        2.916,
-        2.42
+        4.159,
+        3.82,
+        3.066
       ],
-      "tris": 780,
+      "tris": 1616,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -135,11 +156,11 @@
     {
       "name": "MossRock",
       "dims": [
-        6.041,
-        3.621,
-        3.923
+        6.36,
+        4.956,
+        3.004
       ],
-      "tris": 800,
+      "tris": 2788,
       "collide": "hull",
       "extra": {},
       "pivots": {}

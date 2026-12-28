@@ -1,12 +1,12 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "A calm heal. Everything rises slowly, nothing flashes, and motion eases in as well as out. A rune turns on the ground, two ribbons climb around the body and plus signs drift up. Green is deep, not neon, so it reads on grass."
+summary: "A gentle heal. Bright shoots curve up through a green rosette and three crosses rise past the shoulders. Keep the motion attached to the player while health is restored."
 ---
 # Effect · Heal
 
-A calm heal. Everything rises slowly, nothing flashes, and motion eases in as well as out. A rune turns on the ground, two ribbons climb around the body and plus signs drift up. Green is deep, not neon, so it reads on grass.
+A gentle heal. Bright shoots curve up through a green rosette and three crosses rise past the shoulders. Keep the motion attached to the player while health is restored.
 
-**Lifetime** 2.70 s · **Peak particles** 35 · **Layers** 8 · **Textures** 4
+**Lifetime** 2.01 s · **Peak particles** 39 · **Layers** 21 · **Textures** 6
 
 ## Linked actions
 
@@ -16,16 +16,29 @@ A calm heal. Everything rises slowly, nothing flashes, and motion eases in as we
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| rune | card | 0 | 1.8 |
-| ground light | card | 0 | 1.8 |
-| ribbon A | trail | 0.1 | 1.82 |
-| ribbon B | trail | 0.1 | 1.82 |
-| plus signs | particles | 0.15 | 2.15 |
-| motes | particles | 0 | 2.7 |
-| light | light | 0 | 1.8 |
+| Gold lining | card | 0 | 1.779 |
+| Dew | sweep | 0.101 | 1.463 |
+| Rosette | card | 0 | 1.779 |
+| Soil | card | 0 | 1.771 |
+| Stem -1 | sweep | 0.047 | 1.371 |
+| Leaves -1 | particles | 0.163 | 1.82 |
+| Light -1 | particles | 0.197 | 1.874 |
+| Stem 1 | sweep | 0.214 | 1.538 |
+| Leaves 1 | particles | 0.296 | 1.953 |
+| Light 1 | particles | 0.333 | 2.01 |
+| Restore 0 rim | card | 0.231 | 1.369 |
+| Restore 0 shade | card | 0.231 | 1.369 |
+| Restore 0 face | card | 0.231 | 1.369 |
+| Restore 1 rim | card | 0.488 | 1.626 |
+| Restore 1 shade | card | 0.488 | 1.626 |
+| Restore 1 face | card | 0.488 | 1.626 |
+| Restore 2 rim | card | 0.745 | 1.883 |
+| Restore 2 shade | card | 0.745 | 1.883 |
+| Restore 2 face | card | 0.745 | 1.883 |
+| Leaf light | light | 0.172 | 1.819 |
 | sound | sound | 0 | 0 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.32% in the preview. The renderer counted 50 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.01% in the preview. The renderer counted 44 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

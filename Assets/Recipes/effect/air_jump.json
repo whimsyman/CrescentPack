@@ -1,251 +1,118 @@
 {
-  "about": "Two thin rings drop below the feet while a pair of white curl marks climb up either side.",
+  "about": "The second jump sends two curved gusts out from beneath the feet. A crimped band rushes down through them as the avatar rises. Play once at the kick in world space.",
   "spec": {
-    "layers": [
-      {
-        "kind": "card",
-        "name": "shock",
-        "texture": "shock",
-        "start": 0,
-        "time": 0.39,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 7.55,
-        "grow": [
-          0.33,
-          0.86,
-          1.07
-        ],
-        "color": "#267493",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.04,
-        "face": "flat",
-        "flat": true
-      },
-      {
-        "kind": "card",
-        "name": "swirl",
-        "texture": "swirl",
-        "start": 0.01,
-        "time": 0.42,
-        "at": [
-          0,
-          0.4,
-          0
-        ],
-        "size": [
-          6.35,
-          2.65
-        ],
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#22d2d0",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.06,
-        "face": "camera",
-        "spin": 32
-      },
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0.0,
-        "time": 0.42,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 6,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#22d2d0",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true,
-        "move": [
-          0,
-          -0.75,
-          0
-        ]
-      },
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0.088,
-        "time": 0.42,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 4.3,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#dcf8ff",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true,
-        "move": [
-          0,
-          -0.75,
-          0
-        ]
-      },
-      {
-        "kind": "trail",
-        "texture": "trail",
-        "name": "curl",
-        "start": 0.065,
-        "time": 0.38,
-        "at": [
-          0,
-          0.18,
-          0
-        ],
-        "orbit": [
-          1.86,
-          0.54,
-          2.28,
-          0
-        ],
-        "life": 0.2,
-        "width": 0.63,
-        "size": [
-          1,
-          0.7,
-          0
-        ],
-        "ease": "linear",
-        "fade": [
-          0.08,
-          1
-        ],
-        "light": 0.5,
-        "color": [
-          "#dcf8ff",
-          "#43baf2"
-        ]
-      },
-      {
-        "kind": "trail",
-        "texture": "trail",
-        "name": "curl",
-        "start": 0.065,
-        "time": 0.38,
-        "at": [
-          0,
-          0.18,
-          0
-        ],
-        "orbit": [
-          1.86,
-          0.54,
-          2.28,
-          180
-        ],
-        "life": 0.2,
-        "width": 0.63,
-        "size": [
-          1,
-          0.7,
-          0
-        ],
-        "ease": "linear",
-        "fade": [
-          0.08,
-          1
-        ],
-        "light": 0.5,
-        "color": [
-          "#dcf8ff",
-          "#43baf2"
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "streak",
-        "texture": "streak",
-        "start": 0.1,
-        "time": 0.2,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "count": 13,
-        "color": "#43baf2",
-        "light": 0.18,
-        "life": [
-          0.19,
-          0.42
-        ],
-        "rotation": 0,
-        "spin": 0,
-        "size": [
-          0.5,
-          0.35,
-          0
-        ],
-        "speed": [
-          4,
-          8
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          0,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "direction": "down",
-        "face": "velocity",
-        "area": [
-          2,
-          0.1,
-          2
-        ]
-      }
-    ],
+    "length": 0.862,
     "view": {
+      "look": [
+        0,
+        4.714,
+        -0.31
+      ],
+      "distance": 11.213,
+      "angle": 151,
+      "rise": 11,
+      "samples": [
+        0.027,
+        0.094,
+        0.151,
+        0.25,
+        0.313,
+        0.414,
+        0.562
+      ],
       "person": true,
-      "distance": 10
-    }
+      "pose": "air_kick",
+      "poseTime": 0.067,
+      "actorKeys": [
+        {
+          "t": 0,
+          "at": [
+            0,
+            0.741,
+            0
+          ]
+        },
+        {
+          "t": 0.097,
+          "at": [
+            0,
+            2.281,
+            -0.156
+          ],
+          "ease": "linear"
+        },
+        {
+          "t": 0.197,
+          "at": [
+            0,
+            3.342,
+            -0.312
+          ],
+          "ease": "linear"
+        },
+        {
+          "t": 0.313,
+          "at": [
+            0,
+            3.895,
+            -0.453
+          ],
+          "ease": "linear"
+        },
+        {
+          "t": 0.42,
+          "at": [
+            0,
+            4.02,
+            -0.589
+          ],
+          "ease": "linear"
+        },
+        {
+          "t": 0.512,
+          "at": [
+            0,
+            3.811,
+            -0.682
+          ],
+          "ease": "linear"
+        },
+        {
+          "t": 0.696,
+          "at": [
+            0,
+            2.391,
+            -0.837
+          ],
+          "ease": "linear"
+        },
+        {
+          "t": 0.826,
+          "at": [
+            0,
+            0,
+            -1.013
+          ],
+          "ease": "linear"
+        }
+      ],
+      "backAngle": 59,
+      "backRise": 21,
+      "backDistance": 12.018
+    },
+    "layers": [
+      {"kind":"sweep","name":"Release","start":0,"time":0.389,"at":[0,0.86,0],"pattern":"ring","radius":3.781,"width":0.32,"color":["#edffff","#b3faff","#579fc8"],"grow":[[0,0.08],[0.23,0.76],[0.5,0.941],[1,1]],"size":[1,0.72,0.29,0.032],"fade":[0.06,0.13,0.42,1],"turn":[-3,0,5],"light":0.321},
+      {"kind":"card","name":"Pressure","start":0.024,"time":0.332,"at":[0,0.871,0],"flat":true,"texture":"shock","size":7.882,"color":"#d8ffff","grow":[0.394,0.934,1.041,1.087],"fade":[0.24,0.551,0.759,1],"brightness":1.371},
+      {"kind":"sweep","name":"Wake -1","start":0.019,"time":0.522,"at":[0,0.86,0],"pattern":"wind","radius":3.053,"width":0.984,"color":["#d4fdff","#a1eaff","#a3d8f2"],"ink":"#3e87b3","edge":"#f3ffff","bank":43,"twist":41,"rotation":111,"spin":83,"arc":221,"rise":2.347,"grow":[0.317,0.781,1,1.131],"size":[0.084,1,0.712,0.083],"reach":0.243,"release":0.186,"light":0.269,"fade":[0.24,0.133,0.21,0.243,1]},
+      {"kind":"beam","name":"Wing -1","start":0.012,"time":0.379,"from":[-0.317,0.84,0],"to":[-4.674,2.037,-0.556],"width":[0.817,0.073],"color":["#fbffff","#a6faff","#649acf"],"curve":[[-0.79,-0.729,0.516],[1.54,-1.239,0.411]],"texture":"trail","tile":4.638,"reach":0.143,"release":0.161,"segments":16,"fade":[0.032,0.09,0.089,0.251,1],"light":0.431},
+      {"kind":"particles","name":"Tuft -1","start":0.017,"at":[-0.819,0.869,0.127],"texture":{"shape":"billow","frames":16,"points":7,"seed":492,"width":0.52,"rough":0.68},"count":5,"life":[0.257,0.438],"speed":[3.78,8.869],"size":[0.227,1.163,1.684,1.893],"color":["#ddf5fa","#b8dbea","#89afce"],"spread":32,"drag":3.33,"gravity":[0,2.13,0],"rotation":[-25,31],"spin":[-47,41],"light":0.019,"fade":[0.347,0.186,0.529,1],"flip":"once","direction":"left"},
+      {"kind":"sweep","name":"Wake 1","start":0.04,"time":0.522,"at":[0,0.86,0],"pattern":"wind","radius":3.053,"width":0.984,"color":["#d4fdff","#a1eaff","#a3d8f2"],"ink":"#3e87b3","edge":"#f3ffff","bank":43,"twist":41,"rotation":291,"spin":83,"arc":221,"rise":2.347,"grow":[0.317,0.781,1,1.131],"size":[0.084,1,0.712,0.083],"reach":0.243,"release":0.186,"light":0.269,"fade":[0.24,0.133,0.21,0.243,1]},
+      {"kind":"beam","name":"Wing 1","start":0.012,"time":0.379,"from":[0.317,0.84,0],"to":[4.674,2.037,-0.556],"width":[0.817,0.073],"color":["#fbffff","#a6faff","#649acf"],"curve":[[0.79,-0.729,0.516],[-1.54,-1.239,0.411]],"texture":"trail","tile":4.638,"reach":0.143,"release":0.161,"segments":16,"fade":[0.032,0.09,0.089,0.251,1],"light":0.431},
+      {"kind":"particles","name":"Tuft 1","start":0.017,"at":[0.819,0.869,0.127],"texture":{"shape":"billow","frames":16,"points":7,"seed":492,"width":0.52,"rough":0.68},"count":5,"life":[0.257,0.438],"speed":[3.78,8.869],"size":[0.227,1.163,1.684,1.893],"color":["#ddf5fa","#b8dbea","#89afce"],"spread":32,"drag":3.33,"gravity":[0,2.13,0],"rotation":[-25,31],"spin":[-47,41],"light":0.019,"fade":[0.347,0.186,0.529,1],"flip":"once","direction":"right"},
+      {"kind":"sweep","name":"Follow -1","start":0.063,"time":0.484,"at":[0,0.86,0],"pattern":"strand","radius":2.941,"width":0.091,"color":["#c3fdff","#e8fcff","#7dbee6"],"bank":61,"rotation":107,"spin":72,"arc":206,"rise":3.21,"grow":[0.429,0.827,0.971,1.037],"size":[0.174,1,0.718,0.023],"reach":0.282,"release":0.147,"light":0.376,"fade":[0.326,0.229,0.361,0.454,1],"minQuality":0.57},
+      {"kind":"sweep","name":"Follow 1","start":0.097,"time":0.484,"at":[0,0.86,0],"pattern":"strand","radius":2.941,"width":0.091,"color":["#c3fdff","#e8fcff","#7dbee6"],"bank":61,"rotation":287,"spin":72,"arc":206,"rise":3.21,"grow":[0.429,0.827,0.971,1.037],"size":[0.174,1,0.718,0.023],"reach":0.282,"release":0.147,"light":0.376,"fade":[0.326,0.229,0.361,0.454,1],"minQuality":0.57},
+      {"kind":"particles","name":"Lift","start":0.012,"at":[0,0.918,0],"texture":"quill","count":23,"life":[0.172,0.469],"speed":[6.719,19.125],"size":[0.871,0.56,0.24,0.02],"color":["#fff8db","#ccf9ff","#6ccfec"],"spread":32,"drag":3.42,"gravity":[0,-13.277,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1],"area":[1.32,0.177,1.38],"squash":0.519,"light":0.393},
+      {"kind":"light","name":"Push","start":0,"time":0.384,"at":[0,1.317,0],"color":"#88e8ff","brightness":3.716,"range":5.212,"fade":[0.23,0.39,0.76,1]}
+    ]
   }
 }

@@ -1,66 +1,156 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 40,
+  "sweepBeamsReduced": 34,
   "schema": 1,
-  "duration": 1.05,
+  "duration": 0.906,
   "loop": false,
   "samples": [
-    0.0382,
-    0.1146,
-    0.2215,
-    0.3387,
-    0.4252,
-    0.5627,
-    0.7715
+    0.053,
+    0.154,
+    0.217,
+    0.281,
+    0.346,
+    0.46,
+    0.662
   ],
-  "peakParticles": 56,
-  "emitted": 57,
+  "peakParticles": 78,
+  "emitted": 78,
   "debris": 0,
-  "textures": 5,
-  "whiteFraction": 0.0003,
-  "daylightFraction": 0.2353,
-  "overdraw": 0.225,
+  "textures": 8,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 38,
+  "reviewProps": 0,
+  "whiteFraction": 0.0048,
+  "daylightFraction": 0.1031,
+  "overdraw": 0.3282,
   "review": [],
   "timeline": [
     {
+      "kind": "card",
+      "name": "Iris",
+      "start": 0,
+      "end": 0.806,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Waystone",
+      "start": 0,
+      "end": 0.561,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Lip",
+      "start": 0.033,
+      "end": 0.362,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Band -1",
+      "start": 0.016,
+      "end": 0.41,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Band 1",
+      "start": 0.016,
+      "end": 0.41,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Corona",
+      "start": 0.053,
+      "end": 0.479,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Prism",
+      "start": 0.073,
+      "end": 0.459,
+      "minQuality": 0
+    },
+    {
       "kind": "shape",
-      "name": "column",
-      "start": 0,
-      "end": 0.34
+      "name": "Lift",
+      "start": 0.096,
+      "end": 0.367,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Side -1",
+      "start": 0.097,
+      "end": 0.373,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Side 1",
+      "start": 0.114,
+      "end": 0.39,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Seams",
+      "start": 0.131,
+      "end": 0.498,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "ground ring",
-      "start": 0,
-      "end": 0.4
+      "name": "Break",
+      "start": 0.274,
+      "end": 0.473,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Release",
+      "start": 0.307,
+      "end": 0.72,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Cinders",
+      "start": 0.316,
+      "end": 0.906,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "release ring",
-      "start": 0.32,
-      "end": 0.72
-    },
-    {
-      "kind": "particles",
-      "name": "slices",
-      "start": 0.02,
-      "end": 0.78
-    },
-    {
-      "kind": "particles",
-      "name": "dark wisps",
-      "start": 0.05,
-      "end": 1.05
-    },
-    {
-      "kind": "particles",
-      "name": "left behind",
-      "start": 0.32,
-      "end": 0.97
+      "name": "Halo",
+      "start": 0.218,
+      "end": 0.691,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
-      "start": 0,
-      "end": 0.5
+      "name": "Glow",
+      "start": 0.036,
+      "end": 0.75,
+      "minQuality": 0
     }
   ]
 }

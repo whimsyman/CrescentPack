@@ -1,26 +1,31 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "A bubble shield that loops while it is up. The ball is a ForceField, which only shows at its rim, so the player sees out. Slow hexagon-like flecks and a turning ring keep it alive without covering the view."
+summary: "A glass ward around a standing player. Two broken orbit lines, a faint hexagonal surface and a floor seal stay legible through the loop. Follow the character and stop the returned handle when protection ends."
 ---
 # Effect · Shield
 
-A bubble shield that loops while it is up. The ball is a ForceField, which only shows at its rim, so the player sees out. Slow hexagon-like flecks and a turning ring keep it alive without covering the view.
+A glass ward around a standing player. Two broken orbit lines, a faint hexagonal surface and a floor seal stay legible through the loop. Follow the character and stop the returned handle when protection ends.
 
-**Lifetime** 2.00 s · **Peak particles** 24 · **Layers** 7 · **Textures** 5
+**Lifetime** 2.60 s · **Peak particles** 12 · **Layers** 12 · **Textures** 4
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| bubble | shape | 0 | 2 |
-| rim | card | 0 | 2 |
-| ground ring | card | 0 | 2 |
-| rune ring | card | 0 | 2 |
-| flecks | particles | 0 | 3 |
-| motes | particles | 0 | 3.4 |
-| light | light | 0 | 2 |
+| Ice glass | shape | 0 | 2.6 |
+| Plated shell | card | 0 | 2.6 |
+| Edge | card | 0 | 2.6 |
+| Frosted rim | sweep | 0 | 2.6 |
+| Counterweight | sweep | 0 | 2.6 |
+| Fine ward | sweep | 0 | 2.6 |
+| Seal edge | sweep | 0 | 2.6 |
+| Compass seal | card | 0 | 2.6 |
+| North flare | card | 0.13 | 1 |
+| Low flare | card | 1.289 | 2.232 |
+| Suspended ice | particles | 0 | 3.511 |
+| Floor wash | light | 0 | 2.6 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.07% in the preview. The renderer counted 44 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.08% in the preview. The renderer counted 33 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

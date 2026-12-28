@@ -1,12 +1,12 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "Small rock chips, a gemstone flash and slow gold flecks distinguish a valuable mining hit from a normal one."
+summary: "A pick splits a copper vein. Slate falls away first. Three amber facets lift and turn inside the dusty silhouette before the gold flecks settle."
 ---
 # Effect · Ore Break
 
-Small rock chips, a gemstone flash and slow gold flecks distinguish a valuable mining hit from a normal one.
+A pick splits a copper vein. Slate falls away first. Three amber facets lift and turn inside the dusty silhouette before the gold flecks settle.
 
-**Lifetime** 1.25 s · **Peak particles** 24 · **Layers** 7 · **Textures** 4
+**Lifetime** 0.90 s · **Peak particles** 66 · **Layers** 13 · **Textures** 7
 
 ## Linked actions
 
@@ -16,15 +16,21 @@ Small rock chips, a gemstone flash and slow gold flecks distinguish a valuable m
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| fragments | chunks | 0 | 0.72 |
-| star | card | 0.02 | 0.2 |
-| ring | card | 0.045 | 0.365 |
-| light | light | 0.02 | 0.21 |
-| shard | particles | 0.04 | 0.75 |
-| smoke | particles | 0.07 | 1.17 |
-| star | particles | 0.17 | 1.25 |
+| Pressure | card | 0 | 0.897 |
+| Peeled ore | card | 0 | 0.669 |
+| Contact | card | 0 | 0.239 |
+| Shatter | card | 0.018 | 0.205 |
+| Nugget 1 | facet | 0.025 | 0.662 |
+| Nugget 2 | facet | 0.048 | 0.882 |
+| Nugget 3 | facet | 0.071 | 0.63 |
+| Stone | chunks | 0.017 | 0.856 |
+| Slate flakes | particles | 0.014 | 0.513 |
+| Dust glints | particles | 0.019 | 0.383 |
+| Flakes of gold | particles | 0.063 | 0.821 |
+| Dust | particles | 0.035 | 0.751 |
+| Gold bounce | light | 0 | 0.363 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 24 emitted particles and 10 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.27% in the preview. The renderer counted 66 emitted particles and 8 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

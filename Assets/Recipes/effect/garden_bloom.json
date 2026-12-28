@@ -1,246 +1,78 @@
 {
-  "about": "Two stalks of drifting green curl around a young plant before a circle of pink petals falls.",
+  "about": "Wildflowers open from the middle bud down to two smaller buds. Green stems curl around the plant. A loose petal falls after the yellow pollen drifts away.",
   "spec": {
-    "layers": [
-      {
-        "kind": "card",
-        "name": "rune",
-        "texture": "rune",
-        "start": 0,
-        "time": 1.6,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 5.6,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#84bd64",
-        "fade": [
-          0.2,
-          0.28,
-          0.42,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true,
-        "spin": 45
-      },
-      {
-        "kind": "trail",
-        "texture": "trail",
-        "name": "curl",
-        "start": 0.14,
-        "time": 0.79,
-        "at": [
-          0,
-          0.17,
-          0
-        ],
-        "orbit": [
-          1.23,
-          1,
-          2.72,
-          0
-        ],
-        "life": 0.25,
-        "width": 0.52,
-        "size": [
-          1,
-          0.7,
-          0
-        ],
-        "ease": "linear",
-        "fade": [
-          0.08,
-          1
-        ],
-        "light": 0.5,
-        "color": [
-          "#3cb785",
-          "#f4f79a"
-        ]
-      },
-      {
-        "kind": "trail",
-        "texture": "trail",
-        "name": "curl",
-        "start": 0.14,
-        "time": 0.79,
-        "at": [
-          0,
-          0.17,
-          0
-        ],
-        "orbit": [
-          1.23,
-          1,
-          2.72,
-          180
-        ],
-        "life": 0.25,
-        "width": 0.52,
-        "size": [
-          1,
-          0.7,
-          0
-        ],
-        "ease": "linear",
-        "fade": [
-          0.08,
-          1
-        ],
-        "light": 0.5,
-        "color": [
-          "#3cb785",
-          "#f4f79a"
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "petal",
-        "texture": "petal",
-        "start": 0.62,
-        "time": 0.2,
-        "at": [
-          0,
-          3.2,
-          0
-        ],
-        "count": 16,
-        "color": "#f46baf",
-        "light": 0.18,
-        "life": [
-          0.8,
-          1.85
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -80,
-          85
-        ],
-        "size": [
-          0.18,
-          0.55,
-          0.39,
-          0.19
-        ],
-        "speed": [
-          1,
-          3
-        ],
-        "spread": 67,
-        "gravity": [
-          1,
-          -9,
-          0.6
-        ],
-        "drag": 0.7,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "area": [
-          6,
-          0.25,
-          6
-        ]
-      },
-      {
-        "kind": "light",
-        "start": 0.55,
-        "time": 0.68,
-        "at": [
-          0,
-          1,
-          0
-        ],
-        "color": "#3cb785",
-        "brightness": 1.4,
-        "range": 11,
-        "fade": [
-          0,
-          0.54,
-          1
-        ]
-      },
-      {
-        "kind": "card",
-        "name": "petal",
-        "texture": "petal",
-        "start": 0.54,
-        "time": 0.8,
-        "at": [
-          -0.47,
-          2.35,
-          0
-        ],
-        "size": 1.67,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#d65476",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.06,
-        "face": "camera",
-        "rotation": -22.56,
-        "move": [
-          -0.235,
-          0.43,
-          0
-        ]
-      },
-      {
-        "kind": "card",
-        "name": "petal",
-        "texture": "petal",
-        "start": 0.54,
-        "time": 0.8,
-        "at": [
-          0.47,
-          2.35,
-          0
-        ],
-        "size": 1.67,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#d65476",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.06,
-        "face": "camera",
-        "rotation": 22.56,
-        "move": [
-          0.235,
-          0.43,
-          0
-        ]
-      }
-    ],
     "view": {
+      "look": [
+        0,
+        1.279,
+        0
+      ],
+      "distance": 4.717,
+      "angle": -29,
+      "rise": 17,
+      "samples": [
+        0.117,
+        0.234,
+        0.387,
+        0.559,
+        0.74,
+        0.985,
+        1.173
+      ],
       "person": false,
-      "distance": 8
-    }
+      "stage": [
+        "soil",
+        {
+          "prop": "herb",
+          "at": [
+            0,
+            0.253,
+            0
+          ],
+          "keys": [
+            {
+              "t": 0,
+              "scale": 0.327
+            },
+            {
+              "t": 0.149,
+              "scale": 0.542
+            },
+            {
+              "t": 0.446,
+              "scale": 1.877
+            },
+            {
+              "t": 0.621,
+              "scale": 1.674
+            },
+            {
+              "t": 1.129,
+              "scale": 1.712
+            }
+          ]
+        }
+      ],
+      "backDistance": 5.057,
+      "backRise": 31
+    },
+    "layers": [
+      {"kind":"card","name":"Light through leaves","start":0.041,"time":1.194,"at":[0,0.31,0],"flat":true,"texture":"glow","size":3.038,"color":"#749535","grow":[0.016,0.782,1,1.043],"fade":[1,0.531,0.594,1],"light":0.451},
+      {"kind":"sweep","name":"Leaf ribbon -1","start":0.042,"time":0.706,"at":[0,0.311,0],"pattern":"wind","radius":1.073,"width":0.347,"color":["#7caa31","#86d74a","#defa87"],"rotation":-92,"arc":-218,"rise":1.723,"bank":71,"twist":-66,"turn":[-4,13,7],"reach":0.419,"release":0.237,"grow":[0.423,0.947,0.968,0.637],"edge":"#e3ff9e","fade":[0.391,0.09,0.211,0.413,1]},
+      {"kind":"sweep","name":"Leaf ribbon 1","start":0.129,"time":0.706,"at":[0,0.311,0],"pattern":"wind","radius":1.073,"width":0.347,"color":["#7caa31","#86d74a","#defa87"],"rotation":74,"arc":218,"rise":1.723,"bank":71,"twist":-66,"turn":[-4,13,7],"reach":0.419,"release":0.237,"grow":[0.423,0.947,0.968,0.637],"edge":"#e3ff9e","fade":[0.391,0.09,0.211,0.413,1]},
+      {"kind":"particles","name":"Opening leaves","start":0.128,"at":[0,0.381,0],"texture":"leaf","count":9,"life":[0.416,0.821],"speed":[3.811,6.623],"size":[0.109,0.357,0.298,0.012],"color":["#b6d35f","#84c455","#58a445","#446d42"],"spread":41,"spin":[-461,391],"rotation":[0,360],"gravity":[0,-9.861,0],"drag":2.397,"light":0.103,"fade":[0.173,0.041,0.03,0.352,1]},
+      {"kind":"card","name":"Flower 0","start":0.322,"time":1.026,"at":[0.037,1.917,0.147],"face":"camera","texture":{"shape":"bloom","points":5,"seed":17,"width":0.491},"size":1.726,"color":["#fb5177","#ff8bae","#ff8bae","#e26784"],"grow":[[0,0.011],[0.274,1.117],[0.496,0.93],[0.781,1.021],[1,0.076]],"spin":23,"rotation":8,"brightness":1.127,"fade":[0.153,0.044,0.053,0.029,0.153,1],"light":0.078},
+      {"kind":"card","name":"Centre 0","start":0.376,"time":0.942,"at":[0.037,1.917,0.147],"face":"camera","texture":"glow","size":0.81295,"color":"#ffe263","grow":[0.131,0.938,1,0.938,0],"brightness":1.927,"z":0.052,"fade":[0.18,0.184,0.227,0.323,1]},
+      {"kind":"card","name":"Seeds 0","start":0.405,"time":0.907,"at":[0.037,1.917,0.147],"face":"camera","texture":{"shape":"bloom","points":5,"seed":17,"width":0.491},"size":0.46429,"color":"#ffce35","grow":[[0,0.011],[0.274,1.117],[0.496,0.93],[0.781,1.021],[1,0.076]],"spin":34,"rotation":11,"brightness":1.248,"fade":[0.039,0.013,0.017,0.217,1],"z":0.06},
+      {"kind":"card","name":"Flower 1","start":0.413,"time":0.895,"at":[-0.618,1.412,-0.129],"face":"camera","texture":{"shape":"bloom","points":5,"seed":17,"width":0.491},"size":0.936,"color":["#fb5177","#ffcd86","#ffcd86","#e26784"],"grow":[[0,0.011],[0.274,1.117],[0.496,0.93],[0.781,1.021],[1,0.076]],"spin":23,"rotation":-17,"brightness":1.127,"fade":[0.153,0.044,0.053,0.029,0.153,1],"light":0.078},
+      {"kind":"card","name":"Centre 1","start":0.467,"time":0.811,"at":[-0.618,1.412,-0.129],"face":"camera","texture":"glow","size":0.44086,"color":"#ffe263","grow":[0.131,0.938,1,0.938,0],"brightness":1.927,"z":0.052,"fade":[0.18,0.184,0.227,0.323,1]},
+      {"kind":"card","name":"Seeds 1","start":0.496,"time":0.776,"at":[-0.618,1.412,-0.129],"face":"camera","texture":{"shape":"bloom","points":5,"seed":17,"width":0.491},"size":0.25178,"color":"#ffce35","grow":[[0,0.011],[0.274,1.117],[0.496,0.93],[0.781,1.021],[1,0.076]],"spin":34,"rotation":-14,"brightness":1.248,"fade":[0.039,0.013,0.017,0.217,1],"z":0.06},
+      {"kind":"card","name":"Flower 2","start":0.493,"time":0.764,"at":[0.849,1.357,0.322],"face":"camera","texture":{"shape":"bloom","points":5,"seed":17,"width":0.491},"size":0.853,"color":["#fb5177","#f188ac","#f188ac","#e26784"],"grow":[[0,0.011],[0.274,1.117],[0.496,0.93],[0.781,1.021],[1,0.076]],"spin":23,"rotation":34,"brightness":1.127,"fade":[0.153,0.044,0.053,0.029,0.153,1],"light":0.078},
+      {"kind":"card","name":"Centre 2","start":0.547,"time":0.68,"at":[0.849,1.357,0.322],"face":"camera","texture":"glow","size":0.40176,"color":"#ffe263","grow":[0.131,0.938,1,0.938,0],"brightness":1.927,"z":0.052,"fade":[0.18,0.184,0.227,0.323,1]},
+      {"kind":"card","name":"Seeds 2","start":0.576,"time":0.645,"at":[0.849,1.357,0.322],"face":"camera","texture":{"shape":"bloom","points":5,"seed":17,"width":0.491},"size":0.22946,"color":"#ffce35","grow":[[0,0.011],[0.274,1.117],[0.496,0.93],[0.781,1.021],[1,0.076]],"spin":34,"rotation":37,"brightness":1.248,"fade":[0.039,0.013,0.017,0.217,1],"z":0.06},
+      {"kind":"particles","name":"Loose petals","start":0.494,"at":[0,1.829,0],"texture":"leaf","count":16,"life":[0.592,1.137],"speed":[1.461,5.551],"size":[0.163,0.347,0.259,0.137],"color":["#fffacb","#ffd4c3","#ff90ae","#df5189"],"spread":88,"spin":[-194,287],"rotation":[0,360],"gravity":[1.471,-12.673,0.573],"drag":3.489,"light":0.103,"fade":[0.173,0.041,0.03,0.352,1],"squash":-0.14,"area":[1.524,0.183,1.321]},
+      {"kind":"particles","name":"Pollen","start":0.418,"at":[0,1.429,0],"texture":"spark","count":28,"life":[0.346,0.972],"speed":[2.13,6.196],"size":[0.083,0.239,0.117,0.029],"color":["#fff69f","#ffc959","#f5a535"],"rotation":[0,360],"spin":[-36,31],"gravity":[0.473,-5.934,0],"drag":3.347,"fade":[0.652,0.219,0.366,1],"spread":76,"brightness":1.436},
+      {"kind":"light","name":"Sun","start":0.223,"time":1.143,"at":[0,1.631,0.092],"color":"#ffc053","brightness":1.921,"range":4.762,"fade":[0.935,0.292,0.187,0.427,1]}
+    ]
   }
 }

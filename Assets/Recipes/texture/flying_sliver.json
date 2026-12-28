@@ -1,0 +1,13 @@
+{
+  "about": "Offset keel with a pointed base. Aim with velocity to show the direction of a ricochet.",
+  "spec": {
+    "shape": "quill",
+    "size": 1024,
+    "frames": 1,
+    "points": 4,
+    "width": 0.226,
+    "rough": 0.58,
+    "seed": 478,
+    "color": "#ffca69"
+  }
+}

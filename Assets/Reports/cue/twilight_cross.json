@@ -1,0 +1,548 @@
+{
+  "schema": 1,
+  "marker": "CutStart",
+  "time": 0.25,
+  "events": [
+    {
+      "name": "CutStart",
+      "value": "",
+      "authored": 0.25,
+      "frame": 15,
+      "time": 0.25
+    }
+  ],
+  "previewEvents": 1,
+  "previewFps": 30,
+  "previewFrames": 44,
+  "maxAudioOnsetMs": 5.419501304626465,
+  "animation": {
+    "schema": 1,
+    "rig": "R15",
+    "fps": 60.0,
+    "duration": 1.2666666507720947,
+    "loop": false,
+    "frames": 77,
+    "peakSpeed": 213.881591796875,
+    "peakTime": 0.2916666567325592,
+    "maxTurn": 25.022872924804688,
+    "turnJoint": "RightLowerArm",
+    "floorPenetration": 0.005071163177490234,
+    "lowestBodyPart": "LeftLowerLeg",
+    "lowestAt": 0.2666666805744171,
+    "markers": [
+      {
+        "name": "CutStart",
+        "value": "",
+        "authored": 0.25,
+        "frame": 15,
+        "time": 0.25
+      },
+      {
+        "name": "Hit",
+        "value": "one",
+        "authored": 0.33500000834465027,
+        "frame": 20,
+        "time": 0.3333333432674408
+      },
+      {
+        "name": "Hit",
+        "value": "two",
+        "authored": 0.5180000066757202,
+        "frame": 31,
+        "time": 0.5166666507720947
+      },
+      {
+        "name": "Recover",
+        "value": "",
+        "authored": 0.8209999799728394,
+        "frame": 49,
+        "time": 0.8166666626930237
+      }
+    ],
+    "review": [],
+    "previewFps": 30,
+    "previewFrames": 49,
+    "equipment": {
+      "item": "sword",
+      "length": 4.0,
+      "contact": [
+        0.0,
+        -0.0,
+        -4.0
+      ],
+      "driven": false,
+      "prop": {
+        "set": "daywork",
+        "model": "KestrelSword",
+        "rotation": [
+          [
+            -4.3711388286737935e-8,
+            0.0,
+            1.0
+          ],
+          [
+            -1.0,
+            -4.3711388286737935e-8,
+            -4.3711388286737935e-8
+          ],
+          [
+            4.3711388286737935e-8,
+            -1.0,
+            1.910685465164705e-15
+          ]
+        ],
+        "contact": [
+          -1.7484555314695174e-7,
+          4.0,
+          -7.64274186065882e-15
+        ]
+      },
+      "mount": [
+        -0.0,
+        0.0,
+        -0.0
+      ],
+      "supportMount": null,
+      "handOffset": [
+        0.0,
+        -0.15,
+        0.0
+      ],
+      "mountRotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "support": null,
+      "supportMountRotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "contacts": [
+      {
+        "name": "CutStart",
+        "time": 0.25,
+        "tip": [
+          3.304113388061523,
+          4.248942852020264,
+          5.495214939117432
+        ],
+        "right": [
+          1.220168113708496,
+          3.3839054107666016,
+          2.1923553943634033
+        ],
+        "left": [
+          1.628907561302185,
+          3.643749952316284,
+          -0.5005351901054382
+        ]
+      },
+      {
+        "name": "Hit",
+        "time": 0.3333333432674408,
+        "tip": [
+          -0.2564665973186493,
+          2.2278127670288086,
+          -6.336292266845703
+        ],
+        "right": [
+          -0.31827086210250854,
+          2.531008005142212,
+          -2.3482778072357178
+        ],
+        "left": [
+          -2.0266265869140625,
+          2.6435952186584473,
+          0.3287564516067505
+        ]
+      },
+      {
+        "name": "Hit",
+        "time": 0.5166666507720947,
+        "tip": [
+          0.7573897838592529,
+          3.656595468521118,
+          -6.725715637207031
+        ],
+        "right": [
+          0.7178936004638672,
+          2.71748948097229,
+          -2.8377180099487305
+        ],
+        "left": [
+          -1.8894256353378296,
+          2.596536636352539,
+          -0.5489355325698853
+        ]
+      },
+      {
+        "name": "Recover",
+        "time": 0.8166666626930237,
+        "tip": [
+          5.341181755065918,
+          3.773048639297486,
+          3.0352015495300293
+        ],
+        "right": [
+          1.936435341835022,
+          2.501059293746948,
+          1.3649476766586304
+        ],
+        "left": [
+          1.1710307598114014,
+          3.125782251358032,
+          -1.061931610107422
+        ]
+      }
+    ],
+    "wristBend": [
+      110.04144287109376,
+      0.0
+    ],
+    "maxGripError": 0.0,
+    "maxSupportError": 0.0,
+    "shaftClearance": [
+      {
+        "part": "UpperTorso",
+        "clearance": 0.01116558164358139,
+        "frame": 8,
+        "time": 0.13333334028720856
+      },
+      {
+        "part": "Head",
+        "clearance": 0.7190755009651184,
+        "frame": 15,
+        "time": 0.25
+      }
+    ],
+    "lowestTip": 1.1098006963729858,
+    "lowestTipFrame": 36
+  },
+  "effect": {
+    "lightningBeams": 0,
+    "lightningBeamsReduced": 0,
+    "previewQuality": 1,
+    "phonePreview": false,
+    "facetBeams": 0,
+    "facetBeamsReduced": 0,
+    "sweepBeams": 75,
+    "sweepBeamsReduced": 58,
+    "schema": 1,
+    "duration": 0.86,
+    "loop": false,
+    "samples": [
+      0.032,
+      0.089,
+      0.145,
+      0.219,
+      0.285,
+      0.347,
+      0.488
+    ],
+    "peakParticles": 59,
+    "emitted": 71,
+    "debris": 0,
+    "textures": 4,
+    "edgeContact": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "previewFps": 30,
+    "previewFrames": 37,
+    "reviewProps": 0,
+    "whiteFraction": 0.0188,
+    "daylightFraction": 0.1582,
+    "overdraw": 0.2823,
+    "review": [],
+    "timeline": [
+      {
+        "kind": "sweep",
+        "name": "Low pass",
+        "start": 0,
+        "end": 0.559,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Interior glint",
+        "start": 0.043,
+        "end": 0.386,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Descending tip",
+        "start": 0,
+        "end": 0.124,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Descending tip spill",
+        "start": 0,
+        "end": 0.124,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Descending tip bounce",
+        "start": 0,
+        "end": 0.124,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Forecut",
+        "start": 0.053,
+        "end": 0.209,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "At the hip",
+        "start": 0.111,
+        "end": 0.249,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Edge fragments",
+        "start": 0.027,
+        "end": 0.44,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Dark Edge fragments",
+        "start": 0.027,
+        "end": 0.473,
+        "minQuality": 0.69
+      },
+      {
+        "kind": "light",
+        "name": "Downstroke wash",
+        "start": 0.103,
+        "end": 0.357,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Rising return",
+        "start": 0.187,
+        "end": 0.781,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Traveling echo",
+        "start": 0.221,
+        "end": 0.659,
+        "minQuality": 0
+      },
+      {
+        "kind": "sweep",
+        "name": "Loose hot edge",
+        "start": 0.259,
+        "end": 0.597,
+        "minQuality": 0.73
+      },
+      {
+        "kind": "card",
+        "name": "Returning point",
+        "start": 0.187,
+        "end": 0.35,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Returning point spill",
+        "start": 0.187,
+        "end": 0.35,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Returning point bounce",
+        "start": 0.187,
+        "end": 0.35,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Rising light",
+        "start": 0.231,
+        "end": 0.408,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Crossing",
+        "start": 0.264,
+        "end": 0.413,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Last edge",
+        "start": 0.329,
+        "end": 0.523,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Aftercut flakes",
+        "start": 0.23,
+        "end": 0.667,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Dark Aftercut flakes",
+        "start": 0.23,
+        "end": 0.7,
+        "minQuality": 0.69
+      },
+      {
+        "kind": "light",
+        "name": "Rebound",
+        "start": 0.337,
+        "end": 0.697,
+        "minQuality": 0
+      },
+      {
+        "kind": "particles",
+        "name": "Suspended glints",
+        "start": 0.093,
+        "end": 0.585,
+        "minQuality": 0.61
+      },
+      {
+        "kind": "particles",
+        "name": "Spray to port",
+        "start": 0.295,
+        "end": 0.787,
+        "minQuality": 0.61
+      },
+      {
+        "kind": "sound",
+        "name": "sound",
+        "start": 0,
+        "end": 0,
+        "minQuality": 0
+      }
+    ]
+  },
+  "sound": {
+    "versions": [
+      {
+        "seconds": 0.7098185941043084,
+        "peakDb": -5.700000313265693,
+        "rmsDb": -19.373900039276993,
+        "monoDb": 1.600783594478427e-13,
+        "bandLimitedMonoDb": -0.23658339569565437,
+        "crestDb": 13.6738997260113,
+        "peakMs": 271.2018127441406,
+        "clippedFrames": 0,
+        "dc": [
+          0.00021283528047311268,
+          0.00021283528047311268
+        ],
+        "seamRatio": 0.0,
+        "seamLevelDb": -1.2779830510355783,
+        "onsetMs": 5.419501304626465
+      },
+      {
+        "seconds": 0.7041496598639456,
+        "peakDb": -5.700000313265693,
+        "rmsDb": -19.81223241848568,
+        "monoDb": 1.0318303892120049e-13,
+        "bandLimitedMonoDb": -0.2397508657362985,
+        "crestDb": 14.112232105219988,
+        "peakMs": 261.47393798828125,
+        "clippedFrames": 0,
+        "dc": [
+          0.00005408239173989515,
+          0.00005408239173989515
+        ],
+        "seamRatio": 0.0,
+        "seamLevelDb": -1.5180894329049883,
+        "onsetMs": 4.739229202270508
+      },
+      {
+        "seconds": 0.7096371882086168,
+        "peakDb": -5.700000313265693,
+        "rmsDb": -18.88978512581522,
+        "monoDb": 7.232455999149594e-14,
+        "bandLimitedMonoDb": -0.28645515100671487,
+        "crestDb": 13.189784812549526,
+        "peakMs": 258.1405944824219,
+        "clippedFrames": 0,
+        "dc": [
+          0.00004039560961558253,
+          0.00004039560961558253
+        ],
+        "seamRatio": 0.0,
+        "seamLevelDb": -1.4309664851768336,
+        "onsetMs": 5.056689262390137
+      },
+      {
+        "seconds": 0.7251473922902494,
+        "peakDb": -5.700000313265693,
+        "rmsDb": -18.440273960627867,
+        "monoDb": -2.410818666383218e-15,
+        "bandLimitedMonoDb": -0.2571264817721245,
+        "crestDb": 12.740273647362171,
+        "peakMs": 254.716552734375,
+        "clippedFrames": 0,
+        "dc": [
+          0.00012884346743658918,
+          0.00012884346743658918
+        ],
+        "seamRatio": 0.0,
+        "seamLevelDb": -1.3939270865988365,
+        "onsetMs": 4.648526191711426
+      }
+    ],
+    "sampleRate": 44100,
+    "channels": "mono",
+    "loop": false,
+    "bandsPercent": [
+      2.0513010025024414,
+      66.8493423461914,
+      31.09935188293457
+    ]
+  },
+  "review": []
+}

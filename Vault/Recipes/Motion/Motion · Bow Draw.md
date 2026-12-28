@@ -1,27 +1,27 @@
 ---
 tags: ["assets", "recipe", "animation"]
-summary: "Pull the string toward the cheek, steady the front elbow, then open the string hand for a clear release cue."
+summary: "The right hand holds the bow. The left draws to the cheek, pauses and snaps back at Release. Keep the projectile in gameplay and let the string return on the marker."
 ---
 # Motion · Bow Draw
 
-Pull the string toward the cheek, steady the front elbow, then open the string hand for a clear release cue.
+The right hand holds the bow. The left draws to the cheek, pauses and snaps back at Release. Keep the projectile in gameplay and let the string return on the marker.
 
-**Rig** R15 · **Duration** 1.57 s · **Sample rate** 30 fps · **Loop** No
+**Rig** R15 · **Duration** 1.63 s · **Sample rate** 60 fps · **Loop** No
 
 ## Pose review
 
-Inspect RightUpperArm at the fastest turn. The largest sampled change is 36.4°. Peak speed occurs near 0.917 s. The preview rig reports 0.103 studs of floor penetration. Check contact again on the target avatar.
+Inspect LeftLowerArm at the fastest turn. The largest sampled change is 55.5°. Peak speed occurs near 1.058 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 
-0 · 0.28 · 0.6 · 0.89 · 0.97 · 1.16 · 1.58
+0 · 0.233 · 0.417 · 0.633 · 0.867 · 0.933 · 0.983 · 1.117 · 1.35 · 1.633
 
 ## Sampled markers
 
 | Marker | Authored (s) | Frame | Rendered (s) |
 | --- | --- | --- | --- |
-| Draw | 0.55 | 17 | 0.567 |
-| Release | 0.93 | 28 | 0.933 |
+| Draw | 0.25 | 15 | 0.25 |
+| Release | 0.933 | 56 | 0.933 |
 
 ## Files
 

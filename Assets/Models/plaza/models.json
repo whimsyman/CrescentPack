@@ -3,11 +3,11 @@
     {
       "name": "Bench",
       "dims": [
-        4.917,
-        1.833,
-        2.783
+        5.212,
+        2.317,
+        3.261
       ],
-      "tris": 884,
+      "tris": 1660,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -15,15 +15,15 @@
     {
       "name": "Lamp",
       "dims": [
-        1.8,
-        1.559,
-        8.69
+        2.189,
+        1.914,
+        9.594
       ],
-      "tris": 696,
+      "tris": 1596,
       "collide": "hull",
       "extra": {
         "Lamp_Glow": {
-          "color": "#ffd98a",
+          "color": "#ffcc76",
           "material": "Neon",
           "transparency": 0
         }
@@ -33,76 +33,140 @@
     {
       "name": "Fountain",
       "dims": [
-        13.0,
-        13.0,
-        7.55
+        13.028,
+        13.028,
+        7.909
       ],
-      "tris": 1630,
+      "tris": 5544,
       "collide": "fit",
       "extra": {
-        "Fountain_Water": {
-          "color": "#69a5b3",
+        "Fountain_Pool_Water": {
+          "color": "#43939e",
           "material": "SmoothPlastic",
           "transparency": 0.25
         },
-        "Fountain_Glow": {
-          "color": "#7fe4ff",
-          "material": "Neon",
-          "transparency": 0
+        "Fountain_Water": {
+          "color": "#43939e",
+          "material": "SmoothPlastic",
+          "transparency": 0.25
+        },
+        "Fountain_Jets_Water": {
+          "color": "#77c3c2",
+          "material": "SmoothPlastic",
+          "transparency": 0.25
+        },
+        "Fountain_Jets_2_Water": {
+          "color": "#c1ece3",
+          "material": "SmoothPlastic",
+          "transparency": 0.25
         }
       },
-      "pivots": {}
+      "collision": {
+        "Fountain_Pool_Water": "none",
+        "Fountain_Jets_Water": "none",
+        "Fountain_Jets_2_Water": "none"
+      },
+      "pivots": {
+        "Fountain_Pool_Water": [
+          0.0,
+          1.616,
+          -0.0
+        ],
+        "Fountain_Jets_Water": [
+          0.0,
+          1.717,
+          -0.0
+        ],
+        "Fountain_Jets_2_Water": [
+          0.0,
+          1.717,
+          -0.0
+        ]
+      }
     },
     {
       "name": "Gate",
       "dims": [
-        16.567,
-        4.167,
-        14.59
+        17.187,
+        4.736,
+        14.667
       ],
-      "tris": 1192,
+      "tris": 6384,
       "collide": "fit",
-      "extra": {
-        "Gate_Glow": {
-          "color": "#6fd8ff",
-          "material": "Neon",
-          "transparency": 0
-        }
+      "extra": {},
+      "collision": {
+        "Gate_West": "hull",
+        "Gate_East": "hull",
+        "Gate_Arch": "fit"
       },
-      "pivots": {}
+      "pivots": {
+        "Gate_West": [
+          6.222,
+          7.3335,
+          0.0
+        ],
+        "Gate_East": [
+          -6.222,
+          7.3335,
+          -0.0
+        ],
+        "Gate_Arch": [
+          0.0,
+          6.1591,
+          -0.0
+        ]
+      }
     },
     {
       "name": "Tree_Round",
       "dims": [
-        6.333,
-        5.708,
-        9.642
+        7.603,
+        6.526,
+        9.934
       ],
-      "tris": 694,
-      "collide": "hull",
+      "tris": 1632,
+      "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "Tree_Round_Trunk": "hull"
+      },
+      "pivots": {
+        "Tree_Round_Trunk": [
+          0.3959,
+          3.2215,
+          -0.183
+        ]
+      }
     },
     {
       "name": "Tree_Tall",
       "dims": [
-        4.528,
-        4.612,
-        9.039
+        4.193,
+        4.288,
+        11.527
       ],
-      "tris": 240,
-      "collide": "hull",
+      "tris": 676,
+      "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "Tree_Tall_Trunk": "hull"
+      },
+      "pivots": {
+        "Tree_Tall_Trunk": [
+          -0.0021,
+          4.8152,
+          -0.0229
+        ]
+      }
     },
     {
       "name": "Bush",
       "dims": [
-        3.465,
-        2.165,
-        1.684
+        3.858,
+        2.657,
+        1.692
       ],
-      "tris": 560,
+      "tris": 1064,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -110,11 +174,11 @@
     {
       "name": "Rock",
       "dims": [
-        3.485,
-        2.114,
-        1.784
+        3.264,
+        2.626,
+        1.93
       ],
-      "tris": 356,
+      "tris": 268,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -122,11 +186,11 @@
     {
       "name": "Flowers",
       "dims": [
-        1.871,
-        1.776,
-        1.191
+        2.621,
+        2.09,
+        1.642
       ],
-      "tris": 768,
+      "tris": 712,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -134,11 +198,11 @@
     {
       "name": "Planter",
       "dims": [
-        3.62,
-        1.76,
-        2.338
+        5.022,
+        2.239,
+        3.106
       ],
-      "tris": 576,
+      "tris": 2256,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -146,11 +210,11 @@
     {
       "name": "Signpost",
       "dims": [
-        5.811,
-        1.577,
-        6.31
+        5.906,
+        1.34,
+        6.936
       ],
-      "tris": 548,
+      "tris": 1024,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -158,11 +222,11 @@
     {
       "name": "Stall",
       "dims": [
-        6.61,
-        4.169,
-        5.711
+        8.828,
+        6.249,
+        9.156
       ],
-      "tris": 1536,
+      "tris": 6124,
       "collide": "fit",
       "extra": {},
       "pivots": {}
@@ -170,11 +234,11 @@
     {
       "name": "Banner",
       "dims": [
-        2.85,
-        1.276,
-        8.62
+        3.645,
+        1.34,
+        8.419
       ],
-      "tris": 440,
+      "tris": 840,
       "collide": "hull",
       "extra": {},
       "pivots": {}
@@ -182,11 +246,11 @@
     {
       "name": "Crate",
       "dims": [
-        2.16,
-        2.16,
-        2.08
+        3.226,
+        3.226,
+        2.957
       ],
-      "tris": 660,
+      "tris": 1752,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -194,11 +258,11 @@
     {
       "name": "Fence",
       "dims": [
-        6.209,
-        0.509,
-        3.05
+        5.985,
+        0.671,
+        3.952
       ],
-      "tris": 368,
+      "tris": 1560,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -208,9 +272,9 @@
       "dims": [
         16.0,
         16.0,
-        0.5
+        0.497
       ],
-      "tris": 1592,
+      "tris": 2128,
       "collide": "box",
       "extra": {},
       "pivots": {}

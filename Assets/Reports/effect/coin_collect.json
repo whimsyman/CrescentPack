@@ -1,48 +1,100 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 98,
+  "facetBeamsReduced": 18,
+  "sweepBeams": 0,
+  "sweepBeamsReduced": 0,
   "schema": 1,
-  "duration": 0.94,
+  "duration": 0.674,
   "loop": false,
   "samples": [
-    0.0388,
-    0.1299,
-    0.1983,
-    0.2895,
-    0.4263,
-    0.5722,
-    0.7454
+    0.032,
+    0.081,
+    0.177,
+    0.25,
+    0.303,
+    0.387,
+    0.489
   ],
-  "peakParticles": 10,
-  "emitted": 10,
+  "peakParticles": 21,
+  "emitted": 21,
   "debris": 0,
-  "textures": 4,
-  "whiteFraction": 0,
-  "daylightFraction": 0.0246,
-  "overdraw": 0.2235,
+  "textures": 3,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 31,
+  "reviewProps": 0,
+  "whiteFraction": 0.0028,
+  "daylightFraction": 0.0539,
+  "overdraw": 0.2515,
   "review": [],
   "timeline": [
     {
       "kind": "card",
-      "name": "ring",
+      "name": "Contact",
       "start": 0,
-      "end": 0.32
+      "end": 0.539,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Struck rim",
+      "start": 0,
+      "end": 0.572,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Inlay",
+      "start": 0,
+      "end": 0.572,
+      "minQuality": 0.631
     },
     {
       "kind": "card",
-      "name": "star",
-      "start": 0.09,
-      "end": 0.94
+      "name": "Amber",
+      "start": 0.031,
+      "end": 0.507,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "glow",
-      "start": 0.135,
-      "end": 0.835
+      "name": "Spark",
+      "start": 0.173,
+      "end": 0.51,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "square",
-      "start": 0.12,
-      "end": 0.66
+      "name": "Loose gleams",
+      "start": 0.057,
+      "end": 0.638,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Specks",
+      "start": 0.087,
+      "end": 0.674,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Lift",
+      "start": 0,
+      "end": 0.471,
+      "minQuality": 0
     }
   ]
 }

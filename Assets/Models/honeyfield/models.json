@@ -3,47 +3,74 @@
     {
       "name": "TilledBed",
       "dims": [
-        5.99,
-        5.99,
-        0.699
+        5.993,
+        5.993,
+        0.89
       ],
-      "tris": 220,
-      "collide": "box",
+      "tris": 1300,
+      "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "TilledBed_Plot": "box"
+      },
+      "pivots": {
+        "TilledBed_Plot": [
+          -0.0,
+          0.2455,
+          -0.0
+        ]
+      }
     },
     {
       "name": "Sprouts",
       "dims": [
-        5.99,
-        5.99,
-        0.851
+        5.993,
+        5.993,
+        1.45
       ],
-      "tris": 2164,
-      "collide": "box",
+      "tris": 1660,
+      "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "Sprouts_Plot": "box"
+      },
+      "pivots": {
+        "Sprouts_Plot": [
+          -0.0,
+          0.2455,
+          -0.0
+        ]
+      }
     },
     {
       "name": "CarrotRow",
       "dims": [
-        5.99,
-        5.99,
-        1.319
+        5.993,
+        5.993,
+        2.288
       ],
-      "tris": 2380,
-      "collide": "box",
+      "tris": 2956,
+      "collide": "none",
       "extra": {},
-      "pivots": {}
+      "collision": {
+        "CarrotRow_Plot": "box"
+      },
+      "pivots": {
+        "CarrotRow_Plot": [
+          -0.0,
+          0.2455,
+          -0.0
+        ]
+      }
     },
     {
       "name": "Pumpkin",
       "dims": [
-        1.615,
-        1.657,
-        1.487
+        2.878,
+        2.562,
+        2.475
       ],
-      "tris": 712,
+      "tris": 532,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -51,11 +78,11 @@
     {
       "name": "SeedPacket",
       "dims": [
-        1.714,
-        0.627,
-        2.167
+        1.824,
+        0.53,
+        2.426
       ],
-      "tris": 220,
+      "tris": 1152,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -63,11 +90,11 @@
     {
       "name": "WateringCan",
       "dims": [
-        3.636,
-        1.82,
-        1.977
+        5.54,
+        2.45,
+        3.0
       ],
-      "tris": 706,
+      "tris": 1854,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -75,11 +102,11 @@
     {
       "name": "Scarecrow",
       "dims": [
-        5.205,
-        2.743,
-        6.283
+        6.292,
+        2.874,
+        7.366
       ],
-      "tris": 968,
+      "tris": 2266,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -87,11 +114,11 @@
     {
       "name": "FarmFence",
       "dims": [
-        5.957,
-        0.687,
-        3.371
+        5.972,
+        0.713,
+        3.284
       ],
-      "tris": 584,
+      "tris": 736,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -99,29 +126,60 @@
     {
       "name": "SwingGate",
       "dims": [
-        5.845,
-        0.706,
-        2.386
+        5.972,
+        0.682,
+        3.357
       ],
-      "tris": 644,
-      "collide": "box",
+      "tris": 2272,
+      "collide": "none",
       "extra": {},
+      "collision": {
+        "SwingGate_PegA": "box",
+        "SwingGate_PegB": "box",
+        "SwingGate_Gate": "hull"
+      },
+      "motions": [
+        {
+          "name": "Gate",
+          "parts": [
+            "SwingGate_Gate"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -98,
+          "max": 0
+        }
+      ],
       "pivots": {
+        "SwingGate_PegA": [
+          2.6228,
+          1.6785,
+          -0.0047
+        ],
+        "SwingGate_PegB": [
+          -2.722,
+          1.6785,
+          0.0449
+        ],
         "SwingGate_Gate": [
-          2.97,
-          1.193,
-          0.2043
+          2.369,
+          0.122,
+          -0.2319
         ]
       }
     },
     {
       "name": "TrimHedge",
       "dims": [
-        6.276,
-        1.862,
-        2.709
+        6.316,
+        2.382,
+        2.968
       ],
-      "tris": 644,
+      "tris": 1524,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -129,41 +187,188 @@
     {
       "name": "HayCart",
       "dims": [
-        3.788,
-        6.7,
-        3.242
+        5.297,
+        10.364,
+        5.44
       ],
-      "tris": 1340,
-      "collide": "hull",
+      "tris": 3868,
+      "collide": "none",
       "extra": {},
+      "collision": {
+        "HayCart_WheelA": "hull",
+        "HayCart_WheelB": "hull",
+        "HayCart_Bed": "box",
+        "HayCart_Bundle0": "hull",
+        "HayCart_Bundle1": "hull",
+        "HayCart_Bundle2": "hull"
+      },
       "pivots": {
-        "HayCart_WheelR": [
-          1.654,
-          1.084,
-          1.177
+        "HayCart_WheelA": [
+          2.282,
+          1.625,
+          2.32
         ],
-        "HayCart_WheelL": [
-          -1.654,
-          1.084,
-          1.177
+        "HayCart_WheelB": [
+          -2.282,
+          1.625,
+          2.32
+        ],
+        "HayCart_Bed": [
+          -0.0,
+          1.819,
+          2.32
+        ],
+        "HayCart_Bundle0": [
+          -0.0,
+          2.847,
+          1.182
+        ],
+        "HayCart_Bundle1": [
+          -0.0,
+          2.849,
+          3.473
+        ],
+        "HayCart_Bundle2": [
+          -0.141,
+          4.491,
+          2.432
         ]
       }
     },
     {
       "name": "HarvestMill",
       "dims": [
-        8.81,
-        5.522,
-        11.423
+        16.209,
+        16.009,
+        24.471
       ],
-      "tris": 2144,
-      "collide": "fit",
+      "tris": 12256,
+      "collide": "none",
       "extra": {},
+      "collision": {
+        "HarvestMill_Floor": "hull",
+        "HarvestMill_Wall1": "box",
+        "HarvestMill_Wall2": "box",
+        "HarvestMill_Wall3": "box",
+        "HarvestMill_Wall4": "box",
+        "HarvestMill_Wall5": "box",
+        "HarvestMill_Wall6": "box",
+        "HarvestMill_Wall7": "box",
+        "HarvestMill_LeftDoor": "hull",
+        "HarvestMill_RightDoor": "hull",
+        "HarvestMill_Millstones": "hull",
+        "HarvestMill_Deck": "hull",
+        "HarvestMill_Sails": "none"
+      },
+      "motions": [
+        {
+          "name": "LeftDoor",
+          "parts": [
+            "HarvestMill_LeftDoor"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": 0,
+          "max": 119
+        },
+        {
+          "name": "RightDoor",
+          "parts": [
+            "HarvestMill_RightDoor"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -119,
+          "max": 0
+        },
+        {
+          "name": "Sails",
+          "parts": [
+            "HarvestMill_Sails"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "min": 0,
+          "max": 360
+        }
+      ],
       "pivots": {
-        "HarvestMill_Rotor": [
+        "HarvestMill_Floor": [
+          -0.0,
+          0.2135,
+          1.3466
+        ],
+        "HarvestMill_Wall1": [
+          -4.2177,
+          4.0545,
+          -2.8711
+        ],
+        "HarvestMill_Wall2": [
+          -5.9647,
+          4.0545,
+          1.3466
+        ],
+        "HarvestMill_Wall3": [
+          -4.2177,
+          4.0545,
+          5.5643
+        ],
+        "HarvestMill_Wall4": [
+          -0.0,
+          4.0545,
+          7.3114
+        ],
+        "HarvestMill_Wall5": [
+          4.2177,
+          4.0545,
+          5.5643
+        ],
+        "HarvestMill_Wall6": [
+          5.9647,
+          4.0545,
+          1.3466
+        ],
+        "HarvestMill_Wall7": [
+          4.2177,
+          4.0545,
+          -2.8711
+        ],
+        "HarvestMill_LeftDoor": [
+          2.249,
+          0.4405,
+          -5.8611
+        ],
+        "HarvestMill_RightDoor": [
+          -2.249,
+          0.4405,
+          -5.8611
+        ],
+        "HarvestMill_Millstones": [
+          -0.312,
+          1.1985,
+          4.0356
+        ],
+        "HarvestMill_Deck": [
+          -0.0,
+          7.7765,
+          1.3466
+        ],
+        "HarvestMill_Sails": [
           0.0,
-          7.0175,
-          -1.9409
+          16.3665,
+          -6.3014
         ]
       }
     }

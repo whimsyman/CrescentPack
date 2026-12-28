@@ -1,15 +1,23 @@
 {
-  "about": "Sword against sword. Two struck blades a little apart in pitch beat against each other, a scrape of bright noise sells the friction, and the ring is long but quiet so it never piles up in a fight.",
+  "about": "A low hollow steel plate struck near the rim. Distinct from a successful parry, with a lower ring and a rattling tail.",
   "spec": {
+    "mono": true,
     "variants": 4,
-    "room": 0.2,
-    "punch": 0.2,
+    "punch": 0.24,
+    "highpass": 52,
+    "peakDb": -5,
+    "room": 0.228,
+    "seed": 4256,
     "layers": [
-      {"wave": "noise", "time": 0.025, "attack": 0.0005, "decay": 0.02, "high": 3000, "volume": 0.7},
-      {"wave": "struck", "material": "blade", "time": 0.9, "pitch": 1240, "decay": 0.6, "volume": 0.8},
-      {"wave": "struck", "material": "metal", "time": 0.7, "pitch": 873, "decay": 0.4, "volume": 0.45, "pan": -0.2},
-      {"wave": "noise", "time": 0.12, "start": 0.01, "attack": 0.01, "decay": 0.1, "low": 9000, "high": 4200, "peak": 0.6, "volume": 0.3, "wide": 0.4},
-      {"wave": "sine", "time": 0.09, "attack": 0.001, "pitch": [260, 110], "decay": 0.08, "volume": 0.5}
+      {"wave":"struck","start":0,"time":0.284,"volume":0.45732,"material":"blade","pitch":352,"decay":0.27320799999999995,"attack":0.0006,"low":6634,"drive":0.34},
+      {"wave":"struck","start":0.002,"time":0.164,"volume":0.36926,"material":"metal","pitch":218,"decay":0.157768,"low":5078,"attack":0.001},
+      {"wave":"fracture","start":0.004,"time":0.091,"volume":0.34558,"material":"metal","pitch":1884,"grain":82,"ringTime":0.062,"high":1269,"low":8836,"bounces":0,"curve":3.8},
+      {"wave":"noise","start":0,"time":0.045,"volume":0.53872,"high":1431,"low":11462,"attack":0.0005,"curve":4.41},
+      {"wave":"struck","start":0.001,"time":0.627,"volume":0.538,"material":"metal","pitch":233,"decay":0.603174,"attack":0.0008,"low":4670},
+      {"wave":"struck","start":0.014,"time":0.416,"volume":0.276,"material":"metal","pitch":594,"decay":0.400192,"low":4711,"high":513},
+      {"wave":"rumble","start":0,"time":0.214,"volume":0.487,"low":[714,137],"high":67,"drive":0.4,"curve":5.8},
+      {"wave":"fracture","start":0.021,"time":0.279,"volume":0.372,"material":"metal","pitch":1157,"grain":54,"ringTime":0.106,"jitter":0.009,"low":6123,"scatter":0.81,"bounces":3},
+      {"wave":"rustle","start":0.031,"time":0.175,"volume":0.233,"pitch":[2593,795],"grain":117,"attack":0.017,"curve":1.35,"low":3781,"jitter":0.018}
     ]
   }
 }

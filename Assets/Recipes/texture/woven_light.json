@@ -1,0 +1,12 @@
+{
+  "about": "Interleaved strands with short interruptions. Lay one narrow glowing thread beside an opaque path.",
+  "spec": {
+    "shape": "threads",
+    "size": 512,
+    "points": 5,
+    "width": 0.441,
+    "rough": 0.728,
+    "seed": 38,
+    "color": "#c6b0ff"
+  }
+}

@@ -1,56 +1,25 @@
 {
-  "about": "Two blades glance at a high angle, a spark fractures and the metallic after-ring hangs behind the next move.",
+  "about": "An interrupted sword swing. Two blades bite, a thin bright ring hangs in the air and a few sparks spit off the guard.",
   "spec": {
-    "variants": 3,
     "mono": true,
-    "peakDb": -4,
-    "room": 0.22,
-    "punch": 0.19,
-    "seed": 9486,
+    "variants": 3,
+    "punch": 0.156,
+    "highpass": 52,
+    "peakDb": -4.4,
+    "room": 0.409,
+    "seed": 3216,
     "layers": [
-      {
-        "wave": "struck",
-        "time": 0.729,
-        "volume": 0.91,
-        "material": "blade",
-        "decay": 0.6998399999999999,
-        "pitch": 807
-      },
-      {
-        "wave": "struck",
-        "time": 0.32,
-        "volume": 0.53,
-        "material": "metal",
-        "decay": 0.3072,
-        "pitch": 391,
-        "start": 0.008
-      },
-      {
-        "wave": "noise",
-        "time": 0.064,
-        "volume": 0.88,
-        "high": 1613,
-        "low": 11020
-      },
-      {
-        "wave": "crackle",
-        "time": 0.238,
-        "volume": 0.43,
-        "high": 1103,
-        "low": 7678,
-        "grain": 166,
-        "start": 0.012
-      },
-      {
-        "wave": "sine",
-        "time": 0.123,
-        "volume": 0.29,
-        "drive": 1.6,
-        "pitch": [
-          329,
-          91
-        ]
-      }
+      {"wave":"struck","start":0,"time":0.284,"volume":0.57474,"material":"blade","pitch":634,"decay":0.27320799999999995,"attack":0.0006,"low":6634,"drive":0.34},
+      {"wave":"struck","start":0.002,"time":0.164,"volume":0.46407000000000004,"material":"metal","pitch":392,"decay":0.157768,"low":5078,"attack":0.001},
+      {"wave":"fracture","start":0.004,"time":0.091,"volume":0.43431000000000003,"material":"metal","pitch":1884,"grain":82,"ringTime":0.062,"high":1269,"low":8836,"bounces":0,"curve":3.8},
+      {"wave":"noise","start":0,"time":0.045,"volume":0.67704,"high":1431,"low":11462,"attack":0.0005,"curve":4.41},
+      {"wave":"rumble","start":0,"time":0.224,"volume":0.675,"low":[411,157],"high":41,"drive":0.746,"attack":0.001,"curve":5.21},
+      {"wave":"struck","start":0.006,"time":0.715,"volume":0.364,"material":"blade","pitch":1092,"decay":1.324,"attack":0.005,"high":738,"low":7246,"curve":1.566},
+      {"wave":"struck","start":0.011,"time":0.572,"volume":0.231,"material":"blade","pitch":1079,"decay":0.898,"high":1176,"low":5631,"curve":2.18},
+      {"wave":"rustle","start":0.005,"time":0.137,"volume":0.433,"pitch":3737,"grain":217,"attack":0.004,"curve":1.35,"high":1637,"low":8587,"ringTime":0.021},
+      {"wave":"rush","start":0.01,"time":0.219,"volume":0.617,"pitch":[2163,3867,1890],"attack":0.014,"hold":0.05475,"curve":1.28,"closest":0.206,"high":427,"low":7143},
+      {"wave":"fracture","start":0.041,"time":0.314,"volume":0.347,"material":"metal","pitch":2917,"grain":34,"ringTime":0.103,"scatter":0.837,"bounces":2,"high":1883,"low":9975,"jitter":0.006},
+      {"wave":"struck","start":0.046,"time":0.461,"volume":0.151,"material":"metal","pitch":1842,"decay":0.443482,"high":1827,"jitter":0.008,"low":6349}
     ]
   }
 }

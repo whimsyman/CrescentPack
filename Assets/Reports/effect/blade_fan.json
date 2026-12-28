@@ -1,72 +1,149 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 52,
+  "sweepBeamsReduced": 33,
   "schema": 1,
-  "duration": 0.87,
+  "duration": 0.614,
   "loop": false,
   "samples": [
-    0.0359,
-    0.0949,
-    0.1456,
-    0.1962,
-    0.2595,
-    0.3987,
-    0.6224
+    0.018,
+    0.048,
+    0.094,
+    0.142,
+    0.212,
+    0.315,
+    0.426
   ],
-  "peakParticles": 28,
-  "emitted": 28,
+  "peakParticles": 40,
+  "emitted": 40,
   "debris": 0,
   "textures": 4,
-  "whiteFraction": 0.0001,
-  "daylightFraction": 0.0791,
-  "overdraw": 0.1908,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 29,
+  "reviewProps": 0,
+  "whiteFraction": 0.011,
+  "daylightFraction": 0.2252,
+  "overdraw": 0.1983,
   "review": [],
   "timeline": [
     {
-      "kind": "card",
-      "name": "arc",
-      "start": 0.035,
-      "end": 0.285
-    },
-    {
-      "kind": "particles",
-      "name": "shard",
-      "start": 0.08,
-      "end": 0.43
-    },
-    {
-      "kind": "card",
-      "name": "arc",
+      "kind": "sweep",
+      "name": "Amethyst descent",
       "start": 0,
-      "end": 0.26
+      "end": 0.471,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Plum echo",
+      "start": 0.036,
+      "end": 0.439,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Brighter vein",
+      "start": 0.024,
+      "end": 0.342,
+      "minQuality": 0.686
+    },
+    {
+      "kind": "sweep",
+      "name": "Fine return",
+      "start": 0.058,
+      "end": 0.454,
+      "minQuality": 0.634
     },
     {
       "kind": "card",
-      "name": "arc",
-      "start": 0.055,
-      "end": 0.315
+      "name": "Leading point",
+      "start": 0,
+      "end": 0.1567,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "arc",
-      "start": 0.11,
-      "end": 0.37
-    },
-    {
-      "kind": "card",
-      "name": "streak",
-      "start": 0.14,
-      "end": 0.285
-    },
-    {
-      "kind": "particles",
-      "name": "spark",
-      "start": 0.16,
-      "end": 0.87
+      "name": "Leading point spill",
+      "start": 0,
+      "end": 0.1567,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
-      "start": 0.15,
-      "end": 0.37
+      "name": "Leading point bounce",
+      "start": 0,
+      "end": 0.1567,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Edge catches light",
+      "start": 0.044,
+      "end": 0.162,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Target glint",
+      "start": 0.073,
+      "end": 0.253,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "At the guard",
+      "start": 0.135,
+      "end": 0.314,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Falling flakes",
+      "start": 0.046,
+      "end": 0.47,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Dark Falling flakes",
+      "start": 0.046,
+      "end": 0.503,
+      "minQuality": 0.69
+    },
+    {
+      "kind": "particles",
+      "name": "Interference sparks",
+      "start": 0.091,
+      "end": 0.462,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Light returning from ground",
+      "start": 0.095,
+      "end": 0.408,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0,
+      "end": 0,
+      "minQuality": 0
     }
   ]
 }

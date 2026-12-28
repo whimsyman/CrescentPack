@@ -1,0 +1,163 @@
+{
+  "models": [
+    {
+      "name": "MasonsHammer",
+      "dims": [
+        1.066,
+        0.616,
+        2.485
+      ],
+      "tris": 1944,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "BasaltPick",
+      "dims": [
+        1.307,
+        0.44,
+        3.087
+      ],
+      "tris": 1728,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "WoodcutAxe",
+      "dims": [
+        0.99,
+        0.44,
+        3.047
+      ],
+      "tris": 1970,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "KestrelSword",
+      "dims": [
+        1.076,
+        0.344,
+        4.784
+      ],
+      "tris": 1508,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "StitchKnife",
+      "dims": [
+        0.64,
+        0.344,
+        2.313
+      ],
+      "tris": 1352,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "RiverRod",
+      "dims": [
+        0.499,
+        0.515,
+        4.894
+      ],
+      "tris": 2890,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "CloverTonic",
+      "dims": [
+        0.724,
+        0.797,
+        0.886
+      ],
+      "tris": 1634,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "PeregrineBow",
+      "dims": [
+        0.854,
+        0.28,
+        3.901
+      ],
+      "tris": 1584,
+      "collide": "none",
+      "extra": {},
+      "collision": {
+        "PeregrineBow_RestString": "none"
+      },
+      "pivots": {
+        "PeregrineBow_RestString": [
+          -0.417,
+          0.0,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "SunPike",
+      "dims": [
+        0.534,
+        0.324,
+        8.185
+      ],
+      "tris": 1492,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "ReefStaff",
+      "dims": [
+        0.709,
+        0.436,
+        8.185
+      ],
+      "tris": 1624,
+      "collide": "none",
+      "extra": {
+        "ReefStaff_Glow": {
+          "color": "#8aead9",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "pivots": {}
+    },
+    {
+      "name": "WayfarerSpade",
+      "dims": [
+        0.938,
+        0.316,
+        3.617
+      ],
+      "tris": 1408,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    },
+    {
+      "name": "OrchardSnips",
+      "dims": [
+        0.773,
+        0.28,
+        1.385
+      ],
+      "tris": 836,
+      "collide": "none",
+      "extra": {},
+      "pivots": {}
+    }
+  ]
+}

@@ -7,8 +7,29 @@
         423.4499,
         100.822
       ],
-      "tris": 42847,
-      "pivots": {},
+      "tris": 118135,
+      "pivots": {
+        "Lake_TarnCabin_Door": [
+          10.8227,
+          6.86,
+          -2.929
+        ],
+        "Lake_LogSaw_Axe": [
+          23.7388,
+          8.4442,
+          -8.9089
+        ],
+        "Lake_AshSkiff_OarL": [
+          -12.5198,
+          1.0429,
+          -25.9036
+        ],
+        "Lake_AshSkiff_OarR": [
+          -11.7222,
+          1.0429,
+          -26.1324
+        ]
+      },
       "extra": {
         "Lake_Water1": {
           "material": "Glass",
@@ -18,17 +39,44 @@
       },
       "collide": "none",
       "collision": {
+        "Lake_TarnCabin_Back": "box",
+        "Lake_TarnCabin_Deck": "box",
+        "Lake_TarnCabin_Door": "hull",
+        "Lake_TarnCabin_East": "box",
+        "Lake_TarnCabin_Foundation": "box",
+        "Lake_TarnCabin_FrontA": "box",
+        "Lake_TarnCabin_FrontB": "box",
+        "Lake_TarnCabin_Lintel": "box",
+        "Lake_TarnCabin_Mesh": "none",
+        "Lake_TarnCabin_PorchWood": "hull",
+        "Lake_TarnCabin_RailA": "fit",
+        "Lake_TarnCabin_RailB": "fit",
+        "Lake_TarnCabin_Step1": "box",
+        "Lake_TarnCabin_Step2": "box",
+        "Lake_TarnCabin_Step3": "box",
+        "Lake_TarnCabin_Stove": "hull",
+        "Lake_TarnCabin_StoveWood": "hull",
+        "Lake_TarnCabin_West": "box",
+        "Lake_TarnCabin_WindowSeat": "box",
+        "Lake_LogSaw_Axe": "none",
+        "Lake_LogSaw_Mesh": "none",
+        "Lake_DriftPier_Deck": "box",
+        "Lake_DriftPier_Mesh": "none",
+        "Lake_AshSkiff_Mesh": "none",
+        "Lake_AshSkiff_OarL": "none",
+        "Lake_AshSkiff_OarR": "none",
         "Lake_Hillside1": "fit",
         "Lake_Horizon1": "none",
         "Lake_Water1": "none",
         "Lake_Ripple1": "none",
-        "Lake_Cabin1": "fit",
-        "Lake_Timber1": "none",
         "Lake_Forest1": "none",
         "Lake_Forest2": "none",
+        "Lake_Forest3": "none",
+        "Lake_Forest4": "none",
+        "Lake_Forest5": "none",
+        "Lake_Forest6": "none",
         "Lake_Rock1": "fit",
-        "Lake_Pier1": "fit",
-        "Lake_Boat1": "none"
+        "Lake_Timber1": "none"
       }
     }
   ]

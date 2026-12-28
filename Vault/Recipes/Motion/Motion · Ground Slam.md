@@ -14,7 +14,7 @@ A two-fisted slam. The body stretches tall before it drops, because contrast bet
 
 ## Pose review
 
-Inspect RightUpperArm at the fastest turn. The largest sampled change is 53.5°. Peak speed occurs near 0.617 s. The preview rig reports 0.192 studs of floor penetration. Check contact again on the target avatar.
+Inspect LeftUpperLeg at the fastest turn. The largest sampled change is 58.2°. Peak speed occurs near 0.617 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 

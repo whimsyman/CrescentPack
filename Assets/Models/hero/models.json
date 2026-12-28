@@ -3,28 +3,17 @@
     {
       "name": "greatsword",
       "dims": [
-        2.8395,
-        0.7,
-        7.9
+        2.364,
+        0.887,
+        7.015
       ],
-      "tris": 7182,
+      "tris": 5228,
       "collide": "none",
-      "pivots": {
-        "greatsword_Glow": [
-          0.0,
-          1.548,
-          -0.0
-        ],
-        "greatsword": [
-          0.0,
-          1.548,
-          -0.0
-        ]
-      },
+      "pivots": {},
       "extra": {
         "greatsword_Glow": {
+          "color": "#86f6fa",
           "material": "Neon",
-          "color": "#7fe0ff",
           "transparency": 0
         }
       }
@@ -32,118 +21,225 @@
     {
       "name": "oak_tree",
       "dims": [
-        7.2326,
-        5.9733,
-        10.7065
+        13.0661,
+        11.2303,
+        11.214
       ],
-      "tris": 9170,
-      "collide": "hull",
+      "tris": 8446,
+      "collide": "none",
       "pivots": {},
-      "extra": {}
+      "extra": {},
+      "collision": {
+        "Trunk": "hull"
+      }
     },
     {
       "name": "pet_dragon",
       "dims": [
-        2.5657,
-        2.4811,
-        2.7658
+        4.2685,
+        3.7974,
+        3.3136
       ],
-      "tris": 6392,
+      "tris": 4416,
       "collide": "none",
       "pivots": {
-        "WingL": [
-          -0.28,
-          1.3317,
-          0.1204
+        "Port": [
+          0.557,
+          1.189,
+          0.2187
         ],
-        "WingR": [
-          0.28,
-          1.3317,
-          0.1204
+        "Starboard": [
+          -0.557,
+          1.189,
+          0.2187
         ]
       },
-      "extra": {}
+      "extra": {},
+      "motions": [
+        {
+          "name": "Port",
+          "parts": [
+            "Port"
+          ],
+          "kind": "swing",
+          "axis": [
+            0.0,
+            -0.0,
+            -1.0
+          ],
+          "min": -16,
+          "max": 18
+        },
+        {
+          "name": "Starboard",
+          "parts": [
+            "Starboard"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "min": -16,
+          "max": 18
+        }
+      ]
     },
     {
       "name": "plasma_blaster",
       "dims": [
-        5.055,
-        0.9761,
-        2.23
+        5.0162,
+        0.973,
+        2.269
       ],
-      "tris": 8148,
+      "tris": 6340,
       "collide": "none",
       "pivots": {
-        "Trigger": [
-          -0.5175,
-          1.02,
-          0.0981
+        "Cell_Glow": [
+          1.139,
+          0.734,
+          0.0
         ],
-        "plasma_blaster_Glow": [
-          -0.9925,
-          0.534,
-          0.0981
-        ],
-        "plasma_blaster": [
-          -0.9925,
-          0.534,
-          0.0981
+        "Cell": [
+          1.139,
+          0.734,
+          0.0
         ]
       },
       "extra": {
         "plasma_blaster_Glow": {
+          "color": "#57e6f4",
           "material": "Neon",
-          "color": "#4fe3ff",
+          "transparency": 0
+        },
+        "plasma_blaster_2_Glow": {
+          "color": "#c3ffff",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "plasma_blaster_3_Glow": {
+          "color": "#ff9145",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "Cell_Glow": {
+          "color": "#57e6f4",
+          "material": "Neon",
           "transparency": 0
         }
-      }
+      },
+      "motions": [
+        {
+          "name": "Cell",
+          "parts": [
+            "Cell_Glow",
+            "Cell"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        }
+      ]
     },
     {
       "name": "street_lantern",
       "dims": [
-        2.388,
-        1.58,
-        6.7357
+        3.23,
+        1.346,
+        7.99
       ],
-      "tris": 3954,
-      "collide": "hull",
+      "tris": 3088,
+      "collide": "none",
       "pivots": {
-        "Lamp_Glow": [
-          -0.754,
-          5.9757,
-          0.0023
+        "Lantern": [
+          -1.891,
+          6.885,
+          -0.0
         ],
-        "Lamp": [
-          -0.754,
-          5.9757,
-          0.0023
+        "Lantern_Glass": [
+          -1.891,
+          6.885,
+          -0.0
+        ],
+        "Lantern_Glow": [
+          -1.891,
+          6.885,
+          -0.0
         ]
       },
       "extra": {
-        "Lamp_Glow": {
+        "Lantern_Glass": {
+          "color": "#ffda86",
+          "material": "Glass",
+          "transparency": 0.55
+        },
+        "Lantern_Glow": {
+          "color": "#ffe390",
           "material": "Neon",
-          "color": "#ffb648",
           "transparency": 0
         }
-      }
+      },
+      "collision": {
+        "Post": "hull"
+      },
+      "motions": [
+        {
+          "name": "Lantern",
+          "parts": [
+            "Lantern",
+            "Lantern_Glass",
+            "Lantern_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            0.0,
+            -0.0,
+            -1.0
+          ],
+          "min": -17,
+          "max": 17
+        }
+      ]
     },
     {
       "name": "treasure_chest",
       "dims": [
         4.84,
-        3.096,
-        2.8927
+        3.142,
+        2.9016
       ],
-      "tris": 7884,
+      "tris": 9852,
       "collide": "hull",
       "pivots": {
         "Lid": [
           -0.0,
           1.733,
-          1.44
+          1.463
         ]
       },
-      "extra": {}
+      "extra": {},
+      "motions": [
+        {
+          "name": "Lid",
+          "parts": [
+            "Lid"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -108,
+          "max": 0
+        }
+      ]
     }
   ]
 }

@@ -1,25 +1,33 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "A grounded cyan seal expands on contact, followed by ascending square motes and a single star."
+summary: "A cyan checkpoint catches beneath the feet. Two arcs light the pad. A folded mark rises above the head and the corners shed square fragments. Play at the saved position."
 ---
 # Effect · Checkpoint
 
-A grounded cyan seal expands on contact, followed by ascending square motes and a single star.
+A cyan checkpoint catches beneath the feet. Two arcs light the pad. A folded mark rises above the head and the corners shed square fragments. Play at the saved position.
 
-**Lifetime** 1.21 s · **Peak particles** 24 · **Layers** 6 · **Textures** 5
+**Lifetime** 1.30 s · **Peak particles** 26 · **Layers** 14 · **Textures** 5
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| rune | card | 0 | 1.2 |
-| ring | card | 0.055 | 1.111 |
-| square | particles | 0.06 | 1.21 |
-| star | card | 0.31 | 1.16 |
-| glow | card | 0.355 | 1.055 |
-| light | light | 0.16 | 0.82 |
+| Seal | card | 0 | 1.231 |
+| Release | sweep | 0.017 | 0.591 |
+| Lock -1 | sweep | 0.069 | 0.745 |
+| Blocks -1 | particles | 0.134 | 1.297 |
+| Chime -1 | card | 0.387 | 0.83 |
+| Lock 1 | sweep | 0.069 | 0.745 |
+| Blocks 1 | particles | 0.134 | 1.297 |
+| Chime 1 | card | 0.444 | 0.887 |
+| Saved rim | card | 0.252 | 1.24 |
+| Saved shade | card | 0.252 | 1.24 |
+| Saved face | card | 0.252 | 1.24 |
+| Tip | card | 0.341 | 1.028 |
+| Aura | card | 0.297 | 1.138 |
+| Halo | light | 0.077 | 0.994 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 24 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.11% in the preview. The renderer counted 26 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

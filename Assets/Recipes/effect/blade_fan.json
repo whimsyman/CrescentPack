@@ -1,291 +1,49 @@
 {
-  "about": "Three thin slash planes converge on one point. A compact cut leaves the target readable throughout.",
+  "about": "A single overhead sword strike. Three tapered strokes separate as the blade clears the target. Place at the feet at CutStart.",
   "spec": {
-    "layers": [
-      {
-        "kind": "card",
-        "name": "arc",
-        "texture": "arc",
-        "start": 0.035,
-        "time": 0.25,
-        "at": [
-          0,
-          2.5,
-          -2.7
-        ],
-        "size": [
-          7.5,
-          5.5
-        ],
-        "grow": [
-          0.62,
-          1,
-          1.1
-        ],
-        "color": "#381e59",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0,
-        "face": "camera",
-        "spin": 112,
-        "rotation": 48
-      },
-      {
-        "kind": "particles",
-        "name": "shard",
-        "texture": "shard",
-        "start": 0.08,
-        "time": 0.2,
-        "at": [
-          0,
-          2.5,
-          -2.7
-        ],
-        "count": 11,
-        "color": "#8e64d7",
-        "light": 0.18,
-        "life": [
-          0.17,
-          0.35
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          0.7,
-          0.8,
-          0.2
-        ],
-        "speed": [
-          5,
-          13
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          -22,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "area": [
-          4,
-          1,
-          1
-        ]
-      },
-      {
-        "kind": "card",
-        "name": "arc",
-        "texture": "arc",
-        "start": 0.0,
-        "time": 0.26,
-        "at": [
-          0,
-          2.5,
-          -2.7
-        ],
-        "size": [
-          6,
-          4.3
-        ],
-        "grow": [
-          0.6,
-          1,
-          1.04
-        ],
-        "color": "#8e64d7",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "camera",
-        "spin": 112,
-        "rotation": -78,
-        "ease": "out"
-      },
-      {
-        "kind": "card",
-        "name": "arc",
-        "texture": "arc",
-        "start": 0.055,
-        "time": 0.26,
-        "at": [
-          0,
-          2.5,
-          -2.7
-        ],
-        "size": [
-          6,
-          4.3
-        ],
-        "grow": [
-          0.6,
-          1,
-          1.04
-        ],
-        "color": "#f46baf",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "camera",
-        "spin": 112,
-        "rotation": 48,
-        "ease": "out"
-      },
-      {
-        "kind": "card",
-        "name": "arc",
-        "texture": "arc",
-        "start": 0.11,
-        "time": 0.26,
-        "at": [
-          0,
-          2.5,
-          -2.7
-        ],
-        "size": [
-          6,
-          4.3
-        ],
-        "grow": [
-          0.6,
-          1,
-          1.04
-        ],
-        "color": "#ffb334",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "camera",
-        "spin": 112,
-        "rotation": 150,
-        "ease": "out"
-      },
-      {
-        "kind": "card",
-        "name": "streak",
-        "texture": "streak",
-        "start": 0.14,
-        "time": 0.145,
-        "at": [
-          0,
-          2.5,
-          -2.7
-        ],
-        "size": [
-          1.2,
-          7
-        ],
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#dcf8ff",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "camera",
-        "rotation": -35
-      },
-      {
-        "kind": "particles",
-        "name": "spark",
-        "texture": "spark",
-        "start": 0.16,
-        "time": 0.2,
-        "at": [
-          0,
-          2.5,
-          -2.7
-        ],
-        "count": 17,
-        "color": [
-          "#dcf8ff",
-          "#f46baf"
-        ],
-        "light": 0.67,
-        "life": [
-          0.38,
-          0.71
-        ],
-        "rotation": 0,
-        "spin": 0,
-        "size": [
-          0.5,
-          0.35,
-          0
-        ],
-        "speed": [
-          5,
-          13
-        ],
-        "spread": 120,
-        "gravity": [
-          0,
-          -7,
-          0
-        ],
-        "drag": 2,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "face": "velocity",
-        "squash": 0.75
-      },
-      {
-        "kind": "light",
-        "start": 0.15,
-        "time": 0.22,
-        "at": [
-          0,
-          2.5,
-          -2.7
-        ],
-        "color": "#f46baf",
-        "brightness": 1.4,
-        "range": 11,
-        "fade": [
-          0,
-          0.54,
-          1
-        ]
-      }
-    ],
+    "length": 0.614,
+    "motion": {
+      "pose": "sword_strike",
+      "start": 0.36667,
+      "time": 0.168
+    },
     "view": {
-      "person": false,
-      "distance": 7.45,
       "look": [
-        0,
-        2.5,
-        -2.7
-      ]
-    }
+        0.16,
+        3.687,
+        -1.14
+      ],
+      "distance": 11.46,
+      "angle": 74,
+      "rise": 9,
+      "samples": [
+        0.018,
+        0.048,
+        0.094,
+        0.142,
+        0.212,
+        0.315,
+        0.426
+      ],
+      "backAngle": -25,
+      "backRise": 23
+    },
+    "layers": [
+      {"kind":"sweep","name":"Amethyst descent","start":0,"time":0.471,"pattern":"blade","width":2.09,"color":["#d78afa","#b32ed4","#8516b9","#381456"],"trace":[0,0.933],"move":[-0.868,-0.694,-0.917],"ease":"in","ink":"#21092b","edge":"#ffeeff","release":0.173,"size":[[0,0.27],[0.22,1],[0.54,0.87],[0.81,0.39],[1,0]],"fade":[[0,0.16],[0.151,0.09],[0.384,0.064],[0.68,0.29],[0.89,0.85],[1,1]]},
+      {"kind":"sweep","name":"Plum echo","start":0.036,"time":0.403,"pattern":"wind","width":0.651,"color":["#c652ff","#924ddd","#6446b2"],"edge":"#ecb1f8","trace":[0.075,0.891],"inset":2.003,"release":0.131,"move":[-0.317,-0.67,-0.943],"ease":"in","size":[0.14,1,0.885,0.21,0],"fade":[0.203,0.102,0.32,1]},
+      {"kind":"sweep","name":"Brighter vein","start":0.024,"time":0.318,"pattern":"strand","width":0.076,"color":["#fff4ff","#dfacff","#9672ff","#6336cf"],"trace":[0.114,0.743],"inset":-0.491,"move":[0.196,0.592,-0.793],"ease":"in","release":0.133,"size":[0.23,1,0.76,0.4,0],"fade":[0.04,0,0.29,1],"minQuality":0.686},
+      {"kind":"sweep","name":"Fine return","start":0.058,"time":0.396,"pattern":"strand","width":0.095,"color":["#fff4ff","#dfacff","#9672ff","#6336cf"],"trace":[0.257,0.918],"inset":2.929,"move":[-0.17,-0.423,-0.556],"ease":"in","release":0.169,"size":[0.23,1,0.76,0.4,0],"fade":[0.04,0,0.29,1],"minQuality":0.634},
+      {"kind":"card","name":"Leading point","start":0,"time":0.15674,"face":"camera","texture":"gleam","size":[2.04,1.93],"color":"#fff1ff","trace":[0,0.933],"rotation":-16,"spin":39,"brightness":2.1,"grow":[0.44,1,0.84,0.63],"fade":[0.114,0.014,0.029,0.211]},
+      {"kind":"card","name":"Leading point spill","start":0,"time":0.15674,"face":"camera","texture":"glow","size":2.17,"color":"#e386ff","trace":[0,0.933],"brightness":1.58,"fade":[0.53,0.37,0.29,0.39]},
+      {"kind":"light","name":"Leading point bounce","start":0,"time":0.15674,"color":"#a356f3","brightness":5.83,"range":6.64,"fade":[0.19,0.08,0.014,0.17],"trace":[0,0.933],"inset":2.27},
+      {"kind":"card","name":"Edge catches light","start":0.044,"time":0.118,"face":"camera","texture":"gleam","size":2.241,"color":"#fff3ff","trace":[0.292,0.292],"inset":-0.274,"rotation":27,"spin":7,"brightness":2.83,"grow":[[0,0.07],[0.16,1],[0.346,0.811],[1,0]],"fade":[0,0.15,0.27,1]},
+      {"kind":"card","name":"Target glint","start":0.073,"time":0.18,"face":"camera","texture":"gleam","size":2.162,"color":"#fff3ff","trace":[0.559,0.559],"inset":-0.07,"rotation":8,"spin":7,"brightness":2.83,"grow":[[0,0.07],[0.16,1],[0.346,0.811],[1,0]],"fade":[0,0.15,0.27,1]},
+      {"kind":"card","name":"At the guard","start":0.135,"time":0.179,"face":"camera","texture":"gleam","size":1.874,"color":"#fff3ff","trace":[0.869,0.869],"inset":0.91,"rotation":34,"spin":7,"brightness":2.83,"grow":[[0,0.07],[0.16,1],[0.346,0.811],[1,0]],"fade":[0,0.15,0.27,1]},
+      {"kind":"particles","name":"Falling flakes","start":0.046,"time":0.108,"texture":"quill","count":0,"life":[0.125,0.316],"speed":[3,17],"size":[0.331,0.23,0.064,0],"color":["#fff1fe","#ff94ef","#bd52f6","#4f32b2"],"rate":129,"trace":[0.274,0.917],"inset":-0.117,"spread":[43,49],"direction":"left","rotation":[11,173],"spin":[-317,341],"gravity":[0,-14,0],"drag":3.13,"brightness":1.61,"fade":[0,0.03,0.318,1]},
+      {"kind":"particles","name":"Dark Falling flakes","start":0.046,"time":0.108,"texture":"shard","count":0,"life":[0.174,0.349],"speed":[2,11],"size":[0.415,0.29,0.054,0],"color":["#492266","#1c092b","#0c0611"],"rate":89,"trace":[0.274,0.917],"inset":0.074,"spread":[47,52],"direction":"left","rotation":[18,159],"spin":[-264,311],"gravity":[0,-23,0],"drag":2.91,"light":0,"fade":[0,0.09,0.42,1],"minQuality":0.69},
+      {"kind":"particles","name":"Interference sparks","start":0.091,"texture":"gleam","count":18,"life":[0.136,0.371],"speed":[4,24],"size":[0.415,0.174,0.062,0],"color":["#fff4ff","#e785ff","#8643ec"],"trace":[0.612,0.612],"inset":0.647,"rotation":[-44,65],"spin":[-115,144],"spread":[57,74],"direction":"down","gravity":[0,-20,0],"drag":4.194,"brightness":1.71,"fade":[0,0.074,0.216,1]},
+      {"kind":"light","name":"Light returning from ground","start":0.095,"time":0.313,"at":[-1.4,1.471,-3.16],"color":"#b140ff","brightness":3.75,"range":7.91,"fade":[0,0.5,1]},
+      {"kind":"sound","sound":"SwordWhoosh","start":0,"volume":0.63,"pitch":1}
+    ]
   }
 }

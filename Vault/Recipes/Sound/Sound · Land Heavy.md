@@ -1,12 +1,12 @@
 ---
 tags: ["assets", "recipe", "sound"]
-summary: "A two-foot landing with a body thump, gritty sole contact and a short cloth tail. Increase volume with fall speed."
+summary: "Heavy boots land slightly apart on rock. A delayed fold of clothing settles over a few dislodged stones."
 ---
 # Sound · Land Heavy
 
-A two-foot landing with a body thump, gritty sole contact and a short cloth tail. Increase volume with fall speed.
+Heavy boots land slightly apart on rock. A delayed fold of clothing settles over a few dislodged stones.
 
-**Duration** 0.45 s · **Takes** 4 · **Peak** -4.0 dBFS · **Format** Mono WAV
+**Duration** 0.67 s · **Takes** 4 · **Peak** -4.5 dBFS · **Format** Mono WAV
 
 ## Linked actions
 
@@ -16,24 +16,30 @@ A two-foot landing with a body thump, gritty sole contact and a short cloth tail
 
 | Take | Time (s) | Peak (dBFS) | RMS (dBFS) | Mono change (dB) | Onset (ms) | Seam ratio |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 0.445 | -4 | -12.114 | 0 | 0.136 | 0 |
-| 2 | 0.435 | -4 | -11.772 | 0 | 0.181 | 0 |
-| 3 | 0.424 | -4 | -12.225 | -0 | 0.272 | 0 |
-| 4 | 0.453 | -4 | -11.879 | 0 | 0.249 | 0 |
+| 1 | 0.665 | -4.5 | -18.319 | 0 | 0.113 | 0 |
+| 2 | 0.683 | -4.5 | -16.927 | -0 | 0.113 | 0 |
+| 3 | 0.682 | -4.5 | -16.566 | 0 | 0.068 | 0 |
+| 4 | 0.665 | -4.5 | -19.417 | 0 | 0.136 | 0 |
 
 ## Layer timing
 
 | Source | Material | Start (s) | Duration (s) | Gain |
 | --- | --- | --- | --- | --- |
-| sine |  | 0 | 0.339 | 0.84 |
-| struck | stone | 0.024 | 0.281 | 0.69 |
-| noise |  | 0 | 0.119 | 0.9 |
-| crackle |  | 0.051 | 0.318 | 0.38 |
-| flutter |  | 0.062 | 0.261 | 0.46 |
-| struck | wood | 0 | 0.183 | 0.741 |
-| noise |  | 0.026 | 0.144 | 0.55 |
+| struck | stone | 0 | 0.415 | 0.83 |
+| struck | stone | 0.002 | 0.327 | 0.511 |
+| rumble |  | 0.001 | 0.281 | 0.541 |
+| noise |  | 0.002 | 0.087 | 0.513 |
+| fracture | stone | 0.008 | 0.284 | 0.876 |
+| rustle |  | 0.042 | 0.274 | 0.418 |
+| rumble |  | 0 | 0.691 | 0.689 |
+| sine |  | 0.003 | 0.281 | 0.481 |
+| rustle |  | 0.009 | 0.237 | 0.602 |
+| rumble |  | 0.03 | 0.234 | 0.379 |
+| struck | stone | 0.034 | 0.271 | 0.549 |
+| rustle |  | 0.055 | 0.32 | 0.411 |
+| fracture | stone | 0.102 | 0.337 | 0.462 |
 
-The latest measured onset is 0.27 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
+The latest measured onset is 0.14 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
 
 ## Files
 

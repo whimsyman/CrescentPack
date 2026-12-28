@@ -20,6 +20,6 @@ A pinprick highlight for coins, pickups or polished metal on a moving hand.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/pearl_glint.json`.
+Source recipe in the pack is `Assets/Recipes/texture/pearl_glint.json`. The matching measurements are in `Assets/Reports/texture/pearl_glint.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

@@ -1,10 +1,10 @@
 ---
 tags: ["assets", "recipe", "cue"]
-summary: "A lumber swing comes through from the right. Chips burst at the foot of the tree on the Hit marker."
+summary: "Drive the long axe edge into the top of a stump, then lift clear of the falling chips."
 ---
 # Cue · Cut Timber
 
-A lumber swing comes through from the right. Chips burst at the foot of the tree on the Hit marker.
+Drive the long axe edge into the top of a stump, then lift clear of the falling chips.
 
 **Motion** Woodcut · **Marker** Hit · 0.50 s · **Visual** Timber Chip · **Sound** Axe Log
 
@@ -16,9 +16,9 @@ A lumber swing comes through from the right. Chips burst at the foot of the tree
 
 | Event | Frame | Time (s) |
 | --- | --- | --- |
-| Hit | 15 | 0.5 |
+| Hit | 30 | 0.5 |
 
-The slowest measured audio onset is 0.34 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
+The slowest measured audio onset is 0.27 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
 
 ## Authored settings
 
@@ -28,15 +28,30 @@ The slowest measured audio onset is 0.34 ms after the cue. Compare that take aga
   "marker": "Hit",
   "effect": "timber_chip",
   "sound": "axe_log",
-  "volume": 0.56,
+  "volume": 0.62,
   "offset": [
+    -0.017,
     0,
-    0,
-    -2.7
+    -3.465
   ],
   "view": {
-    "distance": 10.4,
-    "angle": 53
+    "look": [
+      0,
+      2.991,
+      2.038
+    ],
+    "distance": 9.117,
+    "angle": -73,
+    "rise": 14,
+    "samples": [
+      0.061,
+      0.337,
+      0.458,
+      0.5,
+      0.567,
+      0.713,
+      0.944
+    ]
   }
 }
 ```

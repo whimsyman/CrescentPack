@@ -1,27 +1,27 @@
 ---
 tags: ["assets", "models", "collection"]
-summary: "A riverside forest for path edges and distant slopes. The roots sit at the origin for planting on sloped terrain. Reserve the short ground cover for the foreground."
+summary: "Brookmere. A creek in late summer. Plant trees at their root pivot and leave space under the reaching limbs. Fit the shelf and reeds to the waterline."
 ---
 # Brookmere models
 
-A riverside forest for path edges and distant slopes. The roots sit at the origin for planting on sloped terrain. Reserve the short ground cover for the foreground.
+Brookmere. A creek in late summer. Plant trees at their root pivot and leave space under the reaching limbs. Fit the shelf and reeds to the waterline.
 
 Dimensions are width × height × depth. Collision is a starting choice for the importer. Verify at avatar scale.
 
 | Model | Triangles | Dimensions in studs | Collision |
 |---|---:|---|---|
-| Meadow Elm | 708 | 8.324 × 10.646 × 6.599 studs | none |
-| Flame Maple | 1,100 | 9.271 × 11.424 × 7.236 studs | none |
-| Blush Cherry | 1,608 | 8.324 × 10.295 × 6.864 studs | none |
-| Tall Birch | 1,050 | 5.452 × 13.209 × 5.468 studs | none |
-| River Willow | 1,538 | 9.482 × 9.873 × 8.957 studs | none |
-| Blue Cypress | 1,134 | 4.844 × 11.416 × 4.465 studs | none |
-| Moss Shelf | 1,044 | 5.597 × 4.03 × 3.944 studs | hull |
-| Slate Columns | 680 | 5.194 × 4.932 × 4.261 studs | fit |
-| Bluebells | 1,850 | 2.275 × 2.223 × 1.633 studs | none |
-| Reed Bed | 1,612 | 4.134 × 3.084 × 3.186 studs | none |
-| Forest Fern | 1,160 | 2.17 × 1.96 × 2.225 studs | none |
-| River Stones | 338 | 3.65 × 0.884 × 2.026 studs | none |
+| Meadow Elm | 2,636 | 10.889 × 10.128 × 8.886 studs | none |
+| Flame Maple | 3,414 | 10.234 × 10.739 × 8.171 studs | none |
+| Blush Cherry | 3,868 | 13.06 × 9.439 × 9.784 studs | none |
+| Tall Birch | 2,648 | 5.975 × 13.352 × 4.826 studs | none |
+| River Willow | 3,716 | 11.259 × 9.207 × 8.881 studs | none |
+| Blue Cypress | 2,346 | 4.322 × 12.642 × 4.145 studs | none |
+| Moss Shelf | 704 | 4.67 × 2.432 × 3.739 studs | hull |
+| Slate Columns | 832 | 4.987 × 4.667 × 3.755 studs | fit |
+| Bluebells | 2,048 | 2.801 × 2.298 × 1.66 studs | none |
+| Reed Bed | 1,212 | 3.538 × 3.698 × 2.125 studs | none |
+| Forest Fern | 2,032 | 3.542 × 2.64 × 3.866 studs | none |
+| River Stones | 752 | 4.029 × 1.496 × 2.506 studs | none |
 
 ## Import
 

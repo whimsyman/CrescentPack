@@ -1,0 +1,13 @@
+{
+  "about": "A measured ring with larger cardinal insets and small index marks. Keep the outside radius fixed at the warning boundary.",
+  "spec": {
+    "shape": "dial",
+    "size": 1024,
+    "frames": 1,
+    "points": 12,
+    "width": 0.39,
+    "rough": 0.54,
+    "seed": 23,
+    "color": "#ffd493"
+  }
+}

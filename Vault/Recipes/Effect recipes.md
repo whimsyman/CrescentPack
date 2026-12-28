@@ -1,10 +1,10 @@
 ---
 tags: ["assets", "directory", "vfx"]
-summary: "Choose from 44 original designs. Each entry points to the editable settings in the pack."
+summary: "Choose from 45 original designs. Each entry points to the editable settings in the pack."
 ---
 # Effect recipes
 
-Choose from 44 original designs. Each entry points to the editable settings in the pack.
+Choose from 45 original designs. Each entry points to the editable settings in the pack.
 
 - [[Effect · Air Jump]]
 - [[Effect · Autumn Breeze]]
@@ -33,6 +33,7 @@ Choose from 44 original designs. Each entry points to the editable settings in t
 - [[Effect · Harvest]]
 - [[Effect · Heal]]
 - [[Effect · Hit Impact]]
+- [[Effect · Ice Lance]]
 - [[Effect · Kart Boost]]
 - [[Effect · Level Up]]
 - [[Effect · Lightning Strike]]

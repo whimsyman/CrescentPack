@@ -10,25 +10,18 @@ Dimensions are width × height × depth. Collision is a starting choice for the 
 
 | Model | Triangles | Dimensions in studs | Collision |
 |---|---:|---|---|
-| Northpass Lake | 42,847 | 478.323 × 100.822 × 423.45 studs | By mesh |
+| Northpass Lake | 118,135 | 478.323 × 100.822 × 423.45 studs | By mesh |
 
-## Layer collision
+## Moving parts
 
-Keep the upper scenery clear of the playable shore. Test the boundary between the dock and the hillside before using the scene as a route.
+Use the fitted parent frame and preserve each named mesh. Coordinates below are local X, Y, Z in studs before scaling. See [[Moving parts]].
 
-| Node | Collision |
-| --- | --- |
-| Lake_Hillside1 | fit |
-| Lake_Horizon1 | none |
-| Lake_Water1 | none |
-| Lake_Ripple1 | none |
-| Lake_Cabin1 | fit |
-| Lake_Timber1 | none |
-| Lake_Forest1 | none |
-| Lake_Forest2 | none |
-| Lake_Rock1 | fit |
-| Lake_Pier1 | fit |
-| Lake_Boat1 | none |
+| Model | Node | Pivot |
+| --- | --- | --- |
+| Northpass Lake | Lake_TarnCabin_Door | 10.823 / 6.86 / -2.929 |
+| Northpass Lake | Lake_LogSaw_Axe | 23.739 / 8.444 / -8.909 |
+| Northpass Lake | Lake_AshSkiff_OarL | -12.52 / 1.043 / -25.904 |
+| Northpass Lake | Lake_AshSkiff_OarR | -11.722 / 1.043 / -26.132 |
 
 ## Import
 

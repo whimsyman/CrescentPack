@@ -22,6 +22,6 @@ Five divisions and loose symbols for a potion station seal.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/alchemist.json`.
+Source recipe in the pack is `Assets/Recipes/texture/alchemist.json`. The matching measurements are in `Assets/Reports/texture/alchemist.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

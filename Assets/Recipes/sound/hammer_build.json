@@ -1,47 +1,22 @@
 {
-  "about": "Two densities of wood contact and a short nail ping. Play a single take on each confirmed construction action.",
+  "about": "A builder tapping a new block into position. One loud wood contact and a quieter bounce on the fastener.",
   "spec": {
-    "variants": 4,
     "mono": true,
-    "peakDb": -4,
-    "room": 0.08,
-    "punch": 0.19,
-    "seed": 21369,
+    "variants": 4,
+    "punch": 0.173,
+    "highpass": 52,
+    "peakDb": -6.6,
+    "room": 0.128,
+    "seed": 5537,
     "layers": [
-      {
-        "wave": "struck",
-        "time": 0.223,
-        "volume": 0.82,
-        "material": "wood",
-        "decay": 0.21408,
-        "pitch": 248
-      },
-      {
-        "wave": "struck",
-        "time": 0.356,
-        "volume": 0.38,
-        "material": "metal",
-        "decay": 0.34175999999999995,
-        "pitch": 729,
-        "start": 0.004
-      },
-      {
-        "wave": "noise",
-        "time": 0.094,
-        "volume": 0.67,
-        "high": 430,
-        "low": 6334
-      },
-      {
-        "wave": "sine",
-        "time": 0.097,
-        "volume": 0.36,
-        "drive": 1.6,
-        "pitch": [
-          300,
-          103
-        ]
-      }
+      {"wave":"struck","start":0,"time":0.284,"volume":0.68,"material":"wood","pitch":274,"decay":0.27320799999999995,"attack":0.0011,"drive":0.217,"low":3122},
+      {"wave":"struck","start":0.003,"time":0.439,"volume":0.542,"material":"wood","pitch":161,"decay":0.417,"attack":0.0018,"low":1548,"drive":0.637},
+      {"wave":"rumble","start":0,"time":0.256,"volume":0.601,"low":[751,197,91],"high":56,"drive":0.4,"curve":4.14},
+      {"wave":"noise","start":0.001,"time":0.093,"volume":0.724,"high":744,"low":[6752,2541],"attack":0.0006,"curve":6.273,"drive":0.217},
+      {"wave":"struck","start":0.003,"time":0.217,"volume":0.417,"material":"metal","pitch":416,"decay":0.208754,"low":4283,"high":533},
+      {"wave":"struck","start":0.078,"time":0.188,"volume":0.19,"material":"metal","pitch":468,"decay":0.180856,"low":3486,"high":492,"jitter":0.011},
+      {"wave":"rustle","start":0.026,"time":0.147,"volume":0.244,"pitch":[2713,736],"grain":97,"attack":0.003,"curve":1.35,"ringTime":0.027,"high":653,"low":2378,"jitter":0.012},
+      {"wave":"fracture","start":0.075,"time":0.221,"volume":0.244,"material":"wood","pitch":964,"grain":47,"ringTime":0.138,"high":286,"low":2719,"bounces":2,"jitter":0.016}
     ]
   }
 }

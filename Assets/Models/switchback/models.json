@@ -3,134 +3,400 @@
     {
       "name": "Sprinter",
       "dims": [
-        5.948,
-        8.357,
-        3.197
+        6.499,
+        11.338,
+        3.562
       ],
-      "tris": 2888,
+      "tris": 9356,
       "collide": "hull",
-      "extra": {},
+      "extra": {
+        "Sprinter_Glow": {
+          "color": "#ffedbd",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "collision": {
+        "Sprinter_FrontRight": "none",
+        "Sprinter_FrontLeft": "none",
+        "Sprinter_RearRight": "none",
+        "Sprinter_RearLeft": "none"
+      },
+      "motions": [
+        {
+          "name": "FrontRight",
+          "parts": [
+            "Sprinter_FrontRight"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        },
+        {
+          "name": "FrontLeft",
+          "parts": [
+            "Sprinter_FrontLeft"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        },
+        {
+          "name": "RearRight",
+          "parts": [
+            "Sprinter_RearRight"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        },
+        {
+          "name": "RearLeft",
+          "parts": [
+            "Sprinter_RearLeft"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        }
+      ],
       "pivots": {
         "Sprinter_FrontRight": [
-          2.38,
-          0.837,
-          -2.5135
-        ],
-        "Sprinter_RearRight": [
-          2.38,
-          0.837,
-          2.5485
+          2.584,
+          1.026,
+          -3.2285
         ],
         "Sprinter_FrontLeft": [
-          -2.38,
-          0.837,
-          -2.5135
+          -2.584,
+          1.026,
+          -3.2285
+        ],
+        "Sprinter_RearRight": [
+          2.584,
+          1.026,
+          3.5175
         ],
         "Sprinter_RearLeft": [
-          -2.38,
-          0.837,
-          2.5485
+          -2.584,
+          1.026,
+          3.5175
         ]
       }
     },
     {
       "name": "RallySport",
       "dims": [
-        5.948,
-        8.408,
-        3.533
+        6.653,
+        10.637,
+        4.613
       ],
-      "tris": 3632,
+      "tris": 9988,
       "collide": "hull",
-      "extra": {},
+      "extra": {
+        "RallySport_Glow": {
+          "color": "#ffedbd",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "collision": {
+        "RallySport_FrontRight": "none",
+        "RallySport_FrontLeft": "none",
+        "RallySport_RearRight": "none",
+        "RallySport_RearLeft": "none"
+      },
+      "motions": [
+        {
+          "name": "FrontRight",
+          "parts": [
+            "RallySport_FrontRight"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        },
+        {
+          "name": "FrontLeft",
+          "parts": [
+            "RallySport_FrontLeft"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        },
+        {
+          "name": "RearRight",
+          "parts": [
+            "RallySport_RearRight"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        },
+        {
+          "name": "RearLeft",
+          "parts": [
+            "RallySport_RearLeft"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        }
+      ],
       "pivots": {
         "RallySport_FrontRight": [
-          2.38,
-          1.007,
-          -2.4882
-        ],
-        "RallySport_RearRight": [
-          2.38,
-          1.007,
-          2.5738
+          2.621,
+          1.112,
+          -2.735
         ],
         "RallySport_FrontLeft": [
-          -2.38,
-          1.007,
-          -2.4883
+          -2.621,
+          1.112,
+          -2.735
+        ],
+        "RallySport_RearRight": [
+          2.621,
+          1.112,
+          3.25
         ],
         "RallySport_RearLeft": [
-          -2.38,
-          1.007,
-          2.5737
+          -2.621,
+          1.112,
+          3.25
         ]
       }
     },
     {
       "name": "Kart",
       "dims": [
-        5.274,
-        6.31,
-        2.898
+        5.895,
+        7.261,
+        3.245
       ],
-      "tris": 2504,
+      "tris": 5676,
       "collide": "hull",
       "extra": {},
+      "collision": {
+        "Kart_Steer": "none",
+        "Kart_FrontRight": "none",
+        "Kart_FrontLeft": "none",
+        "Kart_RearRight": "none",
+        "Kart_RearLeft": "none"
+      },
+      "motions": [
+        {
+          "name": "Steer",
+          "parts": [
+            "Kart_Steer"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            0.656059,
+            0.7547096
+          ],
+          "min": -63,
+          "max": 63
+        },
+        {
+          "name": "FrontRight",
+          "parts": [
+            "Kart_FrontRight"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        },
+        {
+          "name": "FrontLeft",
+          "parts": [
+            "Kart_FrontLeft"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        },
+        {
+          "name": "RearRight",
+          "parts": [
+            "Kart_RearRight"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        },
+        {
+          "name": "RearLeft",
+          "parts": [
+            "Kart_RearLeft"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        }
+      ],
       "pivots": {
-        "Kart_FrontRight": [
-          2.043,
-          0.715,
-          -1.789
+        "Kart_Steer": [
+          0.0,
+          2.516,
+          -0.846
         ],
-        "Kart_RearRight": [
-          2.043,
-          0.715,
-          1.921
+        "Kart_FrontRight": [
+          2.311,
+          0.803,
+          -2.04
         ],
         "Kart_FrontLeft": [
-          -2.043,
-          0.715,
-          -1.789
+          -2.311,
+          0.803,
+          -2.04
+        ],
+        "Kart_RearRight": [
+          2.311,
+          0.803,
+          2.335
         ],
         "Kart_RearLeft": [
-          -2.043,
-          0.715,
-          1.921
+          -2.311,
+          0.803,
+          2.335
         ]
       }
     },
     {
       "name": "FinishGate",
       "dims": [
-        17.828,
-        2.744,
-        11.081
+        20.897,
+        3.996,
+        11.603
       ],
-      "tris": 1276,
+      "tris": 4180,
       "collide": "fit",
-      "extra": {},
-      "pivots": {}
+      "extra": {
+        "FinishGate_Glow": {
+          "color": "#ffedbd",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "collision": {
+        "FinishGate_Pylon0": "box",
+        "FinishGate_Pylon2": "box"
+      },
+      "pivots": {
+        "FinishGate_Pylon0": [
+          8.7794,
+          5.2908,
+          0.0
+        ],
+        "FinishGate_Pylon2": [
+          -8.7794,
+          5.2908,
+          -0.0
+        ]
+      }
     },
     {
       "name": "StartLights",
       "dims": [
-        17.828,
-        2.744,
-        11.081
+        20.897,
+        4.118,
+        11.603
       ],
-      "tris": 1448,
+      "tris": 4080,
       "collide": "fit",
-      "extra": {},
-      "pivots": {}
+      "extra": {
+        "StartLights_Glow": {
+          "color": "#82f0bc",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
+      "collision": {
+        "StartLights_Pylon0": "box",
+        "StartLights_Pylon2": "box"
+      },
+      "pivots": {
+        "StartLights_Pylon0": [
+          8.7794,
+          5.2908,
+          0.0612
+        ],
+        "StartLights_Pylon2": [
+          -8.7794,
+          5.2908,
+          0.0612
+        ]
+      }
     },
     {
       "name": "HairpinSign",
       "dims": [
-        6.052,
-        0.917,
-        4.688
+        7.292,
+        1.468,
+        5.339
       ],
-      "tris": 380,
+      "tris": 952,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -138,11 +404,11 @@
     {
       "name": "RoadCone",
       "dims": [
-        2.177,
-        2.177,
-        2.907
+        2.171,
+        2.171,
+        2.529
       ],
-      "tris": 272,
+      "tris": 672,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -150,11 +416,11 @@
     {
       "name": "TireWall",
       "dims": [
-        5.918,
-        1.908,
-        2.412
+        6.574,
+        2.23,
+        2.6
       ],
-      "tris": 2880,
+      "tris": 3360,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -162,11 +428,11 @@
     {
       "name": "Barrier",
       "dims": [
-        6.002,
-        2.432,
-        2.856
+        7.11,
+        1.665,
+        2.411
       ],
-      "tris": 352,
+      "tris": 1176,
       "collide": "box",
       "extra": {},
       "pivots": {}
@@ -174,23 +440,29 @@
     {
       "name": "SpeedStrip",
       "dims": [
-        8.002,
-        7.994,
-        0.566
+        6.938,
+        6.998,
+        0.413
       ],
-      "tris": 336,
+      "tris": 1100,
       "collide": "box",
-      "extra": {},
+      "extra": {
+        "SpeedStrip_Glow": {
+          "color": "#7be9e3",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
       "pivots": {}
     },
     {
       "name": "Cup",
       "dims": [
-        3.502,
-        2.225,
-        3.12
+        4.621,
+        3.157,
+        3.587
       ],
-      "tris": 716,
+      "tris": 1116,
       "collide": "none",
       "extra": {},
       "pivots": {}
@@ -198,13 +470,19 @@
     {
       "name": "PitStop",
       "dims": [
-        4.877,
-        2.158,
-        5.777
+        4.518,
+        2.266,
+        5.216
       ],
-      "tris": 464,
+      "tris": 1760,
       "collide": "hull",
-      "extra": {},
+      "extra": {
+        "PitStop_Glow": {
+          "color": "#7be9e3",
+          "material": "Neon",
+          "transparency": 0
+        }
+      },
       "pivots": {}
     }
   ]

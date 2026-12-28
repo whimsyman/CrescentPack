@@ -1,72 +1,184 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 16,
+  "sweepBeamsReduced": 16,
   "schema": 1,
-  "duration": 1.33,
+  "duration": 0.693,
   "loop": false,
   "samples": [
-    0.0419,
-    0.1129,
-    0.2032,
-    0.287,
-    0.3967,
-    0.616,
-    0.9514
+    0.05,
+    0.085,
+    0.149,
+    0.198,
+    0.248,
+    0.338,
+    0.514
   ],
-  "peakParticles": 28,
-  "emitted": 28,
+  "peakParticles": 55,
+  "emitted": 57,
   "debris": 0,
   "textures": 6,
-  "whiteFraction": 0,
-  "daylightFraction": 0.0623,
-  "overdraw": 0.1937,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 32,
+  "reviewProps": 0,
+  "whiteFraction": 0.0025,
+  "daylightFraction": 0.09,
+  "overdraw": 0.2738,
   "review": [],
   "timeline": [
     {
       "kind": "card",
-      "name": "shock",
-      "start": 0.026,
-      "end": 0.466
-    },
-    {
-      "kind": "card",
-      "name": "swirl",
-      "start": 0.16,
-      "end": 0.54
-    },
-    {
-      "kind": "card",
-      "name": "swirl",
+      "name": "Threshold In",
       "start": 0,
-      "end": 0.36
+      "end": 0.519,
+      "minQuality": 0
     },
     {
-      "kind": "beam",
-      "name": "arc",
-      "start": 0.045,
-      "end": 0.425
-    },
-    {
-      "kind": "beam",
-      "name": "arc",
-      "start": 0.045,
-      "end": 0.425
-    },
-    {
-      "kind": "particles",
-      "name": "square",
-      "start": 0.04,
-      "end": 0.75
+      "kind": "sweep",
+      "name": "Pinch In",
+      "start": 0,
+      "end": 0.346,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "ring",
-      "start": 0.19,
-      "end": 0.49
+      "name": "Slip In",
+      "start": 0,
+      "end": 0.382,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Snap In",
+      "start": 0.062,
+      "end": 0.302,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Pulse In",
+      "start": 0,
+      "end": 0.493,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Threshold Out",
+      "start": 0.174,
+      "end": 0.693,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Pinch Out",
+      "start": 0.174,
+      "end": 0.52,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Slip Out",
+      "start": 0.174,
+      "end": 0.556,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Snap Out",
+      "start": 0.236,
+      "end": 0.476,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Pulse Out",
+      "start": 0.174,
+      "end": 0.667,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Edge -1",
+      "start": 0.049,
+      "end": 0.368,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Fold -1",
+      "start": 0.049,
+      "end": 0.368,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Flick -1",
+      "start": 0.049,
+      "end": 0.368,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "smoke",
-      "start": 0.23,
-      "end": 1.33
+      "name": "Echo -1",
+      "start": 0.083,
+      "end": 0.442,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Edge 1",
+      "start": 0.069,
+      "end": 0.388,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Fold 1",
+      "start": 0.069,
+      "end": 0.388,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Flick 1",
+      "start": 0.069,
+      "end": 0.388,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Echo 1",
+      "start": 0.114,
+      "end": 0.473,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Unfold",
+      "start": 0.235,
+      "end": 0.674,
+      "minQuality": 0
+    },
+    {
+      "kind": "screen",
+      "name": "Rush",
+      "start": 0.048,
+      "end": 0.272,
+      "minQuality": 0.69
     }
   ]
 }

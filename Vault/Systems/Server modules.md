@@ -201,6 +201,7 @@ Start with [[Installing systems]] and [[Remote validation]]. Run the included sp
 - [[DayNight]] — Derive game hour, day index and daylight intensity from an epoch and cycle length.
 - [[DungeonKeys]] — Place ordered locks on a maze path and position each key on its accessible side.
 - [[Expedition]] — Play a seeded dungeon from the first cell to the exit with server-checked moves, locks, keys and an end state.
+- [[HeldProp]] — Fit a grip-authored prop to an R6 or R15 hand and remove the full assembly on unequip.
 - [[InterestGrid]] — Index actors in sparse world cells and query nearby IDs with exact horizontal distance.
 - [[Maze]] — Carve a connected rectangular maze with a reproducible spanning tree and a far exit.
 - [[Mechanism]] — Move a fitted hinge or slider through the exact range recorded on a Crescent model.

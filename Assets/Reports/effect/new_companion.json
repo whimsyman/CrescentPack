@@ -1,72 +1,177 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 136,
+  "facetBeamsReduced": 72,
+  "sweepBeams": 18,
+  "sweepBeamsReduced": 8,
   "schema": 1,
-  "duration": 1.75,
+  "duration": 1.668,
   "loop": false,
   "samples": [
-    0.1146,
-    0.3013,
-    0.488,
-    0.6069,
-    0.7936,
-    1.0143,
-    1.2943
+    0.114,
+    0.342,
+    0.553,
+    0.651,
+    0.809,
+    1.043,
+    1.293
   ],
-  "peakParticles": 13,
-  "emitted": 13,
-  "debris": 14,
-  "textures": 4,
-  "whiteFraction": 0,
-  "daylightFraction": 0.0842,
-  "overdraw": 0.2084,
+  "peakParticles": 31,
+  "emitted": 32,
+  "debris": 0,
+  "textures": 5,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 61,
+  "reviewProps": 1,
+  "whiteFraction": 0.0041,
+  "daylightFraction": 0.087,
+  "overdraw": 0.2946,
   "review": [],
   "timeline": [
     {
       "kind": "card",
-      "name": "rune",
+      "name": "Contact",
       "start": 0,
-      "end": 1.45
+      "end": 1.499,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "ring",
-      "start": 0.055,
-      "end": 1.331
+      "name": "Nest",
+      "start": 0,
+      "end": 1.567,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Honey shell",
+      "start": 0,
+      "end": 0.619,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Tip the cup",
+      "start": 0.619,
+      "end": 1.136,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Lift the cap",
+      "start": 0.619,
+      "end": 1.153,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Binding -1",
+      "start": 0.053,
+      "end": 0.592,
+      "minQuality": 0.651
+    },
+    {
+      "kind": "sweep",
+      "name": "Binding 1",
+      "start": 0.167,
+      "end": 0.706,
+      "minQuality": 0.651
     },
     {
       "kind": "card",
-      "name": "crack",
-      "start": 0.13,
-      "end": 0.73
-    },
-    {
-      "kind": "chunks",
-      "name": "fragments",
-      "start": 0.44,
-      "end": 1.16
+      "name": "First tick",
+      "start": 0.241,
+      "end": 0.498,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "star",
-      "start": 0.43,
-      "end": 0.61
+      "name": "Second tick",
+      "start": 0.462,
+      "end": 0.638,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "ring",
-      "start": 0.455,
-      "end": 0.775
+      "name": "Pop",
+      "start": 0.619,
+      "end": 0.857,
+      "minQuality": 0
     },
     {
-      "kind": "light",
-      "name": "light",
-      "start": 0.43,
-      "end": 0.62
+      "kind": "sweep",
+      "name": "Warm air",
+      "start": 0.619,
+      "end": 1.011,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Shell 1",
+      "start": 0.619,
+      "end": 1.073,
+      "minQuality": 0.651
+    },
+    {
+      "kind": "facet",
+      "name": "Shell 2",
+      "start": 0.637,
+      "end": 1.091,
+      "minQuality": 0.651
+    },
+    {
+      "kind": "facet",
+      "name": "Shell 3",
+      "start": 0.619,
+      "end": 1.157,
+      "minQuality": 0.651
+    },
+    {
+      "kind": "facet",
+      "name": "Shell 4",
+      "start": 0.637,
+      "end": 1.175,
+      "minQuality": 0.651
     },
     {
       "kind": "particles",
-      "name": "star",
-      "start": 0.53,
-      "end": 1.75
+      "name": "Honey dust",
+      "start": 0.619,
+      "end": 1.668,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Landing",
+      "start": 1.024,
+      "end": 1.438,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Welcome",
+      "start": 1.098,
+      "end": 1.595,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Dawn",
+      "start": 0.161,
+      "end": 1.576,
+      "minQuality": 0
     }
   ]
 }

@@ -14,7 +14,7 @@ A victory gesture with a small crouch, two raised fists and a long recovery. Kee
 
 ## Pose review
 
-Inspect RightUpperArm at the fastest turn. The largest sampled change is 63.0°. Peak speed occurs near 0.250 s. The preview rig reports 0.126 studs of floor penetration. Check contact again on the target avatar.
+Inspect RightUpperArm at the fastest turn. The largest sampled change is 63.0°. Peak speed occurs near 0.250 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 

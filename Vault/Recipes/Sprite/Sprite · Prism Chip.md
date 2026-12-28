@@ -20,6 +20,6 @@ Sharp facets for chipped frost, a broken gem or a glass shell.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/prism_chip.json`.
+Source recipe in the pack is `Assets/Recipes/texture/prism_chip.json`. The matching measurements are in `Assets/Reports/texture/prism_chip.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

@@ -1,12 +1,12 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "Confetti fountains fire inwards from both flag posts. The winner stays visible in a clear middle lane."
+summary: "Two confetti cannons fire from the edges of an eight-stud lane. Twisted streamers open above the winner and a checkered stripe lights the finish. Place at ground level across the line."
 ---
 # Effect · Finish Line
 
-Confetti fountains fire inwards from both flag posts. The winner stays visible in a clear middle lane.
+Two confetti cannons fire from the edges of an eight-stud lane. Twisted streamers open above the winner and a checkered stripe lights the finish. Place at ground level across the line.
 
-**Lifetime** 1.82 s · **Peak particles** 78 · **Layers** 9 · **Textures** 3
+**Lifetime** 1.87 s · **Peak particles** 198 · **Layers** 21 · **Textures** 5
 
 ## Linked actions
 
@@ -16,17 +16,29 @@ Confetti fountains fire inwards from both flag posts. The winner stays visible i
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| square | particles | 0 | 1.73 |
-| square | particles | 0 | 1.73 |
-| square | particles | 0.045 | 1.775 |
-| square | particles | 0.045 | 1.775 |
-| square | particles | 0.09 | 1.82 |
-| square | particles | 0.09 | 1.82 |
-| star | card | 0.09 | 0.78 |
-| star | card | 0.09 | 0.78 |
-| shock | card | 0.085 | 0.555 |
+| Photo finish | card | 0 | 1.871 |
+| Fuse -1 | card | 0 | 0.361 |
+| Flare -1 | card | 0 | 0.471 |
+| Foil -1 | particles | 0 | 1.836 |
+| Coral -1 | particles | 0.039 | 1.653 |
+| Aqua -1 | particles | 0.016 | 1.532 |
+| Glints -1 | particles | 0 | 0.761 |
+| Gold pennant -1 | trail | 0.013 | 1.403 |
+| Blue pennant -1 | trail | 0.042 | 1.517 |
+| Red pennant -1 | trail | 0.071 | 1.631 |
+| Flash -1 | light | 0 | 0.51 |
+| Fuse 1 | card | 0.027 | 0.388 |
+| Flare 1 | card | 0.027 | 0.498 |
+| Foil 1 | particles | 0.027 | 1.863 |
+| Coral 1 | particles | 0.066 | 1.68 |
+| Aqua 1 | particles | 0.043 | 1.559 |
+| Glints 1 | particles | 0.027 | 0.788 |
+| Gold pennant 1 | trail | 0.013 | 1.403 |
+| Blue pennant 1 | trail | 0.042 | 1.517 |
+| Red pennant 1 | trail | 0.071 | 1.631 |
+| Flash 1 | light | 0.027 | 0.537 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 78 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.08% in the preview. The renderer counted 198 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

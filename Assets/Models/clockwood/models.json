@@ -3,461 +3,1107 @@
     {
       "name": "AcornScout",
       "dims": [
-        2.769,
-        2.065,
-        5.203
+        2.592,
+        2.124,
+        4.853
       ],
-      "tris": 2296,
+      "tris": 2700,
       "collide": "none",
       "extra": {
-        "AcornScout_Glow": {
-          "color": "#8ff8ff",
-          "material": "Neon",
-          "transparency": 0
-        },
         "AcornScout_Neck_Glow": {
-          "color": "#8ff8ff",
+          "color": "#a0e4dd",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "LegA",
+          "parts": [
+            "AcornScout_LegA"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "LegB",
+          "parts": [
+            "AcornScout_LegB"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "ArmA",
+          "parts": [
+            "AcornScout_ArmA"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "ArmB",
+          "parts": [
+            "AcornScout_ArmB"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "Neck",
+          "parts": [
+            "AcornScout_Neck",
+            "AcornScout_Neck_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -14,
+          "max": 14
+        }
+      ],
       "pivots": {
         "AcornScout_LegA": [
-          0.458,
-          1.301,
-          0.0042
-        ],
-        "AcornScout_ArmA": [
-          1.028,
-          2.326,
-          0.0042
+          0.3771,
+          1.197,
+          -0.039
         ],
         "AcornScout_LegB": [
-          -0.458,
-          1.301,
-          0.0042
+          -0.3771,
+          1.197,
+          -0.039
+        ],
+        "AcornScout_ArmA": [
+          0.972,
+          1.999,
+          -0.039
         ],
         "AcornScout_ArmB": [
-          -1.028,
-          2.326,
-          0.0042
+          -0.972,
+          1.999,
+          -0.039
         ],
         "AcornScout_Neck": [
-          -0.0,
-          2.613,
-          0.0042
+          0.0,
+          2.472,
+          -0.039
         ],
         "AcornScout_Neck_Glow": [
-          -0.0,
-          2.613,
-          0.0042
+          0.0,
+          2.472,
+          -0.039
         ]
       }
     },
     {
       "name": "KilnGuard",
       "dims": [
-        3.21,
-        1.845,
-        4.67
+        3.806,
+        2.025,
+        4.775
       ],
-      "tris": 2300,
+      "tris": 3460,
       "collide": "none",
       "extra": {
+        "KilnGuard_ArmA_Glow": {
+          "color": "#ffa651",
+          "material": "Neon",
+          "transparency": 0
+        },
         "KilnGuard_Glow": {
-          "color": "#ffae39",
+          "color": "#ffa651",
           "material": "Neon",
           "transparency": 0
         },
         "KilnGuard_Neck_Glow": {
-          "color": "#ffae39",
+          "color": "#ffa651",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "LegA",
+          "parts": [
+            "KilnGuard_LegA"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "LegB",
+          "parts": [
+            "KilnGuard_LegB"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "ArmA",
+          "parts": [
+            "KilnGuard_ArmA",
+            "KilnGuard_ArmA_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "ArmB",
+          "parts": [
+            "KilnGuard_ArmB"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "Neck",
+          "parts": [
+            "KilnGuard_Neck",
+            "KilnGuard_Neck_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -12,
+          "max": 12
+        }
+      ],
       "pivots": {
         "KilnGuard_LegA": [
-          0.3999,
-          1.301,
-          0.1143
-        ],
-        "KilnGuard_ArmA": [
-          0.9699,
-          2.326,
-          0.1143
+          0.392,
+          1.322,
+          0.1485
         ],
         "KilnGuard_LegB": [
-          -0.5161,
-          1.301,
-          0.1142
+          -0.5263,
+          1.322,
+          0.1485
+        ],
+        "KilnGuard_ArmA": [
+          1.3108,
+          2.352,
+          0.1485
+        ],
+        "KilnGuard_ArmA_Glow": [
+          1.3108,
+          2.352,
+          0.1485
         ],
         "KilnGuard_ArmB": [
-          -1.0861,
-          2.326,
-          0.1142
+          -1.4452,
+          2.352,
+          0.1485
         ],
         "KilnGuard_Neck": [
-          -0.0581,
-          2.613,
-          0.1142
+          -0.0672,
+          2.825,
+          0.1485
         ],
         "KilnGuard_Neck_Glow": [
-          -0.0581,
-          2.613,
-          0.1142
+          -0.0672,
+          2.825,
+          0.1485
         ]
       }
     },
     {
       "name": "BellSmith",
       "dims": [
-        3.164,
-        2.345,
-        4.596
+        3.326,
+        2.404,
+        4.97
       ],
-      "tris": 2392,
+      "tris": 3016,
       "collide": "none",
       "extra": {
-        "BellSmith_Glow": {
-          "color": "#8ff8ff",
-          "material": "Neon",
-          "transparency": 0
-        },
         "BellSmith_Neck_Glow": {
-          "color": "#8ff8ff",
+          "color": "#ffa651",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "LegA",
+          "parts": [
+            "BellSmith_LegA"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "LegB",
+          "parts": [
+            "BellSmith_LegB"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "ArmA",
+          "parts": [
+            "BellSmith_ArmA"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "ArmB",
+          "parts": [
+            "BellSmith_ArmB"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "Neck",
+          "parts": [
+            "BellSmith_Neck",
+            "BellSmith_Neck_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -14,
+          "max": 14
+        }
+      ],
       "pivots": {
         "BellSmith_LegA": [
-          0.6555,
-          1.301,
-          0.0282
-        ],
-        "BellSmith_ArmA": [
-          1.2255,
-          2.326,
-          0.0282
+          0.4343,
+          1.311,
+          0.045
         ],
         "BellSmith_LegB": [
-          -0.2605,
-          1.301,
-          0.0282
+          -0.4105,
+          1.311,
+          0.045
+        ],
+        "BellSmith_ArmA": [
+          1.2359,
+          2.168,
+          0.045
         ],
         "BellSmith_ArmB": [
-          -0.8305,
-          2.326,
-          0.0282
+          -1.2121,
+          2.168,
+          0.045
         ],
         "BellSmith_Neck": [
-          0.1975,
-          2.613,
-          0.0282
+          0.0119,
+          2.641,
+          0.045
         ],
         "BellSmith_Neck_Glow": [
-          0.1975,
-          2.613,
-          0.0282
+          0.0119,
+          2.641,
+          0.045
         ]
       }
     },
     {
       "name": "PrismKeeper",
       "dims": [
-        3.3,
-        2.772,
-        5.542
+        2.908,
+        2.788,
+        5.842
       ],
-      "tris": 2412,
+      "tris": 2500,
       "collide": "none",
       "extra": {
         "PrismKeeper_Glow": {
-          "color": "#8ff8ff",
+          "color": "#eed2f9",
           "material": "Neon",
           "transparency": 0
         },
         "PrismKeeper_Neck_Glow": {
-          "color": "#8ff8ff",
+          "color": "#eed2f9",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "LegA",
+          "parts": [
+            "PrismKeeper_LegA"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "LegB",
+          "parts": [
+            "PrismKeeper_LegB"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "ArmA",
+          "parts": [
+            "PrismKeeper_ArmA"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "ArmB",
+          "parts": [
+            "PrismKeeper_ArmB"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "Neck",
+          "parts": [
+            "PrismKeeper_Neck",
+            "PrismKeeper_Neck_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -11,
+          "max": 11
+        }
+      ],
       "pivots": {
         "PrismKeeper_LegA": [
-          0.722,
-          1.301,
-          0.0
-        ],
-        "PrismKeeper_ArmA": [
-          1.292,
-          2.326,
+          0.4036,
+          1.48,
           0.0
         ],
         "PrismKeeper_LegB": [
-          -0.194,
-          1.301,
+          -0.4036,
+          1.48,
           -0.0
         ],
+        "PrismKeeper_ArmA": [
+          1.095,
+          2.403,
+          0.0
+        ],
         "PrismKeeper_ArmB": [
-          -0.764,
-          2.326,
+          -1.095,
+          2.403,
           -0.0
         ],
         "PrismKeeper_Neck": [
-          0.264,
-          2.613,
-          0.0
+          0.0,
+          2.876,
+          -0.0
         ],
         "PrismKeeper_Neck_Glow": [
-          0.264,
-          2.613,
-          0.0
+          0.0,
+          2.876,
+          -0.0
         ]
       }
     },
     {
       "name": "CourierBot",
       "dims": [
-        2.769,
-        2.358,
-        4.888
+        2.842,
+        2.721,
+        4.386
       ],
-      "tris": 2164,
+      "tris": 2992,
       "collide": "none",
       "extra": {
-        "CourierBot_Glow": {
-          "color": "#8ff8ff",
-          "material": "Neon",
-          "transparency": 0
-        },
         "CourierBot_Neck_Glow": {
-          "color": "#8ff8ff",
+          "color": "#a0e4dd",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "LegA",
+          "parts": [
+            "CourierBot_LegA"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "LegB",
+          "parts": [
+            "CourierBot_LegB"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "ArmA",
+          "parts": [
+            "CourierBot_ArmA"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "ArmB",
+          "parts": [
+            "CourierBot_ArmB"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "Neck",
+          "parts": [
+            "CourierBot_Neck",
+            "CourierBot_Neck_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -14,
+          "max": 14
+        }
+      ],
       "pivots": {
         "CourierBot_LegA": [
-          0.458,
-          1.301,
-          0.074
-        ],
-        "CourierBot_ArmA": [
-          1.028,
-          2.326,
-          0.074
+          0.3818,
+          1.559,
+          -0.0149
         ],
         "CourierBot_LegB": [
-          -0.458,
-          1.301,
-          0.074
+          -0.3818,
+          1.559,
+          -0.0149
+        ],
+        "CourierBot_ArmA": [
+          0.983,
+          2.511,
+          -0.0149
         ],
         "CourierBot_ArmB": [
-          -1.028,
-          2.326,
-          0.074
+          -0.983,
+          2.511,
+          -0.0149
         ],
         "CourierBot_Neck": [
-          -0.0,
-          2.613,
-          0.074
+          0.0,
+          2.984,
+          -0.0149
         ],
         "CourierBot_Neck_Glow": [
-          -0.0,
-          2.613,
-          0.074
+          0.0,
+          2.984,
+          -0.0149
         ]
       }
     },
     {
       "name": "ReefDiver",
       "dims": [
-        2.788,
-        2.271,
-        4.837
+        3.165,
+        2.319,
+        4.449
       ],
-      "tris": 2706,
+      "tris": 3808,
       "collide": "none",
       "extra": {
         "ReefDiver_Glow": {
-          "color": "#8ff8ff",
+          "color": "#a0e4dd",
           "material": "Neon",
           "transparency": 0
         },
         "ReefDiver_Neck_Glow": {
-          "color": "#8ff8ff",
+          "color": "#a0e4dd",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "LegA",
+          "parts": [
+            "ReefDiver_LegA"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "LegB",
+          "parts": [
+            "ReefDiver_LegB"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "ArmA",
+          "parts": [
+            "ReefDiver_ArmA"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "ArmB",
+          "parts": [
+            "ReefDiver_ArmB"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "Neck",
+          "parts": [
+            "ReefDiver_Neck",
+            "ReefDiver_Neck_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -14,
+          "max": 14
+        }
+      ],
       "pivots": {
         "ReefDiver_LegA": [
-          0.4484,
-          1.301,
-          0.0652
-        ],
-        "ReefDiver_ArmA": [
-          1.0184,
-          2.326,
-          0.0652
+          0.4215,
+          1.348,
+          0.1155
         ],
         "ReefDiver_LegB": [
-          -0.4676,
-          1.301,
-          0.0652
+          -0.4215,
+          1.348,
+          0.1155
+        ],
+        "ReefDiver_ArmA": [
+          1.189,
+          2.227,
+          0.1155
         ],
         "ReefDiver_ArmB": [
-          -1.0376,
-          2.326,
-          0.0652
+          -1.189,
+          2.227,
+          0.1155
         ],
         "ReefDiver_Neck": [
-          -0.0096,
-          2.613,
-          0.0652
+          -0.0,
+          2.7,
+          0.1155
         ],
         "ReefDiver_Neck_Glow": [
-          -0.0096,
-          2.613,
-          0.0652
+          -0.0,
+          2.7,
+          0.1155
         ]
       }
     },
     {
       "name": "RoseMedic",
       "dims": [
-        2.769,
-        1.845,
-        4.441
+        2.789,
+        2.021,
+        4.206
       ],
-      "tris": 2072,
+      "tris": 2680,
       "collide": "none",
       "extra": {
-        "RoseMedic_Glow": {
-          "color": "#8ff8ff",
-          "material": "Neon",
-          "transparency": 0
-        },
         "RoseMedic_Neck_Glow": {
-          "color": "#8ff8ff",
+          "color": "#a0e4dd",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "LegA",
+          "parts": [
+            "RoseMedic_LegA"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "LegB",
+          "parts": [
+            "RoseMedic_LegB"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "ArmA",
+          "parts": [
+            "RoseMedic_ArmA"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "ArmB",
+          "parts": [
+            "RoseMedic_ArmB"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "Neck",
+          "parts": [
+            "RoseMedic_Neck",
+            "RoseMedic_Neck_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -14,
+          "max": 14
+        }
+      ],
       "pivots": {
         "RoseMedic_LegA": [
-          0.458,
-          1.301,
-          0.1143
-        ],
-        "RoseMedic_ArmA": [
-          1.028,
-          2.326,
-          0.1143
+          0.3903,
+          1.226,
+          0.0573
         ],
         "RoseMedic_LegB": [
-          -0.458,
-          1.301,
-          0.1142
+          -0.3903,
+          1.226,
+          0.0572
+        ],
+        "RoseMedic_ArmA": [
+          1.043,
+          2.089,
+          0.0573
         ],
         "RoseMedic_ArmB": [
-          -1.028,
-          2.326,
-          0.1142
+          -1.043,
+          2.089,
+          0.0572
         ],
         "RoseMedic_Neck": [
           -0.0,
-          2.613,
-          0.1142
+          2.562,
+          0.0572
         ],
         "RoseMedic_Neck_Glow": [
           -0.0,
-          2.613,
-          0.1142
+          2.562,
+          0.0572
         ]
       }
     },
     {
       "name": "SignalWisp",
       "dims": [
-        4.254,
-        2.009,
-        2.833
+        5.32,
+        1.976,
+        3.781
       ],
-      "tris": 1416,
+      "tris": 1324,
       "collide": "none",
       "extra": {
         "SignalWisp_Glow": {
-          "color": "#8ff8ff",
+          "color": "#a0e4dd",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "SignalWisp_Neck_Glow": {
+          "color": "#eed2f9",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "SignalWisp_Neck_2_Glow": {
+          "color": "#a0e4dd",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "Neck",
+          "parts": [
+            "SignalWisp_Neck",
+            "SignalWisp_Neck_Glow",
+            "SignalWisp_Neck_2_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -17,
+          "max": 17
+        },
+        {
+          "name": "WingA",
+          "parts": [
+            "SignalWisp_WingA"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "min": -18,
+          "max": 21
+        },
+        {
+          "name": "WingB",
+          "parts": [
+            "SignalWisp_WingB"
+          ],
+          "kind": "swing",
+          "axis": [
+            0.0,
+            -0.0,
+            -1.0
+          ],
+          "min": -18,
+          "max": 21
+        }
+      ],
       "pivots": {
+        "SignalWisp_Neck": [
+          -0.0,
+          1.713,
+          0.2044
+        ],
+        "SignalWisp_Neck_Glow": [
+          -0.0,
+          1.713,
+          0.2044
+        ],
+        "SignalWisp_Neck_2_Glow": [
+          -0.0,
+          1.713,
+          0.2044
+        ],
         "SignalWisp_WingA": [
-          1.161,
-          1.3285,
-          0.2593
+          0.927,
+          1.446,
+          0.3214
         ],
         "SignalWisp_WingB": [
-          -1.161,
-          1.3285,
-          0.2592
+          -0.927,
+          1.446,
+          0.3214
         ]
       }
     },
     {
       "name": "RootSentry",
       "dims": [
-        3.1,
-        2.009,
-        4.915
+        3.964,
+        1.895,
+        4.777
       ],
-      "tris": 2200,
+      "tris": 2892,
       "collide": "none",
       "extra": {
         "RootSentry_Glow": {
-          "color": "#ffae39",
+          "color": "#a0e4dd",
           "material": "Neon",
           "transparency": 0
         },
         "RootSentry_Neck_Glow": {
-          "color": "#ffae39",
+          "color": "#ffa651",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "LegA",
+          "parts": [
+            "RootSentry_LegA"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "LegB",
+          "parts": [
+            "RootSentry_LegB"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -24,
+          "max": 24
+        },
+        {
+          "name": "ArmA",
+          "parts": [
+            "RootSentry_ArmA"
+          ],
+          "kind": "swing",
+          "axis": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "ArmB",
+          "parts": [
+            "RootSentry_ArmB"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -23,
+          "max": 23
+        },
+        {
+          "name": "Neck",
+          "parts": [
+            "RootSentry_Neck",
+            "RootSentry_Neck_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "min": -10,
+          "max": 10
+        }
+      ],
       "pivots": {
         "RootSentry_LegA": [
-          0.455,
-          1.301,
-          0.1963
-        ],
-        "RootSentry_ArmA": [
-          1.025,
-          2.326,
-          0.1963
+          0.4585,
+          1.341,
+          0.0333
         ],
         "RootSentry_LegB": [
-          -0.461,
-          1.301,
-          0.1962
+          -0.4585,
+          1.341,
+          0.0333
+        ],
+        "RootSentry_ArmA": [
+          1.431,
+          2.429,
+          0.0333
         ],
         "RootSentry_ArmB": [
-          -1.031,
-          2.326,
-          0.1962
+          -1.431,
+          2.429,
+          0.0333
         ],
         "RootSentry_Neck": [
-          -0.003,
-          2.613,
-          0.1962
+          -0.0,
+          2.902,
+          0.0333
         ],
         "RootSentry_Neck_Glow": [
-          -0.003,
-          2.613,
-          0.1962
+          -0.0,
+          2.902,
+          0.0333
         ]
       }
     }

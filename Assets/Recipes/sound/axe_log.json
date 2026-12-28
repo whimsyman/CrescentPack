@@ -1,68 +1,24 @@
 {
-  "about": "A wedge bites into wood with a low knock and splitting fibers. Keep the thunk centered even on wide ambience.",
+  "about": "A braced axe striking timber. The blade bites, an internal split runs across the log and small chips return to the ground.",
   "spec": {
-    "variants": 5,
     "mono": true,
-    "peakDb": -4,
-    "room": 0.08,
-    "punch": 0.19,
-    "seed": 12495,
+    "variants": 5,
+    "punch": 0.174,
+    "highpass": 52,
+    "peakDb": -6,
+    "room": 0.14,
+    "seed": 32137,
     "layers": [
-      {
-        "wave": "struck",
-        "time": 0.34,
-        "volume": 0.87,
-        "material": "wood",
-        "decay": 0.3264,
-        "pitch": 168
-      },
-      {
-        "wave": "sine",
-        "time": 0.212,
-        "volume": 0.57,
-        "drive": 1.6,
-        "pitch": [
-          195,
-          62
-        ]
-      },
-      {
-        "wave": "scrape",
-        "time": 0.142,
-        "volume": 0.52,
-        "grain": 1134,
-        "pitch": [
-          693,
-          304
-        ],
-        "start": 0.01
-      },
-      {
-        "wave": "crackle",
-        "time": 0.292,
-        "volume": 0.6,
-        "high": 314,
-        "low": 4391,
-        "grain": 410,
-        "start": 0.026
-      },
-      {
-        "wave": "struck",
-        "time": 0.183,
-        "volume": 0.741,
-        "material": "wood",
-        "decay": 0.17568,
-        "pitch": 472
-      },
-      {
-        "wave": "noise",
-        "time": 0.144,
-        "volume": 0.55,
-        "high": 496,
-        "low": 2682,
-        "attack": 0.009,
-        "start": 0.026
-      }
+      {"wave":"struck","start":0,"time":0.284,"volume":0.68,"material":"wood","pitch":274,"decay":0.27320799999999995,"attack":0.0011,"drive":0.217,"low":3122},
+      {"wave":"struck","start":0.003,"time":0.439,"volume":0.542,"material":"wood","pitch":161,"decay":0.417,"attack":0.0018,"low":1548,"drive":0.637},
+      {"wave":"rumble","start":0,"time":0.256,"volume":0.601,"low":[751,197,91],"high":56,"drive":0.4,"curve":4.14},
+      {"wave":"noise","start":0.001,"time":0.093,"volume":0.724,"high":744,"low":[6752,2541],"attack":0.0006,"curve":6.273,"drive":0.217},
+      {"wave":"fracture","start":0.004,"time":0.137,"volume":0.517,"material":"wood","pitch":1241,"grain":134,"ringTime":0.17,"scatter":1.03,"bounces":0,"high":514,"low":5193},
+      {"wave":"rustle","start":0.013,"time":0.193,"volume":0.498,"pitch":[3234,1638,912],"grain":151,"attack":0.009,"curve":1.35,"high":487,"low":4218,"ringTime":0.031,"jitter":0.006},
+      {"wave":"struck","start":0.003,"time":0.226,"volume":0.183,"material":"blade","pitch":753,"decay":0.217412,"low":3823,"high":674,"attack":0.001},
+      {"wave":"fracture","start":0.035,"time":0.213,"volume":0.472,"material":"wood","pitch":682,"grain":55,"ringTime":0.231,"high":367,"scatter":0.727,"low":3376,"bounces":1,"jitter":0.013},
+      {"wave":"struck","start":0.068,"time":0.206,"volume":0.286,"material":"wood","pitch":336,"decay":0.198172,"attack":0.0017,"high":182,"low":1486,"jitter":0.011},
+      {"wave":"fracture","start":0.142,"time":0.275,"volume":0.328,"material":"wood","pitch":1321,"grain":37,"ringTime":0.217,"high":371,"low":4398,"jitter":0.039,"bounces":2,"curve":2.13}
     ]
   }
 }

@@ -20,6 +20,6 @@ A bold social icon for a happy companion or a teammate thank you.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/friendship.json`.
+Source recipe in the pack is `Assets/Recipes/texture/friendship.json`. The matching measurements are in `Assets/Reports/texture/friendship.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

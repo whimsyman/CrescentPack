@@ -1,12 +1,12 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "Three thin slash planes converge on one point. A compact cut leaves the target readable throughout."
+summary: "A single overhead sword strike. Three tapered strokes separate as the blade clears the target. Place at the feet at CutStart."
 ---
 # Effect · Blade Fan
 
-Three thin slash planes converge on one point. A compact cut leaves the target readable throughout.
+A single overhead sword strike. Three tapered strokes separate as the blade clears the target. Place at the feet at CutStart.
 
-**Lifetime** 0.87 s · **Peak particles** 28 · **Layers** 8 · **Textures** 4
+**Lifetime** 0.61 s · **Peak particles** 40 · **Layers** 15 · **Textures** 4
 
 ## Linked actions
 
@@ -16,16 +16,23 @@ Three thin slash planes converge on one point. A compact cut leaves the target r
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| arc | card | 0.035 | 0.285 |
-| shard | particles | 0.08 | 0.43 |
-| arc | card | 0 | 0.26 |
-| arc | card | 0.055 | 0.315 |
-| arc | card | 0.11 | 0.37 |
-| streak | card | 0.14 | 0.285 |
-| spark | particles | 0.16 | 0.87 |
-| light | light | 0.15 | 0.37 |
+| Amethyst descent | sweep | 0 | 0.471 |
+| Plum echo | sweep | 0.036 | 0.439 |
+| Brighter vein | sweep | 0.024 | 0.342 |
+| Fine return | sweep | 0.058 | 0.454 |
+| Leading point | card | 0 | 0.157 |
+| Leading point spill | card | 0 | 0.157 |
+| Leading point bounce | light | 0 | 0.157 |
+| Edge catches light | card | 0.044 | 0.162 |
+| Target glint | card | 0.073 | 0.253 |
+| At the guard | card | 0.135 | 0.314 |
+| Falling flakes | particles | 0.046 | 0.47 |
+| Dark Falling flakes | particles | 0.046 | 0.503 |
+| Interference sparks | particles | 0.091 | 0.462 |
+| Light returning from ground | light | 0.095 | 0.408 |
+| sound | sound | 0 | 0 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.01% in the preview. The renderer counted 28 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 1.10% in the preview. The renderer counted 40 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

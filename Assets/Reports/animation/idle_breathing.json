@@ -7,9 +7,24 @@
   "frames": 97,
   "peakSpeed": 0.5560107231140137,
   "peakTime": 1.25,
-  "maxTurn": 0.6398813128471375,
+  "maxTurn": 0.6391928791999817,
   "turnJoint": "RightLowerLeg",
-  "floorPenetration": 0.002501964569091797,
+  "floorPenetration": 0.0024718642234802246,
+  "lowestBodyPart": "RightLowerLeg",
+  "lowestAt": 1.600000023841858,
   "markers": [],
-  "review": []
+  "review": [],
+  "previewFps": 30,
+  "previewFrames": 96,
+  "equipment": null,
+  "contacts": [],
+  "wristBend": [
+    0.0,
+    0.0
+  ],
+  "maxGripError": 0.0,
+  "maxSupportError": 0.0,
+  "shaftClearance": null,
+  "lowestTip": 2.1581759452819824,
+  "lowestTipFrame": 50
 }

@@ -1,26 +1,35 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "Two thin rings drop below the feet while a pair of white curl marks climb up either side."
+summary: "The second jump sends two curved gusts out from beneath the feet. A crimped band rushes down through them as the avatar rises. Play once at the kick in world space."
 ---
 # Effect · Air Jump
 
-Two thin rings drop below the feet while a pair of white curl marks climb up either side.
+The second jump sends two curved gusts out from beneath the feet. A crimped band rushes down through them as the avatar rises. Play once at the kick in world space.
 
-**Lifetime** 0.65 s · **Peak particles** 13 · **Layers** 7 · **Textures** 5
+**Lifetime** 0.86 s · **Peak particles** 33 · **Layers** 12 · **Textures** 4
+
+## Linked actions
+
+[[Cue · Second Wind]]
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| shock | card | 0 | 0.39 |
-| swirl | card | 0.01 | 0.43 |
-| ring | card | 0 | 0.42 |
-| ring | card | 0.088 | 0.508 |
-| curl | trail | 0.065 | 0.645 |
-| curl | trail | 0.065 | 0.645 |
-| streak | particles | 0.1 | 0.52 |
+| Release | sweep | 0 | 0.389 |
+| Pressure | card | 0.024 | 0.356 |
+| Wake -1 | sweep | 0.019 | 0.541 |
+| Wing -1 | beam | 0.012 | 0.391 |
+| Tuft -1 | particles | 0.017 | 0.455 |
+| Wake 1 | sweep | 0.04 | 0.562 |
+| Wing 1 | beam | 0.012 | 0.391 |
+| Tuft 1 | particles | 0.017 | 0.455 |
+| Follow -1 | sweep | 0.063 | 0.547 |
+| Follow 1 | sweep | 0.097 | 0.581 |
+| Lift | particles | 0.012 | 0.481 |
+| Push | light | 0 | 0.384 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 13 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.24% in the preview. The renderer counted 33 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

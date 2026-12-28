@@ -20,6 +20,6 @@ A hollow sphere with a rim highlight for a potion or a diver.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/sea_foam.json`.
+Source recipe in the pack is `Assets/Recipes/texture/sea_foam.json`. The matching measurements are in `Assets/Reports/texture/sea_foam.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

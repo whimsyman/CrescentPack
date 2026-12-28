@@ -1,0 +1,13 @@
+{
+  "about": "A puff rolling outward into broken curls. Tint the inner surface darker than the edge. Play once.",
+  "spec": {
+    "shape": "billow",
+    "size": 1024,
+    "frames": 16,
+    "points": 7,
+    "width": 0.52,
+    "rough": 0.68,
+    "seed": 492,
+    "color": "#ceb890"
+  }
+}

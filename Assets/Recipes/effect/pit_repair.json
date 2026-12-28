@@ -1,163 +1,50 @@
 {
-  "about": "A mint ring sweeps up from the ground while spare parts and tool sparks vanish into the chassis.",
+  "about": "A pair of rising service lights runs round the chassis. Hot rivets jump from the hubs and the green cross snaps into view when the work is done. Align with the kart's rear axle at the road.",
   "spec": {
-    "layers": [
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0,
-        "time": 0.8,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 7,
-        "grow": [
-          0.95,
-          1,
-          0.72
-        ],
-        "color": "#22d2d0",
-        "fade": [
-          0.16,
-          0,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true,
-        "move": [
-          0,
-          2.85,
-          0
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "square",
-        "texture": "square",
-        "start": 0.12,
-        "time": 0.2,
-        "at": [
-          0,
-          1.21,
-          0
-        ],
-        "count": 24,
-        "color": "#ffb334",
-        "light": 0.18,
-        "life": [
-          0.34,
-          0.67
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          0.5,
-          0.35,
-          0
-        ],
-        "speed": 4.7,
-        "spread": 0,
-        "gravity": [
-          0,
-          0,
-          0
-        ],
-        "drag": 0,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "shape": "ball",
-        "area": [
-          6,
-          3,
-          6
-        ],
-        "surface": true,
-        "out": "in"
-      },
-      {
-        "kind": "card",
-        "name": "plus",
-        "texture": "plus",
-        "start": 0.47,
-        "time": 0.85,
-        "at": [
-          0,
-          2.34,
-          0
-        ],
-        "size": 1.8,
-        "grow": [
-          0.1,
-          1.14,
-          0.96,
-          0.98,
-          0.78
-        ],
-        "color": "#3cb785",
-        "fade": [
-          0,
-          0,
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.12,
-        "face": "camera",
-        "move": [
-          0,
-          1.6,
-          0
-        ],
-        "ease": "out"
-      },
-      {
-        "kind": "card",
-        "name": "glow",
-        "texture": "glow",
-        "start": 0.515,
-        "time": 0.7,
-        "at": [
-          0,
-          2.34,
-          0
-        ],
-        "size": 3.7,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#3cb785",
-        "fade": [
-          0.39,
-          0.62,
-          1
-        ],
-        "light": 0.34,
-        "face": "camera",
-        "move": [
-          0,
-          1.6,
-          0
-        ]
-      }
-    ],
     "view": {
+      "look": [
+        0,
+        1.87,
+        -1.683
+      ],
+      "distance": 7.12,
+      "angle": 133,
+      "rise": 17,
+      "samples": [
+        0.068,
+        0.147,
+        0.316,
+        0.461,
+        0.567,
+        0.732,
+        1.054
+      ],
       "person": false,
-      "distance": 8.6
-    }
+      "stage": "kart",
+      "backAngle": 325,
+      "backRise": 27,
+      "backLook": [
+        0,
+        1.931,
+        -1.614
+      ],
+      "backDistance": 7.623
+    },
+    "layers": [
+      {"kind":"sweep","name":"Service bay","start":0,"time":0.96,"at":[0,0.107,-1.623],"pattern":"ring","radius":3.121,"width":0.153,"color":["#149894","#68f9ce","#23a49c"],"grow":[0.917,1,0.994,1],"size":[0.281,1,0.912,0.051],"fade":[0.168,0.079,0.071,0.31,1],"light":0.21},
+      {"kind":"sweep","name":"Scan -1","start":0.027,"time":0.712,"at":[0,0.107,-1.623],"pattern":"wind","radius":3.05,"width":0.329,"color":["#19b69a","#84ffc9","#99ffde"],"ink":"#246e75","edge":"#c8ffdc","bank":73,"twist":13,"rotation":0,"spin":143,"arc":293,"rise":2.377,"size":[0.371,1,0.919,0.749,0.087],"grow":[1,0.982,0.917,0.918,0.647],"reach":0.416,"release":0.274,"light":0.26,"fade":[0.32,0.167,0.173,0.236,1]},
+      {"kind":"particles","name":"Rivets -1","start":0.112,"time":0.34,"at":[-1.858,0.721,0.127],"texture":"quill","count":9,"life":[0.147,0.373],"speed":[3.33,10.121],"size":[0.42,0.532,0.21,0.014],"color":["#fffde4","#ffdf82","#f6a340","#d5631f"],"spread":49,"drag":3.42,"gravity":[0,-21,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1],"direction":"left","turn":[0,0,-28],"rate":14},
+      {"kind":"card","name":"Weld -1","start":0.112,"time":0.389,"at":[-2.006,0.735,0.13],"face":"camera","texture":"gleam","size":1.859,"color":"#fff2b4","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":-17,"spin":11,"fade":[0,0.011,0.32,1]},
+      {"kind":"light","name":"Lift -1","start":0.107,"time":0.691,"at":[-1.808,1.278,-1.53],"color":"#20edab","brightness":3.7,"range":5.617,"fade":[0.57,0.221,0.322,0.374,1]},
+      {"kind":"sweep","name":"Scan 1","start":0.027,"time":0.712,"at":[0,0.107,-1.623],"pattern":"wind","radius":3.05,"width":0.329,"color":["#19b69a","#84ffc9","#99ffde"],"ink":"#246e75","edge":"#c8ffdc","bank":73,"twist":13,"rotation":180,"spin":143,"arc":293,"rise":2.377,"size":[0.371,1,0.919,0.749,0.087],"grow":[1,0.982,0.917,0.918,0.647],"reach":0.416,"release":0.274,"light":0.26,"fade":[0.32,0.167,0.173,0.236,1]},
+      {"kind":"particles","name":"Rivets 1","start":0.138,"time":0.34,"at":[1.858,0.721,0.127],"texture":"quill","count":9,"life":[0.147,0.373],"speed":[3.33,10.121],"size":[0.42,0.532,0.21,0.014],"color":["#fffde4","#ffdf82","#f6a340","#d5631f"],"spread":49,"drag":3.42,"gravity":[0,-21,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1],"direction":"right","turn":[0,0,28],"rate":14},
+      {"kind":"card","name":"Weld 1","start":0.138,"time":0.389,"at":[2.006,0.735,0.13],"face":"camera","texture":"gleam","size":1.859,"color":"#fff2b4","brightness":1.88,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":17,"spin":11,"fade":[0,0.011,0.32,1]},
+      {"kind":"light","name":"Lift 1","start":0.107,"time":0.691,"at":[1.808,1.278,-1.53],"color":"#20edab","brightness":3.7,"range":5.617,"fade":[0.57,0.221,0.322,0.374,1]},
+      {"kind":"card","name":"All clear rim","start":0.427,"time":0.832,"at":[0,2.027,-1.184],"face":"camera","texture":"plus","size":2.16546,"color":"#073937","rotation":10,"spin":-14,"move":[0,1.217,0],"light":0.067,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"ease":"out","z":-0.023},
+      {"kind":"card","name":"All clear shade","start":0.427,"time":0.832,"at":[0,2.027,-1.184],"face":"camera","texture":"plus","size":1.98968,"color":"#2abb82","rotation":10,"spin":-14,"move":[0,1.217,0],"light":0.067,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"ease":"out","z":0.002},
+      {"kind":"card","name":"All clear face","start":0.427,"time":0.832,"at":[0,2.027,-1.184],"face":"camera","texture":"plus","size":1.7017,"color":"#2abb82","rotation":10,"spin":-14,"move":[0,1.217,0],"light":0.067,"fade":[[0,0.069],[0.18,0.01],[0.67,0],[0.89,0.124],[1,1]],"grow":[[0,0.027],[0.215,1.103],[0.33,0.931],[0.461,1],[0.86,0.953],[1,0.371]],"ease":"out","z":0.013,"brightness":1.36},
+      {"kind":"particles","name":"Fresh paint","start":0.539,"at":[0,2.671,-1.19],"texture":"gleam","count":13,"life":[0.329,0.683],"speed":[2.376,4.34],"size":[0.053,0.474,0.239,0.019],"color":["#fffbdf","#78fac5"],"spread":64,"rotation":[-38,34],"spin":[-41,53],"drag":2.157,"gravity":[0,-3.713,0],"brightness":1.437,"fade":[0.338,0.017,0.23,1],"area":[3.519,0.493,1.334]},
+      {"kind":"card","name":"Ready","start":0.457,"time":0.733,"at":[0,2.831,-1.184],"face":"camera","texture":"glow","size":3.243,"color":"#2fd696","brightness":1.62,"fade":[0.871,0.472,0.598,1],"grow":[0.174,1,1.18,1.28]}
+    ]
   }
 }

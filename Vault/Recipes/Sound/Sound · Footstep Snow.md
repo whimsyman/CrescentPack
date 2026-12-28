@@ -1,35 +1,40 @@
 ---
 tags: ["assets", "recipe", "sound"]
-summary: "Close footfall with crystalline snow crunch. Trigger on the planted-foot marker and rotate takes without immediate repeats."
+summary: "Breaking through a brittle crust into soft snow. A muffled step followed by an airy grainy compression."
 ---
 # Sound · Footstep Snow
 
-Close footfall with crystalline snow crunch. Trigger on the planted-foot marker and rotate takes without immediate repeats.
+Breaking through a brittle crust into soft snow. A muffled step followed by an airy grainy compression.
 
-**Duration** 0.32 s · **Takes** 5 · **Peak** -8.0 dBFS · **Format** Mono WAV
+**Duration** 0.28 s · **Takes** 5 · **Peak** -8.0 dBFS · **Format** Mono WAV
 
 ## Rendered takes
 
 | Take | Time (s) | Peak (dBFS) | RMS (dBFS) | Mono change (dB) | Onset (ms) | Seam ratio |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 0.32 | -8 | -21.264 | 0 | 0.794 | 0 |
-| 2 | 0.32 | -8 | -21.334 | 0 | 0.567 | 0 |
-| 3 | 0.32 | -8 | -21.224 | 0 | 0.499 | 0 |
-| 4 | 0.318 | -8 | -22.125 | -0 | 0.272 | 0 |
-| 5 | 0.32 | -8 | -20.56 | 0 | 0.227 | 0 |
+| 1 | 0.284 | -8 | -22 | 0 | 1.043 | 0 |
+| 2 | 0.288 | -8 | -20.172 | 0 | 1.02 | 0 |
+| 3 | 0.268 | -8 | -20.004 | 0 | 1.088 | 0 |
+| 4 | 0.278 | -8 | -21.993 | 0 | 1.066 | 0 |
+| 5 | 0.281 | -8 | -20.797 | 0 | 0.907 | 0 |
 
 ## Layer timing
 
 | Source | Material | Start (s) | Duration (s) | Gain |
 | --- | --- | --- | --- | --- |
-| sine |  | 0 | 0.111 | 0.24 |
-| struck | glass | 0 | 0.227 | 0.224 |
-| noise |  | 0 | 0.178 | 0.68 |
-| crackle |  | 0.023 | 0.237 | 0.458 |
-| noise |  | 0.089 | 0.182 | 0.57 |
-| scrape |  | 0.078 | 0.122 | 0.144 |
+| rumble |  | 0 | 0.154 | 0.552 |
+| struck | drum | 0.003 | 0.192 | 0.269 |
+| struck | wood | 0.001 | 0.131 | 0.079 |
+| rustle |  | 0.002 | 0.189 | 0.232 |
+| rumble |  | 0.074 | 0.125 | 0.219 |
+| rustle |  | 0.063 | 0.162 | 0.29 |
+| fracture | ice | 0.001 | 0.072 | 0.342 |
+| rustle |  | 0.009 | 0.179 | 0.367 |
+| crackle |  | 0.019 | 0.117 | 0.598 |
+| rustle |  | 0.063 | 0.208 | 0.497 |
+| fracture | ice | 0.092 | 0.132 | 0.188 |
 
-The latest measured onset is 0.79 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
+The latest measured onset is 1.09 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
 
 ## Files
 

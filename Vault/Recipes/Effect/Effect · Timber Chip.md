@@ -1,12 +1,12 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "Wood chips spray out of the cut. A few loose leaves tumble down after the swing."
+summary: "A cut across a hardwood stump. Pale heartwood spins clear of dark bark, then the sawdust drops out. Foliage drifts a few beats later."
 ---
 # Effect · Timber Chip
 
-Wood chips spray out of the cut. A few loose leaves tumble down after the swing.
+A cut across a hardwood stump. Pale heartwood spins clear of dark bark, then the sawdust drops out. Foliage drifts a few beats later.
 
-**Lifetime** 2.00 s · **Peak particles** 32 · **Layers** 7 · **Textures** 4
+**Lifetime** 1.36 s · **Peak particles** 88 · **Layers** 13 · **Textures** 4
 
 ## Linked actions
 
@@ -16,15 +16,21 @@ Wood chips spray out of the cut. A few loose leaves tumble down after the swing.
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| arc | card | 0 | 0.26 |
-| fragments | chunks | 0.06 | 0.78 |
-| shard | particles | 0.065 | 0.775 |
-| smoke | particles | 0.08 | 1.18 |
-| petal | particles | 0.15 | 2 |
-| shard | particles | 0.061 | 0.771 |
-| smoke | particles | 0.057 | 1.157 |
+| Cut | card | 0 | 0.161 |
+| Peel 1 | shape | 0.009 | 0.451 |
+| Peel 2 | shape | 0.032 | 0.547 |
+| Peel 3 | shape | 0.055 | 0.643 |
+| Peel 4 | shape | 0.078 | 0.739 |
+| Peel 5 | shape | 0.101 | 0.835 |
+| Bark curls | particles | 0.009 | 0.53 |
+| Bark | chunks | 0.039 | 0.916 |
+| Splinters | particles | 0.017 | 0.473 |
+| Sawdust | particles | 0.019 | 0.722 |
+| Pale dust | particles | 0.043 | 0.665 |
+| Dropping leaves | particles | 0.173 | 1.356 |
+| Warm catch | light | 0 | 0.201 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 32 emitted particles and 6 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 88 emitted particles and 6 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

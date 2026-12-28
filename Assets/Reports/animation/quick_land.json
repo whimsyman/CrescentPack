@@ -7,9 +7,11 @@
   "frames": 17,
   "peakSpeed": 19.766307830810547,
   "peakTime": 0.01666666753590107,
-  "maxTurn": 42.78837966918945,
-  "turnJoint": "RightLowerLeg",
-  "floorPenetration": 0.1346646547317505,
+  "maxTurn": 37.995399475097656,
+  "turnJoint": "LeftLowerLeg",
+  "floorPenetration": 0.004968225955963135,
+  "lowestBodyPart": "RightLowerLeg",
+  "lowestAt": 0.5333333611488342,
   "markers": [
     {
       "name": "Land",
@@ -19,5 +21,38 @@
       "time": 0.03333333507180214
     }
   ],
-  "review": []
+  "review": [],
+  "previewFps": 30,
+  "previewFrames": 28,
+  "equipment": null,
+  "contacts": [
+    {
+      "name": "Land",
+      "time": 0.03333333507180214,
+      "tip": [
+        2.1238157749176025,
+        2.259186029434204,
+        0.16262167692184448
+      ],
+      "right": [
+        2.1238157749176025,
+        2.259186029434204,
+        0.16262167692184448
+      ],
+      "left": [
+        -2.0070109367370605,
+        2.412525177001953,
+        0.3468270003795624
+      ]
+    }
+  ],
+  "wristBend": [
+    0.0,
+    0.0
+  ],
+  "maxGripError": 0.0,
+  "maxSupportError": 0.0,
+  "shaftClearance": null,
+  "lowestTip": 1.6811867952346802,
+  "lowestTipFrame": 7
 }

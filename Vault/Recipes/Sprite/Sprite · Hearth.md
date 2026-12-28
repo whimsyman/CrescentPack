@@ -21,6 +21,6 @@ A small fluttering fire for a lantern or torch with cool shade at the edge.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/hearth.json`.
+Source recipe in the pack is `Assets/Recipes/texture/hearth.json`. The matching measurements are in `Assets/Reports/texture/hearth.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

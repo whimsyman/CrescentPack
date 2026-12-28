@@ -1,62 +1,19 @@
 {
-  "about": "A fast narrow flyby with a smooth Doppler drop. Place this near the listener on a confirmed near miss.",
+  "about": "A fast arrow crossing the listener. The pressure hiss peaks near the first third, followed by a softer rough feather sound.",
   "spec": {
-    "variants": 3,
     "mono": true,
-    "peakDb": -4,
-    "room": 0.08,
-    "punch": 0.19,
-    "seed": 18513,
+    "variants": 3,
+    "punch": 0.097,
+    "highpass": 52,
+    "peakDb": -7,
+    "room": 0.073,
+    "seed": 9387,
     "layers": [
-      {
-        "wave": "noise",
-        "time": 0.45,
-        "volume": 0.84,
-        "high": 554,
-        "low": [
-          1234,
-          7668,
-          899
-        ],
-        "attack": 0.188,
-        "peak": 0.3
-      },
-      {
-        "wave": "sine",
-        "time": 0.38,
-        "volume": 0.27,
-        "attack": 0.155,
-        "voices": [
-          3,
-          12
-        ],
-        "pitch": [
-          [
-            0,
-            1421
-          ],
-          [
-            0.46,
-            1250
-          ],
-          [
-            0.58,
-            642
-          ],
-          [
-            1,
-            458
-          ]
-        ]
-      },
-      {
-        "wave": "flutter",
-        "time": 0.423,
-        "volume": 0.12,
-        "attack": 0.174,
-        "low": 2367,
-        "pitch": 130
-      }
+      {"wave":"rush","start":0,"time":0.248,"volume":0.917,"pitch":[1151,3654,2177],"attack":0.062,"hold":0.034,"curve":1.28,"closest":0.334,"high":[683,1557,817],"low":8316},
+      {"wave":"rush","start":0.018,"time":0.26,"volume":0.671,"pitch":[921,1682,492],"attack":0.045,"hold":0.042,"curve":1.28,"closest":0.258,"high":432,"low":[2571,5614,1671]},
+      {"wave":"noise","start":0.048,"time":0.079,"volume":0.387,"high":[2541,1607],"low":[9751,6121],"attack":0.024,"peak":0.41,"curve":3.2},
+      {"wave":"rustle","start":0.068,"time":0.177,"volume":0.318,"pitch":[6132,3248,1432],"grain":329,"attack":0.016,"curve":1.35,"high":1214,"low":7573,"ringTime":0.016,"jitter":0.006},
+      {"wave":"struck","start":0.076,"time":0.054,"volume":0.112,"material":"wood","pitch":1741,"decay":0.051947999999999994,"low":7139,"attack":0.004}
     ]
   }
 }

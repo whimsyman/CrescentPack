@@ -1,66 +1,135 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 0,
+  "sweepBeamsReduced": 0,
   "schema": 1,
-  "duration": 2,
+  "duration": 1.356,
   "loop": false,
   "samples": [
-    0.0631,
-    0.1601,
-    0.2862,
-    0.4705,
-    0.6741,
-    0.9651,
-    1.4502
+    0.021,
+    0.078,
+    0.161,
+    0.274,
+    0.428,
+    0.583,
+    0.852
   ],
-  "peakParticles": 32,
-  "emitted": 32,
+  "peakParticles": 88,
+  "emitted": 88,
   "debris": 6,
   "textures": 4,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 52,
+  "reviewProps": 1,
   "whiteFraction": 0,
-  "daylightFraction": 0.0233,
-  "overdraw": 0.0824,
+  "daylightFraction": 0.0305,
+  "overdraw": 0.0975,
   "review": [],
   "timeline": [
     {
       "kind": "card",
-      "name": "arc",
+      "name": "Cut",
       "start": 0,
-      "end": 0.26
+      "end": 0.161,
+      "minQuality": 0
+    },
+    {
+      "kind": "shape",
+      "name": "Peel 1",
+      "start": 0.009,
+      "end": 0.451,
+      "minQuality": 0
+    },
+    {
+      "kind": "shape",
+      "name": "Peel 2",
+      "start": 0.032,
+      "end": 0.547,
+      "minQuality": 0
+    },
+    {
+      "kind": "shape",
+      "name": "Peel 3",
+      "start": 0.055,
+      "end": 0.643,
+      "minQuality": 0
+    },
+    {
+      "kind": "shape",
+      "name": "Peel 4",
+      "start": 0.078,
+      "end": 0.739,
+      "minQuality": 0
+    },
+    {
+      "kind": "shape",
+      "name": "Peel 5",
+      "start": 0.101,
+      "end": 0.835,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Bark curls",
+      "start": 0.009,
+      "end": 0.53,
+      "minQuality": 0
     },
     {
       "kind": "chunks",
-      "name": "fragments",
-      "start": 0.06,
-      "end": 0.78
+      "name": "Bark",
+      "start": 0.039,
+      "end": 0.916,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "shard",
-      "start": 0.065,
-      "end": 0.775
+      "name": "Splinters",
+      "start": 0.017,
+      "end": 0.473,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "smoke",
-      "start": 0.08,
-      "end": 1.18
+      "name": "Sawdust",
+      "start": 0.019,
+      "end": 0.722,
+      "minQuality": 0.452
     },
     {
       "kind": "particles",
-      "name": "petal",
-      "start": 0.15,
-      "end": 2
+      "name": "Pale dust",
+      "start": 0.043,
+      "end": 0.665,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "shard",
-      "start": 0.061,
-      "end": 0.771
+      "name": "Dropping leaves",
+      "start": 0.173,
+      "end": 1.356,
+      "minQuality": 0
     },
     {
-      "kind": "particles",
-      "name": "smoke",
-      "start": 0.057,
-      "end": 1.157
+      "kind": "light",
+      "name": "Warm catch",
+      "start": 0,
+      "end": 0.201,
+      "minQuality": 0
     }
   ]
 }

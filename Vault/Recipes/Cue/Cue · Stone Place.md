@@ -16,9 +16,9 @@ Puffs of clay appear where a construction block would touch down as the hands re
 
 | Event | Frame | Time (s) |
 | --- | --- | --- |
-| Place | 18 | 0.6 |
+| Place | 36 | 0.6 |
 
-The slowest measured audio onset is 0.23 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
+The slowest measured audio onset is 0.27 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
 
 ## Authored settings
 
@@ -32,11 +32,62 @@ The slowest measured audio onset is 0.23 ms after the cue. Compare that take aga
   "offset": [
     0,
     0,
-    -2.5
+    -1.874
   ],
   "view": {
-    "distance": 10.4,
-    "angle": 53
+    "stage": {
+      "prop": "stoneblock",
+      "keys": [
+        {
+          "t": -0.6,
+          "at": [
+            0,
+            2.233,
+            0.621
+          ]
+        },
+        {
+          "t": -0.333,
+          "at": [
+            0,
+            2.206,
+            0.699
+          ]
+        },
+        {
+          "t": -0.166,
+          "at": [
+            0,
+            1.587,
+            0.411
+          ]
+        },
+        {
+          "t": -0.05,
+          "at": [
+            0,
+            0.541,
+            0.115
+          ]
+        },
+        {
+          "t": 0,
+          "at": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "look": [
+      0,
+      2.137,
+      1.12
+    ],
+    "angle": 44,
+    "rise": 16,
+    "distance": 8.417
   }
 }
 ```

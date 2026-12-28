@@ -1,60 +1,156 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 34,
+  "sweepBeamsReduced": 18,
   "schema": 1,
-  "duration": 2,
+  "duration": 2.4,
   "loop": true,
   "samples": [
-    0.02,
-    0.3333,
-    0.6467,
-    0.96,
-    1.2733,
-    1.5867,
-    1.9
+    0.029,
+    0.313,
+    0.691,
+    1.124,
+    1.476,
+    1.887,
+    2.3
   ],
-  "peakParticles": 57,
-  "emitted": 142,
+  "peakParticles": 166,
+  "emitted": 500,
   "debris": 0,
-  "textures": 3,
-  "whiteFraction": 0.0036,
-  "daylightFraction": 0.1627,
-  "overdraw": 0.5396,
+  "textures": 6,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 72,
+  "reviewProps": 0,
+  "whiteFraction": 0.0004,
+  "daylightFraction": 0.1592,
+  "overdraw": 0.4098,
   "review": [],
   "timeline": [
     {
-      "kind": "particles",
-      "name": "flames",
+      "kind": "card",
+      "name": "Charring",
       "start": 0,
-      "end": 2.9
-    },
-    {
-      "kind": "particles",
-      "name": "hot core",
-      "start": 0,
-      "end": 2.6
-    },
-    {
-      "kind": "particles",
-      "name": "dark smoke",
-      "start": 0,
-      "end": 3.1
-    },
-    {
-      "kind": "particles",
-      "name": "embers",
-      "start": 0,
-      "end": 3.3
+      "end": 2.4,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "ground glow",
+      "name": "Furnace light",
       "start": 0,
-      "end": 2
+      "end": 2.4,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Flickering outer ash",
+      "start": 0,
+      "end": 2.4,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Leeward",
+      "start": 0.047,
+      "end": 1.778,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Windward",
+      "start": 1.276,
+      "end": 2.962,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Loose wisp",
+      "start": 0.26,
+      "end": 1.321,
+      "minQuality": 0.61
+    },
+    {
+      "kind": "sweep",
+      "name": "Cinder",
+      "start": 1.497,
+      "end": 2.476,
+      "minQuality": 0.61
+    },
+    {
+      "kind": "particles",
+      "name": "Outer flames",
+      "start": 0,
+      "end": 3.281,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Hot foot",
+      "start": 0,
+      "end": 3.016,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Rising sparks",
+      "start": 0,
+      "end": 3.556,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Dark ash",
+      "start": 0,
+      "end": 3.79,
+      "minQuality": 0.65
     },
     {
       "kind": "light",
-      "name": "light",
+      "name": "Firelight",
       "start": 0,
-      "end": 2
+      "end": 2.4,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Soot",
+      "start": 0,
+      "end": 4.118,
+      "minQuality": 0.65
+    },
+    {
+      "kind": "particles",
+      "name": "Crown left",
+      "start": 0,
+      "end": 3.416,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Crown right",
+      "start": 0,
+      "end": 3.416,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Kindling",
+      "start": 0,
+      "end": 3.028,
+      "minQuality": 0
     }
   ]
 }

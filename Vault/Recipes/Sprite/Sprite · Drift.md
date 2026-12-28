@@ -20,6 +20,6 @@ Soft flecks to carry dust down a trail or mark a wheel skid.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/drift.json`.
+Source recipe in the pack is `Assets/Recipes/texture/drift.json`. The matching measurements are in `Assets/Reports/texture/drift.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

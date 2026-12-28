@@ -1,60 +1,156 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 16,
+  "facetBeamsReduced": 12,
+  "sweepBeams": 5,
+  "sweepBeamsReduced": 5,
   "schema": 1,
-  "duration": 1.24,
+  "duration": 1.605,
   "loop": false,
   "samples": [
-    0.0631,
-    0.1353,
-    0.2135,
-    0.3217,
-    0.4661,
-    0.6465,
-    0.9292
+    0.105,
+    0.276,
+    0.364,
+    0.479,
+    0.646,
+    0.923,
+    1.249
   ],
-  "peakParticles": 14,
-  "emitted": 14,
+  "peakParticles": 30,
+  "emitted": 30,
   "debris": 0,
-  "textures": 3,
-  "whiteFraction": 0,
-  "daylightFraction": 0.0701,
-  "overdraw": 0.1511,
+  "textures": 5,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 59,
+  "reviewProps": 1,
+  "whiteFraction": 0.0003,
+  "daylightFraction": 0.0503,
+  "overdraw": 0.1021,
   "review": [],
   "timeline": [
     {
       "kind": "card",
-      "name": "ring",
-      "start": 0.05,
-      "end": 0.46
+      "name": "Key turn",
+      "start": 0,
+      "end": 0.284,
+      "minQuality": 0
     },
     {
-      "kind": "beam",
-      "name": "arc",
-      "start": 0.02,
-      "end": 0.67
-    },
-    {
-      "kind": "beam",
-      "name": "arc",
-      "start": 0.065,
-      "end": 0.715
-    },
-    {
-      "kind": "beam",
-      "name": "arc",
-      "start": 0.11,
-      "end": 0.76
-    },
-    {
-      "kind": "particles",
-      "name": "star",
-      "start": 0.12,
-      "end": 1.24
+      "kind": "card",
+      "name": "First gap",
+      "start": 0.063,
+      "end": 0.495,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
-      "start": 0.09,
-      "end": 0.82
+      "name": "Inside",
+      "start": 0.081,
+      "end": 1.267,
+      "minQuality": 0
+    },
+    {
+      "kind": "beam",
+      "name": "Ray 1",
+      "start": 0.302,
+      "end": 0.62,
+      "minQuality": 0.01
+    },
+    {
+      "kind": "beam",
+      "name": "Ray 2",
+      "start": 0.333,
+      "end": 0.689,
+      "minQuality": 0.01
+    },
+    {
+      "kind": "beam",
+      "name": "Ray 3",
+      "start": 0.266,
+      "end": 0.66,
+      "minQuality": 0.651
+    },
+    {
+      "kind": "beam",
+      "name": "Ray 4",
+      "start": 0.356,
+      "end": 0.788,
+      "minQuality": 0.01
+    },
+    {
+      "kind": "beam",
+      "name": "Ray 5",
+      "start": 0.4,
+      "end": 0.87,
+      "minQuality": 0.01
+    },
+    {
+      "kind": "card",
+      "name": "Unseal",
+      "start": 0.257,
+      "end": 0.527,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Prize",
+      "start": 0.294,
+      "end": 1.605,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Rising gold",
+      "start": 0.242,
+      "end": 1.298,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Scraps of foil",
+      "start": 0.218,
+      "end": 1.145,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Cut edge",
+      "start": 0.501,
+      "end": 1.068,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Second edge",
+      "start": 0.838,
+      "end": 1.336,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Ribbon",
+      "start": 0.495,
+      "end": 1.342,
+      "minQuality": 0
+    },
+    {
+      "kind": "light",
+      "name": "Gem",
+      "start": 0.354,
+      "end": 1.28,
+      "minQuality": 0
     }
   ]
 }

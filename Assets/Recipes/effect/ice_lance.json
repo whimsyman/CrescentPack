@@ -1,0 +1,166 @@
+{
+  "about": "A shard gathers above the palm, follows an overhand pitch and strikes 13.3 studs forward. Two tapered wakes follow the same cubic path. The exit velocity sends frost out along the floor. Pair the Gather marker with frost_pitch.",
+  "spec": {
+    "motion": {
+      "pose": "frost_pitch",
+      "start": 0.1,
+      "time": 0.85
+    },
+    "view": {
+      "look": [
+        0,
+        2.131,
+        -6.77
+      ],
+      "distance": 12.24,
+      "angle": 59,
+      "rise": 20,
+      "samples": [
+        0.256,
+        0.681,
+        0.827,
+        0.934,
+        1.183,
+        1.541,
+        1.921
+      ],
+      "backRise": 26,
+      "camera": [
+        {
+          "t": 0,
+          "look": [
+            0.39,
+            2.84,
+            -0.26
+          ],
+          "distance": 6.94,
+          "angle": 15,
+          "rise": 15
+        },
+        {
+          "t": 0.652,
+          "look": [
+            0.24,
+            2.89,
+            -0.55
+          ],
+          "distance": 6.71,
+          "angle": 23,
+          "rise": 17
+        },
+        {
+          "t": 0.802,
+          "look": [
+            0.328,
+            2.907,
+            -0.769
+          ],
+          "distance": 7.12,
+          "angle": 28,
+          "rise": 16
+        },
+        {
+          "t": 1.369,
+          "look": [
+            0.012,
+            1.758,
+            -11.64
+          ],
+          "distance": 11.79,
+          "angle": 44,
+          "rise": 26
+        },
+        {
+          "t": 1.684,
+          "look": [
+            0,
+            1.676,
+            -12.64
+          ],
+          "distance": 11.05,
+          "angle": 42,
+          "rise": 24
+        },
+        {
+          "t": 2.317,
+          "look": [
+            0,
+            1.944,
+            -13.02
+          ],
+          "distance": 9.575,
+          "angle": 37,
+          "rise": 19
+        },
+        {
+          "t": 3.03,
+          "look": [
+            0,
+            1.68,
+            -12.757
+          ],
+          "distance": 10.315,
+          "angle": 35,
+          "rise": 24
+        }
+      ],
+      "backAngle": 265,
+      "backDistance": 16.2,
+      "backLook": [
+        0,
+        2.2,
+        -8.145
+      ]
+    },
+    "layers": [
+      {"kind":"facet","name":"Winter seed","start":0,"time":0.85,"at":[0,0.32,-0.385],"form":"gem","radius":0.682,"height":1.52,"color":["#0467b4","#43deff","#70dbff"],"sides":5,"shoulder":0.589,"ink":"#145f9e","edge":"#c4fdff","rim":0.067,"light":0.27,"turn":[12,32,-27],"trace":true,"size":[[0,0.04],[0.15,0.331],[0.35,0.587],[0.591,0.947],[0.718,0.8],[0.891,1],[1,1.035]],"fade":[[0,0.83],[0.107,0.14],[0.371,0],[1,0]],"spin":[117,188,83]},
+      {"kind":"card","name":"Cold breath","start":0,"time":0.85,"at":[0,0.32,-0.385],"face":"camera","texture":"glow","size":3.65,"color":["#4796ff","#51efff","#85ceff"],"trace":true,"grow":[[0,0.04],[0.15,0.331],[0.35,0.587],[0.591,0.947],[0.718,0.8],[0.891,1],[1,1.035]],"fade":[0.47,0.31,0.18,0.022],"brightness":1.65},
+      {"kind":"card","name":"First catch","start":0.113,"time":0.254,"at":[-0.12,0.53,-0.713],"face":"camera","texture":"star","size":1.76,"color":"#ecffff","brightness":2.19,"grow":[[0,0.11],[0.2,1],[0.57,0.54],[1,0.035]],"fade":[0.06,0,0.38,1],"rotation":17,"spin":28,"trace":[0.133,0.432]},
+      {"kind":"card","name":"Flake","start":0.546,"time":0.27,"at":[0.114,0.53,-0.776],"face":"camera","texture":"star","size":1.498,"color":"#f2ffff","brightness":2.19,"grow":[[0,0.11],[0.2,1],[0.57,0.54],[1,0.035]],"fade":[0.06,0,0.38,1],"rotation":42,"spin":31,"trace":[0.642,0.96]},
+      {"kind":"particles","name":"Hoarfrost","start":0,"time":0.837,"at":[0,0.32,-0.385],"trace":[0,0.985],"texture":"shard","shape":"ball","area":[2.579,2.579,2.579],"out":"in","surface":true,"follow":true,"rate":41,"life":[0.256,0.39],"speed":[2.99,4.435],"size":[0.056,0.212,0.2,0],"rotation":[13,122],"spin":[120,277],"brightness":1.78,"color":["#4ac2fe","#ffffff","#82e9ff"],"fade":[0.52,0.1,0,1]},
+      {"kind":"particles","name":"Nucleus","start":0.16,"time":0.67,"at":[0,0.32,-0.385],"trace":[0.188,0.977],"texture":"spark","follow":true,"rate":29,"shape":"ball","area":[1.613,1.613,1.613],"life":[0.141,0.322],"speed":[0.192,1.76],"size":[0.07,0.4,0.216,0],"brightness":1.93,"color":["#fff","#7ed3ff"],"fade":[0.273,0.125,0.33,1]},
+      {"kind":"light","name":"Gather","start":0,"time":0.85,"at":[0,0.32,-0.385],"color":"#50ceff","brightness":3.54,"range":5.49,"fade":[0.81,0.33,0.11,0.16,0.027],"trace":true},
+      {"kind":"card","name":"Release","start":0.813,"time":0.159,"at":[0,0.332,-0.57],"face":"camera","texture":"star","size":2.51,"color":"#f1ffff","brightness":2.36,"grow":[[0,0.11],[0.2,1],[0.57,0.54],[1,0.035]],"fade":[0.06,0,0.38,1],"rotation":17,"spin":28,"trace":[0.97,1],"move":[0.23,0.14,-0.839]},
+      {"kind":"facet","name":"Thrown core","start":0.85,"time":0.52,"at":[0,0.32,-0.385],"form":"gem","radius":0.705,"height":1.514,"color":"#37d1ff","sides":5,"shoulder":0.589,"ink":"#145f9e","edge":"#c4fdff","rim":0.067,"light":0.27,"turn":[129,220,56],"control":[[0.353,1.512,-3.37],[0.529,0.528,-6.891]],"ease":"linear","trace":[1,1],"spin":[274,109,-129],"size":[1.035,1,0.886],"fade":[0,0],"land":[0,0.21,-13.335]},
+      {"kind":"card","name":"Corona","start":0.85,"time":0.52,"at":[0,0.32,-0.385],"face":"camera","texture":"glow","size":3.36,"color":"#5ddaff","control":[[0.353,1.512,-3.37],[0.529,0.528,-6.891]],"ease":"linear","trace":[1,1],"grow":[1,0.96,0.834],"fade":[0.11,0.3,0.083],"brightness":1.62,"land":[0,0.21,-13.335]},
+      {"kind":"light","name":"Flight","start":0.85,"time":0.52,"at":[0,0.32,-0.385],"color":"#1bbeff","brightness":3.85,"range":5.09,"fade":[0.21,0.114,0.013],"control":[[0.353,1.512,-3.37],[0.529,0.528,-6.891]],"ease":"linear","trace":[1,1],"land":[0,0.21,-13.335]},
+      {"kind":"trail","name":"Wake","start":0.85,"time":0.52,"at":[0,0.32,-0.385],"width":0.973,"life":0.28,"color":["#f5ffff","#72d5ff","#3677c5"],"control":[[0.353,1.512,-3.37],[0.529,0.528,-6.891]],"ease":"linear","trace":[1,1],"texture":"trail","brightness":1.377,"size":[1,0.61,0.124,0],"fade":[0.012,0.19,0.59,1],"land":[0,0.21,-13.335]},
+      {"kind":"trail","name":"Hairline","start":0.85,"time":0.52,"at":[0.143,0.571,-0.376],"width":0.193,"life":0.391,"color":["#fff","#aee7ff","#368abc"],"control":[[0.353,1.512,-3.37],[0.529,0.528,-6.891]],"ease":"linear","trace":[1,1],"texture":"trail","brightness":1.49,"size":[1,0.72,0.12,0],"fade":[0.127,0.28,0.43,1],"minQuality":0.6,"land":[0,0.21,-13.335]},
+      {"kind":"particles","name":"Spindrift","start":0.85,"time":0.52,"at":[0,0.32,-0.385],"control":[[0.353,1.512,-3.37],[0.529,0.528,-6.891]],"ease":"linear","trace":[1,1],"rate":83,"texture":"shard","area":[0.63,0.63,0.61],"speed":[0.16,3.26],"spread":[126,113],"gravity":[0,-7,0],"life":[0.11,0.39],"rotation":[-28,179],"spin":[-321,388],"color":["#fff","#8adaff","#508af4"],"size":[0.23,0.179,0.113,0],"brightness":1.97,"fade":[0,0.13,0.31,1],"land":[0,0.21,-13.335]},
+      {"kind":"card","name":"Glint in flight","start":1.046,"time":0.117,"at":[-0.069,5.062,-7.357],"face":"camera","texture":"star","size":1.41,"color":"#e4ffff","brightness":2.19,"grow":[[0,0.11],[0.2,1],[0.57,0.54],[1,0.035]],"fade":[0.06,0,0.38,1],"rotation":17,"spin":28},
+      {"kind":"card","name":"Split bed","start":1.38,"time":1.48,"at":[0,0.015,-13.335],"flat":true,"texture":"glow","size":10.4,"color":"#010d21","light":0,"fade":[0.02,0.019,0.11,0.46,1],"grow":[[0,0.25],[0.13,1],[0.8,0.96],[1,0.61]]},
+      {"kind":"card","name":"Frost bed","start":1.38,"time":1.61,"at":[0,0.029,-13.335],"flat":true,"texture":"glow","size":9.7,"color":"#02436c","light":0.096,"fade":[0.36,0.11,0.36,0.61,1],"grow":[[0,0.04],[0.179,1],[0.84,0.97],[1,0.61]]},
+      {"kind":"card","name":"Veins","start":1.393,"time":1.482,"at":[0,0.059,-13.335],"flat":true,"texture":{"shape":"fracture","points":14,"width":0.336,"seed":119,"rough":0.71},"size":12.62,"color":["#c8f8ff","#77ddff","#72ceff","#0e487c"],"brightness":1.54,"light":0.64,"grow":[[0,0.08],[0.1,0.76],[0.25,1],[1,1.03]],"fade":[[0,0.06],[0.28,0.12],[0.56,0.146],[0.82,0.53],[1,1]]},
+      {"kind":"card","name":"Rolling frost","start":1.387,"time":0.51,"at":[0,0.106,-13.335],"flat":true,"texture":{"shape":"rime","width":0.41,"points":22,"seed":62,"rough":0.684},"size":12.5,"color":["#fff","#b8edff","#407aca"],"brightness":1.8,"grow":[[0,0.12],[0.28,0.754],[0.54,0.94],[1,1.011]],"fade":[0,0.14,0.61,1]},
+      {"kind":"sweep","name":"Break line","start":1.383,"time":0.39,"at":[0,0.125,-13.335],"pattern":"ring","radius":5.66,"width":0.19,"color":"#73cdff","grow":[[0,0.08],[0.23,0.76],[0.5,0.941],[1,1]],"size":[1,0.72,0.29,0.032],"fade":[0.06,0.13,0.42,1],"edge":"#f1ffff","brightness":1.1},
+      {"kind":"sweep","name":"Returning echo","start":1.474,"time":0.415,"at":[0,0.21,-13.335],"pattern":"ring","radius":3.82,"width":0.077,"color":"#ace2ff","grow":[[0,0.34],[0.36,0.884],[1,1]],"size":[1,0.72,0.29,0.032],"fade":[0.26,0.25,0.72,1],"minQuality":0.55,"brightness":0.83},
+      {"kind":"card","name":"Impact flare","start":1.37,"time":0.185,"at":[0,0.51,-13.335],"face":"camera","texture":"glow","size":7.32,"color":["#cff4ff","#60bcfd"],"brightness":1.91,"grow":[0.25,1,0.53,0.11],"fade":[0.19,0.05,0.65,1]},
+      {"kind":"card","name":"Flash","start":1.37,"time":0.18,"at":[0,0.66,-13.305],"face":"camera","texture":"star","size":4.24,"color":"#e3fbff","brightness":2.19,"grow":[[0,0.11],[0.2,1],[0.57,0.54],[1,0.035]],"fade":[0.06,0,0.38,1],"rotation":32,"spin":14},
+      {"kind":"facet","name":"Keystone","start":1.432,"time":1.15308,"at":[0,-0.33,-13.285],"form":"crystal","radius":0.8814,"height":4.9,"color":["#81cbff","#288bb9","#265479","#6dcaef"],"turn":[6,18,-6],"ink":"#061328","edge":"#f4ffff","light":0.017,"shoulder":0.726,"sides":6,"rim":0.07788,"grow":[[0,0.01],[0.065,0.65],[0.136,1.035],[0.195,0.983],[0.274,1],[0.644,1],[0.738,0.98],[0.858,0.63],[1,0.035]],"size":[[0,0.58],[0.147,1],[0.575,1],[0.757,1.012],[1,0.21]],"fade":[[0,0.32],[0.12,0.018],[0.625,0.052],[0.768,0.145],[0.88,0.4],[1,1]]},
+      {"kind":"facet","name":"North tooth","start":1.49,"time":1.1206,"at":[-0.8,-0.33,-12.745],"form":"crystal","radius":0.6328,"height":3.55,"color":["#81cbff","#288bb9","#265479","#6dcaef"],"turn":[12,3,24],"ink":"#061328","edge":"#f4ffff","light":0.017,"shoulder":0.6,"sides":5,"rim":0.05148,"grow":[[0,0.01],[0.065,0.65],[0.136,1.035],[0.195,0.983],[0.274,1],[0.644,1],[0.738,0.98],[0.858,0.63],[1,0.035]],"size":[[0,0.58],[0.147,1],[0.575,1],[0.757,1.012],[1,0.21]],"fade":[[0,0.32],[0.12,0.018],[0.625,0.052],[0.768,0.145],[0.88,0.4],[1,1]]},
+      {"kind":"facet","name":"Long knife","start":1.515,"time":1.1066,"at":[0.91,-0.33,-12.875],"form":"crystal","radius":0.5989,"height":4.268,"color":["#81cbff","#288bb9","#265479","#6dcaef"],"turn":[11,38,-24],"ink":"#061328","edge":"#f4ffff","light":0.017,"shoulder":0.754,"sides":5,"rim":0.05148,"grow":[[0,0.01],[0.065,0.65],[0.136,1.035],[0.195,0.983],[0.274,1],[0.644,1],[0.738,0.98],[0.858,0.63],[1,0.035]],"size":[[0,0.58],[0.147,1],[0.575,1],[0.757,1.012],[1,0.21]],"fade":[[0,0.32],[0.12,0.018],[0.625,0.052],[0.768,0.145],[0.88,0.4],[1,1]]},
+      {"kind":"facet","name":"Broken right","start":1.575,"time":1.073,"at":[1.03,-0.33,-13.818],"form":"crystal","radius":0.4859,"height":2.52,"color":["#81cbff","#288bb9","#265479","#6dcaef"],"turn":[-14,3,-37],"ink":"#061328","edge":"#f4ffff","light":0.017,"shoulder":0.617,"sides":4,"rim":0.05148,"minQuality":0.44,"grow":[[0,0.01],[0.065,0.65],[0.136,1.035],[0.195,0.983],[0.274,1],[0.644,1],[0.738,0.98],[0.858,0.63],[1,0.035]],"size":[[0,0.58],[0.147,1],[0.575,1],[0.757,1.012],[1,0.21]],"fade":[[0,0.32],[0.12,0.018],[0.625,0.052],[0.768,0.145],[0.88,0.4],[1,1]]},
+      {"kind":"facet","name":"Skate","start":1.553,"time":1.08532,"at":[-0.682,-0.33,-14.022],"form":"crystal","radius":0.46217,"height":2.22,"color":["#81cbff","#288bb9","#265479","#6dcaef"],"turn":[-24,21,24],"ink":"#061328","edge":"#f4ffff","light":0.017,"shoulder":0.64,"sides":4,"rim":0.05148,"minQuality":0.44,"grow":[[0,0.01],[0.065,0.65],[0.136,1.035],[0.195,0.983],[0.274,1],[0.644,1],[0.738,0.98],[0.858,0.63],[1,0.035]],"size":[[0,0.58],[0.147,1],[0.575,1],[0.757,1.012],[1,0.21]],"fade":[[0,0.32],[0.12,0.018],[0.625,0.052],[0.768,0.145],[0.88,0.4],[1,1]]},
+      {"kind":"facet","name":"Blue ice","start":1.624,"time":1.04556,"at":[0.35,-0.33,-13.942],"form":"crystal","radius":0.41358,"height":2.786,"color":["#81cbff","#288bb9","#265479","#6dcaef"],"turn":[-9,63,16],"ink":"#061328","edge":"#f4ffff","light":0.017,"shoulder":0.59,"sides":4,"rim":0.05148,"minQuality":0.74,"grow":[[0,0.01],[0.065,0.65],[0.136,1.035],[0.195,0.983],[0.274,1],[0.644,1],[0.738,0.98],[0.858,0.63],[1,0.035]],"size":[[0,0.58],[0.147,1],[0.575,1],[0.757,1.012],[1,0.21]],"fade":[[0,0.32],[0.12,0.018],[0.625,0.052],[0.768,0.145],[0.88,0.4],[1,1]]},
+      {"kind":"facet","name":"Sliver","start":1.603,"time":1.05732,"at":[-1.632,-0.33,-13.371],"form":"crystal","radius":0.26668,"height":2.56,"color":["#81cbff","#288bb9","#265479","#6dcaef"],"turn":[-12,8,37],"ink":"#061328","edge":"#f4ffff","light":0.017,"shoulder":0.52,"sides":4,"rim":0,"minQuality":0.74,"grow":[[0,0.01],[0.065,0.65],[0.136,1.035],[0.195,0.983],[0.274,1],[0.644,1],[0.738,0.98],[0.858,0.63],[1,0.035]],"size":[[0,0.58],[0.147,1],[0.575,1],[0.757,1.012],[1,0.21]],"fade":[[0,0.32],[0.12,0.018],[0.625,0.052],[0.768,0.145],[0.88,0.4],[1,1]]},
+      {"kind":"particles","name":"Flying chips","start":1.496,"at":[0,0.39,-13.335],"texture":"shard","count":24,"life":[0.33,0.793],"speed":[7,17],"size":[0.178,0.477,0.402,0],"color":["#defaff","#53caff","#3e8abf"],"rotation":[8,162],"spin":[-340,333],"gravity":[0,-32,0],"spread":[54,56],"drag":1.84,"brightness":1.35,"fade":[0,0.02,0.19,1]},
+      {"kind":"particles","name":"Grinding frost","start":1.551,"at":[0,0.19,-13.335],"texture":"spark","count":27,"life":[0.25,0.61],"speed":[8,16],"size":[0.51,0.28,0.18,0],"color":["#fff","#a5e7ff"],"shape":"disc","area":[2.6,0.147,2.6],"surface":true,"spread":[75,76],"gravity":[0,-24,0],"drag":2.25,"brightness":1.77},
+      {"kind":"particles","name":"Kicked powder","start":1.48,"at":[0,0.26,-13.335],"texture":"smoke","count":9,"life":[0.46,0.96],"speed":[3,9],"size":[1.22,2.84,3.669],"color":["#b1ebff","#73c1f3","#326c92"],"spread":[81,81],"rotation":[0,360],"spin":[-44,49],"drag":2.7,"light":0.43,"fade":[0.9,0.657,0.816,1],"area":[3.665,0.12,3.665],"gravity":[0,-5,0]},
+      {"kind":"light","name":"Core","start":1.37,"time":0.545,"at":[0,1.682,-13.335],"color":"#47c7ff","brightness":5.1,"range":8.47,"fade":[0.05,0.104,0.46,1]},
+      {"kind":"light","name":"Face light","start":1.536,"time":1.088,"at":[0,2.67,-12.883],"color":"#0295dd","brightness":2.76,"range":6.2,"fade":[0.51,0.251,0.64,1]},
+      {"kind":"card","name":"Top glint","start":1.583,"time":0.339,"at":[0.473,4.01,-13.431],"face":"camera","texture":"star","size":1.64,"color":"#e6ffff","brightness":2.19,"grow":[[0,0.11],[0.2,1],[0.57,0.54],[1,0.035]],"fade":[0.06,0,0.38,1],"rotation":17,"spin":28},
+      {"kind":"card","name":"Foot glint","start":1.74,"time":0.325,"at":[0.822,1.145,-14.345],"face":"camera","texture":"star","size":1.425,"color":"#c9f6ff","brightness":2.19,"grow":[[0,0.11],[0.2,1],[0.57,0.54],[1,0.035]],"fade":[0.06,0,0.38,1],"rotation":-13,"spin":22},
+      {"kind":"card","name":"Right glint","start":1.922,"time":0.264,"at":[-1.326,2.02,-12.962],"face":"camera","texture":"star","size":1.323,"color":"#fff","brightness":2.19,"grow":[[0,0.11],[0.2,1],[0.57,0.54],[1,0.035]],"fade":[0.06,0,0.38,1],"rotation":8,"spin":27},
+      {"kind":"particles","name":"Drifting frost","start":1.686,"at":[0,1.021,-13.335],"texture":"star","count":21,"life":[0.342,0.947],"speed":[1.91,6.72],"size":[0.18,0.55,0.16,0],"color":["#fff","#bcf0ff","#7adbff"],"area":[4.77,0.842,4.77],"rotation":[7,55],"spin":[-90,100],"spread":[36,38],"gravity":[0,-3.53,0],"drag":1.07,"brightness":2.1,"fade":[0.36,0.07,0.16,1]},
+      {"kind":"particles","name":"Breaking facets","start":2.286,"at":[0,2.68,-13.335],"texture":"shard","count":26,"life":[0.25,0.679],"speed":[1.57,8],"size":[0.416,0.572,0.42,0],"color":["#c3f8ff","#65d4ff","#0a577c"],"area":[3.772,2.267,2.712],"rotation":[0,360],"spin":[-323,325],"gravity":[0,-38,0],"spread":[79,79],"brightness":1.4,"light":0.63,"fade":[0.146,0.081,0.491,1]},
+      {"kind":"particles","name":"Vapour","start":2.24,"at":[0,0.314,-13.335],"texture":"smoke","count":7,"life":[0.46,0.89],"speed":[1.45,5.13],"size":[1.22,2.714,3.587],"color":["#94e0ff","#2e6a92"],"spread":[81,81],"rotation":[0,360],"spin":[-44,49],"drag":2.7,"light":0.31,"fade":[0.819,0.678,0.859,1],"area":[4.11,0.313,3.666]},
+      {"kind":"card","name":"Ground scatter","start":1.413,"time":1.274,"at":[0.08,0.035,-13.405],"flat":true,"texture":{"shape":"crack","seed":331},"size":7.5,"color":["#23547c","#2d8bcd","#164678"],"brightness":0.98,"light":0.35,"grow":[[0,0.23],[0.146,1],[1,1.06]],"fade":[0.174,0.29,0.32,1]},
+      {"kind":"card","name":"Pressure front","start":1.402,"time":0.479,"at":[0,0.082,-13.335],"flat":true,"texture":{"shape":"shock","width":0.084,"rough":0.82},"size":12.254,"color":"#a8e4ff","brightness":1.243,"grow":[[0,0.12],[0.28,0.754],[0.54,0.94],[1,1.011]],"fade":[0.364,0.29,0.767,1]},
+      {"kind":"particles","name":"Frost along the ground","start":1.763,"at":[0,0.269,-13.615],"texture":"smoke","count":7,"life":[0.473,0.838],"speed":[1.145,3.85],"size":[1.3,3.11,3.84],"color":["#51c3ff","#2879b8"],"spread":[81,81],"rotation":[0,360],"spin":[-44,49],"drag":2.7,"light":0.27,"fade":[0.91,0.41,0.776,1],"area":[5.054,0.34,5.046]},
+      {"kind":"light","name":"Below the ice","start":1.567,"time":0.936,"at":[0,0.521,-14.055],"color":"#27c8ff","brightness":4.213,"range":5.74,"fade":[0.461,0.102,0.331,1]},
+      {"kind":"card","name":"Heart light","start":1.541,"time":1.12,"at":[-0.14,1.247,-14.128],"face":"camera","texture":"glow","size":2.772,"color":["#bdefff","#5cd5ff"],"brightness":2.14,"fade":[0.31,0.114,0.37,1],"grow":[0.24,1,0.74,0.27]},
+      {"kind":"sound","sound":"MagicCharge","start":0,"volume":0.43,"pitch":1},
+      {"kind":"sound","sound":"IceBurst","start":1.37,"volume":0.74,"pitch":1}
+    ]
+  }
+}

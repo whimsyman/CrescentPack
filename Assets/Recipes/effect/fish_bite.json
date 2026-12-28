@@ -1,145 +1,131 @@
 {
-  "about": "A quick dip pulls two ripples inward, then a larger outward ring and six bubbles confirm the bite.",
+  "about": "A small line tug. A quiet ripple draws inward, the float dips sharply and a white crescent follows it back up. Time the in-game dip at 0.37 seconds.",
   "spec": {
-    "layers": [
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0,
-        "time": 0.3,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 5.4,
-        "grow": [
-          1,
-          0.68,
-          0.25
-        ],
-        "color": "#0b7590",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.04,
-        "face": "flat",
-        "flat": true
-      },
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0.075,
-        "time": 0.27,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 4.1,
-        "grow": [
-          1,
-          0.71,
-          0.2
-        ],
-        "color": "#dcf8ff",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true
-      },
-      {
-        "kind": "card",
-        "name": "shock",
-        "texture": "shock",
-        "start": 0.27,
-        "time": 0.5,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 5.2,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": "#43baf2",
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true
-      },
-      {
-        "kind": "particles",
-        "name": "bubble",
-        "texture": "bubble",
-        "start": 0.25,
-        "time": 0.2,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "count": 8,
-        "color": "#43baf2",
-        "light": 0.18,
-        "life": [
-          0.38,
-          0.7
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          0.22,
-          0.46,
-          0.08
-        ],
-        "speed": [
-          2,
-          4
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          1,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ]
-      }
-    ],
     "view": {
-      "person": false,
-      "distance": 5,
       "look": [
-        0,
-        0.6,
+        0.05,
+        0.381,
         0
-      ]
-    }
+      ],
+      "distance": 2.436,
+      "angle": 41,
+      "rise": 29,
+      "samples": [
+        0.046,
+        0.249,
+        0.378,
+        0.48,
+        0.641,
+        0.781,
+        0.923
+      ],
+      "stage": {
+        "prop": "buoy",
+        "keys": [
+          {
+            "t": 0,
+            "turn": [
+              -9,
+              12,
+              -12
+            ]
+          },
+          {
+            "t": 0.279,
+            "at": [
+              0.051,
+              0.014,
+              -0.04
+            ],
+            "turn": [
+              0,
+              13,
+              -6
+            ]
+          },
+          {
+            "t": 0.374,
+            "at": [
+              0.108,
+              -0.341,
+              -0.076
+            ],
+            "turn": [
+              26,
+              12,
+              -9
+            ]
+          },
+          {
+            "t": 0.491,
+            "at": [
+              0.109,
+              -0.516,
+              -0.076
+            ],
+            "turn": [
+              26,
+              12,
+              -27
+            ]
+          },
+          {
+            "t": 0.658,
+            "at": [
+              0.061,
+              0.097,
+              -0.07
+            ],
+            "turn": [
+              -17,
+              0,
+              9
+            ]
+          },
+          {
+            "t": 0.881,
+            "at": [
+              0.047,
+              -0.029,
+              0.031
+            ],
+            "turn": [
+              7,
+              3,
+              -5
+            ]
+          },
+          {
+            "t": 1.18,
+            "at": [
+              0,
+              0.015,
+              0
+            ],
+            "turn": [
+              -4,
+              7,
+              -2
+            ]
+          }
+        ]
+      },
+      "person": false,
+      "backDistance": 2.981,
+      "backRise": 51
+    },
+    "layers": [
+      {"kind":"card","name":"Surface","start":0,"time":1.377,"at":[0,0.013,0],"flat":true,"texture":"glow","size":4.781,"color":"#13415d","light":0.031,"grow":[0.61,0.928,1,1.13],"fade":[0.641,0.191,0.298,1]},
+      {"kind":"sweep","name":"Quiet pull","start":0,"time":0.36,"at":[0,0.046,0],"pattern":"ring","radius":0.887,"width":0.029,"color":"#4fbde2","grow":[0.967,0.831,0.617,0.177],"size":[0.213,0.897,1,0.466],"fade":[0.637,0.169,0.134,0.743],"bank":19,"edge":"#e5fcff","light":0.367},
+      {"kind":"sweep","name":"Wobble","start":0.107,"time":0.328,"at":[0,0.032,0],"pattern":"wind","radius":0.451,"width":0.096,"color":"#89def4","rotation":114,"arc":232,"bank":26,"twist":-23,"reach":0.216,"release":0.105,"grow":[0.77,0.871,0.811,0.716],"fade":[0.386,0.18,0.239,1]},
+      {"kind":"card","name":"Waterline","start":0.319,"time":0.329,"at":[0.108,0.019,-0.076],"flat":true,"texture":{"shape":"foam","width":0.682,"rough":0.657,"seed":491,"points":11},"size":1.219,"color":["#d8ffff","#92e7f4","#4392c5"],"grow":[[0,0.039],[0.263,0.671],[0.627,0.925],[1,1]],"rotation":29,"spin":23,"fade":[0.147,0.126,0.468,1],"light":0.314},
+      {"kind":"particles","name":"First flick","start":0.333,"at":[0.086,0.062,-0.053],"texture":"bead","count":11,"life":[0.179,0.331],"speed":[1.216,4.961],"size":[0.031,0.131,0.079,0],"color":["#f2ffff","#a2f3ff","#5cc8eb","#3795bf"],"face":"velocity","spread":47,"spin":[-61,53],"drag":1.37,"gravity":[0,-21.264,0],"fade":[0.012,0.036,0.067,0.219,1],"light":0.36},
+      {"kind":"sweep","name":"Ring from line","start":0.327,"time":0.682,"at":[0.108,0.019,-0.076],"pattern":"ring","radius":1.311,"width":0.046,"color":"#91deea","grow":[[0,0.096],[0.274,0.579],[0.665,0.901],[1,1]],"size":[1,0.72,0.29,0.032],"fade":[0.039,0.221,0.473,1],"bank":5,"edge":"#e5fcff","light":0.367},
+      {"kind":"sweep","name":"Float returns","start":0.557,"time":0.671,"at":[0.051,0.029,-0.016],"pattern":"ring","radius":1.039,"width":0.056,"color":"#65c9ec","grow":[[0,0.096],[0.274,0.579],[0.665,0.901],[1,1]],"size":[1,0.72,0.29,0.032],"fade":[0.039,0.221,0.473,1],"bank":19,"edge":"#e5fcff","light":0.367},
+      {"kind":"card","name":"Pulling foam","start":0.544,"time":0.468,"at":[0.043,0.026,-0.01],"flat":true,"texture":{"shape":"foam","width":0.682,"rough":0.657,"seed":491,"points":11},"size":1.932,"color":["#c4f6fb","#5cbae5","#2b7198"],"grow":[[0,0.039],[0.263,0.671],[0.627,0.925],[1,1]],"rotation":119,"spin":39,"fade":[0.147,0.126,0.468,1],"light":0.314},
+      {"kind":"particles","name":"Pearls","start":0.448,"at":[0.114,0.061,-0.129],"texture":"bead","count":9,"life":[0.35,0.603],"speed":[0.172,1.312],"size":[0.031,0.169,0.144,0.021],"color":["#8fe7f4","#91e5fa","#4795bc"],"area":[0.706,0.051,0.821],"shape":"disc","direction":"up","spread":34,"light":0.131,"drag":4.061,"gravity":[0,-1.661,0],"rotation":0,"fade":[0.81,0.149,0.094,0.247,1]},
+      {"kind":"particles","name":"Flick","start":0.573,"at":[0.117,0.099,-0.093],"texture":"bead","count":8,"life":[0.203,0.483],"speed":[2.521,5.117],"size":[0.102,0.156,0.077,0.011],"color":["#f2ffff","#a2f3ff","#5cc8eb","#3795bf"],"face":"velocity","spread":77,"spin":[-61,53],"drag":1.37,"gravity":[0,-23.261,0],"fade":[0.012,0.036,0.067,0.219,1],"light":0.36},
+      {"kind":"card","name":"Catchlight","start":0.61,"time":0.268,"at":[0.211,0.261,-0.195],"face":"camera","texture":"gleam","size":0.662,"color":"#c6ffff","brightness":1.244,"grow":[[0,0.043],[0.191,1],[0.38,0.724],[1,0]],"rotation":-8,"spin":11,"fade":[0,0.011,0.32,1]}
+    ]
   }
 }

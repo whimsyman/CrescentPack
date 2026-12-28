@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "pixelSize": 1024,
+  "cellSize": 1024,
+  "frames": 1,
+  "shape": "heart",
+  "meanOpacity": 0.4160747826099396,
+  "interiorBlanks": 0,
+  "edgeFraction": 0.0,
+  "horizontalWrap": null,
+  "meanFrameDelta": 0.0,
+  "peakFrameDelta": 0.0,
+  "lastToFirst": 0.0,
+  "cells": [
+    {
+      "frame": 0,
+      "alphaMean": 0.4160747826099396,
+      "alphaPeak": 1.0,
+      "clearPixels": 78,
+      "edgeFraction": 0.0,
+      "delta": 0.0
+    }
+  ],
+  "review": []
+}

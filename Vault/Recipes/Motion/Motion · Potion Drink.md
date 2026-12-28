@@ -1,12 +1,12 @@
 ---
 tags: ["assets", "recipe", "animation"]
-summary: "A two-handed potion use for R15. Pause with the cup at the mouth, then nod on the gulp marker and lower it."
+summary: "Raise the tonic, tip the stopper toward the mouth and swallow before lowering the wrist. The Drink marker starts the recovery cue."
 ---
 # Motion · Potion Drink
 
-A two-handed potion use for R15. Pause with the cup at the mouth, then nod on the gulp marker and lower it.
+Raise the tonic, tip the stopper toward the mouth and swallow before lowering the wrist. The Drink marker starts the recovery cue.
 
-**Rig** R15 · **Duration** 1.37 s · **Sample rate** 30 fps · **Loop** No
+**Rig** R15 · **Duration** 1.37 s · **Sample rate** 60 fps · **Loop** No
 
 ## Linked actions
 
@@ -14,17 +14,17 @@ A two-handed potion use for R15. Pause with the cup at the mouth, then nod on th
 
 ## Pose review
 
-Inspect RightUpperArm at the fastest turn. The largest sampled change is 20.4°. Peak speed occurs near 1.150 s. The preview rig reports 0.103 studs of floor penetration. Check contact again on the target avatar.
+Inspect RightUpperArm at the fastest turn. The largest sampled change is 9.5°. Peak speed occurs near 1.008 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 
-0 · 0.29 · 0.5 · 0.71 · 0.85 · 1.36
+0 · 0.267 · 0.467 · 0.65 · 0.733 · 0.833 · 0.917 · 1.05 · 1.367
 
 ## Sampled markers
 
 | Marker | Authored (s) | Frame | Rendered (s) |
 | --- | --- | --- | --- |
-| Drink | 0.71 | 21 | 0.7 |
+| Drink | 0.733 | 44 | 0.733 |
 
 ## Files
 

@@ -1,0 +1,12 @@
+{
+  "about": "A rim of inward-growing needles for a cold ground impact. Start just after the radial blast.",
+  "spec": {
+    "shape": "rime",
+    "points": 21,
+    "seed": 62,
+    "width": 0.37,
+    "rough": 0.7,
+    "size": 1024,
+    "color": "#88cfff"
+  }
+}

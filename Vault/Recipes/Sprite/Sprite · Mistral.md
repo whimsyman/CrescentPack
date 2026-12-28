@@ -21,6 +21,6 @@ A wind curl for a short double jump or an updraft over a fan.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/mistral.json`.
+Source recipe in the pack is `Assets/Recipes/texture/mistral.json`. The matching measurements are in `Assets/Reports/texture/mistral.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

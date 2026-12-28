@@ -1,12 +1,12 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "A tight shield catch in front of a defender. The crossed edges pop before a short fan of gold sparks."
+summary: "The guard catches at the right wrist. A ring holds for a breath, then metal splinters deflect upward over the forearm. Trigger on Parry with the origin at the character’s feet."
 ---
 # Effect · Perfect Parry
 
-A tight shield catch in front of a defender. The crossed edges pop before a short fan of gold sparks.
+The guard catches at the right wrist. A ring holds for a breath, then metal splinters deflect upward over the forearm. Trigger on Parry with the origin at the character’s feet.
 
-**Lifetime** 0.84 s · **Peak particles** 31 · **Layers** 10 · **Textures** 6
+**Lifetime** 0.73 s · **Peak particles** 60 · **Layers** 16 · **Textures** 6
 
 ## Linked actions
 
@@ -16,18 +16,24 @@ A tight shield catch in front of a defender. The crossed edges pop before a shor
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| shock | card | 0.06 | 0.38 |
-| arc | card | 0.04 | 0.3 |
-| ring | card | 0 | 0.155 |
-| arc | card | 0.075 | 0.335 |
-| arc | card | 0.09 | 0.35 |
-| star | card | 0.11 | 0.29 |
-| ring | card | 0.135 | 0.455 |
-| light | light | 0.11 | 0.3 |
-| spark | particles | 0.112 | 0.822 |
-| shard | particles | 0.13 | 0.84 |
+| Negative space | card | 0 | 0.104 |
+| Guard hit | card | 0.005 | 0.123 |
+| Warm steel | card | 0 | 0.167 |
+| Pressure circle | sweep | 0.012 | 0.407 |
+| Opening sweep | sweep | 0.029 | 0.383 |
+| Glancing edge | sweep | 0.068 | 0.347 |
+| Guard line | card | 0.006 | 0.222 |
+| Counter spark | card | 0.048 | 0.297 |
+| Guard glint | card | 0.121 | 0.327 |
+| Skimming sparks | particles | 0.008 | 0.401 |
+| Glance off | particles | 0.021 | 0.414 |
+| Fine metal | particles | 0.069 | 0.619 |
+| Guard flakes | particles | 0.034 | 0.404 |
+| Reflected on sleeve | light | 0 | 0.251 |
+| Block | shake | 0 | 0.129 |
+| sound | sound | 0 | 0 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.02% in the preview. The renderer counted 31 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 2.22% in the preview. The renderer counted 60 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

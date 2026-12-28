@@ -10,7 +10,7 @@ A looping R6 charge pose with soft arm drift and a small head lift before each p
 
 ## Pose review
 
-Inspect Right Arm at the fastest turn. The largest sampled change is 3.3°. Peak speed occurs near 0.283 s. The preview rig reports 0.071 studs of floor penetration. Check contact again on the target avatar.
+Inspect Right Arm at the fastest turn. The largest sampled change is 3.3°. Peak speed occurs near 0.250 s. The preview rig reports 0.000 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 

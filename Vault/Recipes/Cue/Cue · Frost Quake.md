@@ -18,7 +18,7 @@ Cracked ice and a rim of frost catch up with an overhead slam. Keep the damage r
 | --- | --- | --- |
 | Hit | 20 | 0.667 |
 
-The slowest measured audio onset is 0.14 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
+The slowest measured audio onset is 0.20 ms after the cue. Compare that take against the first visible effect frame. Bind once before playback. Handle interruption and disconnect on cleanup.
 
 ## Authored settings
 

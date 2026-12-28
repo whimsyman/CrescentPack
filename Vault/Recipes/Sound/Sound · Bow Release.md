@@ -1,32 +1,37 @@
 ---
 tags: ["assets", "recipe", "sound"]
-summary: "Taut fiber release followed by the body of the bow and a fast air tail. Play at release, not impact."
+summary: "A bowstring recoiling from full draw. A quick pitch drop follows the snap. The wood flexes against the grip and fletching brushes past it."
 ---
 # Sound · Bow Release
 
-Taut fiber release followed by the body of the bow and a fast air tail. Play at release, not impact.
+A bowstring recoiling from full draw. A quick pitch drop follows the snap. The wood flexes against the grip and fletching brushes past it.
 
-**Duration** 0.31 s · **Takes** 4 · **Peak** -4.0 dBFS · **Format** Mono WAV
+**Duration** 0.44 s · **Takes** 4 · **Peak** -4.5 dBFS · **Format** Mono WAV
 
 ## Rendered takes
 
 | Take | Time (s) | Peak (dBFS) | RMS (dBFS) | Mono change (dB) | Onset (ms) | Seam ratio |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 0.314 | -4 | -20.526 | 0 | 0.136 | 0 |
-| 2 | 0.351 | -4 | -19.166 | -0 | 0.091 | 0 |
-| 3 | 0.328 | -4 | -20.713 | 0 | 0.204 | 0 |
-| 4 | 0.331 | -4 | -19.876 | -0 | 0.113 | 0 |
+| 1 | 0.441 | -4.5 | -18.462 | 0 | 0.091 | 0 |
+| 2 | 0.455 | -4.5 | -18.83 | -0 | 0.091 | 0 |
+| 3 | 0.461 | -4.5 | -18.694 | -0 | 0.091 | 0 |
+| 4 | 0.437 | -4.5 | -17.972 | -0 | 0.091 | 0 |
 
 ## Layer timing
 
 | Source | Material | Start (s) | Duration (s) | Gain |
 | --- | --- | --- | --- | --- |
-| pluck |  | 0 | 0.237 | 0.79 |
-| struck | wood | 0 | 0.22 | 0.6 |
-| noise |  | 0.008 | 0.221 | 0.74 |
-| sine |  | 0 | 0.213 | 0.17 |
+| cord |  | 0 | 0.341 | 0.519 |
+| cord |  | 0.009 | 0.226 | 0.341 |
+| rustle |  | 0.001 | 0.057 | 0.567 |
+| struck | wood | 0.002 | 0.224 | 0.419 |
+| rumble |  | 0 | 0.132 | 0.196 |
+| rush |  | 0.011 | 0.238 | 0.313 |
+| rustle |  | 0.025 | 0.168 | 0.397 |
+| struck | wood | 0.069 | 0.18 | 0.122 |
+| pluck |  | 0.007 | 0.197 | 0.219 |
 
-The latest measured onset is 0.20 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
+The latest measured onset is 0.09 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
 
 ## Files
 

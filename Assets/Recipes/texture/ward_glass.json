@@ -1,0 +1,13 @@
+{
+  "about": "Curved hexagonal shield panel. The brightest band travels toward the shell edge.",
+  "spec": {
+    "shape": "lattice",
+    "size": 1024,
+    "frames": 4,
+    "points": 5,
+    "width": 0.39,
+    "rough": 0.45,
+    "seed": 818,
+    "color": "#96dcff"
+  }
+}

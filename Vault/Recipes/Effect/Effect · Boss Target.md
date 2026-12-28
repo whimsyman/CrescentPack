@@ -1,26 +1,30 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "An expanding red perimeter holds its size as an inner disc counts down to the strike. Designed for a five stud radius."
+summary: "A five-stud danger zone. The outer line stays put as the amber fill reaches it at 1.36 seconds. Set the server's hit time and radius to match. The rising burst is the impact."
 ---
 # Effect · Boss Target
 
-An expanding red perimeter holds its size as an inner disc counts down to the strike. Designed for a five stud radius.
+A five-stud danger zone. The outer line stays put as the amber fill reaches it at 1.36 seconds. Set the server's hit time and radius to match. The rising burst is the impact.
 
-**Lifetime** 2.51 s · **Peak particles** 12 · **Layers** 7 · **Textures** 4
+**Lifetime** 1.96 s · **Peak particles** 115 · **Layers** 11 · **Textures** 4
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| ring | card | 0 | 1.84 |
-| rune | card | 0.05 | 1.45 |
-| ring | card | 0 | 1.36 |
-| shock | card | 1.36 | 1.71 |
-| fragments | chunks | 1.39 | 2.11 |
-| smoke | particles | 1.41 | 2.51 |
-| light | light | 1.36 | 1.66 |
+| Danger zone | shape | 0 | 1.426 |
+| Stay outside | sweep | 0 | 1.54 |
+| Warning | card | 0 | 1.36 |
+| Countdown | shape | 0 | 1.36 |
+| Time left | sweep | 0 | 1.36 |
+| Contact | sweep | 1.36 | 1.69 |
+| Shock | card | 1.36 | 1.6 |
+| Eruption | particles | 1.36 | 1.818 |
+| Scoria | particles | 1.421 | 1.958 |
+| Impact | light | 1.36 | 1.676 |
+| Strike | shake | 1.36 | 1.59 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 12 emitted particles and 13 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.47% in the preview. The renderer counted 115 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

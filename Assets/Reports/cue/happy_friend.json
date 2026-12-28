@@ -1,111 +1,250 @@
 {
   "schema": 1,
   "marker": "Pat",
-  "time": 0.46666666865348816,
+  "time": 0.4833333194255829,
   "events": [
     {
       "name": "Pat",
       "value": "",
       "authored": 0.47999998927116394,
-      "frame": 14,
-      "time": 0.46666666865348816
+      "frame": 29,
+      "time": 0.4833333194255829
     },
     {
       "name": "Pat",
       "value": "",
       "authored": 0.7900000214576721,
-      "frame": 24,
-      "time": 0.800000011920929
+      "frame": 47,
+      "time": 0.7833333611488342
     }
   ],
+  "previewEvents": 2,
+  "previewFps": 30,
+  "previewFrames": 58,
   "maxAudioOnsetMs": 0.5442177057266235,
   "animation": {
     "schema": 1,
     "rig": "R15",
-    "fps": 30.0,
-    "duration": 1.3333333730697632,
+    "fps": 60.0,
+    "duration": 1.3166667222976685,
     "loop": false,
-    "frames": 41,
-    "peakSpeed": 9.02389430999756,
-    "peakTime": 0.15000000596046448,
-    "maxTurn": 11.797765731811523,
-    "turnJoint": "RightLowerLeg",
-    "floorPenetration": 0.1691722869873047,
+    "frames": 80,
+    "peakSpeed": 8.666205406188965,
+    "peakTime": 0.14166666567325592,
+    "maxTurn": 8.772278785705566,
+    "turnJoint": "RightLowerArm",
+    "floorPenetration": 0.004998981952667236,
+    "lowestBodyPart": "LeftLowerLeg",
+    "lowestAt": 0.4333333373069763,
     "markers": [
       {
         "name": "Pat",
         "value": "",
         "authored": 0.47999998927116394,
-        "frame": 14,
-        "time": 0.46666666865348816
+        "frame": 29,
+        "time": 0.4833333194255829
       },
       {
         "name": "Pat",
         "value": "",
         "authored": 0.7900000214576721,
-        "frame": 24,
-        "time": 0.800000011920929
+        "frame": 47,
+        "time": 0.7833333611488342
       }
     ],
-    "review": []
+    "review": [],
+    "previewFps": 30,
+    "previewFrames": 51,
+    "equipment": null,
+    "contacts": [
+      {
+        "name": "Pat",
+        "time": 0.4833333194255829,
+        "tip": [
+          1.0081177949905396,
+          2.0385797023773193,
+          -2.2823002338409424
+        ],
+        "right": [
+          1.0081177949905396,
+          2.0385797023773193,
+          -2.2823002338409424
+        ],
+        "left": [
+          -1.38699471950531,
+          2.100750207901001,
+          0.241876021027565
+        ]
+      },
+      {
+        "name": "Pat",
+        "time": 0.7833333611488342,
+        "tip": [
+          1.0180010795593262,
+          2.0640199184417725,
+          -2.284735202789306
+        ],
+        "right": [
+          1.0180010795593262,
+          2.0640199184417725,
+          -2.284735202789306
+        ],
+        "left": [
+          -1.3745121955871582,
+          2.071025848388672,
+          0.2650166451931
+        ]
+      }
+    ],
+    "wristBend": [
+      0.0,
+      0.0
+    ],
+    "maxGripError": 0.0,
+    "maxSupportError": 0.0,
+    "shaftClearance": null,
+    "lowestTip": 2.017214298248291,
+    "lowestTipFrame": 52
   },
   "effect": {
+    "lightningBeams": 0,
+    "lightningBeamsReduced": 0,
+    "previewQuality": 1,
+    "phonePreview": false,
+    "facetBeams": 0,
+    "facetBeamsReduced": 0,
+    "sweepBeams": 0,
+    "sweepBeamsReduced": 0,
     "schema": 1,
-    "duration": 0.85,
+    "duration": 0.945,
     "loop": false,
     "samples": [
-      0.0433,
-      0.134,
-      0.2123,
-      0.2989,
-      0.4061,
-      0.5297,
-      0.674
+      0.068,
+      0.179,
+      0.297,
+      0.456,
+      0.611,
+      0.767,
+      0.893
     ],
-    "peakParticles": 7,
-    "emitted": 7,
+    "peakParticles": 11,
+    "emitted": 11,
     "debris": 0,
     "textures": 3,
-    "whiteFraction": 0.0001,
-    "daylightFraction": 0.0323,
-    "overdraw": 0.1718,
+    "edgeContact": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "previewFps": 30,
+    "previewFrames": 39,
+    "reviewProps": 1,
+    "whiteFraction": 0.0005,
+    "daylightFraction": 0.0287,
+    "overdraw": 0.1244,
     "review": [],
     "timeline": [
       {
         "kind": "card",
-        "name": "heart",
-        "start": 0,
-        "end": 0.85
+        "name": "Big heart rim",
+        "start": 0.019,
+        "end": 0.945,
+        "minQuality": 0
       },
       {
         "kind": "card",
-        "name": "glow",
-        "start": 0.045,
-        "end": 0.745
+        "name": "Big heart shade",
+        "start": 0.019,
+        "end": 0.945,
+        "minQuality": 0
       },
       {
         "kind": "card",
-        "name": "heart",
-        "start": 0.115,
-        "end": 0.755
+        "name": "Big heart face",
+        "start": 0.019,
+        "end": 0.945,
+        "minQuality": 0
       },
       {
         "kind": "card",
-        "name": "heart",
-        "start": 0.21,
-        "end": 0.85
+        "name": "Rosy light",
+        "start": 0.071,
+        "end": 0.709,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Wink",
+        "start": 0.137,
+        "end": 0.657,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Small 0 rim",
+        "start": 0.171,
+        "end": 0.818,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Small 0 shade",
+        "start": 0.171,
+        "end": 0.818,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Small 0 face",
+        "start": 0.171,
+        "end": 0.818,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Small 1 rim",
+        "start": 0.294,
+        "end": 0.941,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Small 1 shade",
+        "start": 0.294,
+        "end": 0.941,
+        "minQuality": 0
+      },
+      {
+        "kind": "card",
+        "name": "Small 1 face",
+        "start": 0.294,
+        "end": 0.941,
+        "minQuality": 0
       },
       {
         "kind": "particles",
-        "name": "spark",
-        "start": 0.11,
-        "end": 0.82
+        "name": "Blush",
+        "start": 0.163,
+        "end": 0.681,
+        "minQuality": 0
+      },
+      {
+        "kind": "light",
+        "name": "Warm cheeks",
+        "start": 0.101,
+        "end": 0.695,
+        "minQuality": 0
       },
       {
         "kind": "sound",
         "name": "sound",
         "start": 0,
-        "end": 0
+        "end": 0,
+        "minQuality": 0
       }
     ]
   },
@@ -116,7 +255,16 @@
         "peakDb": -7.999999988978489,
         "rmsDb": -16.9569576975939,
         "monoDb": 1.4079181011677766e-13,
+        "bandLimitedMonoDb": -0.02536238352241659,
+        "crestDb": 8.95695770861541,
+        "peakMs": 27.460317611694336,
+        "clippedFrames": 0,
+        "dc": [
+          0.00003992565713662341,
+          0.00003992565713662341
+        ],
         "seamRatio": 0.0,
+        "seamLevelDb": 2.573620033035962,
         "onsetMs": 0.38548752665519714
       },
       {
@@ -124,7 +272,16 @@
         "peakDb": -7.999999988978489,
         "rmsDb": -17.29662489579499,
         "monoDb": 5.882397545975011e-14,
+        "bandLimitedMonoDb": -0.02543833212156775,
+        "crestDb": 9.296624906816502,
+        "peakMs": 27.392290115356445,
+        "clippedFrames": 0,
+        "dc": [
+          0.00003328932523013157,
+          0.00003328932523013157
+        ],
         "seamRatio": 0.0,
+        "seamLevelDb": 2.6461109471668536,
         "onsetMs": 0.362811803817749
       },
       {
@@ -132,7 +289,16 @@
         "peakDb": -7.999999988978489,
         "rmsDb": -17.17612721624021,
         "monoDb": 1.3886315518367112e-13,
+        "bandLimitedMonoDb": -0.026630003658661004,
+        "crestDb": 9.176127227261722,
+        "peakMs": 28.027210235595703,
+        "clippedFrames": 0,
+        "dc": [
+          -0.000035931996684449984,
+          -0.000035931996684449984
+        ],
         "seamRatio": 0.0,
+        "seamLevelDb": 2.580224172941739,
         "onsetMs": 0.5442177057266235
       },
       {
@@ -140,7 +306,16 @@
         "peakDb": -7.999999988978489,
         "rmsDb": -17.164611668020797,
         "monoDb": 7.425321492460246e-14,
+        "bandLimitedMonoDb": -0.02443347833387771,
+        "crestDb": 9.164611679042308,
+        "peakMs": 27.84580421447754,
+        "clippedFrames": 0,
+        "dc": [
+          -0.00006652730464834455,
+          -0.00006652730464834455
+        ],
         "seamRatio": 0.0,
+        "seamLevelDb": 2.5580532238564864,
         "onsetMs": 0.4535147249698639
       },
       {
@@ -148,7 +323,16 @@
         "peakDb": -7.999999988978489,
         "rmsDb": -17.21644812914742,
         "monoDb": 9.643274665532765e-14,
+        "bandLimitedMonoDb": -0.024958294625869917,
+        "crestDb": 9.21644814016893,
+        "peakMs": 28.45804977416992,
+        "clippedFrames": 0,
+        "dc": [
+          -0.00002665895304783995,
+          -0.00002665895304783995
+        ],
         "seamRatio": 0.0,
+        "seamLevelDb": 2.592453586197416,
         "onsetMs": 0.43083900213241577
       },
       {
@@ -156,7 +340,16 @@
         "peakDb": -7.999999988978489,
         "rmsDb": -17.290091805159456,
         "monoDb": 4.4359063461450975e-14,
+        "bandLimitedMonoDb": -0.026498703126643184,
+        "crestDb": 9.290091816180968,
+        "peakMs": 29.183673858642575,
+        "clippedFrames": 0,
+        "dc": [
+          0.00002563472983330342,
+          0.00002563472983330342
+        ],
         "seamRatio": 0.0,
+        "seamLevelDb": 2.609201025409071,
         "onsetMs": 0.3401360511779785
       }
     ],
@@ -169,7 +362,5 @@
       5.73745584487915
     ]
   },
-  "review": [
-    "The preview shows the first event. Each matching marker triggers a fresh cue in Studio."
-  ]
+  "review": []
 }

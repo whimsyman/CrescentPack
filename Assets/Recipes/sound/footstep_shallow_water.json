@@ -1,81 +1,26 @@
 {
-  "about": "Close footfall with a shallow splash. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "about": "Walking through ankle deep water. A small displaced sheet of water folds over, then lighter drops fall back.",
   "spec": {
-    "variants": 5,
     "mono": true,
+    "variants": 5,
+    "punch": 0.086,
+    "highpass": 65,
     "peakDb": -8,
-    "room": 0.028,
-    "punch": 0.055,
-    "seed": 40511,
+    "room": 0.061,
+    "seed": 58927,
     "layers": [
-      {
-        "wave": "sine",
-        "time": 0.111,
-        "volume": 0.24,
-        "drive": 0.4,
-        "pitch": [
-          245,
-          96
-        ],
-        "attack": 0.009,
-        "curve": 1.6
-      },
-      {
-        "wave": "struck",
-        "time": 0.22749999999999998,
-        "volume": 0.224,
-        "material": "drum",
-        "decay": 0.21839999999999998,
-        "pitch": 136,
-        "attack": 0.004
-      },
-      {
-        "wave": "noise",
-        "time": 0.1785,
-        "volume": 0.68,
-        "high": 442,
-        "low": [
-          2576.3999999999996,
-          4520
-        ],
-        "attack": 0.009,
-        "curve": 1.35
-      },
-      {
-        "wave": "droplets",
-        "time": 0.262,
-        "volume": 0.2904,
-        "grain": 156,
-        "pitch": [
-          411,
-          873
-        ],
-        "start": 0.028,
-        "attack": 0.017
-      },
-      {
-        "wave": "noise",
-        "time": 0.182,
-        "volume": 0.57,
-        "high": 287.3,
-        "low": 2938.0,
-        "attack": 0.018,
-        "start": 0.089,
-        "curve": 1.9
-      },
-      {
-        "wave": "scrape",
-        "time": 0.122,
-        "volume": 0.144,
-        "attack": 0.032,
-        "low": 1482,
-        "grain": 240,
-        "pitch": [
-          326,
-          576
-        ],
-        "start": 0.078
-      }
+      {"wave":"rumble","start":0,"time":0.10439,"volume":0.433,"low":[465,271,152],"high":69,"drive":0.358,"attack":0.00518,"curve":3.69},
+      {"wave":"struck","start":0.003,"time":0.12994,"volume":0.178,"material":"drum","pitch":132,"decay":0.13651,"low":1064,"attack":0.00471,"curve":0.742},
+      {"wave":"struck","start":0.001,"time":0.08833,"volume":0.018,"material":"wood","pitch":333.96,"decay":0.08497,"attack":0.0012,"high":222,"low":1863,"curve":1.14},
+      {"wave":"rustle","start":0.002,"time":0.12775,"volume":0.232,"pitch":[808.64,436.24],"grain":237,"attack":0.00518,"curve":2.24,"ringTime":0.019,"low":1064,"high":341},
+      {"wave":"rumble","start":0.077,"time":0.08468,"volume":0.319,"low":[634,227,95],"high":95,"drive":0.192,"attack":0.00575,"curve":4.33,"jitter":0.007},
+      {"wave":"rustle","start":0.066,"time":0.1095,"volume":0.29,"pitch":[1436.4,829.92],"grain":174,"attack":0.013,"curve":2.714,"ringTime":0.024,"low":1255.52,"high":438,"jitter":0.008},
+      {"wave":"droplets","start":0.001,"time":0.164,"volume":0.196,"pitch":[687,814],"grain":167,"high":312,"low":2216,"attack":0.002},
+      {"wave":"rustle","start":0.006,"time":0.207,"volume":0.673,"pitch":[1924,3517,1514],"grain":302,"attack":0.026,"curve":1.908,"high":539,"low":[3441,7425,3447],"ringTime":0.051},
+      {"wave":"droplets","start":0.034,"time":0.152,"volume":0.144,"pitch":[1426,2375],"grain":313,"high":1546,"low":6533,"attack":0.022,"jitter":0.008},
+      {"wave":"droplets","start":0.091,"time":0.246,"volume":0.123,"pitch":[741,1646],"grain":131,"high":647,"low":3781,"curve":1.45,"jitter":0.015},
+      {"wave":"rustle","start":0.134,"time":0.246,"volume":0.282,"pitch":[3826,1595],"grain":141,"attack":0.003,"curve":1.35,"ringTime":0.047,"high":1422,"low":4853,"jitter":0.027},
+      {"wave":"droplets","start":0.176,"time":0.21,"volume":0.083,"pitch":2018,"grain":49,"high":1973,"low":5912,"jitter":0.039}
     ]
   }
 }

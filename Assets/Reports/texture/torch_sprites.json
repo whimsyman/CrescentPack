@@ -1,0 +1,529 @@
+{
+  "schema": 1,
+  "pixelSize": 1024,
+  "cellSize": 128,
+  "frames": 64,
+  "shape": "flame",
+  "meanOpacity": null,
+  "interiorBlanks": 0,
+  "edgeFraction": 0.0,
+  "horizontalWrap": null,
+  "meanFrameDelta": null,
+  "peakFrameDelta": 0.0,
+  "lastToFirst": null,
+  "cells": [
+    {
+      "frame": 0,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 1,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 2,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 3,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 4,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 5,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 6,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 7,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 8,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 9,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 10,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 11,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 12,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 13,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 14,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 15,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 16,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 17,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 18,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 19,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 20,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 21,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 22,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 23,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 24,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 25,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 26,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 27,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 28,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 29,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 30,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 31,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 32,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 33,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 34,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 35,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 36,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 37,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 38,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 39,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 40,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 41,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 42,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 43,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 44,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 45,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 46,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 47,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 48,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 49,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 50,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 51,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 52,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 53,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 54,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 55,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 56,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 57,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 58,
+      "alphaMean": null,
+      "alphaPeak": 1.0,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 59,
+      "alphaMean": null,
+      "alphaPeak": 0.9998766183853149,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 60,
+      "alphaMean": null,
+      "alphaPeak": 0.9478468894958496,
+      "clearPixels": 3,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 61,
+      "alphaMean": null,
+      "alphaPeak": 0.8220707178115845,
+      "clearPixels": 4,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 62,
+      "alphaMean": null,
+      "alphaPeak": 0.6954681277275085,
+      "clearPixels": 4,
+      "edgeFraction": 0.0,
+      "delta": null
+    },
+    {
+      "frame": 63,
+      "alphaMean": null,
+      "alphaPeak": 0.5151351690292358,
+      "clearPixels": 5,
+      "edgeFraction": 0.0,
+      "delta": null
+    }
+  ],
+  "review": []
+}

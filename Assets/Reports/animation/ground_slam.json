@@ -7,9 +7,11 @@
   "frames": 46,
   "peakSpeed": 129.33763122558594,
   "peakTime": 0.6166666746139526,
-  "maxTurn": 53.52824783325195,
-  "turnJoint": "RightUpperArm",
-  "floorPenetration": 0.19164079427719116,
+  "maxTurn": 58.161746978759766,
+  "turnJoint": "LeftUpperLeg",
+  "floorPenetration": 0.004995942115783691,
+  "lowestBodyPart": "LeftLowerLeg",
+  "lowestAt": 0.699999988079071,
   "markers": [
     {
       "name": "Hit",
@@ -19,5 +21,38 @@
       "time": 0.6666666865348816
     }
   ],
-  "review": []
+  "review": [],
+  "previewFps": 30,
+  "previewFrames": 57,
+  "equipment": null,
+  "contacts": [
+    {
+      "name": "Hit",
+      "time": 0.6666666865348816,
+      "tip": [
+        0.4107857346534729,
+        0.7850278615951538,
+        -2.342505931854248
+      ],
+      "right": [
+        0.4107857346534729,
+        0.7850278615951538,
+        -2.342505931854248
+      ],
+      "left": [
+        -0.4107857346534729,
+        0.7850278615951538,
+        -2.342505931854248
+      ]
+    }
+  ],
+  "wristBend": [
+    0.0,
+    0.0
+  ],
+  "maxGripError": 0.0,
+  "maxSupportError": 0.0,
+  "shaftClearance": null,
+  "lowestTip": 0.7029452919960022,
+  "lowestTipFrame": 32
 }

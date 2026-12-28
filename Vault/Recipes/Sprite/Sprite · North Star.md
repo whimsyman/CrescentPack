@@ -20,6 +20,6 @@ A bright compass glint for the peak of a collectible arc.
 
 ## Files
 
-Source recipe in the pack is `Assets/Recipes/texture/north_star.json`.
+Source recipe in the pack is `Assets/Recipes/texture/north_star.json`. The matching measurements are in `Assets/Reports/texture/north_star.json`.
 
 [[Particle textures]] · [[Sprite recipes]] · [[Asset recipes]]

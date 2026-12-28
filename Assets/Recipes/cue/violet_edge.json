@@ -1,8 +1,8 @@
 {
-  "about": "The sword cut leaves three painted edges in space. Use it with a short, fast melee attack.",
+  "about": "A violet overhead cut with the outer edge attached to the sword tip. Three strokes peel away and fade at different rates.",
   "spec": {
     "animation": "sword_strike",
-    "marker": "Hit",
+    "marker": "CutStart",
     "effect": "blade_fan",
     "sound": "sword_whoosh",
     "volume": 0.56,
@@ -12,8 +12,25 @@
       0
     ],
     "view": {
-      "distance": 14.2,
-      "angle": 38
+      "look": [
+        0.16,
+        3.687,
+        -1.14
+      ],
+      "distance": 11.46,
+      "angle": 74,
+      "rise": 9,
+      "samples": [
+        0.31,
+        0.394,
+        0.428,
+        0.49,
+        0.561,
+        0.661,
+        0.846
+      ],
+      "backAngle": -25,
+      "backRise": 23
     }
   }
 }

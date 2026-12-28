@@ -10,7 +10,7 @@ Jab, cross, uppercut in 1.3 s, with a Hit marker on each. The punches use reach,
 
 ## Pose review
 
-Inspect LeftUpperArm at the fastest turn. The largest sampled change is 63.4°. Peak speed occurs near 0.417 s. The preview rig reports 0.215 studs of floor penetration. Check contact again on the target avatar.
+Inspect LeftUpperArm at the fastest turn. The largest sampled change is 63.4°. Peak speed occurs near 0.417 s. The preview rig reports 0.005 studs of floor penetration. Check contact again on the target avatar.
 
 ## Key times in seconds
 

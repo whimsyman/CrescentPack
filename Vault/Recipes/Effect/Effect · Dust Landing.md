@@ -1,12 +1,12 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "A low landing puff expands along the ground and throws six pebbles. Use the feet as the origin."
+summary: "A soft landing with two fans of compressed dust. A few broad pebbles roll out over a second, finer puff. Use a fixed contact at the feet."
 ---
 # Effect · Dust Landing
 
-A low landing puff expands along the ground and throws six pebbles. Use the feet as the origin.
+A soft landing with two fans of compressed dust. A few broad pebbles roll out over a second, finer puff. Use a fixed contact at the feet.
 
-**Lifetime** 1.12 s · **Peak particles** 18 · **Layers** 4 · **Textures** 3
+**Lifetime** 0.82 s · **Peak particles** 48 · **Layers** 8 · **Textures** 4
 
 ## Linked actions
 
@@ -16,12 +16,16 @@ A low landing puff expands along the ground and throws six pebbles. Use the feet
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| shock | card | 0 | 0.42 |
-| smoke | particles | 0.025 | 1.125 |
-| fragments | chunks | 0.04 | 0.76 |
-| dust | particles | 0.1 | 0.96 |
+| Pressure mark | card | 0 | 0.649 |
+| Contact | particles | 0.003 | 0.476 |
+| Secondary roll | particles | 0.056 | 0.648 |
+| Powder | particles | 0.087 | 0.824 |
+| Little chips | particles | 0.024 | 0.495 |
+| Stones | chunks | 0.031 | 0.711 |
+| Left gust | sweep | 0.039 | 0.331 |
+| Right gust | sweep | 0.023 | 0.315 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 18 emitted particles and 6 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.00% in the preview. The renderer counted 48 emitted particles and 5 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

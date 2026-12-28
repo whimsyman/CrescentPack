@@ -1,0 +1,12 @@
+{
+  "about": "Repeated pressure lobes with thin vibrating edges for a tapered exhaust beam. Shorten the tile for tight combustion diamonds.",
+  "spec": {
+    "shape": "slipstream",
+    "size": 512,
+    "width": 0.521,
+    "rough": 0.719,
+    "points": 3,
+    "seed": 26,
+    "color": "#70cfff"
+  }
+}

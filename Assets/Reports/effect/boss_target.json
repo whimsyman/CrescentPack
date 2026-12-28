@@ -1,66 +1,121 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 24,
+  "sweepBeamsReduced": 24,
   "schema": 1,
-  "duration": 2.51,
+  "duration": 1.958,
   "loop": false,
   "samples": [
-    0.0791,
-    0.3956,
-    0.7121,
-    1.0408,
-    1.3817,
-    1.5886,
-    1.9782
+    0.096,
+    0.467,
+    0.871,
+    1.176,
+    1.329,
+    1.424,
+    1.613
   ],
-  "peakParticles": 12,
-  "emitted": 12,
-  "debris": 13,
+  "peakParticles": 115,
+  "emitted": 115,
+  "debris": 0,
   "textures": 4,
-  "whiteFraction": 0,
-  "daylightFraction": 0.0673,
-  "overdraw": 0.1701,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 70,
+  "reviewProps": 0,
+  "whiteFraction": 0.0047,
+  "daylightFraction": 0.1706,
+  "overdraw": 0.2531,
   "review": [],
   "timeline": [
     {
-      "kind": "card",
-      "name": "ring",
+      "kind": "shape",
+      "name": "Danger zone",
       "start": 0,
-      "end": 1.84
+      "end": 1.426,
+      "minQuality": 0
     },
     {
-      "kind": "card",
-      "name": "rune",
-      "start": 0.05,
-      "end": 1.45
-    },
-    {
-      "kind": "card",
-      "name": "ring",
+      "kind": "sweep",
+      "name": "Stay outside",
       "start": 0,
-      "end": 1.36
+      "end": 1.54,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "shock",
+      "name": "Warning",
+      "start": 0,
+      "end": 1.36,
+      "minQuality": 0
+    },
+    {
+      "kind": "shape",
+      "name": "Countdown",
+      "start": 0,
+      "end": 1.36,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Time left",
+      "start": 0,
+      "end": 1.36,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Contact",
       "start": 1.36,
-      "end": 1.71
+      "end": 1.69,
+      "minQuality": 0
     },
     {
-      "kind": "chunks",
-      "name": "fragments",
-      "start": 1.39,
-      "end": 2.11
+      "kind": "card",
+      "name": "Shock",
+      "start": 1.36,
+      "end": 1.6,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "smoke",
-      "start": 1.41,
-      "end": 2.51
+      "name": "Eruption",
+      "start": 1.36,
+      "end": 1.818,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Scoria",
+      "start": 1.421,
+      "end": 1.958,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
+      "name": "Impact",
       "start": 1.36,
-      "end": 1.66
+      "end": 1.676,
+      "minQuality": 0
+    },
+    {
+      "kind": "shake",
+      "name": "Strike",
+      "start": 1.36,
+      "end": 1.59,
+      "minQuality": 0
     }
   ]
 }

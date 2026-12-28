@@ -1,35 +1,41 @@
 ---
 tags: ["assets", "recipe", "sound"]
-summary: "Close footfall with resonant boards. Trigger on the planted-foot marker and rotate takes without immediate repeats."
+summary: "A hollow floorboard flexes under the heel. A second, higher board knock follows as the foot flattens."
 ---
 # Sound · Footstep Planks
 
-Close footfall with resonant boards. Trigger on the planted-foot marker and rotate takes without immediate repeats.
+A hollow floorboard flexes under the heel. A second, higher board knock follows as the foot flattens.
 
-**Duration** 0.32 s · **Takes** 5 · **Peak** -8.0 dBFS · **Format** Mono WAV
+**Duration** 0.33 s · **Takes** 5 · **Peak** -8.0 dBFS · **Format** Mono WAV
 
 ## Rendered takes
 
 | Take | Time (s) | Peak (dBFS) | RMS (dBFS) | Mono change (dB) | Onset (ms) | Seam ratio |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 0.322 | -8 | -21.604 | 0 | 0.272 | 0 |
-| 2 | 0.316 | -8 | -22.86 | 0 | 0.499 | 0 |
-| 3 | 0.295 | -8 | -23.371 | -0 | 0.476 | 0 |
-| 4 | 0.322 | -8 | -21.896 | 0 | 0.363 | 0 |
-| 5 | 0.316 | -8 | -21.513 | 0 | 0.454 | 0 |
+| 1 | 0.328 | -8 | -23.995 | -0 | 0.181 | 0 |
+| 2 | 0.363 | -8 | -24.171 | -0 | 0.181 | 0 |
+| 3 | 0.338 | -8 | -23.213 | -0 | 0.59 | 0 |
+| 4 | 0.377 | -8 | -23.18 | 0 | 0.635 | 0 |
+| 5 | 0.377 | -8 | -23.089 | -0 | 0.249 | 0 |
 
 ## Layer timing
 
 | Source | Material | Start (s) | Duration (s) | Gain |
 | --- | --- | --- | --- | --- |
-| sine |  | 0 | 0.111 | 0.24 |
-| struck | wood | 0 | 0.15 | 0.224 |
-| noise |  | 0 | 0.117 | 0.68 |
-| struck | wood | 0.042 | 0.234 | 0.378 |
-| noise |  | 0.089 | 0.12 | 0.57 |
-| scrape |  | 0.078 | 0.122 | 0.144 |
+| rumble |  | 0 | 0.104 | 0.411 |
+| struck | drum | 0.003 | 0.13 | 0.269 |
+| struck | wood | 0.001 | 0.088 | 0.271 |
+| rustle |  | 0.002 | 0.128 | 0.232 |
+| rumble |  | 0.053 | 0.085 | 0.319 |
+| rustle |  | 0.042 | 0.11 | 0.29 |
+| struck | wood | 0 | 0.365 | 0.811 |
+| struck | wood | 0.003 | 0.196 | 0.472 |
+| struck | wood | 0.008 | 0.324 | 0.322 |
+| struck | wood | 0.059 | 0.164 | 0.482 |
+| fracture | wood | 0.073 | 0.117 | 0.233 |
+| rustle |  | 0.113 | 0.124 | 0.197 |
 
-The latest measured onset is 0.50 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
+The latest measured onset is 0.63 ms after the trigger. Compare it against the action in [[Timed actions]] and audition all takes at gameplay cadence.
 
 ## Files
 

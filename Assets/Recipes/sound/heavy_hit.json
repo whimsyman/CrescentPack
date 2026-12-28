@@ -1,15 +1,23 @@
 {
-  "about": "A melee hit that lands. Four jobs in four layers: a 5 ms click for the moment of contact, a dropping thump for weight, a mid crack so phones hear it, and a short debris tail. Nothing starts later than 20 ms.",
+  "about": "A weighty close hit. Short slap, compact midrange compression, then a muted movement of cloth. Keep it dry enough for a fast combo.",
   "spec": {
+    "mono": true,
     "variants": 4,
-    "room": 0.14,
-    "punch": 0.55,
+    "punch": 0.257,
+    "highpass": 52,
+    "peakDb": -4.1,
+    "room": 0.124,
+    "seed": 2401,
     "layers": [
-      {"wave": "noise", "time": 0.03, "attack": 0.0005, "decay": 0.02, "high": 1800, "low": 9000, "volume": 0.8},
-      {"wave": "sine", "time": 0.26, "attack": 0.001, "pitch": [[0, 240], [0.12, 95], [1, 46]], "decay": 0.2, "drive": 2.5, "volume": 0.5},
-      {"wave": "noise", "time": 0.13, "attack": 0.001, "decay": 0.1, "low": [4200, 700], "high": 320, "peak": 0.35, "drive": 3, "volume": 1.2},
-      {"wave": "struck", "material": "wood", "time": 0.16, "pitch": 310, "decay": 0.12, "volume": 0.7},
-      {"wave": "crackle", "time": 0.28, "start": 0.03, "decay": 0.22, "grain": 260, "low": 5200, "high": 700, "wide": 0.5, "volume": 0.45}
+      {"wave":"rumble","start":0,"time":0.321,"volume":0.91,"low":[787,321,110],"high":48,"drive":0.762,"attack":0.002,"curve":5.642},
+      {"wave":"sine","start":0.002,"time":0.145,"volume":0.489,"pitch":[134,59,47],"curve":4.5,"drive":1.831,"attack":0.0021},
+      {"wave":"noise","start":0.001,"time":0.103,"volume":0.884,"high":318,"low":[5173,2459,1706],"attack":0.0007,"curve":6.2,"drive":0.311},
+      {"wave":"struck","start":0,"time":0.24,"volume":0.71,"material":"wood","pitch":273,"decay":0.23087999999999997,"attack":0.0013,"drive":0.479,"low":2277},
+      {"wave":"struck","start":0.005,"time":0.178,"volume":0.326,"material":"drum","pitch":181,"decay":0.171236,"attack":0.0035,"low":1423},
+      {"wave":"fracture","start":0.014,"time":0.138,"volume":0.495,"material":"wood","pitch":738,"grain":106,"ringTime":0.128,"bounces":0,"scatter":0.98,"low":3174,"high":447},
+      {"wave":"rustle","start":0.023,"time":0.169,"volume":0.509,"pitch":[1345,851],"grain":193,"attack":0.016,"curve":1.35,"low":3319,"ringTime":0.033,"high":291,"jitter":0.004},
+      {"wave":"rumble","start":0.043,"time":0.261,"volume":0.412,"low":[639,86],"high":74,"drive":0.4,"attack":0.018,"curve":3.58,"jitter":0.008},
+      {"wave":"rush","start":0.031,"time":0.297,"volume":0.274,"pitch":[793,395],"attack":0.082863,"hold":0.07425,"curve":1.28,"closest":0.201,"high":97,"low":1667,"jitter":0.006}
     ]
   }
 }

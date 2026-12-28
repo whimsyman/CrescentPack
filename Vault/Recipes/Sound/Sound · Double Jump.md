@@ -8,6 +8,10 @@ A springy second impulse with a quick upward bend and feathered shoes. Pairs wit
 
 **Duration** 0.37 s · **Takes** 3 · **Peak** -4.0 dBFS · **Format** Mono WAV
 
+## Linked actions
+
+[[Cue · Second Wind]]
+
 ## Rendered takes
 
 | Take | Time (s) | Peak (dBFS) | RMS (dBFS) | Mono change (dB) | Onset (ms) | Seam ratio |

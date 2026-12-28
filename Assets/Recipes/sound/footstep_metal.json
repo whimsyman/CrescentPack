@@ -1,79 +1,26 @@
 {
-  "about": "Close footfall with short metal resonance. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "about": "Reinforced steel walkway. A muted sole over a hollow panel, followed by the short chatter of a loose fastener.",
   "spec": {
-    "variants": 5,
     "mono": true,
+    "variants": 5,
+    "punch": 0.086,
+    "highpass": 65,
     "peakDb": -8,
-    "room": 0.028,
-    "punch": 0.055,
-    "seed": 25670,
+    "room": 0.122,
+    "seed": 21518,
     "layers": [
-      {
-        "wave": "sine",
-        "time": 0.111,
-        "volume": 0.24,
-        "drive": 0.4,
-        "pitch": [
-          245,
-          96
-        ],
-        "attack": 0.009,
-        "curve": 1.6
-      },
-      {
-        "wave": "struck",
-        "time": 0.20800000000000002,
-        "volume": 0.224,
-        "material": "metal",
-        "decay": 0.19968,
-        "pitch": 317,
-        "attack": 0.004
-      },
-      {
-        "wave": "noise",
-        "time": 0.1632,
-        "volume": 0.68,
-        "high": 1540,
-        "low": [
-          4902.0,
-          8600
-        ],
-        "attack": 0.009,
-        "curve": 1.35
-      },
-      {
-        "wave": "struck",
-        "time": 0.34,
-        "volume": 0.1848,
-        "material": "metal",
-        "decay": 0.3264,
-        "pitch": 744,
-        "start": 0.031,
-        "attack": 0.017
-      },
-      {
-        "wave": "noise",
-        "time": 0.16640000000000002,
-        "volume": 0.57,
-        "high": 1001.0,
-        "low": 5590.0,
-        "attack": 0.018,
-        "start": 0.089,
-        "curve": 1.9
-      },
-      {
-        "wave": "scrape",
-        "time": 0.122,
-        "volume": 0.144,
-        "attack": 0.032,
-        "low": 1482,
-        "grain": 240,
-        "pitch": [
-          326,
-          576
-        ],
-        "start": 0.078
-      }
+      {"wave":"rumble","start":0,"time":0.10439,"volume":0.551,"low":[465,271,152],"high":69,"drive":0.358,"attack":0.00252,"curve":3.69},
+      {"wave":"struck","start":0.003,"time":0.12994,"volume":0.177,"material":"drum","pitch":129,"decay":0.13651,"low":1960,"attack":0.00229,"curve":0.742},
+      {"wave":"struck","start":0.001,"time":0.08833,"volume":0.19,"material":"wood","pitch":326.37,"decay":0.08497,"attack":0.0012,"high":222,"low":1863,"curve":1.14},
+      {"wave":"rustle","start":0.002,"time":0.12775,"volume":0.481,"pitch":[1489.6,803.6],"grain":237,"attack":0.00252,"curve":2.24,"ringTime":0.019,"low":1960,"high":341},
+      {"wave":"rumble","start":0.046,"time":0.08468,"volume":0.319,"low":[634,227,95],"high":95,"drive":0.192,"attack":0.0028,"curve":4.33,"jitter":0.007},
+      {"wave":"rustle","start":0.035,"time":0.1095,"volume":0.29,"pitch":[2646,1528.8],"grain":174,"attack":0.013,"curve":2.714,"ringTime":0.024,"low":2312.8,"high":438,"jitter":0.008},
+      {"wave":"struck","start":0,"time":0.346,"volume":0.281,"material":"metal","pitch":213,"decay":0.332852,"attack":0.0013,"low":3743,"high":152},
+      {"wave":"struck","start":0.003,"time":0.184,"volume":0.341,"material":"blade","pitch":327,"decay":0.177008,"attack":0.002,"low":5137,"drive":0.63},
+      {"wave":"rustle","start":0.006,"time":0.097,"volume":0.518,"pitch":[4377,2157],"grain":227,"attack":0.003,"curve":1.35,"high":591,"low":6972,"ringTime":0.026},
+      {"wave":"struck","start":0.051,"time":0.25,"volume":0.158,"material":"metal","pitch":326,"decay":0.2405,"low":3961,"jitter":0.005},
+      {"wave":"fracture","start":0.066,"time":0.193,"volume":0.221,"material":"metal","pitch":1218,"grain":36,"ringTime":0.074,"bounces":2,"scatter":0.45,"low":7541,"jitter":0.009},
+      {"wave":"rumble","start":0.002,"time":0.143,"volume":0.393,"low":[2435,782,314],"high":253,"drive":0.71,"attack":0.0009}
     ]
   }
 }

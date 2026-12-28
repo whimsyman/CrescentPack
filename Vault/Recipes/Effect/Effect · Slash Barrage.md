@@ -1,50 +1,48 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "Fourteen cuts in under a second from two layers with copies: each copy starts 55 ms later, thrown to a random angle and place around the target. A final wide cross cut lands after a short gap, and that gap is what makes the last hit feel heavy."
+summary: "A dipping violet arc clears the hip. The blade recoils high and cuts back across the first edge. Trace both turns of the sword from the feet at CutStart."
 ---
 # Effect · Slash Barrage
 
-Fourteen cuts in under a second from two layers with copies: each copy starts 55 ms later, thrown to a random angle and place around the target. A final wide cross cut lands after a short gap, and that gap is what makes the last hit feel heavy.
+A dipping violet arc clears the hip. The blade recoils high and cuts back across the first edge. Trace both turns of the sword from the feet at CutStart.
 
-**Lifetime** 1.62 s · **Peak particles** 26 · **Layers** 11 · **Textures** 5
+**Lifetime** 0.86 s · **Peak particles** 56 · **Layers** 25 · **Textures** 4
+
+## Linked actions
+
+[[Cue · Twilight Cross]]
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| cuts | card | 0 | 0.17 |
-| cuts | card | 0.055 | 0.225 |
-| cuts | card | 0.11 | 0.28 |
-| cuts | card | 0.165 | 0.335 |
-| cuts | card | 0.22 | 0.39 |
-| cuts | card | 0.275 | 0.445 |
-| cuts | card | 0.33 | 0.5 |
-| cuts | card | 0.385 | 0.555 |
-| cuts | card | 0.44 | 0.61 |
-| cuts | card | 0.495 | 0.665 |
-| cuts | card | 0.55 | 0.72 |
-| cuts | card | 0.605 | 0.775 |
-| cuts | card | 0.66 | 0.83 |
-| cuts | card | 0.715 | 0.885 |
-| dark cuts | card | 0.03 | 0.29 |
-| dark cuts | card | 0.12 | 0.38 |
-| dark cuts | card | 0.21 | 0.47 |
-| dark cuts | card | 0.3 | 0.56 |
-| dark cuts | card | 0.39 | 0.65 |
-| dark cuts | card | 0.48 | 0.74 |
-| dark cuts | card | 0.57 | 0.83 |
-| dark cuts | card | 0.66 | 0.92 |
-| chips | particles | 0 | 1.1 |
-| last hit frame | screen | 1 | 1.08 |
-| cross cut A | card | 1 | 1.3 |
-| cross cut B | card | 1.04 | 1.34 |
-| last ring | card | 1.02 | 1.42 |
-| burst | particles | 1.02 | 1.62 |
-| light | light | 1 | 1.35 |
-| shake | shake | 0 | 0.9 |
-| shake | shake | 1 | 1.35 |
+| Low pass | sweep | 0 | 0.559 |
+| Interior glint | sweep | 0.043 | 0.386 |
+| Descending tip | card | 0 | 0.124 |
+| Descending tip spill | card | 0 | 0.124 |
+| Descending tip bounce | light | 0 | 0.124 |
+| Forecut | card | 0.053 | 0.209 |
+| At the hip | card | 0.111 | 0.249 |
+| Edge fragments | particles | 0.027 | 0.44 |
+| Dark Edge fragments | particles | 0.027 | 0.473 |
+| Downstroke wash | light | 0.103 | 0.357 |
+| Rising return | sweep | 0.187 | 0.781 |
+| Traveling echo | sweep | 0.221 | 0.659 |
+| Loose hot edge | sweep | 0.259 | 0.597 |
+| Returning point | card | 0.187 | 0.35 |
+| Returning point spill | card | 0.187 | 0.35 |
+| Returning point bounce | light | 0.187 | 0.35 |
+| Rising light | card | 0.231 | 0.408 |
+| Crossing | card | 0.264 | 0.413 |
+| Last edge | card | 0.329 | 0.523 |
+| Aftercut flakes | particles | 0.23 | 0.667 |
+| Dark Aftercut flakes | particles | 0.23 | 0.7 |
+| Rebound | light | 0.337 | 0.697 |
+| sound | sound | 0 | 0 |
+| Suspended glints | particles | 0.093 | 0.585 |
+| Spray to port | particles | 0.295 | 0.787 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 1.77% in the preview. The renderer counted 82 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 1.88% in the preview. The renderer counted 71 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

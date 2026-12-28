@@ -1,32 +1,47 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "A fire explosion that turns to smoke. The flash is gone in 0.1 s; fire lives half a second and shrinks while its colour falls from white through orange to dark red; smoke starts inside the fire and is what remains. Colours that cool are the whole trick."
+summary: "Black powder on stone. A compressed white strike splits into five overlapping masses. The bottom rolls out early, then the middle breaks up and the sparks fall back through the smoke. Set at ground contact."
 ---
 # Effect · Explosion
 
-A fire explosion that turns to smoke. The flash is gone in 0.1 s; fire lives half a second and shrinks while its colour falls from white through orange to dark red; smoke starts inside the fire and is what remains. Colours that cool are the whole trick.
+Black powder on stone. A compressed white strike splits into five overlapping masses. The bottom rolls out early, then the middle breaks up and the sparks fall back through the smoke. Set at ground contact.
 
-**Lifetime** 2.20 s · **Peak particles** 112 · **Layers** 13 · **Textures** 7
+**Lifetime** 1.98 s · **Peak particles** 235 · **Layers** 28 · **Textures** 13
 
 ## Layer timeline
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| impact frame | screen | 0 | 0.08 |
-| flash | card | 0 | 0.11 |
-| ring | card | 0.02 | 0.42 |
-| ground ring | card | 0.03 | 0.53 |
-| fire | particles | 0 | 0.75 |
-| smoke | particles | 0.06 | 1.96 |
-| streaks | particles | 0 | 0.6 |
-| embers | particles | 0.05 | 1.85 |
-| debris | chunks | 0 | 1.6 |
-| scorch | card | 0.05 | 2.15 |
-| light | light | 0 | 0.7 |
-| shake | shake | 0 | 0.6 |
+| Scald | card | 0 | 1.912 |
+| Fracture | card | 0.023 | 1.751 |
+| Air striking ground | card | 0.016 | 0.478 |
+| Shock pressure | sweep | 0.01 | 0.492 |
+| Pre-flash | card | 0 | 0.113 |
+| Broken silhouette | card | 0 | 0.279 |
+| Flash | card | 0 | 0.176 |
+| Short grade | screen | 0.004 | 0.086 |
+| Boil 1 | card | 0.024 | 1.07 |
+| Boil 2 | card | 0.061 | 1.372 |
+| Boil 3 | card | 0.038 | 1.301 |
+| Boil 4 | card | 0.134 | 1.453 |
+| Boil 5 | card | 0.106 | 1.01 |
+| Live centre 1 | card | 0.01 | 0.473 |
+| Live centre 2 | card | 0.047 | 0.628 |
+| Live centre 3 | card | 0.024 | 0.584 |
+| Live centre 4 | card | 0.12 | 0.704 |
+| Expanding heart | shape | 0.013 | 0.144 |
+| Dust across the ground | particles | 0.039 | 0.792 |
+| Hot dots | particles | 0.231 | 1.298 |
+| Fire in cracks | particles | 0.071 | 0.992 |
+| Ejected trails | particles | 0.003 | 0.55 |
+| Cooling embers | particles | 0.071 | 1.232 |
+| Soot in the air | particles | 0.209 | 1.981 |
+| Masonry | chunks | 0.039 | 1.125 |
+| Flare | light | 0 | 0.914 |
+| Kick | shake | 0.031 | 0.344 |
 | sound | sound | 0 | 0 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 1.18% in the preview. The renderer counted 112 emitted particles and 12 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 1.34% in the preview. The renderer counted 253 emitted particles and 8 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

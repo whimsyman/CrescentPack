@@ -1,79 +1,26 @@
 {
-  "about": "Close footfall with resonant boards. Trigger on the planted-foot marker and rotate takes without immediate repeats.",
+  "about": "A hollow floorboard flexes under the heel. A second, higher board knock follows as the foot flattens.",
   "spec": {
-    "variants": 5,
     "mono": true,
+    "variants": 5,
+    "punch": 0.086,
+    "highpass": 65,
     "peakDb": -8,
-    "room": 0.028,
-    "punch": 0.055,
-    "seed": 27676,
+    "room": 0.098,
+    "seed": 23984,
     "layers": [
-      {
-        "wave": "sine",
-        "time": 0.111,
-        "volume": 0.24,
-        "drive": 0.4,
-        "pitch": [
-          245,
-          96
-        ],
-        "attack": 0.009,
-        "curve": 1.6
-      },
-      {
-        "wave": "struck",
-        "time": 0.14950000000000002,
-        "volume": 0.224,
-        "material": "wood",
-        "decay": 0.14352,
-        "pitch": 241,
-        "attack": 0.004
-      },
-      {
-        "wave": "noise",
-        "time": 0.1173,
-        "volume": 0.68,
-        "high": 480,
-        "low": [
-          2792.9999999999995,
-          4900
-        ],
-        "attack": 0.009,
-        "curve": 1.35
-      },
-      {
-        "wave": "struck",
-        "time": 0.234,
-        "volume": 0.3784,
-        "material": "wood",
-        "decay": 0.22464,
-        "pitch": 121,
-        "start": 0.042,
-        "attack": 0.017
-      },
-      {
-        "wave": "noise",
-        "time": 0.11960000000000001,
-        "volume": 0.57,
-        "high": 312.0,
-        "low": 3185.0,
-        "attack": 0.018,
-        "start": 0.089,
-        "curve": 1.9
-      },
-      {
-        "wave": "scrape",
-        "time": 0.122,
-        "volume": 0.144,
-        "attack": 0.032,
-        "low": 1482,
-        "grain": 240,
-        "pitch": [
-          326,
-          576
-        ],
-        "start": 0.078
-      }
+      {"wave":"rumble","start":0,"time":0.10439,"volume":0.411,"low":[465,271,152],"high":69,"drive":0.358,"attack":0.00204,"curve":3.69},
+      {"wave":"struck","start":0.003,"time":0.12994,"volume":0.269,"material":"drum","pitch":123,"decay":0.13651,"low":1544,"attack":0.00185,"curve":0.742},
+      {"wave":"struck","start":0.001,"time":0.08833,"volume":0.271,"material":"wood","pitch":311.19,"decay":0.08497,"attack":0.0012,"high":222,"low":1863,"curve":1.14},
+      {"wave":"rustle","start":0.002,"time":0.12775,"volume":0.232,"pitch":[1173.44,633.04],"grain":237,"attack":0.00204,"curve":2.24,"ringTime":0.019,"low":1544,"high":341},
+      {"wave":"rumble","start":0.053,"time":0.08468,"volume":0.319,"low":[634,227,95],"high":95,"drive":0.192,"attack":0.00226,"curve":4.33,"jitter":0.007},
+      {"wave":"rustle","start":0.042,"time":0.1095,"volume":0.29,"pitch":[2084.4,1204.32],"grain":174,"attack":0.013,"curve":2.714,"ringTime":0.024,"low":1821.92,"high":438,"jitter":0.008},
+      {"wave":"struck","start":0,"time":0.365,"volume":0.811,"material":"wood","pitch":264,"decay":0.35113,"attack":0.0018,"low":1827,"curve":0.53,"drive":0.216},
+      {"wave":"struck","start":0.003,"time":0.196,"volume":0.472,"material":"wood","pitch":517,"decay":0.188552,"attack":0.0014,"low":4190},
+      {"wave":"struck","start":0.008,"time":0.324,"volume":0.322,"material":"wood","pitch":138,"decay":0.311688,"low":1139,"attack":0.0057},
+      {"wave":"struck","start":0.059,"time":0.164,"volume":0.482,"material":"wood","pitch":329,"decay":0.157768,"low":2686,"attack":0.0016,"jitter":0.008},
+      {"wave":"fracture","start":0.073,"time":0.117,"volume":0.233,"material":"wood","pitch":776,"grain":48,"ringTime":0.163,"low":2207,"bounces":1,"scatter":0.32,"jitter":0.014},
+      {"wave":"rustle","start":0.113,"time":0.124,"volume":0.197,"pitch":1429,"grain":59,"attack":0.003,"curve":1.35,"high":535,"low":2208,"ringTime":0.022,"jitter":0.021}
     ]
   }
 }

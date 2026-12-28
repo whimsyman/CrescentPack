@@ -1,114 +1,268 @@
 {
+  "lightningBeams": 109,
+  "lightningBeamsReduced": 85,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 24,
+  "facetBeamsReduced": 24,
+  "sweepBeams": 24,
+  "sweepBeamsReduced": 24,
   "schema": 1,
-  "duration": 1.03,
+  "duration": 1.11,
   "loop": false,
   "samples": [
-    0.0425,
-    0.1324,
-    0.2123,
-    0.2922,
-    0.3672,
-    0.4821,
-    0.7169
+    0.066,
+    0.151,
+    0.243,
+    0.397,
+    0.526,
+    0.617,
+    0.802
   ],
-  "peakParticles": 27,
-  "emitted": 27,
+  "peakParticles": 41,
+  "emitted": 63,
   "debris": 0,
-  "textures": 4,
-  "whiteFraction": 0.0016,
-  "daylightFraction": 0.0304,
-  "overdraw": 0.1748,
+  "textures": 5,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 44,
+  "reviewProps": 0,
+  "whiteFraction": 0.0091,
+  "daylightFraction": 0.1243,
+  "overdraw": 0.1347,
   "review": [],
   "timeline": [
     {
       "kind": "card",
-      "name": "ring",
-      "start": 0.024,
-      "end": 0.254
-    },
-    {
-      "kind": "card",
-      "name": "ring",
-      "start": 0.154,
-      "end": 0.384
-    },
-    {
-      "kind": "card",
-      "name": "ring",
-      "start": 0.284,
-      "end": 0.514
-    },
-    {
-      "kind": "beam",
-      "name": "arc",
+      "name": "Ground trace 3",
       "start": 0,
-      "end": 0.24
+      "end": 1.054,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Conductor 3",
+      "start": 0,
+      "end": 0.86,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "bolt",
-      "start": 0.03,
-      "end": 0.31
+      "name": "Ground trace 2",
+      "start": 0,
+      "end": 1.054,
+      "minQuality": 0
     },
     {
-      "kind": "particles",
-      "name": "spark",
-      "start": 0.06,
-      "end": 0.77
+      "kind": "facet",
+      "name": "Conductor 2",
+      "start": 0,
+      "end": 0.699,
+      "minQuality": 0
     },
     {
-      "kind": "light",
-      "name": "light",
-      "start": 0.06,
-      "end": 0.26
+      "kind": "card",
+      "name": "Ground trace 1",
+      "start": 0,
+      "end": 1.054,
+      "minQuality": 0
     },
     {
-      "kind": "beam",
-      "name": "arc",
+      "kind": "facet",
+      "name": "Conductor 1",
+      "start": 0,
+      "end": 0.461,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Palm spark",
+      "start": 0,
+      "end": 0.174,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Leaving the palm",
+      "start": 0,
+      "end": 0.161,
+      "minQuality": 0
+    },
+    {
+      "kind": "lightning",
+      "name": "Discharge 1",
+      "start": 0,
+      "end": 0.489,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Rebound 1",
+      "start": 0.122,
+      "end": 0.31,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Ionized air 1",
+      "start": 0.107,
+      "end": 0.471,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Corona 1",
       "start": 0.13,
-      "end": 0.37
-    },
-    {
-      "kind": "card",
-      "name": "bolt",
-      "start": 0.16,
-      "end": 0.44
+      "end": 0.45,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "spark",
-      "start": 0.19,
-      "end": 0.9
-    },
-    {
-      "kind": "light",
-      "name": "light",
-      "start": 0.19,
-      "end": 0.39
-    },
-    {
-      "kind": "beam",
-      "name": "arc",
-      "start": 0.26,
-      "end": 0.5
-    },
-    {
-      "kind": "card",
-      "name": "bolt",
-      "start": 0.29,
-      "end": 0.57
+      "name": "Flyback 1",
+      "start": 0.13,
+      "end": 0.523,
+      "minQuality": 0
     },
     {
       "kind": "particles",
-      "name": "spark",
-      "start": 0.32,
-      "end": 1.03
+      "name": "Spent charge 1",
+      "start": 0.147,
+      "end": 0.517,
+      "minQuality": 0.612
     },
     {
       "kind": "light",
-      "name": "light",
-      "start": 0.32,
-      "end": 0.52
+      "name": "Floor spill 1",
+      "start": 0.13,
+      "end": 0.497,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.093,
+      "end": 0.093,
+      "minQuality": 0
+    },
+    {
+      "kind": "lightning",
+      "name": "Discharge 2",
+      "start": 0.137,
+      "end": 0.598,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Rebound 2",
+      "start": 0.36,
+      "end": 0.548,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Ionized air 2",
+      "start": 0.345,
+      "end": 0.709,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Corona 2",
+      "start": 0.368,
+      "end": 0.688,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Flyback 2",
+      "start": 0.368,
+      "end": 0.761,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Spent charge 2",
+      "start": 0.385,
+      "end": 0.755,
+      "minQuality": 0.612
+    },
+    {
+      "kind": "light",
+      "name": "Floor spill 2",
+      "start": 0.368,
+      "end": 0.735,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.331,
+      "end": 0.331,
+      "minQuality": 0
+    },
+    {
+      "kind": "lightning",
+      "name": "Discharge 3",
+      "start": 0.37,
+      "end": 0.785,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Rebound 3",
+      "start": 0.521,
+      "end": 0.709,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Ionized air 3",
+      "start": 0.506,
+      "end": 0.87,
+      "minQuality": 0
+    },
+    {
+      "kind": "sweep",
+      "name": "Corona 3",
+      "start": 0.529,
+      "end": 0.849,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Flyback 3",
+      "start": 0.529,
+      "end": 0.922,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Spent charge 3",
+      "start": 0.546,
+      "end": 0.916,
+      "minQuality": 0.612
+    },
+    {
+      "kind": "light",
+      "name": "Floor spill 3",
+      "start": 0.529,
+      "end": 0.896,
+      "minQuality": 0
+    },
+    {
+      "kind": "sound",
+      "name": "sound",
+      "start": 0.492,
+      "end": 0.492,
+      "minQuality": 0
     }
   ]
 }

@@ -1,12 +1,12 @@
 ---
 tags: ["assets", "recipe", "vfx"]
-summary: "A clear heart floats just above a small companion. Two offset hearts trail behind at different speeds."
+summary: "A delighted hop and a heart that bobs twice, followed by two little replies. Trigger near a fox-sized companion at floor level."
 ---
 # Effect · Pet Affection
 
-A clear heart floats just above a small companion. Two offset hearts trail behind at different speeds.
+A delighted hop and a heart that bobs twice, followed by two little replies. Trigger near a fox-sized companion at floor level.
 
-**Lifetime** 0.85 s · **Peak particles** 7 · **Layers** 5 · **Textures** 3
+**Lifetime** 0.94 s · **Peak particles** 11 · **Layers** 13 · **Textures** 3
 
 ## Linked actions
 
@@ -16,13 +16,21 @@ A clear heart floats just above a small companion. Two offset hearts trail behin
 
 | Layer | Type | Start (s) | End (s) |
 | --- | --- | --- | --- |
-| heart | card | 0 | 0.85 |
-| glow | card | 0.045 | 0.745 |
-| heart | card | 0.115 | 0.755 |
-| heart | card | 0.21 | 0.85 |
-| spark | particles | 0.11 | 0.82 |
+| Big heart rim | card | 0.019 | 0.945 |
+| Big heart shade | card | 0.019 | 0.945 |
+| Big heart face | card | 0.019 | 0.945 |
+| Rosy light | card | 0.071 | 0.709 |
+| Wink | card | 0.137 | 0.657 |
+| Small 0 rim | card | 0.171 | 0.818 |
+| Small 0 shade | card | 0.171 | 0.818 |
+| Small 0 face | card | 0.171 | 0.818 |
+| Small 1 rim | card | 0.294 | 0.941 |
+| Small 1 shade | card | 0.294 | 0.941 |
+| Small 1 face | card | 0.294 | 0.941 |
+| Blush | particles | 0.163 | 0.681 |
+| Warm cheeks | light | 0.101 | 0.695 |
 
-Inspect the brightest frame at normal camera distance. White coverage reaches 0.01% in the preview. The renderer counted 7 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
+Inspect the brightest frame at normal camera distance. White coverage reaches 0.04% in the preview. The renderer counted 11 emitted particles and 0 debris pieces. Check overlapping copies on the intended device.
 
 ## Files
 

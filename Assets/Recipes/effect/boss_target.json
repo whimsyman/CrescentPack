@@ -1,215 +1,42 @@
 {
-  "about": "An expanding red perimeter holds its size as an inner disc counts down to the strike. Designed for a five stud radius.",
+  "about": "A five-stud danger zone. The outer line stays put as the amber fill reaches it at 1.36 seconds. Set the server's hit time and radius to match. The rising burst is the impact.",
   "spec": {
-    "layers": [
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0,
-        "time": 1.84,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 11.5,
-        "grow": 1,
-        "color": "#cf243c",
-        "fade": [
-          0.08,
-          0,
-          0,
-          0.12,
-          1
-        ],
-        "light": 0,
-        "face": "flat",
-        "flat": true
-      },
-      {
-        "kind": "card",
-        "name": "rune",
-        "texture": "rune",
-        "start": 0.05,
-        "time": 1.4,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 11.1,
-        "grow": 1,
-        "color": "#f46147",
-        "fade": [
-          1,
-          0.3,
-          0.3,
-          0.3,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true,
-        "spin": -60
-      },
-      {
-        "kind": "card",
-        "name": "ring",
-        "texture": "ring",
-        "start": 0,
-        "time": 1.36,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 11.3,
-        "grow": [
-          0.12,
-          0.33,
-          0.56,
-          0.8,
-          1
-        ],
-        "color": "#ffb334",
-        "fade": [
-          0.05,
-          0,
-          0
-        ],
-        "light": 0.2,
-        "face": "flat",
-        "flat": true
-      },
-      {
-        "kind": "card",
-        "name": "shock",
-        "texture": "shock",
-        "start": 1.36,
-        "time": 0.35,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "size": 12.4,
-        "grow": [
-          0.15,
-          1,
-          1.04
-        ],
-        "color": [
-          "#dcf8ff",
-          "#f46147"
-        ],
-        "fade": [
-          0,
-          0.16,
-          1
-        ],
-        "light": 0.34,
-        "face": "flat",
-        "flat": true
-      },
-      {
-        "kind": "chunks",
-        "name": "fragments",
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "start": 1.39,
-        "time": 0.72,
-        "count": 13,
-        "gravity": 49,
-        "speed": [
-          6,
-          13
-        ],
-        "size": [
-          0.2,
-          0.55
-        ],
-        "color": "#966343"
-      },
-      {
-        "kind": "particles",
-        "name": "smoke",
-        "texture": "smoke",
-        "start": 1.41,
-        "time": 0.2,
-        "at": [
-          0,
-          0.09,
-          0
-        ],
-        "count": 12,
-        "color": "#be785a",
-        "light": 0,
-        "life": [
-          0.5,
-          1.1
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -45,
-          45
-        ],
-        "size": [
-          0.6,
-          2.2,
-          3.4
-        ],
-        "speed": [
-          1,
-          4
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          0.9,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0.22,
-          0.46,
-          1
-        ],
-        "area": [
-          7,
-          0.1,
-          7
-        ],
-        "shape": "disc"
-      },
-      {
-        "kind": "light",
-        "start": 1.36,
-        "time": 0.3,
-        "at": [
-          0,
-          2.65,
-          0
-        ],
-        "color": "#f46147",
-        "brightness": 1.4,
-        "range": 11,
-        "fade": [
-          0,
-          0.54,
-          1
-        ]
-      }
-    ],
     "view": {
+      "look": [
+        0,
+        1.617,
+        0
+      ],
+      "distance": 12.617,
+      "angle": 23,
+      "rise": 36,
+      "samples": [
+        0.096,
+        0.467,
+        0.871,
+        1.176,
+        1.329,
+        1.424,
+        1.613
+      ],
       "person": true,
-      "distance": 14
-    }
+      "pose": "idle_breathing",
+      "backRise": 56,
+      "backAngle": 139,
+      "backDistance": 12.214
+    },
+    "layers": [
+      {"kind":"shape","name":"Danger zone","start":0,"time":1.426,"at":[0,0.028,0],"form":"cylinder","size":[[9.97,0.042,9.97],[9.97,0.042,9.97]],"color":["#860b1d","#b32221"],"light":0,"fade":[0.796,0.694,0.706,0.724,0.569]},
+      {"kind":"sweep","name":"Stay outside","start":0,"time":1.54,"at":[0,0.126,0],"pattern":"ring","radius":4.88,"width":0.228,"color":["#dd2b1f","#fe3f34","#fe2f1d","#ffc664"],"grow":1,"size":1,"fade":[[0,0.042],[0.85,0.019],[0.893,0],[1,1]],"edge":"#ffe2b6","light":0.014},
+      {"kind":"card","name":"Warning","start":0,"time":1.36,"at":[0,0.069,0],"flat":true,"texture":{"shape":"dial","width":0.377,"points":8},"size":10.121,"color":["#f7561e","#ff7a41","#ff5141","#ffcc5b"],"spin":0,"fade":[0.25,0.031,0.187,0.042,0.179,0.034,0.514],"light":0.117},
+      {"kind":"shape","name":"Countdown","start":0,"time":1.36,"at":[0,0.075,0],"form":"cylinder","size":[[0.08,0.02,0.08],[9.961,0.02,9.961]],"color":["#e04e27","#fb5432","#ff4a31","#ff6834","#ffaf29"],"ease":"linear","fade":[0.62,0.66,0.76,0.712,0.642,0.58]},
+      {"kind":"sweep","name":"Time left","start":0,"time":1.36,"at":[0,0.134,0],"pattern":"ring","radius":4.825,"width":0.147,"color":"#ffba42","grow":[0.013,1],"size":[0.531,1],"fade":[0.241,0.064,0.068,0],"light":0.207},
+      {"kind":"sweep","name":"Contact","start":1.36,"time":0.33,"at":[0,0.147,0],"pattern":"ring","radius":4.826,"width":0.814,"color":["#fff8ce","#ff5826","#c41e16"],"grow":[0.964,1.016],"size":[0.923,0.538,0.313,0.117],"fade":[0.06,0.13,0.42,1],"bank":72,"light":0.243},
+      {"kind":"card","name":"Shock","start":1.36,"time":0.24,"at":[0,0.213,0],"flat":true,"texture":{"shape":"impact","width":0.47,"points":15,"seed":85},"size":11.41,"color":["#ffe7a9","#ff5321","#af0711"],"grow":[0.631,1,1.014],"light":0.223,"fade":[0.097,0.069,0.817,1]},
+      {"kind":"particles","name":"Eruption","start":1.36,"at":[0,0.267,0],"texture":"quill","count":74,"life":[0.171,0.458],"speed":[9.136,26.427],"size":[0.913,1.33,0.579,0.113],"color":["#fffada","#ffbf48","#f98024","#a33615"],"spread":17,"drag":3.613,"gravity":[0,-24,0],"face":"velocity","brightness":1.43,"fade":[0,0.08,0.25,1],"direction":"up","shape":"disc","area":[8.332,0.01,8.332],"squash":0.721},
+      {"kind":"particles","name":"Scoria","start":1.421,"at":[0,0.316,0],"texture":"shard","count":41,"life":[0.214,0.537],"speed":[7.316,17.847],"size":[0.931,0.719,0.317,0.041],"color":["#ffbc59","#b12723","#4f2022"],"rotation":[0,180],"spin":[-283,392],"gravity":[0,-31,0],"spread":26,"drag":2.09,"fade":[0,0.019,0.189,1],"light":0.121,"shape":"disc","area":[7.973,0.17,7.973]},
+      {"kind":"light","name":"Impact","start":1.36,"time":0.316,"at":[0,0.941,0],"color":"#ff742d","brightness":6.173,"range":9.713,"fade":[0.026,0.34,0.83,1]},
+      {"kind":"shake","name":"Strike","start":1.36,"time":0.23,"at":[0,0.941,0],"amount":0.17,"range":45}
+    ]
   }
 }

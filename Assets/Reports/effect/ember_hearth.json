@@ -1,48 +1,212 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 0,
+  "facetBeamsReduced": 0,
+  "sweepBeams": 0,
+  "sweepBeamsReduced": 0,
   "schema": 1,
-  "duration": 2,
+  "duration": 2.4,
   "loop": true,
   "samples": [
-    0.02,
-    0.3333,
-    0.6467,
-    0.96,
-    1.2733,
-    1.5867,
-    1.9
+    0.036,
+    0.314,
+    0.682,
+    0.959,
+    1.471,
+    1.851,
+    2.342
   ],
-  "peakParticles": 19,
-  "emitted": 48,
+  "peakParticles": 50,
+  "emitted": 119,
   "debris": 0,
-  "textures": 3,
+  "textures": 7,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 72,
+  "reviewProps": 1,
   "whiteFraction": 0,
-  "daylightFraction": 0.05,
-  "overdraw": 0.2173,
+  "daylightFraction": 0.0849,
+  "overdraw": 0.4508,
   "review": [],
   "timeline": [
     {
-      "kind": "particles",
-      "name": "flame",
+      "kind": "card",
+      "name": "Soot stain",
       "start": 0,
-      "end": 2.86
-    },
-    {
-      "kind": "particles",
-      "name": "spark",
-      "start": 0,
-      "end": 3.25
+      "end": 2.4,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "glow",
+      "name": "Bed of coals",
       "start": 0,
-      "end": 2
+      "end": 2.4,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Firelight",
+      "start": 0,
+      "end": 2.4,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Low embers",
+      "start": 0,
+      "end": 2.4,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Low embers",
+      "start": 0.8,
+      "end": 3.2,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Low embers",
+      "start": 1.6,
+      "end": 4,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Kindling 1",
+      "start": 0,
+      "end": 0.8,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Kindling 1",
+      "start": 0.8,
+      "end": 1.6,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Kindling 1",
+      "start": 1.6,
+      "end": 2.4,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Kindling 2",
+      "start": 0,
+      "end": 0.8,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Kindling 2",
+      "start": 0.8,
+      "end": 1.6,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Kindling 2",
+      "start": 1.6,
+      "end": 2.4,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Kindling 3",
+      "start": 0,
+      "end": 0.8,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Kindling 3",
+      "start": 0.8,
+      "end": 1.6,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Kindling 3",
+      "start": 1.6,
+      "end": 2.4,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Kindling 4",
+      "start": 0,
+      "end": 0.8,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Kindling 4",
+      "start": 0.8,
+      "end": 1.6,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Kindling 4",
+      "start": 1.6,
+      "end": 2.4,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Outer flames",
+      "start": 0,
+      "end": 3.431,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Hot centre",
+      "start": 0,
+      "end": 3.091,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Lifting cinders",
+      "start": 0,
+      "end": 3.897,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Drifting ash",
+      "start": 0,
+      "end": 3.79,
+      "minQuality": 0.65
+    },
+    {
+      "kind": "particles",
+      "name": "Soot",
+      "start": 0,
+      "end": 3.93,
+      "minQuality": 0.65
     },
     {
       "kind": "light",
-      "name": "light",
+      "name": "Reflections",
       "start": 0,
-      "end": 2
+      "end": 2.4,
+      "minQuality": 0
     }
   ]
 }

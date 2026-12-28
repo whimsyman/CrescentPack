@@ -49,4 +49,4 @@ assert(M.sample("slide", 0, 5.5, 4000, 4) == 0)
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[PropMotion]] · [[DayNight]] · [[DungeonKeys]] · [[Expedition]] · [[InterestGrid]] · [[Maze]]
+[[Server modules]] · [[Testing game logic]] · [[PropMotion]] · [[DayNight]] · [[DungeonKeys]] · [[Expedition]] · [[HeldProp]] · [[InterestGrid]]

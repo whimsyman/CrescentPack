@@ -1,66 +1,135 @@
 {
+  "lightningBeams": 0,
+  "lightningBeamsReduced": 0,
+  "previewQuality": 1,
+  "phonePreview": false,
+  "facetBeams": 42,
+  "facetBeamsReduced": 30,
+  "sweepBeams": 0,
+  "sweepBeamsReduced": 0,
   "schema": 1,
-  "duration": 1.25,
+  "duration": 0.897,
   "loop": false,
   "samples": [
-    0.0455,
-    0.1182,
-    0.2092,
-    0.3304,
-    0.488,
-    0.6578,
-    0.9185
+    0.032,
+    0.067,
+    0.123,
+    0.233,
+    0.351,
+    0.506,
+    0.67
   ],
-  "peakParticles": 24,
-  "emitted": 24,
-  "debris": 10,
-  "textures": 4,
-  "whiteFraction": 0,
-  "daylightFraction": 0.0271,
-  "overdraw": 0.1124,
+  "peakParticles": 66,
+  "emitted": 66,
+  "debris": 8,
+  "textures": 7,
+  "edgeContact": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "previewFps": 30,
+  "previewFrames": 38,
+  "reviewProps": 1,
+  "whiteFraction": 0.0027,
+  "daylightFraction": 0.0564,
+  "overdraw": 0.2144,
   "review": [],
   "timeline": [
     {
-      "kind": "chunks",
-      "name": "fragments",
+      "kind": "card",
+      "name": "Pressure",
       "start": 0,
-      "end": 0.72
+      "end": 0.897,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "star",
-      "start": 0.02,
-      "end": 0.2
+      "name": "Peeled ore",
+      "start": 0,
+      "end": 0.669,
+      "minQuality": 0
     },
     {
       "kind": "card",
-      "name": "ring",
-      "start": 0.045,
-      "end": 0.365
+      "name": "Contact",
+      "start": 0,
+      "end": 0.239,
+      "minQuality": 0
+    },
+    {
+      "kind": "card",
+      "name": "Shatter",
+      "start": 0.018,
+      "end": 0.205,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Nugget 1",
+      "start": 0.025,
+      "end": 0.662,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Nugget 2",
+      "start": 0.048,
+      "end": 0.882,
+      "minQuality": 0
+    },
+    {
+      "kind": "facet",
+      "name": "Nugget 3",
+      "start": 0.071,
+      "end": 0.63,
+      "minQuality": 0
+    },
+    {
+      "kind": "chunks",
+      "name": "Stone",
+      "start": 0.017,
+      "end": 0.856,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Slate flakes",
+      "start": 0.014,
+      "end": 0.513,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Dust glints",
+      "start": 0.019,
+      "end": 0.383,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Flakes of gold",
+      "start": 0.063,
+      "end": 0.821,
+      "minQuality": 0
+    },
+    {
+      "kind": "particles",
+      "name": "Dust",
+      "start": 0.035,
+      "end": 0.751,
+      "minQuality": 0
     },
     {
       "kind": "light",
-      "name": "light",
-      "start": 0.02,
-      "end": 0.21
-    },
-    {
-      "kind": "particles",
-      "name": "shard",
-      "start": 0.04,
-      "end": 0.75
-    },
-    {
-      "kind": "particles",
-      "name": "smoke",
-      "start": 0.07,
-      "end": 1.17
-    },
-    {
-      "kind": "particles",
-      "name": "star",
-      "start": 0.17,
-      "end": 1.25
+      "name": "Gold bounce",
+      "start": 0,
+      "end": 0.363,
+      "minQuality": 0
     }
   ]
 }

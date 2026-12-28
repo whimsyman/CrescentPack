@@ -3,137 +3,218 @@
     {
       "name": "greatsword",
       "dims": [
-        2.816,
-        0.7,
-        7.9
+        2.364,
+        0.887,
+        7.015
       ],
-      "tris": 2184,
+      "tris": 4760,
       "collide": "none",
       "extra": {
-        "greatsword_Handle_Glow": {
-          "color": "#7fe0ff",
+        "greatsword_Glow": {
+          "color": "#86f6fa",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "pivots": {}
+    },
+    {
+      "name": "oak_tree",
+      "dims": [
+        12.755,
+        10.804,
+        11.214
+      ],
+      "tris": 6206,
+      "collide": "none",
+      "extra": {},
+      "collision": {
+        "oak_tree_Trunk": "hull"
+      },
       "pivots": {
-        "greatsword_Handle": [
+        "oak_tree_Trunk": [
           0.0,
-          1.548,
-          -0.0
-        ],
-        "greatsword_Handle_Glow": [
           0.0,
-          1.548,
           -0.0
         ]
       }
     },
     {
-      "name": "oak_tree",
-      "dims": [
-        6.963,
-        5.759,
-        10.576
-      ],
-      "tris": 1076,
-      "collide": "hull",
-      "extra": {},
-      "pivots": {}
-    },
-    {
       "name": "pet_dragon",
       "dims": [
-        2.564,
-        2.479,
-        2.747
+        4.269,
+        3.797,
+        3.314
       ],
-      "tris": 2822,
+      "tris": 4108,
       "collide": "none",
       "extra": {},
+      "motions": [
+        {
+          "name": "Port",
+          "parts": [
+            "pet_dragon_Port"
+          ],
+          "kind": "swing",
+          "axis": [
+            0.0,
+            -0.0,
+            -1.0
+          ],
+          "min": -16,
+          "max": 18
+        },
+        {
+          "name": "Starboard",
+          "parts": [
+            "pet_dragon_Starboard"
+          ],
+          "kind": "swing",
+          "axis": [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "min": -16,
+          "max": 18
+        }
+      ],
       "pivots": {
-        "pet_dragon_WingR": [
-          0.28,
-          1.3133,
-          0.1216
+        "pet_dragon_Port": [
+          0.557,
+          1.189,
+          0.2187
         ],
-        "pet_dragon_WingL": [
-          -0.28,
-          1.3133,
-          0.1216
+        "pet_dragon_Starboard": [
+          -0.557,
+          1.189,
+          0.2187
         ]
       }
     },
     {
       "name": "plasma_blaster",
       "dims": [
-        5.055,
-        0.975,
-        2.23
+        5.016,
+        0.973,
+        2.269
       ],
-      "tris": 3692,
+      "tris": 6340,
       "collide": "none",
       "extra": {
-        "plasma_blaster_Handle_Glow": {
-          "color": "#4fe3ff",
+        "plasma_blaster_Glow": {
+          "color": "#57e6f4",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "plasma_blaster_2_Glow": {
+          "color": "#c3ffff",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "plasma_blaster_3_Glow": {
+          "color": "#ff9145",
+          "material": "Neon",
+          "transparency": 0
+        },
+        "plasma_blaster_Cell_Glow": {
+          "color": "#57e6f4",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "motions": [
+        {
+          "name": "Cell",
+          "parts": [
+            "plasma_blaster_Cell_Glow",
+            "plasma_blaster_Cell"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -360,
+          "max": 0
+        }
+      ],
       "pivots": {
-        "plasma_blaster_Handle": [
-          -0.9925,
-          0.534,
-          0.0977
+        "plasma_blaster_Cell_Glow": [
+          1.139,
+          0.734,
+          0.0
         ],
-        "plasma_blaster_Handle_Glow": [
-          -0.9925,
-          0.534,
-          0.0977
-        ],
-        "plasma_blaster_Trigger": [
-          -0.5175,
-          1.02,
-          0.0977
+        "plasma_blaster_Cell": [
+          1.139,
+          0.734,
+          0.0
         ]
       }
     },
     {
       "name": "street_lantern",
       "dims": [
-        2.384,
-        1.602,
-        6.728
+        3.23,
+        1.346,
+        7.99
       ],
-      "tris": 1952,
-      "collide": "hull",
+      "tris": 3088,
+      "collide": "none",
       "extra": {
-        "street_lantern_Lamp_Glass": {
-          "color": "#ffd98a",
+        "street_lantern_Lantern_Glass": {
+          "color": "#ffda86",
           "material": "Glass",
           "transparency": 0.55
         },
-        "street_lantern_Lamp_Glow": {
-          "color": "#ffb648",
+        "street_lantern_Lantern_Glow": {
+          "color": "#ffe390",
           "material": "Neon",
           "transparency": 0
         }
       },
+      "collision": {
+        "street_lantern_Post": "hull"
+      },
+      "motions": [
+        {
+          "name": "Lantern",
+          "parts": [
+            "street_lantern_Lantern",
+            "street_lantern_Lantern_Glass",
+            "street_lantern_Lantern_Glow"
+          ],
+          "kind": "swing",
+          "axis": [
+            0.0,
+            -0.0,
+            -1.0
+          ],
+          "min": -17,
+          "max": 17
+        }
+      ],
       "pivots": {
-        "street_lantern_Lamp": [
-          -0.752,
-          5.9679,
-          0.002
+        "street_lantern_Post": [
+          0.0,
+          0.0,
+          -0.0
         ],
-        "street_lantern_Lamp_Glass": [
-          -0.752,
-          5.9679,
-          0.002
+        "street_lantern_Lantern": [
+          -1.891,
+          6.885,
+          -0.0
         ],
-        "street_lantern_Lamp_Glow": [
-          -0.752,
-          5.9679,
-          0.002
+        "street_lantern_Lantern_Glass": [
+          -1.891,
+          6.885,
+          -0.0
+        ],
+        "street_lantern_Lantern_Glow": [
+          -1.891,
+          6.885,
+          -0.0
         ]
       }
     },
@@ -141,17 +222,33 @@
       "name": "treasure_chest",
       "dims": [
         4.828,
-        3.092,
-        2.878
+        3.138,
+        2.886
       ],
-      "tris": 6172,
+      "tris": 8572,
       "collide": "hull",
       "extra": {},
+      "motions": [
+        {
+          "name": "Lid",
+          "parts": [
+            "treasure_chest_Lid"
+          ],
+          "kind": "swing",
+          "axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "min": -108,
+          "max": 0
+        }
+      ],
       "pivots": {
         "treasure_chest_Lid": [
           -0.0,
           1.733,
-          1.4419
+          1.4649
         ]
       }
     }

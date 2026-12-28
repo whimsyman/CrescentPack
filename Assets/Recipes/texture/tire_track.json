@@ -1,0 +1,12 @@
+{
+  "about": "Two broad tread bands split by a channel. Tile a short grounded strip behind a sliding vehicle.",
+  "spec": {
+    "shape": "rubber",
+    "size": 512,
+    "width": 0.612,
+    "points": 9,
+    "rough": 0.746,
+    "seed": 876,
+    "color": "#756559"
+  }
+}

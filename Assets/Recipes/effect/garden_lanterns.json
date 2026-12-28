@@ -1,234 +1,210 @@
 {
-  "about": "Warm fireflies drift across a small patch of meadow. A slower orange layer stays close to the grass.",
+  "about": "A pair of warm lantern pools in the grass. Fireflies weave in and out of the dark between them on five different paths, blinking twice as they climb. Loop at a path bend or place two lamps at the marked offsets.",
   "spec": {
-    "layers": [
-      {
-        "kind": "particles",
-        "name": "glow",
-        "texture": "glow",
-        "start": 0,
-        "time": 2.2,
-        "at": [
-          0,
-          0.55,
-          0
-        ],
-        "count": 0,
-        "color": "#ffb334",
-        "light": 0.4,
-        "life": [
-          1.12,
-          2.13
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          0.47,
-          0.84,
-          0.65,
-          0.42
-        ],
-        "speed": [
-          0.36,
-          0.84
-        ],
-        "spread": 57,
-        "gravity": [
-          0.29,
-          0.12,
-          0.25
-        ],
-        "drag": 1,
-        "fade": [
-          1,
-          0,
-          0.12,
-          1
-        ],
-        "rate": 7,
-        "area": [
-          7,
-          1.4,
-          7
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "glow",
-        "texture": "glow",
-        "start": 0,
-        "time": 2.2,
-        "at": [
-          0,
-          2.15,
-          0
-        ],
-        "count": 0,
-        "color": "#d9f682",
-        "light": 0.4,
-        "life": [
-          1.12,
-          2.13
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          0.47,
-          0.84,
-          0.65,
-          0.42
-        ],
-        "speed": [
-          0.36,
-          0.84
-        ],
-        "spread": 57,
-        "gravity": [
-          0.29,
-          0.12,
-          0.25
-        ],
-        "drag": 1,
-        "fade": [
-          1,
-          0,
-          0.12,
-          1
-        ],
-        "rate": 9,
-        "area": [
-          7,
-          1.4,
-          7
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "spark",
-        "texture": "spark",
-        "start": 0,
-        "time": 2.2,
-        "at": [
-          0,
-          1,
-          0
-        ],
-        "count": 0,
-        "color": "#ffe294",
-        "light": 0.18,
-        "life": [
-          0.65,
-          1.37
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -220,
-          220
-        ],
-        "size": [
-          0,
-          0.39,
-          0
-        ],
-        "speed": [
-          0.2,
-          0.91
-        ],
-        "spread": 67,
-        "gravity": [
-          0,
-          0,
-          0
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "rate": 4,
-        "area": [
-          6,
-          1.5,
-          6
-        ]
-      },
-      {
-        "kind": "particles",
-        "name": "petal",
-        "texture": "petal",
-        "start": 0,
-        "time": 2.2,
-        "at": [
-          0,
-          0.8,
-          0
-        ],
-        "count": 0,
-        "color": "#b08452",
-        "light": 0.18,
-        "life": [
-          1.08,
-          2.02
-        ],
-        "rotation": [
-          -180,
-          180
-        ],
-        "spin": [
-          -45,
-          45
-        ],
-        "size": [
-          0.13,
-          0.49,
-          0.32,
-          0
-        ],
-        "speed": [
-          0.16,
-          0.43
-        ],
-        "spread": 67,
-        "gravity": [
-          1,
-          0.15,
-          0.35
-        ],
-        "drag": 1,
-        "fade": [
-          0,
-          0.08,
-          1
-        ],
-        "rate": 5,
-        "area": [
-          6,
-          0.65,
-          5
-        ]
-      }
-    ],
-    "length": 2.2,
+    "length": 3.6,
     "loop": true,
     "view": {
+      "look": [
+        0.073,
+        1.274,
+        0.956
+      ],
+      "distance": 6.204,
+      "angle": 24,
+      "rise": 12,
+      "samples": [
+        0.067,
+        0.624,
+        1.162,
+        1.643,
+        2.191,
+        2.851,
+        3.476
+      ],
       "person": false,
-      "distance": 8
-    }
+      "backDistance": 6.781,
+      "backRise": 21,
+      "stage": [
+        {
+          "prop": "lantern",
+          "at": [
+            -1.671,
+            0,
+            0.763
+          ],
+          "turn": [
+            0,
+            19,
+            0
+          ],
+          "scale": 1.119
+        },
+        {
+          "prop": "lantern",
+          "at": [
+            1.713,
+            0,
+            2.384
+          ],
+          "turn": [
+            0,
+            41,
+            0
+          ],
+          "scale": 0.778
+        },
+        {
+          "prop": "tuft",
+          "at": [
+            -2.19,
+            0,
+            0.197
+          ],
+          "turn": [
+            0,
+            92,
+            0
+          ],
+          "scale": 0.873
+        },
+        {
+          "prop": "tuft",
+          "at": [
+            -1.292,
+            0,
+            1.266
+          ],
+          "turn": [
+            0,
+            61,
+            0
+          ],
+          "scale": 0.582
+        },
+        {
+          "prop": "tuft",
+          "at": [
+            -1.917,
+            0,
+            1.338
+          ],
+          "turn": [
+            0,
+            24,
+            0
+          ],
+          "scale": 0.539
+        },
+        {
+          "prop": "tuft",
+          "at": [
+            1.169,
+            0,
+            2.071
+          ],
+          "turn": [
+            0,
+            48,
+            0
+          ],
+          "scale": 0.471
+        },
+        {
+          "prop": "tuft",
+          "at": [
+            1.991,
+            0,
+            2.863
+          ],
+          "turn": [
+            0,
+            15,
+            0
+          ],
+          "scale": 0.918
+        },
+        {
+          "prop": "tuft",
+          "at": [
+            2.611,
+            0,
+            2.456
+          ],
+          "turn": [
+            0,
+            -71,
+            0
+          ],
+          "scale": 0.651
+        },
+        {
+          "prop": "tuft",
+          "at": [
+            -0.319,
+            0,
+            -0.339
+          ],
+          "turn": [
+            0,
+            112,
+            0
+          ],
+          "scale": 0.291
+        },
+        {
+          "prop": "tuft",
+          "at": [
+            0.025,
+            0,
+            1.77
+          ],
+          "turn": [
+            0,
+            -13,
+            0
+          ],
+          "scale": 0.431
+        },
+        {
+          "prop": "tuft",
+          "at": [
+            2.436,
+            0,
+            -0.657
+          ],
+          "turn": [
+            0,
+            36,
+            0
+          ],
+          "scale": 0.249
+        }
+      ]
+    },
+    "layers": [
+      {"kind":"card","name":"Wick 0 core","start":0,"time":3.6,"at":[-1.671,0.61545,0.763],"face":"camera","texture":"glow","size":1.42225,"color":"#ffd382","z":0.2943,"brightness":1.813,"fade":[0.16,0.284,0.091,0.173,0.13,0.16],"grow":[1,0.887,1.113,0.969,1]},
+      {"kind":"card","name":"Wick 0 haze","start":0,"time":3.6,"at":[-1.671,0.61545,0.763],"face":"camera","texture":"glow","size":3.00899,"color":"#ff9917","z":0.32115,"brightness":1.73,"fade":[0.68,0.619,0.714,0.598,0.68],"grow":[0.722,0.773,0.682,0.722]},
+      {"kind":"light","name":"Wick 0 pool","start":0,"time":3.6,"at":[-1.671,0.61545,0.763],"color":"#ffad4a","brightness":4.249,"range":5.52674,"fade":[0.29,0.151,0.316,0.216,0.147,0.29]},
+      {"kind":"card","name":"Wick 1 core","start":0,"time":3.6,"at":[1.713,0.4279,2.384],"face":"camera","texture":"glow","size":0.98884,"color":"#ffd382","z":0.20461,"brightness":1.813,"fade":[0.16,0.284,0.091,0.173,0.13,0.16],"grow":[1,0.887,1.113,0.969,1]},
+      {"kind":"card","name":"Wick 1 haze","start":0,"time":3.6,"at":[1.713,0.4279,2.384],"face":"camera","texture":"glow","size":2.09204,"color":"#ff9917","z":0.22329,"brightness":1.73,"fade":[0.68,0.619,0.714,0.598,0.68],"grow":[0.722,0.773,0.682,0.722]},
+      {"kind":"light","name":"Wick 1 pool","start":0,"time":3.6,"at":[1.713,0.4279,2.384],"color":"#ffad4a","brightness":4.249,"range":3.84254,"fade":[0.29,0.151,0.316,0.216,0.147,0.29]},
+      {"kind":"card","name":"Firefly 0","start":0.04,"time":2.78,"at":[-1.279,0.671,0.483],"face":"camera","texture":"spark","size":0.334,"color":"#d6f45f","move":[3.6,1.111,0.792],"control":[[2.216,1.693,-1.241],[1.168,0.157,1.081]],"ease":"linear","brightness":1.973,"fade":[1,0.213,0.071,0.581,0.137,1],"grow":[0.347,1,1.037,0.76,1.214,0.113]},
+      {"kind":"card","name":"Halo 0","start":0.04,"time":2.78,"at":[-1.279,0.671,0.483],"face":"camera","texture":"glow","size":0.89545,"color":"#d6f45f","move":[3.6,1.111,0.792],"control":[[2.216,1.693,-1.241],[1.168,0.157,1.081]],"ease":"linear","brightness":1.429,"fade":[1,0.474,0.642,0.823,0.512,1],"grow":[0.347,1,1.037,0.76,1.214,0.113],"minQuality":0.451},
+      {"kind":"card","name":"Fleck 0","start":0.04,"time":2.78,"at":[-1.279,0.671,0.483],"face":"camera","texture":"glow","size":0.094,"color":"#fffcce","move":[3.6,1.111,0.792],"control":[[2.216,1.693,-1.241],[1.168,0.157,1.081]],"ease":"linear","brightness":2.146,"fade":[1,0.213,0.071,0.581,0.137,1],"grow":[0.347,1,1.037,0.76,1.214,0.113],"z":0.024},
+      {"kind":"card","name":"Firefly 1","start":1.3,"time":3.06,"at":[2.267,1.449,1.586],"face":"camera","texture":"spark","size":0.251,"color":"#ffcd50","move":[-4.139,1.596,-2.067],"control":[[-1.476,-1.128,1.281],[-2.836,1.26,-1.981]],"ease":"linear","brightness":1.973,"fade":[1,0.213,0.071,0.581,0.137,1],"grow":[0.347,1,1.037,0.76,1.214,0.113]},
+      {"kind":"card","name":"Halo 1","start":1.3,"time":3.06,"at":[2.267,1.449,1.586],"face":"camera","texture":"glow","size":0.67293,"color":"#ffcd50","move":[-4.139,1.596,-2.067],"control":[[-1.476,-1.128,1.281],[-2.836,1.26,-1.981]],"ease":"linear","brightness":1.429,"fade":[1,0.474,0.642,0.823,0.512,1],"grow":[0.347,1,1.037,0.76,1.214,0.113],"minQuality":0.451},
+      {"kind":"card","name":"Fleck 1","start":1.3,"time":3.06,"at":[2.267,1.449,1.586],"face":"camera","texture":"glow","size":0.094,"color":"#fffcce","move":[-4.139,1.596,-2.067],"control":[[-1.476,-1.128,1.281],[-2.836,1.26,-1.981]],"ease":"linear","brightness":2.146,"fade":[1,0.213,0.071,0.581,0.137,1],"grow":[0.347,1,1.037,0.76,1.214,0.113],"z":0.024},
+      {"kind":"card","name":"Firefly 2","start":2.85,"time":2.52,"at":[0.743,0.515,-0.398],"face":"camera","texture":"spark","size":0.318,"color":"#d6f45f","move":[-2.121,1.277,1.352],"control":[[-0.117,1.521,1.16],[-1.569,0.148,-0.621]],"ease":"linear","brightness":1.973,"fade":[1,0.213,0.071,0.581,0.137,1],"grow":[0.347,1,1.037,0.76,1.214,0.113]},
+      {"kind":"card","name":"Halo 2","start":2.85,"time":2.52,"at":[0.743,0.515,-0.398],"face":"camera","texture":"glow","size":0.85256,"color":"#d6f45f","move":[-2.121,1.277,1.352],"control":[[-0.117,1.521,1.16],[-1.569,0.148,-0.621]],"ease":"linear","brightness":1.429,"fade":[1,0.474,0.642,0.823,0.512,1],"grow":[0.347,1,1.037,0.76,1.214,0.113],"minQuality":0.451},
+      {"kind":"card","name":"Fleck 2","start":2.85,"time":2.52,"at":[0.743,0.515,-0.398],"face":"camera","texture":"glow","size":0.094,"color":"#fffcce","move":[-2.121,1.277,1.352],"control":[[-0.117,1.521,1.16],[-1.569,0.148,-0.621]],"ease":"linear","brightness":2.146,"fade":[1,0.213,0.071,0.581,0.137,1],"grow":[0.347,1,1.037,0.76,1.214,0.113],"z":0.024},
+      {"kind":"card","name":"Firefly 3","start":0.451,"time":3.17,"at":[-2.639,1.471,1.373],"face":"camera","texture":"spark","size":0.244,"color":"#ffcd50","move":[4.629,0.271,0.371],"control":[[2.491,-0.898,-1.352],[4.129,2.109,2.173]],"ease":"linear","brightness":1.973,"fade":[1,0.213,0.071,0.581,0.137,1],"grow":[0.347,1,1.037,0.76,1.214,0.113]},
+      {"kind":"card","name":"Halo 3","start":0.451,"time":3.17,"at":[-2.639,1.471,1.373],"face":"camera","texture":"glow","size":0.65416,"color":"#ffcd50","move":[4.629,0.271,0.371],"control":[[2.491,-0.898,-1.352],[4.129,2.109,2.173]],"ease":"linear","brightness":1.429,"fade":[1,0.474,0.642,0.823,0.512,1],"grow":[0.347,1,1.037,0.76,1.214,0.113],"minQuality":0.451},
+      {"kind":"card","name":"Fleck 3","start":0.451,"time":3.17,"at":[-2.639,1.471,1.373],"face":"camera","texture":"glow","size":0.094,"color":"#fffcce","move":[4.629,0.271,0.371],"control":[[2.491,-0.898,-1.352],[4.129,2.109,2.173]],"ease":"linear","brightness":2.146,"fade":[1,0.213,0.071,0.581,0.137,1],"grow":[0.347,1,1.037,0.76,1.214,0.113],"z":0.024},
+      {"kind":"card","name":"Firefly 4","start":2.127,"time":2.628,"at":[0.927,0.153,1.852],"face":"camera","texture":"spark","size":0.309,"color":"#d6f45f","move":[-0.371,2.417,0.267],"control":[[-1.397,1.318,1.974],[0.849,0.872,-0.092]],"ease":"linear","brightness":1.973,"fade":[1,0.213,0.071,0.581,0.137,1],"grow":[0.347,1,1.037,0.76,1.214,0.113]},
+      {"kind":"card","name":"Halo 4","start":2.127,"time":2.628,"at":[0.927,0.153,1.852],"face":"camera","texture":"glow","size":0.82843,"color":"#d6f45f","move":[-0.371,2.417,0.267],"control":[[-1.397,1.318,1.974],[0.849,0.872,-0.092]],"ease":"linear","brightness":1.429,"fade":[1,0.474,0.642,0.823,0.512,1],"grow":[0.347,1,1.037,0.76,1.214,0.113],"minQuality":0.451},
+      {"kind":"card","name":"Fleck 4","start":2.127,"time":2.628,"at":[0.927,0.153,1.852],"face":"camera","texture":"glow","size":0.094,"color":"#fffcce","move":[-0.371,2.417,0.267],"control":[[-1.397,1.318,1.974],[0.849,0.872,-0.092]],"ease":"linear","brightness":2.146,"fade":[1,0.213,0.071,0.581,0.137,1],"grow":[0.347,1,1.037,0.76,1.214,0.113],"z":0.024},
+      {"kind":"particles","name":"Grass sparks","start":0,"time":3.6,"at":[0,0.438,0.664],"texture":"spark","count":0,"life":[1.281,2.351],"speed":[0.28,0.943],"size":[0.01,0.176,0.211,0.071,0.201,0.02],"color":["#ffce57","#eed843","#e5b14f"],"rate":11,"area":[6.641,0.381,4.227],"spread":41,"gravity":[0.137,0.133,-0.147],"drag":1.016,"brightness":1.513,"fade":[1,0.268,0.074,0.623,0.127,1]},
+      {"kind":"particles","name":"Swaying pollen","start":0,"time":3.6,"at":[0,1.781,1.187],"texture":"glow","count":0,"life":[1.617,2.868],"speed":[0.271,0.443],"size":[0.048,0.11,0.081,0.014],"color":["#d5c349","#f6df8e"],"rate":9,"area":[6.72,1.724,3.413],"direction":"right","spread":41,"gravity":[0.054,0.236,0.113],"drag":1.233,"brightness":1.998,"fade":[1,0.348,0.413,1],"minQuality":0.61}
+    ]
   }
 }

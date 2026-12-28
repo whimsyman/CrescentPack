@@ -1,15 +1,19 @@
 ---
 tags: ["assets", "directory", "animation"]
-summary: "Choose from 24 original designs. Each entry points to the editable settings in the pack."
+summary: "Choose from 29 original designs. Each entry points to the editable settings in the pack."
 ---
 # Motion recipes
 
-Choose from 24 original designs. Each entry points to the editable settings in the pack.
+Choose from 29 original designs. Each entry points to the editable settings in the pack.
 
+- [[Motion · Air Kick]]
 - [[Motion · Beam Cast]]
 - [[Motion · Bow Draw]]
 - [[Motion · Celebrate]]
+- [[Motion · Crosscut]]
 - [[Motion · Dodge Left]]
+- [[Motion · Forge Strike]]
+- [[Motion · Frost Pitch]]
 - [[Motion · Gather Crop]]
 - [[Motion · Ground Slam]]
 - [[Motion · Guard Catch]]
@@ -29,6 +33,7 @@ Choose from 24 original designs. Each entry points to the editable settings in t
 - [[Motion · Run]]
 - [[Motion · Signal Wave]]
 - [[Motion · Sword Strike]]
+- [[Motion · Tide Cut]]
 - [[Motion · Woodcut]]
 
 [[Rig animation]] · [[Asset recipes]]
