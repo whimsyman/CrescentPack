@@ -18,7 +18,7 @@ Start with [[Game plans]] for genre-specific walkthroughs. Open [[Asset recipes]
 
 - [[Low-poly art direction]] · [[Model collections]] · [[Detailed materials]]
 - [[Terrain design]] · [[Studio import]] · [[Scene review]]
-- [[Sound design]] · [[Visual effects]] · [[Rig animation]]
+- [[Sound design]] · [[Visual effects]] · [[Rig animation]] · [[Fitting a held prop]]
 
 ## Build and debug
 
