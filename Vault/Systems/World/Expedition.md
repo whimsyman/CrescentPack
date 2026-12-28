@@ -53,4 +53,4 @@ assert(s.done and s.keys[1] and s.keys[2] and not run:step(path[#path - 1], s.re
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[DayNight]] · [[DungeonKeys]] · [[InterestGrid]] · [[Maze]] · [[PropMotion]] · [[RoomBag]]
+[[Server modules]] · [[Testing game logic]] · [[DayNight]] · [[DungeonKeys]] · [[InterestGrid]] · [[Maze]] · [[Mechanism]] · [[PropMotion]]

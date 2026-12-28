@@ -203,6 +203,7 @@ Start with [[Installing systems]] and [[Remote validation]]. Run the included sp
 - [[Expedition]] — Play a seeded dungeon from the first cell to the exit with server-checked moves, locks, keys and an end state.
 - [[InterestGrid]] — Index actors in sparse world cells and query nearby IDs with exact horizontal distance.
 - [[Maze]] — Carve a connected rectangular maze with a reproducible spanning tree and a far exit.
+- [[Mechanism]] — Move a fitted hinge or slider through the exact range recorded on a Crescent model.
 - [[PropMotion]] — Animate fitted doors, gears, wheels, NPC limbs, hinges and turret pivots without accumulating drift.
 - [[RoomBag]] — Choose compatible modular rooms by socket, weight, budget and repeat distance.
 - [[SpawnDirector]] — Pick a free spawn far from opponents, danger sightlines and recent use.

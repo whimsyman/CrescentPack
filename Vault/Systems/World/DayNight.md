@@ -27,4 +27,4 @@ assert(M.read(90, 0, 120, 6).day == 1 and not pcall(M.read, 0, 0, 0, 1))
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[DungeonKeys]] · [[Expedition]] · [[InterestGrid]] · [[Maze]] · [[PropMotion]] · [[RoomBag]]
+[[Server modules]] · [[Testing game logic]] · [[DungeonKeys]] · [[Expedition]] · [[InterestGrid]] · [[Maze]] · [[Mechanism]] · [[PropMotion]]

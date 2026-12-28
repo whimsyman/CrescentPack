@@ -91,12 +91,20 @@ def point(v):
     return " / ".join(fmt(n) for n in v)
 def fitted(items):
     parts=[]
+    ranges=[]
     for r in items:
         file=root/r["path"]
         details=next(m for m in data(file.parent/"models.json")["models"] if m["name"]==file.stem)
         for mesh,pos in details.get("pivots",{}).items():
             parts.append([r["name"],mesh,point(pos)])
-    if parts:return "\n\n## Moving parts\n\nUse the fitted parent frame and preserve each named mesh. Coordinates below are local X, Y, Z in studs before scaling. See [[Moving parts]].\n\n"+table(["Model","Node","Pivot"],parts)
+        for m in details.get("motions",[]):
+            unit="degrees" if m["kind"]=="swing" else "studs"
+            ranges.append([r["name"],m["name"],m["kind"],point(m["axis"]),f'{fmt(m["min"])} to {fmt(m["max"])} {unit}'])
+    if parts:
+        extra=""
+        if ranges:
+            extra="\n\n## Tested travel\n\nUse [[Mechanism]] with the fitted clone. Travel starts at zero, before model scaling. A negative value turns against the listed axis.\n\n"+table(["Model","Piece","Motion","Axis","Limits"],ranges)
+        return "\n\n## Moving parts\n\nUse the fitted parent frame and preserve each named mesh. Coordinates below are local X, Y, Z in studs before scaling. See [[Moving parts]].\n\n"+table(["Model","Node","Pivot"],parts)+extra
     if items[0]["group"]=="Landscapes":
         return "\n\n## Layer collision\n\nKeep the upper scenery clear of the playable shore. Test the boundary between the dock and the hillside before using the scene as a route.\n\n"+table(["Node","Collision"],details["collision"].items())
     return ""

@@ -36,4 +36,4 @@ assert(edges == 196)
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[DungeonKeys]] · [[DayNight]] · [[Expedition]] · [[InterestGrid]] · [[PropMotion]] · [[RoomBag]]
+[[Server modules]] · [[Testing game logic]] · [[DungeonKeys]] · [[DayNight]] · [[Expedition]] · [[InterestGrid]] · [[Mechanism]] · [[PropMotion]]

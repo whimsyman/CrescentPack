@@ -28,4 +28,4 @@ assert(sample(10) == "rain" and sample(15) == "sun")
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[DayNight]] · [[DungeonKeys]] · [[Expedition]] · [[InterestGrid]] · [[Maze]] · [[PropMotion]]
+[[Server modules]] · [[Testing game logic]] · [[DayNight]] · [[DungeonKeys]] · [[Expedition]] · [[InterestGrid]] · [[Maze]] · [[Mechanism]]

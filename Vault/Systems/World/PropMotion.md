@@ -9,7 +9,7 @@ Animate fitted doors, gears, wheels, NPC limbs, hinges and turret pivots without
 
 Call PropMotion.bind on an anchored model clone. Drive rig:at(elapsed) from one update loop and rig:reset() on completion. Use a local copy for purely visual motion.
 
-**Dependencies**  [[Guard]]
+**Dependencies**  [[Guard]] · [[Mechanism]]
 
 ## Interface
 
@@ -41,4 +41,4 @@ assert(not M.sample("Foo", 0.24, 2) and not M.sample("Lid", 0 / 0, 2))
 
 ## Related
 
-[[Server modules]] · [[Testing game logic]] · [[DayNight]] · [[DungeonKeys]] · [[Expedition]] · [[InterestGrid]] · [[Maze]] · [[RoomBag]]
+[[Server modules]] · [[Testing game logic]] · [[DayNight]] · [[DungeonKeys]] · [[Expedition]] · [[InterestGrid]] · [[Maze]] · [[Mechanism]]

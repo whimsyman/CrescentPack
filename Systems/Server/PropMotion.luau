@@ -1,7 +1,8 @@
 -- World | Animate fitted doors, gears, wheels, NPC limbs, hinges and turret pivots without accumulating drift.
 -- Call PropMotion.bind on an anchored model clone. Drive rig:at(elapsed) from one update loop and rig:reset() on completion. Use a local copy for purely visual motion.
--- The same authored angles and periods drive Crescent's 3D viewer. A slide
--- uses a fraction of the model's height so scale changes carry through.
+-- Fitted mechanisms use their stored axes and travel. Older sliding parts
+-- use a fraction of the original model height.
+local Mechanism = require(script.Parent.Mechanism)
 local G = require(script.Parent.Guard)
 local M = {}
 -- Motion presets
@@ -118,8 +119,20 @@ function M.bind(model)
 	local origin = model:GetPivot()
 	local height = model:GetExtentsSize().Y
 	local bindings = {}
+	local mechanism, count = Mechanism.bind(model)
+	local function period(piece)
+		local rule = resolve(model.Name .. "_" .. piece)
+		return if rule then rule[4] else 4
+	end
 	for _, item in model:GetDescendants() do
 		if item:IsA("BasePart") then
+			local parent = item.Parent
+			while parent and parent ~= model and parent.Parent ~= model do
+				parent = parent.Parent
+			end
+			if parent and parent ~= model and parent:IsA("Model") and parent:GetAttribute("CrescentMotion") then
+				continue
+			end
 			local rule, key = resolve(item.Name)
 			if rule then
 				assert(item.Anchored, "Motion requires anchored parts")
@@ -130,8 +143,8 @@ function M.bind(model)
 			end
 		end
 	end
-	assert(#bindings > 0, "No known moving pieces in this model")
-	local rig = {}
+	assert(#bindings + count > 0, "No known moving pieces in this model")
+	local rig = { mechanisms = mechanism }
 	local function set(entry, root, offset)
 		if entry.item:IsDescendantOf(model) then
 			entry.item:PivotTo(root * entry.rest * offset)
@@ -148,7 +161,7 @@ function M.bind(model)
 				set(entry, root, M.offset(pose))
 			end
 		end
-		return true
+		return mechanism:at(seconds, period)
 	end
 	-- Only feed trusted offsets. Pass both Turn and Aim for two-axis towers.
 	function rig:pose(offsets)
@@ -165,7 +178,8 @@ function M.bind(model)
 		for _, entry in bindings do
 			set(entry, root, CFrame.identity)
 		end
+		return mechanism:reset()
 	end
-	return rig, #bindings
+	return rig, #bindings + count
 end
 return M
